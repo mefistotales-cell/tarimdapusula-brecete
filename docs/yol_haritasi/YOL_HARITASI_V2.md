@@ -111,6 +111,10 @@ stokta olmayan ürün, yanlış ambalaj ya da miktar, süresi geçmiş parti.
 
 ## 8. Açık kararlar
 1. Bölüm 2'deki varsayım: "bilgi ve engel" mi, "öneri motoru" mu?
+   **Ertelendi (Mustafa, 17 Kasım 2026):** kullanım kataloğu tamamlanınca karar verilecek. O gün bakılacaklar:
+   ürünlerin yüzde kaçında tavsiye satırı var; doz ve bekleme süresi alanlarının ne kadarı sayıya çevrilebiliyor;
+   aynı bitki-zararlı için kaç ruhsatlı ürün çıkıyor; BKÜ ile firma etiketi arasındaki uyuşmazlık oranı.
+   Karara kadar panelde öneri motoru yazılmaz; veri ve kural modülü iki seçeneğe de uyacak şekilde kurulur.
 2. Eski `site/` paneli mi sürecek, Wix sayfalarına mı geçilecek?
 3. İptal edilmiş ürün reçete formunda tamamen engellensin mi?
 4. Fiyat hipotezleri (999 / 1.999 TL) erken denemede hangi bayilerle sınanacak?
