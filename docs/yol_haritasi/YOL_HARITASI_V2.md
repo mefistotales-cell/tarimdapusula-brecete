@@ -73,7 +73,7 @@ stokta olmayan ürün, yanlış ambalaj ya da miktar, süresi geçmiş parti.
 ### Aşama 2 — Erken deneme (2.–4. ay; Aşama 1 ile iç içe)
 - [ ] 1–2 gönüllü bayi, test verisiyle; haftalık geri bildirim.
 - [ ] "En çok yapılan 5 hata" raporu ve haftalık düzeltme.
-**Kabul:** en az üç hata türünde ölçülebilir azalma; bayinin "bunun için para öderim" dediği üç işlev belli.
+**Kabul:** en az üç hata türünde ölçülebilir azalma; bayinin vazgeçemediği üç işlev belli.
 
 ### Aşama 3 — Yapay zekâ destek katmanı (3.–6. ay)
 - [ ] Reçete ve stok kayıtlarında tutarsızlık denetimi (kural tabanlı + yapay zekâ açıklaması).
@@ -83,7 +83,7 @@ stokta olmayan ürün, yanlış ambalaj ya da miktar, süresi geçmiş parti.
 
 ### Aşama 4 — Tarsus pilotu (6.–8. ay)
 - [ ] 5 gönüllü bayi, 30 gün; güvenlik, geri yükleme ve kullanım değerlendirmesi.
-**Kabul:** kritik açık yok; en az 3 bayiden ücretli kullanım isteği.
+**Kabul:** kritik açık yok; en az 3 bayi sistemi kendi isteğiyle her gün kullanıyor.
 
 ### Aşama 5 — Taşıma ve çok katmanlı yapı (8.–11. ay)
 - [ ] PostgreSQL ve sunucu tarafı servis; bayi bazlı veri ayrımı; çok faktörlü giriş.
@@ -92,8 +92,14 @@ stokta olmayan ürün, yanlış ambalaj ya da miktar, süresi geçmiş parti.
 
 ### Aşama 6 — Resmî entegrasyon ve ticarileşme (9.–12. ay ve sonrası)
 - [ ] Bakanlıkla teknik ve hukuki görüşme (veri paylaşımı konusu **Aşama 1'de** açılmalı).
-- [ ] Abonelik, destek, eğitim.
+- [ ] Destek ve eğitim; fiyat ve abonelik modeli (pilot sonuçlarına göre).
 **Kabul:** izin verilmedikçe resmî sisteme otomatik veri yazılmaz ve okunmaz.
+
+## 5a. Fiyat
+- Başlangıçta **ücretsiz**; ilk hedef gelir değil, bayinin kâğıdı bırakıp sistemi her gün kullanması.
+- Fiyat Tarsus pilotunun sonunda (Aşama 4) konuşulacak. Önceki taslaktaki 999 / 1.999 TL rakamları yalnızca
+  o günkü görüşme için başlangıç notudur, taahhüt değildir.
+- Sunucu, bakım ve destek masrafı kaydedilecek ki fiyat konuşulurken gerçek maliyet bilinsin.
 
 ## 6. Ölçütler
 - Reçete yazma süresi (dakika).
@@ -117,4 +123,5 @@ stokta olmayan ürün, yanlış ambalaj ya da miktar, süresi geçmiş parti.
    Karara kadar panelde öneri motoru yazılmaz; veri ve kural modülü iki seçeneğe de uyacak şekilde kurulur.
 2. Eski `site/` paneli mi sürecek, Wix sayfalarına mı geçilecek?
 3. İptal edilmiş ürün reçete formunda tamamen engellensin mi?
-4. Fiyat hipotezleri (999 / 1.999 TL) erken denemede hangi bayilerle sınanacak?
+4. ~~Fiyat hipotezleri~~ **Karar (Mustafa, 17 Kasım 2026):** başta ücretsiz. Fiyat pilot sonunda, bayilerin
+   en çok değer verdiği işlevlere göre konuşulacak (bölüm 5a).
