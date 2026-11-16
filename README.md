@@ -13,3 +13,7 @@
 
 ## BKÜ kataloğu (Claude)
 - BKÜ listesinin tamamı (5.585 kayıt) Wix CMS'te `tp-bku-urunler` koleksiyonuna aktarıldı. Özet: `docs/BKU_KATALOG.md`, alanlar: `docs/wix-koleksiyon.md`.
+
+## Haftalık güncelleme
+- Claude'un zamanlanmış görevi her pazartesi yeni ruhsatlı ürünleri kataloğa ekler: `docs/HAFTALIK_GUNCELLEME.md`.
+- Yeni ürünlerin kullanım bilgileri ve ruhsat değişikliği taraması Zeynep'te: `zeynep/BKU_HAFTALIK_GOREV.md`.
