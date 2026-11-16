@@ -13,7 +13,7 @@ Claude'un haftalık görevi yalnızca **yeni ürünleri** `tp-bku-urunler` kolek
   koleksiyonuna yükle (kimlik `bt-<BKÜ tavsiye no>`, tekrar yüklemek güvenli).
 - Detay sayfasında hiç tavsiye satırı olmayan ürünleri ayrı listele (hata değil, bilgi).
 
-## 2. Ruhsat değişikliği taraması (ayda bir tam tarama; haftalık toplam farkı çıkarsa hemen)
+## 2. Ruhsat değişikliği taraması (her hafta tam tarama)
 BKÜ listesinin tamamını oku ve Wix ile karşılaştır:
 
 | Durum | Ne yapılır |
@@ -29,10 +29,13 @@ BKÜ listesinin tamamını oku ve Wix ile karşılaştır:
 - Wix'e yalnızca belgelenmiş veri API'leriyle yaz.
 - Depoya anahtar, çiftçi verisi ve ham çekilen veri koyma.
 - Reçeteyi etkileyen değişiklikleri (iptal, doz, bekleme süresi) rapora ayrı başlıkla yaz.
+- **Anında uyarı:** Bu tür bir değişiklik bulunduğunda haftalık raporu bekleme; aynı çalışmada panelin uyarı
+  kaydına yaz (uyarı bölümünün tasarımı henüz kararlaştırılmadı, aşağıdaki açık konuya bak) ve Mustafa'ya bildir.
 
 ## Teslim
 Her çalışmadan sonra kısa rapor (PR açıklaması ya da bu dosyanın altına tarihli not):
 eklenen ürün ve satır sayısı, iptal edilenler, değişen tavsiyeler, hatalar.
 
-## Açık soru (Mustafa karar verecek)
-İptal edilen ürünün bayi stoğunda kalan miktarı için panelde nasıl bir uyarı gösterilsin?
+## Açık konu: paneldeki uyarı bölümü (Mustafa ile birlikte tasarlanacak)
+Mustafa'nın kararı (17 Kasım 2026): tarama haftalık olacak ve değişiklikte anında uyarı verilecek.
+Uyarı bölümünün panelde nasıl görüneceği henüz belirlenmedi; karar verilince bu dosya güncellenecek.
