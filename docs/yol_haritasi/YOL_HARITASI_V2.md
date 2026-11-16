@@ -1,0 +1,116 @@
+# TarımPusula B-Reçete — Yol Haritası v2 (17 Kasım 2026)
+
+**Durum:** Taslak; Mustafa'nın 17 Kasım'da anlattığı vizyona göre Claude yazdı. Zeynep ve Mustafa değerlendirecek.
+Önceki taslak (`ROADMAP_BRECETE_2026_2027.md`) karşılaştırma için duruyor.
+
+## 1. Vizyon (Mustafa'nın sözleriyle özet)
+- Önce **Wix'te** geliştir; sonra başka bir veri tabanı ve sunucuya taşı; sonunda tam entegrasyonlu bir uygulama.
+- Tüm işleri **yapay zekâ destekli** yap.
+- **En çok yapılan hataları keşfet**, uygulamayı buna göre sürekli güncelle.
+- İnsanların **zaman kaybını ve cezai işlemleri en aza indir**.
+- **Kâğıtla uğraşmayı bitir.**
+- Basit ve kullanışlı bir mimariden **çok katmanlı** bir yapıya adım adım git.
+
+## 2. İlkeler
+1. **Önce basit ve kullanışlı.** Her özellik bayinin bir kâğıt işini ya da bir hatasını ortadan kaldırmalı; kaldırmıyorsa beklesin.
+2. **Taşınabilir kur.** Wix'te yazılan her şey, ileride taşınacakmış gibi yazılır (bölüm 4).
+3. **Yapay zekâ denetler, insan karar verir.** Sistem hatayı yakalar, kaynağını gösterir, eksik bilgiyi tahminle doldurmaz.
+   Ürünü ve dozu yetkili kişi seçer.
+4. **Her hata bir veridir.** Engellenen, düzeltilen ve geri alınan her işlem kaydedilir; yol haritasını bu kayıtlar yönlendirir.
+5. **Resmî kaynak esastır.** Ruhsat bilgisi BKÜ'den gelir, kaynağı ve tarihi tutulur. Bakanlık sistemlerine yalnızca yazılı izinle bağlanılır.
+6. **Kişisel veri asgari tutulur** (KVKK); gerçek çiftçi verisi hukuki koşullar sağlanmadan kullanılmaz.
+
+> **Varsayım (Mustafa onaylayacak):** Wix aşamasında sistem "öneri motoru" değil, "bilgi ve engel" olarak çalışır:
+> seçilen ürünün ruhsatlı bitki, doz ve bekleme süresini kaynağıyla gösterir; ruhsatsız eşleşmeyi engeller.
+> Bu, cezai riski azaltma hedefine en doğrudan hizmet eden ve en az hukuki risk taşıyan seçenektir
+> (`DEGERLENDIRME_CLAUDE.md`, seçenek B).
+
+## 3. Hata keşif döngüsü (ürünün kalbi)
+1. **Yakala:** Panel her engeli ve düzeltmeyi kaydeder: hata türü, ekran, ürün, tarih (kişisel veri olmadan).
+2. **Say:** Haftalık "en çok yapılan 5 hata" raporu.
+3. **Düzelt:** Her hafta en az bir hata için kural, uyarı ya da ekran değişikliği.
+4. **Ölç:** Aynı hatanın sonraki haftalardaki sayısı.
+
+İlk hata türleri: ruhsatsız bitki-ilaç eşleşmesi, iptal edilmiş ürün, bekleme süresi ihlali, eksik zorunlu alan,
+stokta olmayan ürün, yanlış ambalaj ya da miktar, süresi geçmiş parti.
+
+## 4. Mimari: bugünden çok katmanlıya
+
+| Katman | Bugün (Wix aşaması) | Taşıma sonrası |
+|---|---|---|
+| 1. Arayüz | Wix sayfaları ve mevcut `site/` paneli | Web uygulaması (ör. Next.js), mobil uyumlu |
+| 2. İş kuralları | Tek modül (`rules.js`): ruhsat, bekleme süresi, stok kuralları | Sunucu tarafı servis; aynı kurallar, aynı testler |
+| 3. Veri erişimi | Wix veri API'si üzerinde ince bir sarmalayıcı | Aynı arayüz, arkasında PostgreSQL |
+| 4. Veri | Wix CMS koleksiyonları | PostgreSQL; bayi bazlı ayrım |
+| 5. Yapay zekâ desteği | Haftalık veri güncelleme, hata raporu, belge kontrolü | Canlı denetim, belge arama, açıklama |
+| 6. Entegrasyon | BKÜ açık sayfaları (haftalık); e-posta bildirimi | İzinli resmî bağlantılar; varsayılan kapalı |
+| 7. Denetim | Hata ve işlem günlüğü koleksiyonu | Değiştirilemez hareket defteri, erişim kayıtları |
+
+**Taşınabilirlik kuralları (bugünden uygulanır):**
+- Kayıt kimlikleri Wix'e özgü olmasın (`rn-<ruhsat no>`, `bt-<tavsiye no>` gibi anlamlı kimlikler).
+- İş kuralı arayüz kodunun içine yazılmasın; tek modülde dursun ve örnek verilerle test edilsin.
+- Sayfalar veriye doğrudan değil, sarmalayıcı üzerinden erişsin.
+- Her koleksiyonun alan tanımı `docs/` altında yazılı olsun; dışa aktarma betiği hazır dursun.
+- Silme yok: kayıt iptal edilir ya da durumu değişir, geçmiş kalır.
+
+## 5. Aşamalar
+
+### Aşama 0 — Veri temeli (şimdi, 4 hafta)
+- [x] BKÜ kataloğu Wix'te (5.585 ürün), haftalık güncelleme kurulu.
+- [ ] Kullanım bilgileri (bitki, zararlı, doz, bekleme süresi) tüm ürünler için (Zeynep'in betiği).
+- [ ] Kataloğa kaynak, doğrulama tarihi ve ruhsat geçerlilik süresi alanları.
+- [ ] Haftalık ruhsat değişikliği taraması ve uyarı kaydı.
+**Kabul:** herhangi bir ürün için "hangi bitkide, hangi dozda, kaynağı ne, ne zaman doğrulandı" sorusu yanıtlanır.
+
+### Aşama 1 — Basit ve kullanışlı bayi paneli, Wix'te (1.–3. ay)
+- [ ] Stok: barkodla giriş-çıkış, parti ve son kullanma tarihi.
+- [ ] Reçete formu: ürün seçilince ruhsat bilgisi gelir; ruhsatsız eşleşme ve iptal edilmiş ürün engellenir.
+- [ ] Ruhsat uyarıları kutusu (kırmızı: iptal, turuncu: doz ya da süre değişti, mavi: yeni ruhsat).
+- [ ] Kâğıtsız kayıt: dijital üretici kayıt defteri ve çiftçi onayı (`claude/ONAY_TAAHHUT.md`).
+- [ ] Hata günlüğü (bölüm 3, adım 1).
+**Kabul:** bir bayi bir günlük işini kâğıt kullanmadan yapabilir; her engel günlüğe düşer.
+
+### Aşama 2 — Erken deneme (2.–4. ay; Aşama 1 ile iç içe)
+- [ ] 1–2 gönüllü bayi, test verisiyle; haftalık geri bildirim.
+- [ ] "En çok yapılan 5 hata" raporu ve haftalık düzeltme.
+**Kabul:** en az üç hata türünde ölçülebilir azalma; bayinin "bunun için para öderim" dediği üç işlev belli.
+
+### Aşama 3 — Yapay zekâ destek katmanı (3.–6. ay)
+- [ ] Reçete ve stok kayıtlarında tutarsızlık denetimi (kural tabanlı + yapay zekâ açıklaması).
+- [ ] Kaynak gösteren belge arama (ruhsat, mevzuat, etiket).
+- [ ] Ceza riski kontrol listesi: denetimde sorulan kayıtların eksiksizliği.
+**Kabul:** her yapay zekâ çıktısı bir kaynağa bağlıdır; kesin olmayan bilgi "belirsiz" diye işaretlenir.
+
+### Aşama 4 — Tarsus pilotu (6.–8. ay)
+- [ ] 5 gönüllü bayi, 30 gün; güvenlik, geri yükleme ve kullanım değerlendirmesi.
+**Kabul:** kritik açık yok; en az 3 bayiden ücretli kullanım isteği.
+
+### Aşama 5 — Taşıma ve çok katmanlı yapı (8.–11. ay)
+- [ ] PostgreSQL ve sunucu tarafı servis; bayi bazlı veri ayrımı; çok faktörlü giriş.
+- [ ] Wix verisinin sürümlü aktarımı; iki sistemin bir süre yan yana çalışması.
+**Kabul:** iki bayi birbirinin verisine erişemez; aynı kural testleri iki sistemde de geçer.
+
+### Aşama 6 — Resmî entegrasyon ve ticarileşme (9.–12. ay ve sonrası)
+- [ ] Bakanlıkla teknik ve hukuki görüşme (veri paylaşımı konusu **Aşama 1'de** açılmalı).
+- [ ] Abonelik, destek, eğitim.
+**Kabul:** izin verilmedikçe resmî sisteme otomatik veri yazılmaz ve okunmaz.
+
+## 6. Ölçütler
+- Reçete yazma süresi (dakika).
+- Engellenen ruhsatsız eşleşme ve iptal ürün sayısı (haftalık).
+- Kâğıt yerine dijital tutulan kayıt oranı.
+- Aynı hata türünün haftadan haftaya değişimi.
+- Katalog güncelliği: son doğrulama tarihinden bu yana geçen gün.
+
+## 7. İş bölümü
+| Kim | Ne |
+|---|---|
+| Mustafa | Öncelik ve kararlar, bayi görüşmeleri, Bakanlık ve hukuk teması |
+| Zeynep | Panel geliştirme, test ve yayın; BKÜ detay taraması ve ruhsat değişikliği taraması |
+| Claude | Katalog ve haftalık güncelleme; veri modeli ve belgeler; iş kuralları modülü ve testleri; hata raporu; çekme isteği incelemesi |
+
+## 8. Açık kararlar
+1. Bölüm 2'deki varsayım: "bilgi ve engel" mi, "öneri motoru" mu?
+2. Eski `site/` paneli mi sürecek, Wix sayfalarına mı geçilecek?
+3. İptal edilmiş ürün reçete formunda tamamen engellensin mi?
+4. Fiyat hipotezleri (999 / 1.999 TL) erken denemede hangi bayilerle sınanacak?
