@@ -2,13 +2,15 @@
 Her satır bir BKÜ tavsiyesi (ürün + bitki + zararlı + doz). _id = "bt-<BKÜ tavsiye no>" (tekrar yüklemek güvenli).
 Kullanım: python3 wix_paket.py [paket_boyu]   -> yuklendi.txt'de olan bkuId'ler atlanır."""
 import json, glob, os, re, sys, html
-D = os.path.dirname(os.path.abspath(__file__))
+D = os.path.abspath(os.environ.get('CIKTI') or os.path.dirname(os.path.abspath(__file__)))
 N = int(sys.argv[1]) if len(sys.argv) > 1 else 1500
+if N <= 0:
+    raise SystemExit('paket_boyu pozitif olmalı; mevcut paketlere dokunulmadı')
 L = {x['id']: x for x in json.load(open(os.path.join(D, 'liste.json')))['kayitlar']}
 done = set(open(os.path.join(D, 'yuklendi.txt')).read().split()) if os.path.exists(os.path.join(D, 'yuklendi.txt')) else set()
 def temiz(s):
-    s = html.unescape(re.sub(r'<br\s*/?>|</p>', '\n', s or '', flags=re.I))
-    s = re.sub(r'<[^>]+>', '', s)
+    s = re.sub(r'<br\s*/?>|</p>', '\n', s or '', flags=re.I)
+    s = html.unescape(re.sub(r'<[^>]+>', '', s))
     return re.sub(r'[ \t\r]+', ' ', re.sub(r'\n\s*\n+', '\n', s)).strip()
 def ad(s): return re.sub(r'\s*\((İTHAL|İMAL)\)\s*$', '', (s or '').strip())
 rows, ids = [], []
@@ -19,7 +21,8 @@ for f in sorted(glob.glob(os.path.join(D, 'detay', '*.json')), key=lambda p: int
     ids.append(str(d['id']))
     for r in d['satirlar']:
         phi = temiz(r.get('ilacHasatArasiSure'))
-        m = re.match(r'^(\d+)\s*gün', phi)
+        # Koşullu/aralıklı süreleri tek sayıya indirgeme; özgün phi korunur.
+        m = re.fullmatch(r'(\d+)\s*gün', phi, flags=re.I)
         it = {
             'id': 'bt-%d' % r['id'],
             'licenseNo': str(d['ruhsatNo']), 'bkuId': d['id'], 'productName': ad(k.get('compoundName')),
