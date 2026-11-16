@@ -11,6 +11,19 @@
 - **Kâğıtla uğraşmayı bitir.**
 - Basit ve kullanışlı bir mimariden **çok katmanlı** bir yapıya adım adım git.
 
+## 1a. Kapsam (Mustafa, 17 Kasım 2026)
+**Amaç:** Bakanlığın B-Reçete sürecini tek bir mimaride toplamak; bayi ve çiftçinin karmaşasını ve zaman kaybını önlemek.
+
+**Kapsam içi:** reçetenin hazırlanması, ruhsat denetimi, çiftçi onayı, kayıt ve belge, uyarılar, hata keşfi.
+
+**Kapsam dışı:** stok ekranı, takip ekranı, muhasebe ve cari hesap. Bunlar yapılmayacak; bayinin mevcut programları kullanılır.
+
+**İki şart:**
+1. Altyapı hem **entegrasyonlu** hem **entegrasyonsuz** senaryoya hazır olacak (görev G-04).
+2. Uygulama **her şartta çalışacak ve ayakta kalacak**: internet yokken, BKÜ sitesi kapalıyken, resmî sistem değişince (görev G-05).
+
+Görev listesi: `GOREVLER.md`.
+
 ## 2. İlkeler
 1. **Önce basit ve kullanışlı.** Her özellik bayinin bir kâğıt işini ya da bir hatasını ortadan kaldırmalı; kaldırmıyorsa beklesin.
 2. **Taşınabilir kur.** Wix'te yazılan her şey, ileride taşınacakmış gibi yazılır (bölüm 4).
@@ -39,7 +52,7 @@ stokta olmayan ürün, yanlış ambalaj ya da miktar, süresi geçmiş parti.
 | Katman | Bugün (Wix aşaması) | Taşıma sonrası |
 |---|---|---|
 | 1. Arayüz | Wix sayfaları ve mevcut `site/` paneli | Web uygulaması (ör. Next.js), mobil uyumlu |
-| 2. İş kuralları | Tek modül (`rules.js`): ruhsat, bekleme süresi, stok kuralları | Sunucu tarafı servis; aynı kurallar, aynı testler |
+| 2. İş kuralları | Tek modül (`rules.js`): ruhsat, bekleme süresi, zorunlu alan kuralları | Sunucu tarafı servis; aynı kurallar, aynı testler |
 | 3. Veri erişimi | Wix veri API'si üzerinde ince bir sarmalayıcı | Aynı arayüz, arkasında PostgreSQL |
 | 4. Veri | Wix CMS koleksiyonları | PostgreSQL; bayi bazlı ayrım |
 | 5. Yapay zekâ desteği | Haftalık veri güncelleme, hata raporu, belge kontrolü | Canlı denetim, belge arama, açıklama |
@@ -63,7 +76,7 @@ stokta olmayan ürün, yanlış ambalaj ya da miktar, süresi geçmiş parti.
 **Kabul:** herhangi bir ürün için "hangi bitkide, hangi dozda, kaynağı ne, ne zaman doğrulandı" sorusu yanıtlanır.
 
 ### Aşama 1 — Basit ve kullanışlı bayi paneli, Wix'te (1.–3. ay)
-- [ ] Stok: barkodla giriş-çıkış, parti ve son kullanma tarihi.
+- [ ] Barkod ya da karekod okutarak reçeteye ürün ekleme (stok ekranı yok).
 - [ ] Reçete formu: ürün seçilince ruhsat bilgisi gelir; ruhsatsız eşleşme ve iptal edilmiş ürün engellenir.
 - [ ] Ruhsat uyarıları kutusu (kırmızı: iptal, turuncu: doz ya da süre değişti, mavi: yeni ruhsat).
 - [ ] Kâğıtsız kayıt: dijital üretici kayıt defteri ve çiftçi onayı (`claude/ONAY_TAAHHUT.md`).
@@ -76,7 +89,7 @@ stokta olmayan ürün, yanlış ambalaj ya da miktar, süresi geçmiş parti.
 **Kabul:** en az üç hata türünde ölçülebilir azalma; bayinin vazgeçemediği üç işlev belli.
 
 ### Aşama 3 — Yapay zekâ destek katmanı (3.–6. ay)
-- [ ] Reçete ve stok kayıtlarında tutarsızlık denetimi (kural tabanlı + yapay zekâ açıklaması).
+- [ ] Reçete kayıtlarında tutarsızlık denetimi (kural tabanlı + yapay zekâ açıklaması).
 - [ ] Kaynak gösteren belge arama (ruhsat, mevzuat, etiket).
 - [ ] Ceza riski kontrol listesi: denetimde sorulan kayıtların eksiksizliği.
 **Kabul:** her yapay zekâ çıktısı bir kaynağa bağlıdır; kesin olmayan bilgi "belirsiz" diye işaretlenir.
