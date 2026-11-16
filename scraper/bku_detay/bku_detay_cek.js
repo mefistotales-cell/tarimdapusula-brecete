@@ -7,8 +7,10 @@
 const { chromium } = require('playwright-core');
 const fs = require('fs'), path = require('path');
 const OUT = process.env.CIKTI || __dirname;
+fs.mkdirSync(OUT, { recursive: true });
 const BASE = 'https://bku.tarimorman.gov.tr';
-const BEKLE = Number(process.env.BEKLE_MS || 1000);
+const istenenBekle = Number(process.env.BEKLE_MS || 1000);
+const BEKLE = Number.isFinite(istenenBekle) ? Math.max(1000, istenenBekle) : 1000;
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 const log = (...a) => { const s = new Date().toISOString() + ' ' + a.join(' '); console.log(s); fs.appendFileSync(path.join(OUT, 'gunluk.txt'), s + '\n'); };
 
@@ -28,6 +30,14 @@ async function sonraki(p, sel) {
   const loc = p.locator('.paginate_button.next:visible, li.next:visible a, a:text-is(">"):visible').first();
   if (await loc.count()) { await loc.click({ timeout: 10000 }); }
   else { await p.evaluate(s => { const t = s ? jQuery(s) : jQuery('table.dataTable').last(); t.DataTable().page('next').draw('page'); }, sel); }
+}
+
+function tamlikKontrol(rows, toplam) {
+  if (!Number.isInteger(toplam) || toplam < 0 || !Array.isArray(rows) ||
+      rows.length !== toplam || rows.some(r => r.id === undefined || r.id === null) ||
+      new Set(rows.map(r => String(r.id))).size !== rows.length) {
+    throw new Error('Eksik veya yinelenen kayıt: beklenen ' + toplam + ', alınan ' + (rows && rows.length));
+  }
 }
 
 async function liste() {
@@ -55,13 +65,16 @@ async function liste() {
   }
   const hepsi = Object.keys(sayfalar).sort((a, b) => a - b).flatMap(k => sayfalar[k].data);
   const tekil = Object.values(Object.fromEntries(hepsi.map(x => [x.id, x])));
+  try { tamlikKontrol(tekil, toplam); } catch (e) { await b.close(); throw e; }
   fs.writeFileSync(path.join(OUT, 'liste.json'), JSON.stringify({ toplam, alindi: tekil.length, tarih: new Date().toISOString(), kayitlar: tekil }));
   log('liste bitti:', tekil.length, '/', toplam);
   await b.close();
 }
 
 async function detay() {
-  const L = JSON.parse(fs.readFileSync(path.join(OUT, 'liste.json'), 'utf8')).kayitlar;
+  const kaynakListe = JSON.parse(fs.readFileSync(path.join(OUT, 'liste.json'), 'utf8'));
+  const L = kaynakListe.kayitlar;
+  tamlikKontrol(L, kaynakListe.toplam);
   const dir = path.join(OUT, 'detay'); fs.mkdirSync(dir, { recursive: true });
   let { b, ctx } = await tarayici();
   let p = await ctx.newPage();
@@ -79,7 +92,7 @@ async function detay() {
       const resp = await p.goto(BASE + '/BKURuhsat/Details/' + k.id, { waitUntil: 'networkidle', timeout: 60000 });
       const st = resp ? resp.status() : 0;
       const body = await p.innerText('body').catch(() => '');
-      if (engelMi(st, body)) { log('ENGEL belirtisi, durduruldu. id', k.id, 'durum', st); fs.writeFileSync(path.join(OUT, 'ENGEL.txt'), 'id ' + k.id + ' durum ' + st); break; }
+      if (engelMi(st, body)) { log('ENGEL belirtisi, durduruldu. id', k.id, 'durum', st); fs.writeFileSync(path.join(OUT, 'ENGEL.txt'), 'id ' + k.id + ' durum ' + st); process.exitCode = 1; break; }
       if (st >= 400) throw new Error('HTTP ' + st);
       for (let t = 0; t < 20 && !Object.keys(tav).length; t++) await sleep(300);
       let ilk = Object.values(tav)[0];
@@ -105,12 +118,14 @@ async function detay() {
           await p.waitForLoadState('networkidle');
         }
       } else rows = ilk.data;
+      tamlikKontrol(rows, ilk.recordsTotal);
       const bas = await p.$$eval('table tr', trs => trs.map(tr => Array.from(tr.children).map(td => td.innerText.trim())).filter(r => r.length === 2)).catch(() => []);
       const bilgi = Object.fromEntries(bas);
       fs.writeFileSync(f, JSON.stringify({ id: k.id, ruhsatNo: k.ruhsatNo, durum: k.itsRuhsatDurum, bilgi, toplam: rows.length, satirlar: rows }));
       ardisikHata = 0; yapilan++;
       if (yapilan % 50 === 0) log('detay:', yapilan, 'yeni; son id', k.id);
     } catch (e) {
+      process.exitCode = 1;
       ardisikHata++;
       log('hata id', k.id, String(e.message || e).slice(0, 150), 'ardışık', ardisikHata);
       if (ardisikHata >= 8) { log('çok hata, durduruldu'); break; }
