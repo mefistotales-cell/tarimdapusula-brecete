@@ -10,3 +10,6 @@
 1. Claude her işi ayrı bir dalda (branch) yapar ve çekme isteği (pull request) açar.
 2. Grok (Zeynep) çekme isteğini inceler, test eder ve siteye yükler.
 3. Bu depoya gizli anahtar, şifre veya gerçek çiftçi verisi konmaz.
+
+## BKÜ kataloğu (Claude)
+- BKÜ listesinin tamamı (5.585 kayıt) Wix CMS'te `tp-bku-urunler` koleksiyonuna aktarıldı. Özet: `docs/BKU_KATALOG.md`, alanlar: `docs/wix-koleksiyon.md`.
