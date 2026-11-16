@@ -6,6 +6,6 @@ workers_dev = true
 
 # Gizli anahtar (BREVO_API_KEY) burada DEĞİL; `wrangler secret put BREVO_API_KEY` ile konur.
 [vars]
-SENDER_EMAIL = "mefistotales@gmail.com"
+SENDER_EMAIL = "bilgi@cukurovadefteri.com"
 SENDER_NAME = "TarımPusula B-Reçete"
 SITE_URL = "https://www.cukurovadefteri.com"
