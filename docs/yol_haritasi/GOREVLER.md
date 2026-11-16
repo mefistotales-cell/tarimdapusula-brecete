@@ -3,7 +3,9 @@
 Kaynak: Mustafa'nın kapsam tanımı ve Claude'un önerileri. Kapsam ve aşamalar: `YOL_HARITASI_V2.md`.
 Durumlar: **Hazır** (başlanabilir) · **Bilgi bekliyor** · **Karar bekliyor** · **Sürüyor** · **Tamam**.
 
-**Kapsam dışı (görev açılmaz):** stok ekranı, takip ekranı, muhasebe ve cari hesap.
+**Öncelik:** Ö1 = B-Reçete akışı ve temeli (A–E başlıkları). Ö2 = stok, parti ve son kullanma tarihi (F başlığı); kapsamda, reçeteyle eşgüdümlü.
+
+**Kapsam dışı (görev açılmaz):** muhasebe ve cari hesap.
 
 ## A. Temel: süreç, veri modeli, dayanıklılık
 | No | Görev | Kim | Durum | Kabul ölçütü |
@@ -47,9 +49,18 @@ Durumlar: **Hazır** (başlanabilir) · **Bilgi bekliyor** · **Karar bekliyor**
 | G-21 | **Haftalık katalog güncellemesi.** | Claude | Kurulu (ilk çalışma 23 Kasım) | `docs/HAFTALIK_GUNCELLEME.md` |
 | G-22 | **Haftalık ruhsat değişikliği taraması ve anında uyarı.** | Zeynep | Hazır | `zeynep/BKU_HAFTALIK_GOREV.md` |
 
+## F. Stok, parti ve son kullanma tarihi (Öncelik 2; reçeteyle eşgüdümlü)
+| No | Görev | Kim | Durum | Kabul ölçütü |
+|---|---|---|---|---|
+| G-23 | **Stok kaydı ve reçete bağlantısı.** Barkodla giriş; reçeteye eklenen ürün stoktan düşer; yetersizse uyarı. Stok, katalogla aynı ürün kimliğini (ruhsat no) kullanır. | Zeynep (panel), Claude (kurallar ve eşleştirme) | G-02 ve G-06'yı bekliyor | Reçete kaydı ile stok düşümü aynı işlemde; biri başarısızsa diğeri de olmaz. |
+| G-24 | **Parti ve son kullanma tarihi.** Süresi yaklaşan parti için uyarı; süresi geçmiş parti reçeteye eklenemez. | Zeynep, Claude (kurallar) | G-23'ü bekliyor | Uyarı aynı "uyarılar" kutusunda; engel günlüğe düşer. |
+| G-25 | **İptal edilen ürün stoktaysa.** Ürün stokta işaretlenir, satışı ve reçeteye eklenmesi durur; ne yapılacağı (iade, ayırma) adım adım gösterilir. | Zeynep, Claude (uyarı kaydı); adımlar Mustafa'dan | Bilgi bekliyor | Haftalık taramada iptal bulunan ürün aynı gün stokta işaretli. |
+| G-26 | **Bayi stoğu × katalog eşleştirmesi** (71 ürün; `claude/PROMPT.md`). 59'u eşleşti, 8'i bulunamadı, 1'i şüpheli. | Claude | Beklemede (Zeynep'in görev notu: şimdilik dokunma) | Her stok kaleminde ruhsat no ya da "elle kontrol" işareti. |
+
 ## Önerilen sıra
 1. **G-01** (süreç haritası): diğer her şeyin temeli; Mustafa'nın saha bilgisi gerekiyor.
 2. **G-19, G-20**: veri tamamlanmadan G-06 kararı verilemiyor.
 3. **G-02, G-04, G-05**: mimari; G-01 ile birlikte yazılır.
 4. **G-13, G-07**: karar beklemeden başlanabilen panel işleri.
 5. Karardan sonra **G-06, G-03**, ardından G-08–G-12 ve G-15.
+6. **Öncelik 2:** G-23 → G-24 → G-25. Veri modeli (G-02) stoğu baştan içerir ki sonradan eklemek yeniden yazım olmasın.

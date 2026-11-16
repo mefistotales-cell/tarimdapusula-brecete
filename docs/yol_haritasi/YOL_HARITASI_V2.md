@@ -14,9 +14,15 @@
 ## 1a. Kapsam (Mustafa, 17 Kasım 2026)
 **Amaç:** Bakanlığın B-Reçete sürecini tek bir mimaride toplamak; bayi ve çiftçinin karmaşasını ve zaman kaybını önlemek.
 
-**Kapsam içi:** reçetenin hazırlanması, ruhsat denetimi, çiftçi onayı, kayıt ve belge, uyarılar, hata keşfi.
+**Kapsam içi ve öncelik sırası:**
+1. **Öncelik 1 — B-Reçete akışı:** reçetenin hazırlanması, ruhsat denetimi, çiftçi onayı, kayıt ve belge, uyarılar, hata keşfi.
+2. **Öncelik 2 — Stok, parti ve son kullanma tarihi:** kapsamda kalır; ayrı bir ada olarak değil, reçeteyle **eşgüdümlü** çalışır
+   (reçeteye eklenen ürün stoktan düşer, süresi geçmiş parti reçeteye eklenemez, ruhsatı iptal olan ürün stokta işaretlenir).
 
-**Kapsam dışı:** stok ekranı, takip ekranı, muhasebe ve cari hesap. Bunlar yapılmayacak; bayinin mevcut programları kullanılır.
+**Kapsam dışı:** muhasebe ve cari hesap.
+
+**Eşgüdüm kuralı:** her parça aynı ürün kimliğini, aynı kural modülünü ve aynı uyarı kutusunu kullanır; hiçbir ekran kendi
+ayrı verisini tutmaz. (Güncelleme, 17 Kasım 00:24: stok, parti ve son kullanma tarihi kapsama geri alındı.)
 
 **İki şart:**
 1. Altyapı hem **entegrasyonlu** hem **entegrasyonsuz** senaryoya hazır olacak (görev G-04).
@@ -52,7 +58,7 @@ stokta olmayan ürün, yanlış ambalaj ya da miktar, süresi geçmiş parti.
 | Katman | Bugün (Wix aşaması) | Taşıma sonrası |
 |---|---|---|
 | 1. Arayüz | Wix sayfaları ve mevcut `site/` paneli | Web uygulaması (ör. Next.js), mobil uyumlu |
-| 2. İş kuralları | Tek modül (`rules.js`): ruhsat, bekleme süresi, zorunlu alan kuralları | Sunucu tarafı servis; aynı kurallar, aynı testler |
+| 2. İş kuralları | Tek modül (`rules.js`): ruhsat, bekleme süresi, zorunlu alan, stok ve son kullanma kuralları | Sunucu tarafı servis; aynı kurallar, aynı testler |
 | 3. Veri erişimi | Wix veri API'si üzerinde ince bir sarmalayıcı | Aynı arayüz, arkasında PostgreSQL |
 | 4. Veri | Wix CMS koleksiyonları | PostgreSQL; bayi bazlı ayrım |
 | 5. Yapay zekâ desteği | Haftalık veri güncelleme, hata raporu, belge kontrolü | Canlı denetim, belge arama, açıklama |
@@ -76,7 +82,8 @@ stokta olmayan ürün, yanlış ambalaj ya da miktar, süresi geçmiş parti.
 **Kabul:** herhangi bir ürün için "hangi bitkide, hangi dozda, kaynağı ne, ne zaman doğrulandı" sorusu yanıtlanır.
 
 ### Aşama 1 — Basit ve kullanışlı bayi paneli, Wix'te (1.–3. ay)
-- [ ] Barkod ya da karekod okutarak reçeteye ürün ekleme (stok ekranı yok).
+- [ ] Barkod ya da karekod okutarak reçeteye ürün ekleme.
+- [ ] (Öncelik 2) Stok, parti ve son kullanma tarihi; reçeteyle eşgüdümlü.
 - [ ] Reçete formu: ürün seçilince ruhsat bilgisi gelir; ruhsatsız eşleşme ve iptal edilmiş ürün engellenir.
 - [ ] Ruhsat uyarıları kutusu (kırmızı: iptal, turuncu: doz ya da süre değişti, mavi: yeni ruhsat).
 - [ ] Kâğıtsız kayıt: dijital üretici kayıt defteri ve çiftçi onayı (`claude/ONAY_TAAHHUT.md`).
