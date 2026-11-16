@@ -1,0 +1,6 @@
+{
+  "name": "bku-detay",
+  "private": true,
+  "description": "BKÜ ruhsat detaylarını (bitki, zararlı, doz, hasat arası süre) toplar",
+  "dependencies": { "playwright-core": "^1.65.1" }
+}
