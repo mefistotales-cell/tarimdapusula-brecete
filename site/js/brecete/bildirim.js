@@ -2,11 +2,12 @@
    1) Panel içi zil + tarayıcı bildirimi: aynı cihaz ve tarayıcıdaki sekmeler arasında (localStorage + hizmet çalışanı).
    2) WhatsApp'tan bildir: wa.me bağlantısı, bayi kendi telefonundan gönderir.
    3) E-posta ile bildir: şimdilik mailto: ile e-posta uygulaması açılır.
-      Otomatik gönderim için CONFIG.emailEndpoint'e kendi sunucu ucunuzu yazın (Brevo anahtarı yalnızca sunucuda durur, asla burada değil). */
+      CONFIG.emailEndpoint doluysa ileti Cloudflare Worker (tp-bildirim) üzerinden Brevo ile otomatik gider; olmazsa mailto: açılır.
+      Brevo anahtarı yalnızca sunucuda durur, asla burada değil. */
 (function(){
 "use strict";
 var P=window.TPPilot;if(!P)return;
-var CONFIG={site:"https://www.cukurovadefteri.com",farmerPath:"/ciftci-panel.html",emailEndpoint:""};
+var CONFIG={site:"https://www.cukurovadefteri.com",farmerPath:"/ciftci-panel.html",emailEndpoint:"https://tp-bildirim.mefistotales-1anz2x.workers.dev"};
 var KEY="tpBildirim.v1",isDealerPage=location.pathname.indexOf("bayi-panel")>-1;
 var esc=P.esc;
 function load(){try{return JSON.parse(localStorage.getItem(KEY)||"[]")}catch(e){return[]}}
@@ -74,6 +75,7 @@ function normPhone(v){var d=String(v||"").replace(/\D/g,"");if(!d)return"";if(d.
 function waLink(r,phone){var p=normPhone(phone);return "https://wa.me/"+(p?p:"")+"?text="+encodeURIComponent(message(r))}
 function subject(r){return "TarımPusula: "+r.no+" numaralı reçeteniz hazır"}
 function mailLink(r,to){return "mailto:"+encodeURIComponent(String(to||"").trim()).replace(/%40/g,"@")+"?subject="+encodeURIComponent(subject(r))+"&body="+encodeURIComponent(message(r))}
+function mailPayload(r,to){var fm=P.farmer(r.tc),d=P.dealer(r.gln);return{to:String(to).trim(),ad:fm?fm.name:"",konu_tipi:"recete",alanlar:{bayi:d?d.name:"",recete_no:r.no,urun:r.crop,parsel:parcelText(r)||"",ilaclar:summary(r)}}}
 var dlg=null;
 function openDlg(kind,r){if(!dlg){dlg=document.createElement("dialog");dlg.id="tp-bdlg";document.body.appendChild(dlg)}var wa=kind==="wa";
  dlg.innerHTML='<form method="dialog" id="tp-bform" data-kind="'+kind+'" data-rx="'+esc(r.id)+'"><h2>'+(wa?"WhatsApp'tan bildir":"E-posta ile bildir")+'</h2>'+
@@ -84,7 +86,7 @@ function openDlg(kind,r){if(!dlg){dlg=document.createElement("dialog");dlg.id="t
  dlg.showModal()}
 function submitDlg(f){var r=P.S.rx.find(function(x){return x.id===f.dataset.rx});if(!r)return;var to=f.elements.to.value;
  if(f.dataset.kind==="wa"){window.open(waLink(r,to),"_blank","noopener");P.notice("WhatsApp açıldı. Göndermeyi telefonunuzdan onaylayın.")}
- else if(CONFIG.emailEndpoint&&to){fetch(CONFIG.emailEndpoint,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({to:to,subject:subject(r),text:message(r)})}).then(function(x){if(!x.ok)throw 0;P.notice("E-posta gönderildi.")}).catch(function(){location.href=mailLink(r,to);P.notice("Otomatik gönderim olmadı; e-posta uygulamanız açıldı.")})}
+ else if(CONFIG.emailEndpoint&&to){fetch(CONFIG.emailEndpoint,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(mailPayload(r,to))}).then(function(x){if(!x.ok)throw 0;P.notice("E-posta gönderildi.")}).catch(function(){location.href=mailLink(r,to);P.notice("Otomatik gönderim olmadı; e-posta uygulamanız açıldı.")})}
  else{location.href=mailLink(r,to);P.notice("E-posta uygulamanız açıldı. Göndermeyi siz onaylayın.")}
  dlg.close()}
 
