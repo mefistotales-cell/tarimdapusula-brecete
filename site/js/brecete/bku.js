@@ -39,18 +39,27 @@
     return { durum: 'eksik', gun: null, metin: EKSIK };
   }
 
+  function bitkiParca(s) {
+    const kosullar = [];
+    const govde = String(s ?? '').replace(/\(([^)]*)\)/g, (_, ic) => {
+      const k = fold(ic).replace(/[^a-z0-9]+/g, ' ').trim();
+      if (k) kosullar.push(k);
+      return ' ';
+    });
+    kosullar.sort();
+    return {
+      taban: fold(govde).replace(/[^a-z0-9]+/g, ' ').trim(),
+      kosul: kosullar.join('|'),
+    };
+  }
+
   function bitkiUyar(parsel, bkuBitki) {
-    const temiz = v => fold(v).replace(/[^a-z0-9]+/g, ' ').trim();
-    const a = temiz(parsel);
-    const raw = String(bkuBitki ?? '').trim();
-    const b = temiz(raw);
-    if (!a || !b) return { uyar: false, kosul: null };
-    if (a === b) return { uyar: true, kosul: null };
-    const taban = temiz(raw.split('(')[0]);
-    if (a === taban) return { uyar: true, kosul: raw };
-    const parselTaban = temiz(String(parsel).split('(')[0]);
-    if (parselTaban && parselTaban === b) return { uyar: true, kosul: null };
-    return { uyar: false, kosul: null };
+    const a = bitkiParca(parsel);
+    const b = bitkiParca(bkuBitki);
+    if (!a.taban || !b.taban) return { uyar: false, kosul: null, ayrim: 'yok' };
+    if (a.taban !== b.taban) return { uyar: false, kosul: null, ayrim: 'bitki' };
+    if (a.kosul !== b.kosul) return { uyar: false, kosul: String(bkuBitki ?? '').trim() || null, ayrim: 'kosul' };
+    return { uyar: true, kosul: null, ayrim: 'tam' };
   }
 
   function karantinaMi(ruhsat, ad) {

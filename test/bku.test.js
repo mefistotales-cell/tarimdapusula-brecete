@@ -61,6 +61,32 @@ test('bekleme süresi üç durumu: sayı, süre yok, çekilemedi', () => {
   assert.match(kosul.metin, /14/);
 });
 
+test('bitki adı: sera koşulu açık tarlayla eşleşmez, birebir ve İ/ı eşleşir', () => {
+  assert.equal(bku.bitkiUyar('Biber', 'BİBER (Sera)').uyar, false);
+  assert.equal(bku.bitkiUyar('Biber', 'BİBER (Sera)').ayrim, 'kosul');
+  assert.equal(bku.bitkiUyar('Biber', 'BİBER (Örtüaltı)').uyar, false);
+  assert.equal(bku.bitkiUyar('Biber', 'BİBER (Tarla)').uyar, false);
+  assert.equal(bku.bitkiUyar('Domates', 'DOMATES (tarla)').uyar, false);
+  assert.equal(bku.bitkiUyar('Biber (Tarla)', 'BİBER (Sera)').uyar, false);
+  assert.equal(bku.bitkiUyar('Biber', 'BİBER').uyar, true);
+  assert.equal(bku.bitkiUyar('biber', 'BİBER').uyar, true);
+  assert.equal(bku.bitkiUyar('BİBER', 'biber').uyar, true);
+  assert.equal(bku.bitkiUyar('Biber (Sera)', 'BİBER (sera)').uyar, true);
+  assert.equal(bku.bitkiUyar('Biber (Örtüaltı)', 'BİBER (örtüaltı)').uyar, true);
+  const sera = urun(3712, 'ARVİLMEC EC', [kullanim('BİBER (Sera)', { doz: '25 ml/100 l su', phiRaw: '10 gün' })]);
+  const acik = urun(3713, 'AÇIK BİBER', [kullanim('BİBER', { doz: '20 ml/da', phiRaw: '7 gün' })]);
+  const stok = [
+    { id: 'sera', urun: 'ARVİLMEC EC', adet: 4, ruhsatNo: '3712' },
+    { id: 'acik', urun: 'AÇIK BİBER', adet: 4, ruhsatNo: '3713' },
+  ];
+  const baglar = bku.bagla(stok, [sera, acik]);
+  const liste = bku.oner({ stok, katalog: [sera, acik], baglar, bitki: 'Biber' });
+  assert.deepEqual(liste.onerilen.map(s => s.ruhsatNo), ['3713']);
+  assert.ok(liste.uygunsuz.some(s => s.ruhsatNo === '3712'));
+  const seraParsel = bku.oner({ stok, katalog: [sera, acik], baglar, bitki: 'Biber (Sera)' });
+  assert.deepEqual(seraParsel.onerilen.map(s => s.ruhsatNo), ['3712']);
+});
+
 test('rules.js süre verilmeyen kullanımı reddetmez, eksik süreyi reddeder', () => {
   const now = Date.parse('2026-11-17T12:00:00Z');
   const baseEvidence = {

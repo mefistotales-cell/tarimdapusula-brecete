@@ -25,7 +25,7 @@
       'Önerilen parsel: ' + (ctx.parsel || '') + '. Bitki: ' + (cikis.bitki || '') + '.',
       ...satirlar,
       'Bu çıkış üretici kayıt defterinize (bitki koruma uygulama kaydı) işlendi ve şu an onay bekliyor. Ürünleri teslim alıp uyguladığınız parseli beyan etmeniz ve beyan metnini kabul etmeniz isteniyor.',
-      'Onay bağlantısı tek kullanımlıktır: ' + (ctx.onayUrl || ''),
+      'Bu bağlantı 14 gün geçerlidir. Onay düğmesi e-postadadır.',
     ].join('\n');
     return { konu: 'TarımPusula: ürün çıkışı için onayınız bekleniyor', govde, satirlar };
   }

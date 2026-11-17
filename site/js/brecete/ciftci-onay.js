@@ -92,6 +92,10 @@
         const urun = byNo.get(String(satir.ruhsatNo));
         if (!satirUygun(urun, parsel.crop)) {
           const ad = satir.urun || ('ruhsat ' + satir.ruhsatNo);
+          const yakin = ((urun && urun.kullanimlar) || []).find(u => u.kaynak === 'BKÜ' && bku.bitkiUyar(parsel.crop, u.bitki).ayrim === 'kosul');
+          if (yakin) {
+            return parsel.crop + ' ile ' + yakin.bitki + ' aynı kullanım değil. Sera, örtüaltı ve tarla ayrı ruhsattır. Onay yazılmadı; bu kullanım uygun sayılmaz.';
+          }
           return parsel.crop + ' bitkisi ' + ad + ' için ruhsatlı değil. Onay yazılmadı; bu kullanım uygun sayılmaz.';
         }
       }

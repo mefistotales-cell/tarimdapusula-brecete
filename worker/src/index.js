@@ -83,19 +83,30 @@ function sablon(tip, ad, a, site) {
         a.parsel ? "Önerilen parsel: " + clean(a.parsel, 80) : "",
         ...kalemler,
         "Bu çıkış üretici kayıt defterinize işlendi ve şu an onay bekliyor. Ürünleri teslim aldığınızı ve uyguladığınız parseli beyan etmeniz isteniyor. Onayınızdan sonra kayıt çiftçi onaylı sayılır.",
-        a.onay_url ? "Onay bağlantısı tek kullanımlıktır: " + clean(a.onay_url, 800) : "",
-        "Bağlantı bu çıkışa bağlıdır ve süresi dolunca geçersiz olur."]
+        "Bu bağlantı 14 gün geçerlidir.",
+        "Düğme açılmazsa çiftçi panelini açın: " + (site || "") + "/ciftci-panel.html"],
+      dugme: guvenliHttps(a.onay_url) ? { metin: "Onayla", href: guvenliHttps(a.onay_url) } : null
     };
   }
   return null;
 }
 
-export { sablon };
-function htmlOf(lines) {
-  const e = s => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
-  return '<div style="font-family:Arial,sans-serif;font-size:15px;line-height:1.5;color:#1f2a1f">' +
-    lines.map(l => "<p style=\"margin:0 0 8px\">" + e(l) + "</p>").join("") + "</div>";
+function guvenliHttps(url) {
+  const s = clean(url, 800);
+  return /^https:\/\/[^\s]+$/i.test(s) ? s : "";
 }
+
+function htmlOf(lines, dugme) {
+  const e = s => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+  const attr = s => e(s).replace(/"/g, "&quot;");
+  const btn = dugme && dugme.href
+    ? '<p style="margin:16px 0"><a href="' + attr(dugme.href) + '" style="display:inline-block;background:#123c2c;color:#ffffff;text-decoration:none;font-weight:700;font-size:16px;line-height:1.2;padding:14px 22px;border-radius:10px">' + e(dugme.metin || "Onayla") + "</a></p>"
+    : "";
+  return '<div style="font-family:Arial,sans-serif;font-size:16px;line-height:1.5;color:#1f2a1f">' +
+    lines.map(l => "<p style=\"margin:0 0 8px\">" + e(l) + "</p>").join("") + btn + "</div>";
+}
+
+export { sablon, htmlOf };
 
 export default {
   async fetch(req, env) {
@@ -121,7 +132,7 @@ export default {
       to: [{ email: to }],
       subject: t.konu,
       textContent: lines.join("\n"),
-      htmlContent: htmlOf(lines.filter(Boolean)),
+      htmlContent: htmlOf(lines.filter(Boolean), t.dugme),
       tags: ["brecete", clean(b.konu_tipi, 20)]
     };
     const r = await fetch("https://api.brevo.com/v3/smtp/email", {

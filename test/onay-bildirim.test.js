@@ -170,6 +170,63 @@ test('ruhsatsız parsel onayı keser, uyarı verir, uygun saymaz', async () => {
   assert.equal(cikis.adet(store, 's1'), once);
 });
 
+test('Biber, BİBER (Sera) ruhsatıyla onaylanmaz; birebir ve İ/ı onaylanır', async () => {
+  const kat = [{
+    ruhsatNo: '3712', ad: 'ARVİLMEC EC', durum: 'Ruhsatlı', karantina: false, ekBitkiler: [],
+    kullanimlar: [kullanim('BİBER (Sera)', '10 gün', '25 ml/100 l su')],
+  }, {
+    ruhsatNo: '3800', ad: 'AÇIK BİBER', durum: 'Ruhsatlı', karantina: false, ekBitkiler: [],
+    kullanimlar: [kullanim('biber', '7 gün', '20 ml/da')],
+  }];
+  const seraParseller = [
+    { id: 'p3', name: 'Bağ Yeri', crop: 'Biber' },
+    { id: 'ps', name: 'Sera', crop: 'Biber (Sera)' },
+  ];
+  const store = cikis.yeni([{ id: 's1', urun: 'ARVİLMEC EC', adet: 4 }]);
+  const kayit = cikis.kaydet(store, {
+    key: 'sera-1', bayi: '8680000000017', ciftci: '11111111110', parselId: 'p3', bitki: 'Biber',
+    satirlar: [{ stokId: 's1', adet: 1, izin: true, doz: '25 ml/100 l su', phi: bku.parsePhi('10 gün'), ruhsatNo: '3712' }],
+  });
+  const token = await onay.tokenUret('sera-1', SECRET, SIMDI);
+  const engel = await onay.isle(store, {
+    token, secret: SECRET, simdi: SIMDI, karar: 'onay',
+    parseller: seraParseller, secilen: ['p3'], tarih: '2026-11-17', beyanKabul: true, katalog: kat,
+  });
+  assert.equal(engel.ok, false);
+  assert.equal(engel.engel, true);
+  assert.match(engel.uyari, /BİBER \(Sera\)/);
+  assert.match(engel.uyari, /uygun sayılmaz/);
+  assert.equal(engel.stokAyni, true);
+  assert.equal(kayit.cikis.defterDurum, 'onay bekliyor');
+  assert.equal(cikis.adet(store, 's1'), 3);
+  assert.equal((kayit.cikis.kullanilanJti || []).length, 0);
+  const acikStore = cikis.yeni([{ id: 's1', urun: 'AÇIK BİBER', adet: 4 }]);
+  const acikKayit = cikis.kaydet(acikStore, {
+    key: 'acik-1', bayi: '8680000000017', ciftci: '11111111110', parselId: 'p3', bitki: 'Biber',
+    satirlar: [{ stokId: 's1', adet: 1, izin: true, doz: '20 ml/da', phi: bku.parsePhi('7 gün'), ruhsatNo: '3800' }],
+  });
+  const acikToken = await onay.tokenUret('acik-1', SECRET, SIMDI);
+  const buyuk = await onay.isle(acikStore, {
+    token: acikToken, secret: SECRET, simdi: SIMDI, karar: 'onay',
+    parseller: seraParseller, secilen: ['p3'], tarih: '2026-11-17', beyanKabul: true, katalog: kat,
+  });
+  assert.equal(buyuk.ok, true);
+  assert.equal(acikKayit.cikis.defterDurum, 'çiftçi onayladı');
+  assert.equal(cikis.adet(acikStore, 's1'), 3);
+  const seraStore = cikis.yeni([{ id: 's1', urun: 'ARVİLMEC EC', adet: 2 }]);
+  cikis.kaydet(seraStore, {
+    key: 'sera-2', bayi: '8680000000017', ciftci: '11111111110', parselId: 'ps', bitki: 'Biber (Sera)',
+    satirlar: [{ stokId: 's1', adet: 1, izin: true, doz: '25 ml/100 l su', phi: bku.parsePhi('10 gün'), ruhsatNo: '3712' }],
+  });
+  const seraToken = await onay.tokenUret('sera-2', SECRET, SIMDI);
+  const seraOnay = await onay.isle(seraStore, {
+    token: seraToken, secret: SECRET, simdi: SIMDI, karar: 'onay',
+    parseller: seraParseller, secilen: ['ps'], tarih: '2026-11-17', beyanKabul: true, katalog: kat,
+  });
+  assert.equal(seraOnay.ok, true);
+  assert.equal(cikis.adet(seraStore, 's1'), 1);
+});
+
 test('karantina ürünü onaylanamaz', async () => {
   const store = cikis.yeni([{ id: 's1', urun: 'KIRNAPP 400 SC', adet: 4 }]);
   const kayit = cikis.kaydet(store, {
@@ -243,6 +300,7 @@ test('çıkış başına bir ileti; yeniden okutma göndermez', async () => {
   assert.match(ilk.cikis.bildirim.mesaj, /onay bekliyor/);
   assert.match(ilk.cikis.bildirim.mesaj, /Örnek Zirai İlaç Bayii/);
   assert.match(ilk.cikis.bildirim.mesaj, /üretici kayıt defterinize/);
+  assert.match(ilk.cikis.bildirim.mesaj, /14 gün geçerlidir/);
   const yok = bildirim.metinOlustur({ bitki: 'Domates', satirlar: [{ urun: 'X', ruhsatNo: '1', adet: 1, doz: '1 ml/da', phi: bku.parsePhi('-') }] }, ctx());
   assert.match(yok.govde, /BKÜ bu kullanımda süre vermiyor/);
   const eksik = bildirim.metinOlustur({ bitki: 'Domates', satirlar: [{ urun: 'X', ruhsatNo: '1', adet: 1, doz: '1 ml/da', phi: bku.parsePhi('çekilemedi') }] }, ctx());

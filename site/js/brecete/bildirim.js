@@ -47,7 +47,7 @@ function mine(){var me=P.me();if(!me||me.role!=="farmer")return[];return load().
 var panel=null;
 function bellHtml(){var n=mine().filter(function(x){return!x.read}).length;return '<button type="button" class="tp-bell" id="tp-bell" aria-label="Bildirimler'+(n?", "+n+" okunmamış":"")+'">🔔 Bildirimler'+(n?'<b id="tp-badge">'+n+'</b>':'')+'</button>'}
 function permHtml(){var p=perm();
- if(p==="default")return '<div class="tp-izin"><span>Yeni reçete geldiğinde bu cihazda haber almak için bildirimlere izin verin.</span><button type="button" class="btn sm" data-bildirim="izin">Bildirimlere izin ver</button></div>';
+ if(p==="default")return '<div class="tp-izin"><span>Yeni çıkış onay isteği geldiğinde bu cihazda haber alın.</span><button type="button" class="btn sm" data-bildirim="izin">Bildirimlere izin ver</button></div>';
  if(p==="denied")return '<div class="tp-izin"><span>Tarayıcı bildirimleri kapalı. Açmak için tarayıcı ayarlarından bu siteye bildirim izni verin. Panel içi bildirimler çalışmaya devam eder.</span></div>';
  if(p==="unsupported")return '<div class="tp-izin"><span>Bu tarayıcı bildirimleri desteklemiyor. iPhone\'da önce siteyi ana ekrana ekleyin. Panel içi bildirimler çalışır.</span></div>';
  return '<div class="tp-izin"><span>✅ Tarayıcı bildirimleri bu cihazda açık.</span></div>'}
