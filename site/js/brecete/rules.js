@@ -14,9 +14,11 @@
   if(evidence?.productId!==product.id || evidence?.gtin!==product.gtin) rejected.push('Ruhsat ve stok ürünü eşleşmedi.');
   if(context.activeIngredient && product.activeIngredient!==context.activeIngredient) rejected.push('Etken madde eşleşmedi.');
   if(!product.formulation || !product.concentration) rejected.push('Formülasyon / konsantrasyon eksik.');
-  const use=evidence?.uses?.find(u=>u.crop===context.crop&&u.pest===context.pest);
+  const use=evidence?.uses?.find(u=>u.crop===context.crop&&(!context.pest||u.pest===context.pest));
   if(!use) rejected.push('Bitki ve hedef organizma için ruhsatlı kullanım bulunamadı.');
-  if(use && (!(use.dose>0)||!use.doseUnit||!Number.isFinite(use.phiDays)||use.phiDays<0)) rejected.push('Doz veya hasat aralığı eksik.');
+  const doseTamam=use && ((typeof use.doseText==='string' && use.doseText.trim().length>0) || (use.dose>0 && !!use.doseUnit));
+  const phiTamam=use && (use.phiState==='eksik' ? false : use.phiState==='yok' ? true : use.phiState==='metin' ? typeof use.phiText==='string' && use.phiText.trim().length>0 : Number.isFinite(use.phiDays) && use.phiDays>=0);
+  if(use && (!doseTamam || !phiTamam)) rejected.push('Doz veya hasat aralığı eksik.');
   if(!(product.availableUnits>0)) rejected.push('Kullanılabilir stok yok.');
   return Object.freeze({eligible:rejected.length===0,reasons:rejected,use:rejected.length?null:{...use},licenseId:evidence?.licenseId||null,sourceVersion:evidence?.sourceVersion||null,requiresAuthorizedReview:true});
  }

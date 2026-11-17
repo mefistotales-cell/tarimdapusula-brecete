@@ -1,5 +1,5 @@
 /* TarımPusula B-Reçete · e-posta bildirim ucu (Cloudflare Worker, test sürümü)
-   İstek: POST JSON {to, ad, konu_tipi: "recete"|"uygulama"|"hasat", alanlar:{...}}
+   İstek: POST JSON {to, ad, konu_tipi: "recete"|"uygulama"|"hasat"|"cikis", alanlar:{...}}
    Yalnızca sitenin kökeninden kabul edilir; tek alıcı; metinler sabit şablondan üretilir.
    Brevo anahtarı Worker gizli değişkeni BREVO_API_KEY içinde durur. */
 const ORIGINS = ["https://www.cukurovadefteri.com", "https://cukurovadefteri.com"];
@@ -73,13 +73,40 @@ function sablon(tip, ad, a, site) {
         "Bu tarihten önce hasat yapmayın. Ayrıntılar için: " + panel]
     };
   }
+  if (tip === "cikis") {
+    const kalemler = Array.isArray(a.kalemler) ? a.kalemler.slice(0, 20).map(k => clean(k, 240)).filter(Boolean) : [];
+    return {
+      konu: "TarımPusula: ürün çıkışı için onayınız bekleniyor",
+      satirlar: [selam,
+        (clean(a.bayi, 80) || "Bayiniz") + " " + clean(a.tarih, 20) + " tarihinde size bitki koruma ürünü çıkışı yaptı. Bu ileti bir onay isteğidir.",
+        a.urun ? "Önerilen bitki: " + clean(a.urun, 60) : "",
+        a.parsel ? "Önerilen parsel: " + clean(a.parsel, 80) : "",
+        ...kalemler,
+        "Bu çıkış üretici kayıt defterinize işlendi ve şu an onay bekliyor. Ürünleri teslim aldığınızı ve uyguladığınız parseli beyan etmeniz isteniyor. Onayınızdan sonra kayıt çiftçi onaylı sayılır.",
+        "Bu bağlantı 14 gün geçerlidir.",
+        "Düğme açılmazsa çiftçi panelini açın: " + (site || "") + "/ciftci-panel.html"],
+      dugme: guvenliHttps(a.onay_url) ? { metin: "Onayla", href: guvenliHttps(a.onay_url) } : null
+    };
+  }
   return null;
 }
-function htmlOf(lines) {
-  const e = s => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
-  return '<div style="font-family:Arial,sans-serif;font-size:15px;line-height:1.5;color:#1f2a1f">' +
-    lines.map(l => "<p style=\"margin:0 0 8px\">" + e(l) + "</p>").join("") + "</div>";
+
+function guvenliHttps(url) {
+  const s = clean(url, 800);
+  return /^https:\/\/[^\s]+$/i.test(s) ? s : "";
 }
+
+function htmlOf(lines, dugme) {
+  const e = s => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+  const attr = s => e(s).replace(/"/g, "&quot;");
+  const btn = dugme && dugme.href
+    ? '<p style="margin:16px 0"><a href="' + attr(dugme.href) + '" style="display:inline-block;background:#123c2c;color:#ffffff;text-decoration:none;font-weight:700;font-size:16px;line-height:1.2;padding:14px 22px;border-radius:10px">' + e(dugme.metin || "Onayla") + "</a></p>"
+    : "";
+  return '<div style="font-family:Arial,sans-serif;font-size:16px;line-height:1.5;color:#1f2a1f">' +
+    lines.map(l => "<p style=\"margin:0 0 8px\">" + e(l) + "</p>").join("") + btn + "</div>";
+}
+
+export { sablon, htmlOf };
 
 export default {
   async fetch(req, env) {
@@ -97,7 +124,7 @@ export default {
     const to = clean(b && b.to, 254);
     if (Array.isArray(b && b.to) || !EMAIL_RE.test(to)) return json({ ok: false, hata: "Tek ve geçerli bir e-posta adresi gerekli." }, 400, okOrigin);
     const t = sablon(clean(b.konu_tipi, 20), clean(b.ad, 60), (b.alanlar && typeof b.alanlar === "object") ? b.alanlar : {}, env.SITE_URL || ORIGINS[0]);
-    if (!t) return json({ ok: false, hata: "Bilinmeyen konu tipi (recete, uygulama, hasat)." }, 400, okOrigin);
+    if (!t) return json({ ok: false, hata: "Bilinmeyen konu tipi (recete, uygulama, hasat, cikis)." }, 400, okOrigin);
     if (!env.BREVO_API_KEY || !env.SENDER_EMAIL) return json({ ok: false, hata: "Sunucu ayarı eksik." }, 500, okOrigin);
     const lines = t.satirlar.filter(Boolean).concat(["", NOT]);
     const payload = {
@@ -105,7 +132,7 @@ export default {
       to: [{ email: to }],
       subject: t.konu,
       textContent: lines.join("\n"),
-      htmlContent: htmlOf(lines.filter(Boolean)),
+      htmlContent: htmlOf(lines.filter(Boolean), t.dugme),
       tags: ["brecete", clean(b.konu_tipi, 20)]
     };
     const r = await fetch("https://api.brevo.com/v3/smtp/email", {
