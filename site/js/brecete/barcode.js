@@ -15,4 +15,5 @@ function parseScan(raw){let s=String(raw||'').trim().replace(/^\](d2|C1|Q3)/,'')
 }
 
 root.TPBarcode = Object.freeze({parse:parseScan});
+if (typeof module === 'object' && module.exports) module.exports = root.TPBarcode;
 })(globalThis);

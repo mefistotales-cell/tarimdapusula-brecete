@@ -1,5 +1,5 @@
 /* TarımPusula B-Reçete · e-posta bildirim ucu (Cloudflare Worker, test sürümü)
-   İstek: POST JSON {to, ad, konu_tipi: "recete"|"uygulama"|"hasat", alanlar:{...}}
+   İstek: POST JSON {to, ad, konu_tipi: "recete"|"uygulama"|"hasat"|"cikis", alanlar:{...}}
    Yalnızca sitenin kökeninden kabul edilir; tek alıcı; metinler sabit şablondan üretilir.
    Brevo anahtarı Worker gizli değişkeni BREVO_API_KEY içinde durur. */
 const ORIGINS = ["https://www.cukurovadefteri.com", "https://cukurovadefteri.com"];
@@ -73,8 +73,24 @@ function sablon(tip, ad, a, site) {
         "Bu tarihten önce hasat yapmayın. Ayrıntılar için: " + panel]
     };
   }
+  if (tip === "cikis") {
+    const kalemler = Array.isArray(a.kalemler) ? a.kalemler.slice(0, 20).map(k => clean(k, 240)).filter(Boolean) : [];
+    return {
+      konu: "TarımPusula: ürün çıkışı için onayınız bekleniyor",
+      satirlar: [selam,
+        (clean(a.bayi, 80) || "Bayiniz") + " " + clean(a.tarih, 20) + " tarihinde size bitki koruma ürünü çıkışı yaptı. Bu ileti bir onay isteğidir.",
+        a.urun ? "Önerilen bitki: " + clean(a.urun, 60) : "",
+        a.parsel ? "Önerilen parsel: " + clean(a.parsel, 80) : "",
+        ...kalemler,
+        "Bu çıkış üretici kayıt defterinize işlendi ve şu an onay bekliyor. Ürünleri teslim aldığınızı ve uyguladığınız parseli beyan etmeniz isteniyor. Onayınızdan sonra kayıt çiftçi onaylı sayılır.",
+        a.onay_url ? "Onay bağlantısı tek kullanımlıktır: " + clean(a.onay_url, 800) : "",
+        "Bağlantı bu çıkışa bağlıdır ve süresi dolunca geçersiz olur."]
+    };
+  }
   return null;
 }
+
+export { sablon };
 function htmlOf(lines) {
   const e = s => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
   return '<div style="font-family:Arial,sans-serif;font-size:15px;line-height:1.5;color:#1f2a1f">' +
@@ -97,7 +113,7 @@ export default {
     const to = clean(b && b.to, 254);
     if (Array.isArray(b && b.to) || !EMAIL_RE.test(to)) return json({ ok: false, hata: "Tek ve geçerli bir e-posta adresi gerekli." }, 400, okOrigin);
     const t = sablon(clean(b.konu_tipi, 20), clean(b.ad, 60), (b.alanlar && typeof b.alanlar === "object") ? b.alanlar : {}, env.SITE_URL || ORIGINS[0]);
-    if (!t) return json({ ok: false, hata: "Bilinmeyen konu tipi (recete, uygulama, hasat)." }, 400, okOrigin);
+    if (!t) return json({ ok: false, hata: "Bilinmeyen konu tipi (recete, uygulama, hasat, cikis)." }, 400, okOrigin);
     if (!env.BREVO_API_KEY || !env.SENDER_EMAIL) return json({ ok: false, hata: "Sunucu ayarı eksik." }, 500, okOrigin);
     const lines = t.satirlar.filter(Boolean).concat(["", NOT]);
     const payload = {

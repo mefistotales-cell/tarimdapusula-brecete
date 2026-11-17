@@ -35,7 +35,7 @@ function sent(r,fm,d){var nid="n"+Date.now().toString(36)+Math.random().toString
 
 /* çiftçi sayfasında kayıtlı reçeteleri bu sayfanın verisine ekle */
 function importAll(){var S=P.S,a=load(),changed=false;
- a.forEach(function(rec){if(S.rx.some(function(x){return x.nid===rec.nid}))return;var r=JSON.parse(JSON.stringify(rec.rx));
+ a.forEach(function(rec){if(rec.tur==="cikis-onay")return;if(S.rx.some(function(x){return x.nid===rec.nid}))return;var r=JSON.parse(JSON.stringify(rec.rx));
   r.id=P.uid("r");r.nid=rec.nid;["date","soldDate","approvedAt"].forEach(function(k){if(r[k])r[k]=new Date(r[k])});
   (r.items||[]).forEach(function(it){it.id=P.uid("k")});r.status=rec.status||"bekliyor";r.alloc=r.status==="onayli"?[{parcelId:r.parcelId,share:1}]:[];
   if(!P.farmer(r.tc))return;S.rx.push(r);changed=true});
@@ -96,7 +96,7 @@ document.addEventListener("click",function(e){var t=e.target.closest&&e.target.c
  if(k==="izin"){e.preventDefault();if(!canNotify())return;Notification.requestPermission().then(function(){P.render();refreshPanel();P.notice(perm()==="granted"?"Bildirimler açıldı.":"Bildirim izni verilmedi.")})}
  else if(k==="kapat"){ensurePanel().hidden=true}
  else if(k==="temizle"){var me=P.me();save(load().filter(function(x){return!me||x.tc!==me.id}));P.render();refreshPanel()}
- else if(k==="ac"){var a=load(),rec=a.find(function(x){return x.nid===t.dataset.nid});if(rec){rec.read=true;save(a)}ensurePanel().hidden=true;P.setTab("gelen");P.render()}
+ else if(k==="ac"){var a=load(),rec=a.find(function(x){return x.nid===t.dataset.nid});if(rec){rec.read=true;save(a)}ensurePanel().hidden=true;if(rec&&rec.tur==="cikis-onay"&&rec.token){history.replaceState(null,"",location.pathname+"?onay="+encodeURIComponent(rec.token));P.setTab("onay")}else P.setTab("gelen");P.render()}
  else if(k==="wa"||k==="eposta"){var r=P.S.rx.find(function(x){return x.id===t.dataset.rx});if(r)openDlg(k,r)}
  else if(k==="dkapat"){dlg&&dlg.close()}});
 document.addEventListener("submit",function(e){if(e.target.id!=="tp-bform")return;e.preventDefault();e.stopImmediatePropagation();submitDlg(e.target)},true);
