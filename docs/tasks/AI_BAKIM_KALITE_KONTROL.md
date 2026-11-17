@@ -3,7 +3,7 @@
 Tarih: 17 Kasım 2026
 Hedef depo: mefistotales-cell/tarimdapusula-brecete
 İnceleme: Zeynep (GitHub kullanıcı adı henüz doğrulanmadı).
-Durum: İncelemeye hazır görev taslağı. Uygulama yapılmadı. GitHub erişimi 404 verdiğinden depo dosyaları ve mevcut görevlerle uyum henüz doğrulanamadı; bu dosya GitHub'a yüklenmiş değildir.
+Durum: GitHub erişimi 17 Kasım 2026'da doğrulandı. Bu görev dosyası PR #5 içindedir; AI-01 için ilk depo envanteri `docs/tasks/AI_01_MIMARI_ENVANTER.md` dosyasına eklendi. Uygulama ve canlıya alma yapılmadı.
 
 ## Amaç ve sınırlar
 
@@ -14,7 +14,7 @@ AI üretim veritabanına doğrudan yazmayacak. Kod düzeltmeleri ayrı dal ve te
 ## Önerilen AI yerleşimi
 
 - Birincil geliştirme ve hata çözüm ajanı: OpenAI Codex. Görevi maskelenmiş hata bağlamını ve kodu incelemek, yeniden üretim testi ve düzeltme PR'ı hazırlamak.
-- İsteğe bağlı ikinci inceleme: Claude Code. Ayrı bağlam ve salt okunur yetkiyle kritik PR'ları incelemek. İki modelin anlaşması doğruluk kanıtı sayılmaz.
+- İsteğe bağlı ikinci inceleme: Grok (Zeynep'in çalışma akışında, erişimi ve kimliği ayrıca doğrulanarak). Kritik PR'larda bağımsız inceleme yapar; Codex ve Grok'un anlaşması doğruluk kanıtı sayılmaz.
 - İlk sürümde tek sağlayıcıyla başlayıp ikinci modelin yakaladığı ek hataya göre maliyet/fayda ölçmek.
 - Yayın kararı: deterministik testler, risk politikası ve yetkili onayı. AI kendi yetkisini genişletemez, testleri veya yayın politikasını gevşetemez.
 - Bu sohbet sürekli çalışan servis değildir. Sunucu/iş kuyruğu veya GitHub iş akışı, kimlik bilgileri, kullanım bütçesi ve izleme kurulmalıdır.
@@ -124,4 +124,4 @@ Kabul: Açık engelleyici sorun yok; kritik testlerin tamamı başarılı; geri 
 Ana issue: Kullanıcı pilotu öncesi AI bakım ve kalite kontrol altyapısı
 Alt görevler: AI-01–AI-12 başlıkları ve kabul kriterleri.
 Zeynep'in gerçek GitHub kullanıcı adı doğrulanmadan başka hesaba atama yapılmayacak.
-Erişim açılınca depo talimatları okunacak, mevcut işlerle tekrar kontrolü yapılacak ve bu görev dosyası inceleme PR'ıyla yüklenecek.
+Depo erişimi doğrulandı; dosya inceleme PR #5'e yüklendi. AI-01 ilk bulguları aynı daldaki `AI_01_MIMARI_ENVANTER.md` içindedir. Zeynep'in gerçek GitHub kimliği bilinmeden otomatik inceleme isteği yapılmayacak.
