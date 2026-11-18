@@ -8,7 +8,8 @@ const noon=s=>new Date(s+"T12:00:00"),trDate=d=>d?new Date(d).toLocaleDateString
 const dayDiff=(a,b)=>Math.round((noon(ymd(a))-noon(ymd(b)))/DAY);
 const mask=n=>String(n).split(" ").map(w=>w[0]+"*".repeat(Math.max(2,w.length-1))).join(" ");
 const VERIFY='<div class="msg">⚠️ Doz, hasat arası süre ve ruhsat bilgilerinin güncelini her uygulamadan önce Bakanlığın <a href="https://bku.tarimorman.gov.tr/Kullanim/TavsiyeArama" target="_blank" rel="noopener noreferrer">Bitki Koruma Ürünleri Veri Tabanı</a>ndan ve ürün etiketinden doğrulayın.</div>';
-function notice(t){const el=$("#notice");el.textContent=t;el.classList.add("show");clearTimeout(notice.t);notice.t=setTimeout(()=>el.classList.remove("show"),4500)}
+function noticeKapat(){const el=$("#notice");if(!el)return;el.classList.remove("show");clearTimeout(notice.t)}
+function notice(t){const el=$("#notice"),yazi=$("#notice-yazi");if(!el||!yazi)return;yazi.textContent=t;el.classList.add("show");clearTimeout(notice.t);notice.t=setTimeout(noticeKapat,4500)}
 let seq=1;const uid=p=>p+(seq++);
 
 /* ---------- örnek veri (tamamı uydurma) ---------- */
@@ -128,7 +129,7 @@ function applyInfo(){const f=$("#dlg-form"),w=applyWarn(f),d=f.elements.date.val
 /* ---------- çizim ve olaylar ---------- */
 function render(){cameraRequest++;stopCamera();$("#who").innerHTML=me?'<span class="muted small">'+(me.role==="farmer"?"Çiftçi":"Bayi")+' (test)</span> <button class="btn light sm" data-act="logout">Çıkış</button>':'';
  $("#main").innerHTML=!me?loginView():me.role==="dealer"?dealerView():farmerView();if(window.TPBildirim)TPBildirim.afterRender()}
-document.addEventListener("click",e=>{const t=e.target.closest("[data-act],[data-tab]");if(!t)return;if(t.dataset.tab){tab=t.dataset.tab;render();return}const a=t.dataset.act;
+document.addEventListener("click",e=>{const t=e.target.closest("[data-act],[data-tab]");if(!t)return;if(t.dataset.act==="notice-kapat"){noticeKapat();return}if(t.dataset.tab){tab=t.dataset.tab;render();return}const a=t.dataset.act;
  if(a==="login-farmer"){if(entryRole==="dealer")return;me={role:"farmer",id:$("#lg-farmer").value};tab=new URLSearchParams(location.search).get("onay")?"onay":"gelen";render()}
  else if(a==="login-dealer"){if(entryRole==="farmer")return;const g=$("#lg-dealer").value;if(!dealer(g)?.approved){notice("Bu bayi hesabı henüz onaylanmadı.");return}me={role:"dealer",id:g};tab="ozet";render()}
  else if(a==="logout"){cancelScans();me=null;render()}else if(a==="dealer-apply")openDealerApply();else if(a==="close")$("#dlg").close();
