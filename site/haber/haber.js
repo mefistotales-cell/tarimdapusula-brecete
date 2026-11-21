@@ -17,6 +17,10 @@
     });
   }
 
+  var secili = 'Tümü';
+  function haberKart(y) {
+    return '<div class="card"><span class="kicker">' + esc(y.etiket || 'Haber') + '</span><h3><a href="' + link(y) + '">' + esc(y.baslik) + '</a></h3><p>' + esc(y.ozet) + '</p>' + meta(y) + '</div>';
+  }
   function anaSayfa(d) {
     var hepsi = sirala(d.yazilar || []);
     var haber = hepsi.filter(function (y) { return y.tur === 'haber'; });
@@ -25,15 +29,25 @@
     if (bas) {
       $('manset').innerHTML = '<div class="lead"><span class="kicker red">' + esc(bas.etiket || 'Haber') + '</span><h3><a href="' + link(bas) + '">' + esc(bas.baslik) + '</a></h3><p>' + esc(bas.ozet) + '</p>' + meta(bas) + '</div>';
     }
-    $('haberler').innerHTML = haber.slice(1).map(function (y) {
-      return '<div class="card"><span class="kicker">' + esc(y.etiket || 'Haber') + '</span><h3><a href="' + link(y) + '">' + esc(y.baslik) + '</a></h3><p>' + esc(y.ozet) + '</p>' + meta(y) + '</div>';
-    }).join('') || '<p class="meta">Henüz başka haber yok.</p>';
+    var etiketler = ['Tümü'];
+    haber.slice(1).forEach(function (y) { if (y.etiket && etiketler.indexOf(y.etiket) < 0) etiketler.push(y.etiket); });
+    function ciz() {
+      var liste = haber.slice(1).filter(function (y) { return secili === 'Tümü' || y.etiket === secili; });
+      $('haberler').innerHTML = liste.map(haberKart).join('') || '<p class="meta">Bu konuda henüz haber yok.</p>';
+      if ($('konular')) $('konular').innerHTML = etiketler.length > 2 ? etiketler.map(function (e) { return '<button type="button" class="chip' + (e === secili ? ' on' : '') + '" data-konu="' + esc(e) + '">' + esc(e) + '</button>'; }).join('') : '';
+    }
+    if ($('konular')) $('konular').addEventListener('click', function (ev) { var b = ev.target.closest('[data-konu]'); if (b) { secili = b.getAttribute('data-konu'); ciz(); } });
+    ciz();
     $('koseler').innerHTML = kose.map(function (y) {
       return '<div class="kose"><span class="kicker">' + esc(y.etiket || 'Köşe yazısı') + '</span><h3><a href="' + link(y) + '">' + esc(y.baslik) + '</a></h3><p class="meta" style="margin-bottom:8px">' + esc(y.ozet) + '</p>' + meta(y) + '<p></p></div>';
     }).join('') || '<p class="meta">Yakında.</p>';
     var v = d.videolar || [];
+    var uzun = v.filter(function (x) { return x.tur !== 'shorts'; })[0];
+    if ($('son-video') && uzun) {
+      $('son-video').innerHTML = '<div class="ytframe"><iframe src="https://www.youtube-nocookie.com/embed/' + encodeURIComponent(uzun.id) + '" title="' + esc(uzun.baslik) + '" allowfullscreen loading="lazy"></iframe></div><p class="meta" style="margin-top:8px"><b>Son bölüm:</b> ' + esc(uzun.baslik) + '</p>';
+    }
     if ($('videolar')) {
-      $('videolar').innerHTML = v.slice(0, 8).map(function (x) {
+      $('videolar').innerHTML = v.filter(function (x) { return x !== uzun; }).slice(0, 8).map(function (x) {
         var url = x.tur === 'shorts' ? 'https://www.youtube.com/shorts/' + x.id : 'https://www.youtube.com/watch?v=' + x.id;
         return '<a href="' + url + '" target="_blank" rel="noopener"><img loading="lazy" alt="" src="https://i.ytimg.com/vi/' + encodeURIComponent(x.id) + '/hqdefault.jpg">' + esc(x.baslik) + '</a>';
       }).join('');
@@ -52,7 +66,8 @@
     el.innerHTML = '<span class="kicker' + (y.tur === 'haber' ? ' red' : '') + '">' + esc(y.etiket || (y.tur === 'kose' ? 'Köşe yazısı' : 'Haber')) + '</span>' +
       '<h1>' + esc(y.baslik) + '</h1><p class="ozet">' + esc(y.ozet) + '</p>' + meta(y) + video +
       '<div class="govde" style="margin-top:18px">' + (y.govde || []).map(function (p) { return '<p>' + esc(p) + '</p>'; }).join('') + '</div>' +
-      ((y.kaynaklar || []).length ? '<div class="kaynak"><b>Kaynaklar</b><ul>' + y.kaynaklar.map(function (k) { return '<li><a href="' + esc(k.url) + '" target="_blank" rel="noopener nofollow">' + esc(k.ad) + '</a></li>'; }).join('') + '</ul></div>' : '');
+      ((y.kaynaklar || []).length ? '<div class="kaynak"><b>Kaynaklar</b><ul>' + y.kaynaklar.map(function (k) { return '<li><a href="' + esc(k.url) + '" target="_blank" rel="noopener nofollow">' + esc(k.ad) + '</a></li>'; }).join('') + '</ul></div>' : '') +
+      '<div class="paylas"><b>Paylaş:</b> <a class="btn g" target="_blank" rel="noopener" href="https://wa.me/?text=' + encodeURIComponent(y.baslik + ' ' + location.href) + '">WhatsApp</a> <a class="btn" style="background:#333" target="_blank" rel="noopener" href="https://x.com/intent/post?text=' + encodeURIComponent(y.baslik) + '&url=' + encodeURIComponent(location.href) + '">X</a> <a class="btn" style="background:#1877f2" target="_blank" rel="noopener" href="https://www.facebook.com/sharer/sharer.php?u=' + encodeURIComponent(location.href) + '">Facebook</a></div>';
   }
 
   /* Sorun bildirimi: sitedeki mevcut Wix formuna gönderilir. */
@@ -66,13 +81,12 @@
       ev.preventDefault();
       if (!form.reportValidity()) return;
       var f = form.elements;
+      var metin = 'SORUN BİLDİRİMİ | Konu: ' + f.konu.value + ' | Yer: ' + f.yer.value.trim() + ' | Sorun: ' + f.sorun.value.trim();
       var s = {
         ad_8a00: f.ad.value.trim(),
         eposta_c54b: f.eposta.value.trim(),
         telefon_a1af: f.telefon.value.trim(),
-        isletme_b561: f.yer.value.trim(),
-        paket_897b: 'Sorun bildirimi · ' + f.konu.value,
-        urun_5fd2: f.sorun.value.trim()
+        isletme_b561: metin
       };
       Object.keys(s).forEach(function (k) { if (!s[k]) delete s[k]; });
       durum('Gönderiliyor…', true);

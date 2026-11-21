@@ -3,13 +3,13 @@ const test = require('node:test');
 const assert = require('node:assert/strict');
 const fs = require('fs');
 const vm = require('vm');
-const bku = require('../site/js/brecete/bku.js');
+const bku = require('../brecete/js/bku.js');
 
-const stokHam = JSON.parse(fs.readFileSync(require.resolve('../site/js/brecete/bayi-stok.js').replace('bayi-stok.js', 'bayi-stok.json'), 'utf8'));
+const stokHam = JSON.parse(fs.readFileSync(require.resolve('../brecete/js/bayi-stok.js').replace('bayi-stok.js', 'bayi-stok.json'), 'utf8'));
 
 function katalogYukle() {
   const ctx = { window: {} };
-  vm.runInNewContext(fs.readFileSync(require.resolve('../site/js/brecete/bku-veri.js'), 'utf8'), ctx);
+  vm.runInNewContext(fs.readFileSync(require.resolve('../brecete/js/bku-veri.js'), 'utf8'), ctx);
   return ctx.window.TPBkuVeri;
 }
 

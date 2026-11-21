@@ -1,9 +1,9 @@
 'use strict';
 const test = require('node:test');
 const assert = require('node:assert/strict');
-const bku = require('../site/js/brecete/bku.js');
-const cikis = require('../site/js/brecete/stok-cikis.js');
-require('../site/js/brecete/rules.js');
+const bku = require('../brecete/js/bku.js');
+const cikis = require('../brecete/js/stok-cikis.js');
+require('../brecete/js/rules.js');
 
 const YOK = 'BKÜ bu kullanımda süre vermiyor';
 const EKSIK = 'çekilemedi / eksik';
@@ -273,7 +273,7 @@ test('stok çıkışı bir kez düşer; onay düşürmez', () => {
 });
 
 test('uçtan uca: parsel bitkisi, ruhsatlı stok, karekod ve elle çıkış, defter kaydı', () => {
-  const barkod = require('../site/js/brecete/barcode.js');
+  const barkod = require('../brecete/js/barcode.js');
   const katalog = [
     urun(1001, 'ÖRNEK A', [kullanim('Domates', { zararli: 'örnek zararlı', doz: '50 ml/da', phiRaw: '7 gün' }), kullanim('Pamuk', { phiRaw: '-' })]),
     urun(1002, 'ÖRNEK B', ['Pamuk']),

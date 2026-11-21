@@ -1,16 +1,16 @@
 /* BKÜ açık uçtan indirilmiş dizinden panel kataloğunu üretir.
  * Girdi bu depoda değildir: /tmp/bku-rows-all.json ve /tmp/bku-kul/*.json
- * Çıktı: site/js/brecete/bku-veri.js
+ * Çıktı: brecete/js/bku-veri.js
  * Kullanım satırı yalnızca olumlu BKÜ tavsiyesidir. Karantina ruhsatları işaretlenir.
  */
 'use strict';
 const fs = require('fs');
 const path = require('path');
-const bku = require('../site/js/brecete/bku.js');
+const bku = require('../brecete/js/bku.js');
 
 const INDEX = process.env.BKU_INDEX || '/tmp/bku-rows-all.json';
 const KUL = process.env.BKU_KUL || '/tmp/bku-kul';
-const OUT = path.join(__dirname, '../site/js/brecete/bku-veri.js');
+const OUT = path.join(__dirname, '../brecete/js/bku-veri.js');
 
 function adTemiz(s) {
   return String(s || '').replace(/\s*\((İTHAL|İMAL)\)\s*$/u, '').trim();
@@ -91,7 +91,7 @@ const veri = {
 };
 const json = JSON.stringify(veri).replace(/</g, '\\u003c');
 fs.writeFileSync(OUT, 'window.TPBkuVeri=' + json + ';\n');
-const stokDosya = path.join(__dirname, '../site/js/brecete/bayi-stok.json');
+const stokDosya = path.join(__dirname, '../brecete/js/bayi-stok.json');
 if (fs.existsSync(stokDosya)) {
   const stokHam = JSON.parse(fs.readFileSync(stokDosya, 'utf8'));
   const stok = stokHam.stok.map((x, i) => ({
@@ -101,7 +101,7 @@ if (fs.existsSync(stokDosya)) {
     ruhsatNo: x.ruhsat_no || '',
   }));
   const eslesme = bku.bagla(stok, urunler);
-  const eslesmeYol = path.join(__dirname, '../site/js/brecete/bku-eslesme.js');
+  const eslesmeYol = path.join(__dirname, '../brecete/js/bku-eslesme.js');
   fs.writeFileSync(eslesmeYol, 'window.TPBkuEslesme=' + JSON.stringify(eslesme).replace(/</g, '\\u003c') + ';\n');
   console.log('eslesme', eslesme.length, fs.statSync(eslesmeYol).size);
 }

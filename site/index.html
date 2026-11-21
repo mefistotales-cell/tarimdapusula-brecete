@@ -6,9 +6,9 @@
 <meta name="theme-color" content="#1f4d2e">
 <link rel="icon" type="image/png" href="/assets/favicon.png">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
-<link rel="stylesheet" href="/haber/haber.css?v=1">
-<script src="/haber/haber.js?v=1" defer></script>
-<title>Çukurova Defteri | Çiftçi Sorunları, Tarım Haberleri ve Köşe Yazıları</title>
+<link rel="stylesheet" href="/haber/haber.css?v=2">
+<script src="/haber/haber.js?v=2" defer></script>
+<title>Çukurova Defteri | Türkiye Çiftçi Sorunları, Tarım Politikaları, Köşe Yazıları</title>
 <meta name="description" content="Türkiye'deki çiftçi sorunları, tarım politikaları üzerine günlük haberler ve köşe yazıları. Sorununuzu bize yazın, sesinizi duyuralım.">
 <link rel="canonical" href="https://www.cukurovadefteri.com/">
 <meta property="og:type" content="website"><meta property="og:locale" content="tr_TR"><meta property="og:site_name" content="Çukurova Defteri">
@@ -18,14 +18,20 @@
 </head>
 <body>
 <div class="bar"><div class="wrap"><span>Türkiye çiftçisinin sesi</span><a href="https://www.youtube.com/@CukurovaDefteri?sub_confirmation=1" target="_blank" rel="noopener">▶ YouTube kanalımıza abone olun</a></div></div>
-<header class="mast"><div class="wrap"><a href="/"><h1>Çukurova Defteri</h1></a><p>Çiftçinin sorunları, tarım politikalarının muhasebesi</p></div></header>
+<header class="mast"><div class="wrap"><a href="/"><h1>Çukurova Defteri</h1></a><p>Türkiye çiftçisinin sorunları · Yanlış hedefler, yanlış yöntemler</p></div></header>
 <nav class="sec"><div class="wrap"><a href="/#haberler-bolum">Haberler</a><a href="/#kose-bolum">Köşe yazıları</a><a href="/#youtube">YouTube</a><a href="/#sorun">Sorununu anlat</a></div></nav>
+<section class="ilke" aria-label="Yayın ilkemiz"><div class="wrap">
+<div><b>Her gün sahadan</b><span>Türkiye'nin dört bir yanındaki çiftçinin derdini, kaynağıyla birlikte her gün yazıyoruz.</span></div>
+<div><b>Politikanın muhasebesi</b><span>Tarım politikalarının hedefi doğru mu, yöntemi işliyor mu? Rakamlarla soruyor, karşı görüşü de veriyoruz.</span></div>
+<div><b>Ekranda ve sahada</b><span>Yazılarımızın video hâli YouTube kanalımızda. Sorununuzu yazın, haberini yapalım.</span></div>
+</div></section>
 <main><div class="wrap">
 <div class="grid">
   <section id="haberler-bolum">
     <h2 class="sh">Bugün</h2>
     <div id="manset"><p class="meta">Yükleniyor…</p></div>
     <h2 class="sh" style="margin-top:30px">Son haberler</h2>
+    <div class="chips" id="konular"></div>
     <div id="haberler"></div>
     <noscript><p>Haberleri görmek için tarayıcınızda JavaScript'i açın.</p></noscript>
   </section>
@@ -37,7 +43,7 @@
 </div>
 <section class="yt" id="youtube">
   <h2 class="sh">YouTube'da Çukurova Defteri</h2>
-  <div class="ytgrid" id="videolar"></div>
+  <div class="ytwrap"><div id="son-video"></div><div class="ytgrid" id="videolar"></div></div>
   <p style="margin-top:16px"><a class="btn" href="https://www.youtube.com/@CukurovaDefteri?sub_confirmation=1" target="_blank" rel="noopener">▶ Kanala abone ol</a></p>
 </section>
 </div></main>

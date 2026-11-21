@@ -1,10 +1,10 @@
 'use strict';
 const test = require('node:test');
 const assert = require('node:assert/strict');
-const bku = require('../site/js/brecete/bku.js');
-const cikis = require('../site/js/brecete/stok-cikis.js');
-const onay = require('../site/js/brecete/ciftci-onay.js');
-const bildirim = require('../site/js/brecete/cikis-bildirim.js');
+const bku = require('../brecete/js/bku.js');
+const cikis = require('../brecete/js/stok-cikis.js');
+const onay = require('../brecete/js/ciftci-onay.js');
+const bildirim = require('../brecete/js/cikis-bildirim.js');
 
 const SECRET = 'test-anahtar';
 const SIMDI = Date.parse('2026-11-17T12:00:00.000Z');
