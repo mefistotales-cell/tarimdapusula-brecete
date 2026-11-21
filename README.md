@@ -14,3 +14,9 @@
 
 ## BKÜ kataloğu (Claude)
 - BKÜ listesinin tamamı (5.585 kayıt) Wix CMS'te `tp-bku-urunler` koleksiyonuna aktarıldı. Özet: `docs/BKU_KATALOG.md`, alanlar: `docs/wix-koleksiyon.md`.
+
+## Haber sitesi (Çukurova Defteri)
+- Ana sayfa `site/index.html`, yazı sayfası `site/yazi.html`; stil ve betik `site/haber/`.
+- Bütün haberler, köşe yazıları ve YouTube videoları `site/haber/icerik.json` içindedir. Yeni içerik için yalnızca bu dosya değişir (`tur`: `haber` ya da `kose`; isteğe bağlı `video`: YouTube kimliği).
+- Claude her gün yeni haberleri ve bir köşe yazısını ayrı dalda bu dosyaya ekler, çekme isteği açar; Zeynep inceleyip yayına alır.
+- "Sorununu anlat" formu mevcut Wix teklif formuna gönderir: yer → `isletme_b561`, konu → `paket_897b`, sorun metni → `urun_5fd2`.
