@@ -1,0 +1,61 @@
+:root{--ink:#1d2a22;--muted:#5f6d64;--line:#dfe5dc;--paper:#fbfaf6;--green:#1f4d2e;--soil:#8a5a2b;--red:#a2352a;--max:1120px}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 Georgia,"Times New Roman",serif}
+a{color:inherit}
+.ui{font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 20px}
+/* masthead */
+.bar{background:var(--green);color:#e9efe6;font:13px/1 Inter,system-ui,sans-serif}
+.bar .wrap{display:flex;justify-content:space-between;gap:12px;padding:9px 20px;flex-wrap:wrap}
+.bar a{color:#fff;text-decoration:none;font-weight:600}
+.mast{border-bottom:3px double var(--ink);padding:26px 0 14px;text-align:center}
+.mast a{text-decoration:none}
+.mast h1{margin:0;font-size:clamp(34px,6vw,58px);letter-spacing:-.5px;line-height:1}
+.mast p{margin:8px 0 0;color:var(--muted);font-style:italic}
+nav.sec{border-bottom:1px solid var(--line);font:600 14px/1 Inter,system-ui,sans-serif}
+nav.sec .wrap{display:flex;gap:22px;justify-content:center;flex-wrap:wrap;padding:13px 20px}
+nav.sec a{text-decoration:none;color:var(--muted)}nav.sec a:hover{color:var(--green)}
+/* layout */
+main{padding:28px 0 50px}
+.grid{display:grid;grid-template-columns:2fr 1fr;gap:36px}
+@media(max-width:860px){.grid{grid-template-columns:1fr}}
+.kicker{font:700 12px/1 Inter,system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--soil)}
+.kicker.red{color:var(--red)}
+h2.sh{font:800 13px/1 Inter,system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;border-top:2px solid var(--ink);padding-top:10px;margin:0 0 16px}
+.lead h3{font-size:clamp(26px,3.6vw,38px);line-height:1.15;margin:8px 0 10px}
+.lead p{font-size:19px;color:#36443b;margin:0 0 10px}
+.meta{font:13px/1.4 Inter,system-ui,sans-serif;color:var(--muted)}
+.card{padding:16px 0;border-bottom:1px solid var(--line)}
+.card h3{font-size:21px;line-height:1.25;margin:6px 0}
+.card h3 a,.lead h3 a{text-decoration:none}.card h3 a:hover,.lead h3 a:hover{text-decoration:underline}
+.card p{margin:0 0 6px;color:#36443b;font-size:16px}
+.kose{background:#fff;border:1px solid var(--line);border-radius:4px;padding:18px 18px 6px;margin-bottom:16px}
+.kose h3{font-size:20px;margin:6px 0 8px;line-height:1.25}
+.kose h3 a{text-decoration:none}
+/* youtube */
+.yt{margin-top:40px}
+.ytgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px}
+.ytgrid a{display:block;text-decoration:none;font:600 14px/1.35 Inter,system-ui,sans-serif}
+.ytgrid img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:4px;display:block;margin-bottom:8px;background:#ddd}
+.btn{display:inline-block;background:var(--red);color:#fff;text-decoration:none;border:0;border-radius:4px;padding:11px 16px;font:700 14px/1 Inter,system-ui,sans-serif;cursor:pointer}
+.btn.g{background:var(--green)}
+/* form */
+.sorun{background:#f1eee4;border-top:3px solid var(--soil);margin-top:44px;padding:30px 0}
+.sorun h2{margin:0 0 6px;font-size:30px}
+.sorun form{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:16px;font-family:Inter,system-ui,sans-serif}
+.sorun label{font-size:13px;font-weight:700;display:block;margin-bottom:4px}
+.sorun input,.sorun select,.sorun textarea{width:100%;border:1px solid #cfc8b6;border-radius:4px;padding:11px;font:inherit;font-size:15px;background:#fff}
+.sorun .full{grid-column:1/-1}
+@media(max-width:640px){.sorun form{grid-template-columns:1fr}}
+.status{font-size:14px;margin:0}.status.ok{color:var(--green)}.status.err{color:var(--red)}
+.note{font-size:12px;color:var(--muted)}
+/* article */
+article.yazi{max-width:720px;margin:0 auto}
+article.yazi h1{font-size:clamp(30px,4.6vw,46px);line-height:1.12;margin:10px 0 12px}
+article.yazi .ozet{font-size:21px;color:#36443b;font-style:italic;margin:0 0 14px}
+article.yazi .govde p{margin:0 0 1.1em}
+.kaynak{border-top:1px solid var(--line);margin-top:28px;padding-top:12px;font:14px/1.5 Inter,system-ui,sans-serif}
+.kaynak ul{padding-left:18px;margin:6px 0}
+footer{border-top:3px double var(--ink);padding:22px 0;font:13px/1.6 Inter,system-ui,sans-serif;color:var(--muted)}
+footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+footer a{color:var(--green);font-weight:600;text-decoration:none;margin-right:14px}
