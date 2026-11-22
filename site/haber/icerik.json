@@ -2,6 +2,45 @@
   "guncelleme": "2026-11-22",
   "yazilar": [
     {
+      "id": "2026-11-22-kose-ziraat-odasi-aidat",
+      "tur": "kose",
+      "tarih": "2026-11-22",
+      "yazar": "Çukurova Defteri",
+      "etiket": "Örgütlenme",
+      "baslik": "Ziraat odası çiftçinin sesi mi, tahsildarı mı?",
+      "ozet": "Kanun çiftçiyi odaya üye yapıyor, aidatı icrayla tahsil ettiriyor, borcu olana belge vermiyor. Çiftçi karşılığında ne aldığını sormakta haklı.",
+      "govde": [
+        "Çiftçinin ziraat odasıyla ilişkisi çoğu zaman bir makbuzla başlar. 1957 tarihli 6964 sayılı Ziraat Odaları ve Ziraat Odaları Birliği Kanunu, çiftçiliğe başlayanın odaya üyelik beyannamesi vermesini zorunlu tutuyor. Vermeyen de kendiliğinden kaydediliyor. Yani üyelik bir tercih değil, kanunun çiftçiye yüklediği bir yük.",
+        "Bu yükün bir de faturası var. Kayıt yılında giriş ücreti, sonraki yıllarda yıllık aidat alınıyor. Tutar brüt asgari ücrete bağlı ve işletmenin büyüklüğüne göre kademeli artıyor. Kanun ödenmeyen aidatın ilam gibi infaz edilmesine, yani icra yoluyla tahsiline izin veriyor. Yönetmeliğe göre geçmiş yıllardan aidat borcu olan üye çiftçi belgesi de alamıyor. Çiftçi belgesi birçok destek ve kredi başvurusunda istendiği için, birkaç yıllık aidat borcu çiftçinin önündeki kapıları kapatabiliyor.",
+        "Sorunun özü burada. Mazot, gübre ve ilaç bir yılda katlanırken, ürün fiyatı maliyetin gerisinde kalırken, çiftçinin kapısına gelen ilk kurumun destek değil tahsilat olması kırgınlık yaratıyor. Aidat borçlarının icraya verilmesi Meclis'e de taşındı. İYİ Parti Denizli Milletvekili Yasin Öztürk, kaç çiftçiye haciz gönderildiğini soru önergesiyle sordu. Tarım ve Orman Bakanı İbrahim Yumaklı ise aidatların ve tahsilatının bakanlığın yetki alanında olmadığını, çözümün odalarda ve Türkiye Ziraat Odaları Birliği'nde olduğunu söyledi. Kanun çiftçiyi zorla üye yapıyor, ama aidatından kimse sorumluluk almıyor.",
+        "Odaların da bir gerekçesi var ve onu dürüstçe yazmak gerekir. Ziraat odaları kamu kurumu niteliğinde meslek kuruluşları ve aidat temel gelir kalemlerinden biri. Kanun aidatı açıkça öngördüğü için, kanun değişmedikçe aidat almak zorunda olduklarını savunuyorlar. Yönetmelik de çiftçi belgesi için aidat dışında ayrıca ücret alınmasını yasaklıyor, taksitle ödemeye izin veriyor. Birçok oda TMO fiyatları, pamuk desteği ve hasar tespiti gibi konularda çiftçi adına sesini yükseltiyor. Çukurova'da da bunun örneklerini gördük.",
+        "Ama aidatı haklı kılan, kanunun zorlaması değil, karşılığında verilen hizmet olmalı. Bunun için birkaç adım atılabilir. Aidat borcu, destek ve kredi başvurusunun önünde engel olmaktan çıkarılmalı, borç yapılandırması icradan önce gelmeli. Her oda yıllık gelirini, giderini ve çiftçi için ne yaptığını sade bir dille yayımlamalı. Zarar gören, ürününü satamayan, haciz gören çiftçiye aidat erteleme hakkı tanınmalı. Uzun vadede de zorunlu üyelik yerine, hizmetiyle üye toplayan güçlü bir örgütlenme tartışılmalı.",
+        "Çiftçi örgütlenmeye karşı değil. Tersine, ürününü değerinde satabilmek, sesini Ankara'ya duyurabilmek için güçlü bir örgüte her zamankinden çok ihtiyacı var. Ama o örgütün, çiftçiyi bir aidat kalemi olarak değil, temsil ettiği insan olarak görmesi gerekiyor. Sizin odanız size ne kazandırdı, ne kaybettirdi? Yazın, birlikte soralım."
+      ],
+      "kaynaklar": [
+        {
+          "ad": "6964 sayılı Ziraat Odaları ve Ziraat Odaları Birliği Kanunu",
+          "url": "https://www.lexpera.com.tr/mevzuat/kanunlar/ziraat-odalari-ve-ziraat-odalari-birligi-kanunu-6964"
+        },
+        {
+          "ad": "Ziraat Odalarının Giriş Ücreti ve Yıllık Aidatları Hakkında Yönetmelik",
+          "url": "https://mevzuat.gov.tr/File/GeneratePdf?mevzuatNo=5737&mevzuatTur=KurumVeKurulusYonetmeligi&mevzuatTertip=5"
+        },
+        {
+          "ad": "Yönetmelik değişikliği, Resmî Gazete (13 Temmuz 2016)",
+          "url": "https://www.resmigazete.gov.tr/eskiler/2016/07/20160713-2.htm"
+        },
+        {
+          "ad": "Tarımdan Haber: Aidat borçları Meclis gündeminde",
+          "url": "https://www.tarimdanhaber.com/ziraat-odasi-aidat-borclari-meclis-gundeminde"
+        },
+        {
+          "ad": "Tarımdan Haber: Bakan Yumaklı'nın yanıtı",
+          "url": "https://www.tarimdanhaber.com/bakan-yumakli-ziraat-odasi-aidatlari-bakanligin-yetki-alaninda-degil"
+        }
+      ]
+    },
+    {
       "id": "2026-11-22-kose-yuzde-bir-kurali",
       "tur": "kose",
       "tarih": "2026-11-22",
