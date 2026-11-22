@@ -289,3 +289,23 @@ html.js .belir.gorunur { opacity: 1; transform: none; transition: opacity 700ms 
 .haber-izgara.diger .haber { grid-column: span 4; }
 @media (max-width: 960px) { .haber-izgara.diger .haber { grid-column: span 6; } }
 @media (max-width: 640px) { .haber-izgara.diger .haber { grid-column: span 12; } .govde { font-size: 1.125rem; } }
+
+/* ---------- Sade ana sayfa ---------- */
+.sade-giris { padding-block: var(--b7) var(--b7); }
+.sade-giris .manset { max-width: 58rem; }
+.akis { border-top: 1px solid var(--murekkep); }
+.akis-izgara { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); gap: var(--b7) var(--b8); align-items: start; }
+@media (max-width: 960px) { .akis-izgara { grid-template-columns: minmax(0, 1fr); } }
+.akis-baslik { font: 700 0.8125rem/1 var(--f-arayuz); letter-spacing: 0.12em; text-transform: uppercase; color: var(--kiremit); padding-bottom: var(--b3); border-bottom: 2px solid var(--murekkep); margin-bottom: var(--b2); }
+.akis .haber-izgara { display: block; }
+.akis .haber, .akis .haber.buyuk { padding-block: var(--b5); border-top: 1px solid var(--cizgi); padding-right: 0; }
+.akis .haber:first-child { border-top: 0; }
+.akis .haber.buyuk h3 { font-size: clamp(1.6rem, 2.6vw, 2rem); }
+.akis .haber .ara { margin-top: var(--b1); }
+.kose-liste .kose { border-top: 1px solid var(--cizgi); padding-block: var(--b5); gap: var(--b3); }
+.kose-liste .kose:first-child { border-top: 0; }
+.kose-liste .kose .tirnak { font-size: 3rem; height: 1.2rem; }
+.kose-liste .kose h3 { font-size: clamp(1.35rem, 2vw, 1.6rem); }
+.kose-liste .kose .ozet { color: var(--soluk); font-size: 1rem; }
+.kose-liste .kose .ara { color: var(--soluk); }
+.kose-liste .kose .ara .etiket { color: var(--kiremit); }
