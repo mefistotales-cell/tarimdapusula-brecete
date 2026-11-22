@@ -2,66 +2,223 @@
 <html lang="tr">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#1f4d2e">
-<link rel="icon" type="image/png" href="/assets/favicon.png">
-<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
-<link rel="stylesheet" href="/haber/haber.css?v=2">
-<script src="/haber/haber.js?v=2" defer></script>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#12301C">
 <title>Çukurova Defteri | Türkiye Çiftçi Sorunları, Tarım Politikaları, Köşe Yazıları</title>
 <meta name="description" content="Türkiye'deki çiftçi sorunları, tarım politikaları üzerine günlük haberler ve köşe yazıları. Sorununuzu bize yazın, sesinizi duyuralım.">
 <link rel="canonical" href="https://www.cukurovadefteri.com/">
+<link rel="icon" type="image/png" href="/assets/favicon.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.json">
 <meta property="og:type" content="website"><meta property="og:locale" content="tr_TR"><meta property="og:site_name" content="Çukurova Defteri">
+<meta property="og:url" content="https://www.cukurovadefteri.com/">
 <meta property="og:title" content="Çukurova Defteri | Çiftçinin sesi"><meta property="og:description" content="Çiftçi sorunları, tarım politikaları, günlük haber ve köşe yazıları.">
 <meta property="og:image" content="https://www.cukurovadefteri.com/assets/og.jpg">
-<link rel="manifest" href="/manifest.json">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT,WONK@9..144,400..700,0..100,0..1&family=Instrument+Sans:wght@500..700&family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..500&display=swap">
+<link rel="stylesheet" href="/haber/anasayfa.css?v=1">
+<script src="/haber/anasayfa.js?v=1" defer></script>
 </head>
 <body>
-<div class="bar"><div class="wrap"><span>Türkiye çiftçisinin sesi</span><a href="https://www.youtube.com/@CukurovaDefteri?sub_confirmation=1" target="_blank" rel="noopener">▶ YouTube kanalımıza abone olun</a></div></div>
-<header class="mast"><div class="wrap"><a href="/"><h1>Çukurova Defteri</h1></a><p>Türkiye çiftçisinin sorunları · Yanlış hedefler, yanlış yöntemler</p></div></header>
-<nav class="sec"><div class="wrap"><a href="/#haberler-bolum">Haberler</a><a href="/#kose-bolum">Köşe yazıları</a><a href="/#youtube">YouTube</a><a href="/#sorun">Sorununu anlat</a><a href="/tarimda-pusula.html">Tarımda Pusula</a></div></nav>
-<section class="ilke" aria-label="Yayın ilkemiz"><div class="wrap">
-<div><b>Her gün sahadan</b><span>Türkiye'nin dört bir yanındaki çiftçinin derdini, kaynağıyla birlikte her gün yazıyoruz.</span></div>
-<div><b>Politikanın muhasebesi</b><span>Tarım politikalarının hedefi doğru mu, yöntemi işliyor mu? Rakamlarla soruyor, karşı görüşü de veriyoruz.</span></div>
-<div><b>Ekranda ve sahada</b><span>Yazılarımızın video hâli YouTube kanalımızda. Sorununuzu yazın, haberini yapalım.</span></div>
-</div></section>
-<main><div class="wrap">
-<div class="grid">
-  <section id="haberler-bolum">
-    <h2 class="sh">Bugün</h2>
-    <div id="manset"><p class="meta">Yükleniyor…</p></div>
-    <h2 class="sh" style="margin-top:30px">Son haberler</h2>
-    <div class="chips" id="konular"></div>
-    <div id="haberler"></div>
-    <noscript><p>Haberleri görmek için tarayıcınızda JavaScript'i açın.</p></noscript>
-  </section>
-  <aside id="kose-bolum">
-    <h2 class="sh">Köşe yazıları</h2>
-    <div id="koseler"></div>
-    <p class="meta" id="guncel"></p>
-  </aside>
+
+<div class="bant">
+  <div class="kap">
+    <a class="bant-ad" href="/tarimda-pusula.html#borsa"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg>Tarla fiyatları</a>
+    <div class="bant-akis" tabindex="0" aria-label="Kaynaklı tarla ve girdi fiyatları">
+      <div class="bant-serit">
+        <ul>
+          <li>Mısır, Adana borsası <b>15,25 TL/kg</b><span class="not">20 Kasım</span></li>
+          <li>Kütlü pamuk, üreticiden <b>37–39 TL/kg</b><span class="not">30 Ekim</span></li>
+          <li>TMO buğday <b>16.500 TL/ton</b></li>
+          <li>TMO arpa <b>12.750 TL/ton</b></li>
+          <li>Çiğ süt maliyeti <b>29,92 TL/lt</b><span class="not">tavsiye fiyat 24,30</span></li>
+          <li>Tarımsal girdi fiyatı <b class="yukari">yıllık %30,28 ▲</b><span class="not">Ağustos</span></li>
+          <li>Motorin <b class="yukari">100 TL/lt üzeri</b><span class="not">Kasım</span></li>
+        </ul>
+        <ul aria-hidden="true">
+          <li>Mısır, Adana borsası <b>15,25 TL/kg</b><span class="not">20 Kasım</span></li>
+          <li>Kütlü pamuk, üreticiden <b>37–39 TL/kg</b><span class="not">30 Ekim</span></li>
+          <li>TMO buğday <b>16.500 TL/ton</b></li>
+          <li>TMO arpa <b>12.750 TL/ton</b></li>
+          <li>Çiğ süt maliyeti <b>29,92 TL/lt</b><span class="not">tavsiye fiyat 24,30</span></li>
+          <li>Tarımsal girdi fiyatı <b class="yukari">yıllık %30,28 ▲</b><span class="not">Ağustos</span></li>
+          <li>Motorin <b class="yukari">100 TL/lt üzeri</b><span class="not">Kasım</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
 </div>
-<section class="yt" id="youtube">
-  <h2 class="sh">YouTube'da Çukurova Defteri</h2>
-  <div class="ytwrap"><div id="son-video"></div><div class="ytgrid" id="videolar"></div></div>
-  <p style="margin-top:16px"><a class="btn" href="https://www.youtube.com/@CukurovaDefteri?sub_confirmation=1" target="_blank" rel="noopener">▶ Kanala abone ol</a></p>
-</section>
-</div></main>
-<section class="sorun" id="sorun"><div class="wrap">
-  <span class="kicker">Sorununu anlat</span>
-  <h2>Tarlanda, ahırında, bahçende ne oluyor?</h2>
-  <p style="margin:0;color:#36443b">Yaşadığınız sorunu, hangi kurumun ne zaman ne istediğini somut olarak yazın. Seçtiğimiz sorunları haber yapar, yetkililere sorarız. Adınızı izniniz olmadan yayımlamayız.</p>
-  <form id="sorun-formu" novalidate>
-    <div><label for="ad">Ad soyad</label><input id="ad" name="ad" autocomplete="name" required></div>
-    <div><label for="yer">İl / ilçe / köy</label><input id="yer" name="yer" required placeholder="Örn. Tarsus, Sağlıklı"></div>
-    <div><label for="eposta">E-posta</label><input id="eposta" name="eposta" type="email" autocomplete="email" required></div>
-    <div><label for="telefon">Telefon (isteğe bağlı)</label><input id="telefon" name="telefon" type="tel" autocomplete="tel" inputmode="tel"></div>
-    <div class="full"><label for="konu">Konu</label><select id="konu" name="konu"><option>Girdi maliyeti (mazot, gübre, ilaç, yem)</option><option>Ürün fiyatı ve satış</option><option>Destek ve ödemeler</option><option>Kredi ve borç</option><option>Su ve sulama</option><option>İklim, don, sel, kuraklık</option><option>Hayvancılık</option><option>Diğer</option></select></div>
-    <div class="full"><label for="sorun-metin">Sorununuz</label><textarea id="sorun-metin" name="sorun" rows="6" required minlength="20"></textarea></div>
-    <div class="full"><button class="btn g" type="submit">Gönder</button> <p id="sorun-durum" class="status" role="status" aria-live="polite"></p>
-    <p class="note">Ad, iletişim ve yazdığınız bilgiler size dönmek ve haber hazırlamak amacıyla işlenir. Ayrıntılar: <a href="/kvkk.html">KVKK Aydınlatma Metni</a>.</p></div>
-  </form>
-</div></section>
-<footer><div class="wrap"><div>© 2026 Çukurova Defteri · TarımdaPusula · Tarsus, Mersin</div><div><a href="https://www.youtube.com/@CukurovaDefteri" target="_blank" rel="noopener">YouTube</a><a href="/kvkk.html">KVKK</a><a href="/cerezler.html">Çerezler</a><a href="/veri-guvenligi.html">Veri güvenliği</a></div></div></footer>
+
+<header class="kunye">
+  <div class="kap">
+    <div class="kunye-ust ara">
+      <span id="bugun">Türkiye çiftçisinin sesi</span>
+      <span>Tarsus, Mersin · Her gün sahadan</span>
+      <a class="abone" href="https://www.youtube.com/@CukurovaDefteri?sub_confirmation=1" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="4" fill="currentColor"/><path d="M10 9.2v5.6l4.8-2.8z" fill="#fff"/></svg>YouTube'da abone ol</a>
+    </div>
+    <a class="isim" href="/">
+      <h1>Çukurova Defteri</h1>
+      <span class="sure">Türkiye çiftçisinin sorunları · yanlış hedefler, yanlış yöntemler</span>
+    </a>
+  </div>
+  <div class="kunye-alt">
+    <div class="kap">
+      <nav class="menu" aria-label="Ana menü">
+        <a href="#haberler">Haberler</a>
+        <a href="#koseler-bolum">Köşe yazıları</a>
+        <a href="#youtube">YouTube</a>
+        <a href="#sorun">Sorununu anlat</a>
+        <a class="one" href="/tarimda-pusula.html">Tarımda Pusula</a>
+      </nav>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="giris" aria-label="Manşet">
+    <div class="kap giris-izgara">
+      <div class="manset" id="manset" aria-live="polite"><p class="yer-tutucu">Manşet yükleniyor…</p></div>
+
+      <aside class="rakam" aria-labelledby="rakam-baslik">
+        <h2 id="rakam-baslik">Rakamla tarla</h2>
+        <div class="makas">
+          <p class="soru">Girdi pahalandı, ürün geride kaldı</p>
+          <div class="cubuk" role="img" aria-label="Ağustos 2026'da yıllık artış: tarımsal girdi fiyatları yüzde 30,28, tarım ürünleri fiyatları yüzde 21,91.">
+            <span>Girdi</span><span class="yol girdi"><span class="dolu" style="--oran:100%">%30,28</span></span>
+            <span>Ürün</span><span class="yol urun"><span class="dolu" style="--oran:72.4%">%21,91</span></span>
+          </div>
+          <p class="aciklama">Ağustos 2026, yıllık değişim. Aradaki makas çiftçinin cebinden çıkıyor.</p>
+        </div>
+        <ul class="rakam-liste">
+          <li><span class="sayi">877<small>milyar ₺</small></span><p>Kanundaki yüzde 1 desteğe göre 2027 bütçesinde eksik kalan tutar (ZMO hesabı)</p></li>
+          <li><span class="sayi">%32,5<small>▼</small></span><p>2026/27'de kütlü pamuk üretiminde beklenen düşüş</p></li>
+          <li><span class="sayi">29,92<small>₺/lt</small></span><p>Çiğ süt maliyeti; tavsiye fiyat 24,30 lirada kaldı</p></li>
+        </ul>
+        <p class="kaynakca">Kaynak: <a href="https://www.forbes.com.tr/ekonomi/tarim-urunleri-uretici-fiyat-endeksi-agustosta-yillik-yuzde-21-91-artti">TÜİK verisi, Forbes Türkiye</a>, <a href="https://politikahaber.com/ziraat-muhendisleri-odasindan-2027-butcesine-tepki-ciftciye-877-milyar-lira-eksik-destek/">ZMO</a>, <a href="https://www.dunya.com/ekonomi/cukurovada-pamuk-ekimi-mecburiyete-donustu-haberi-846017">Dünya</a>, <a href="https://www.baskenthaber06.com/haber/2026da-uretim-artisi-ciftcinin-gelirine-yansimadi-340910/">Başkent Haber</a></p>
+      </aside>
+    </div>
+  </section>
+
+  <section class="bolum" id="haberler" aria-labelledby="haberler-baslik">
+    <div class="kap">
+      <div class="bolum-bas belir">
+        <div>
+          <h2 id="haberler-baslik">Son haberler</h2>
+          <p>Çiftçinin derdi, kaynağıyla. Konuya göre süzün.</p>
+        </div>
+        <div class="konular" id="konular" role="group" aria-label="Konuya göre süz"></div>
+      </div>
+      <div class="haber-izgara" id="haber-listesi" aria-live="polite"></div>
+      <noscript><p>Haberleri görmek için tarayıcınızda JavaScript'i açın.</p></noscript>
+    </div>
+  </section>
+
+  <section class="bolum kose-serit" id="koseler-bolum" aria-labelledby="kose-baslik">
+    <div class="kap">
+      <div class="bolum-bas belir">
+        <div>
+          <h2 id="kose-baslik">Köşe yazıları</h2>
+          <p>Tarım politikalarının hedefi doğru mu, yöntemi işliyor mu? Rakamlarla soruyor, karşı görüşü de veriyoruz.</p>
+        </div>
+      </div>
+      <div class="kose-izgara" id="koseler"></div>
+    </div>
+  </section>
+
+  <section class="bolum" aria-labelledby="pusula-baslik">
+    <div class="kap pusula-izgara">
+      <div class="pusula belir">
+        <h2 id="pusula-baslik">Tarımda Pusula: tarlanın hesabı, kaynağıyla</h2>
+        <p class="alt">Ayın gündemi, politika dosyası ve Adana borsasındaki son fiyatlar tek sayfada.</p>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Girdi, TMO, süt, pamuk ve destek notları</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Politikanın nerede yanlış gittiği, hükümetin gerekçesiyle birlikte</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Fuar takvimi ve videolarda anlattığımız sorunlar</li>
+        </ul>
+        <a class="devam" href="/tarimda-pusula.html">Tarımda Pusula'yı aç <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+      <div class="fis" aria-label="Adana Ticaret Borsası fiyat fişi">
+        <p class="kurum">Adana Ticaret Borsası</p>
+        <p class="tarih">Günlük işlem fiyatları</p>
+        <dl>
+          <dt>Mısır, 1. sınıf · 20.11</dt><dd>15,25</dd>
+          <dt>Mısır, üreticiden · 30.10</dt><dd>15,15</dd>
+          <dt>Kütlü pamuk · 30.10</dt><dd>37–39</dd>
+        </dl>
+        <div class="toplam"><span>TL / kg</span><b>15,25</b></div>
+        <p class="dip">Satıştan önce borsanın günlük tablosuna bakın.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="bolum" id="youtube" aria-labelledby="yt-baslik">
+    <div class="kap">
+      <div class="bolum-bas belir">
+        <div>
+          <h2 id="yt-baslik">Ekranda Çukurova Defteri</h2>
+          <p>Yazılarımızın video hâli. Hüseyin Dede ile torunu Zeynep'in hikâyesinde rakamlar kaynaklı.</p>
+        </div>
+        <a class="abone-dugme" href="https://www.youtube.com/@CukurovaDefteri?sub_confirmation=1" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="4" fill="currentColor"/><path class="ucgen" d="M10 9.2v5.6l4.8-2.8z"/></svg>Kanala abone ol</a>
+      </div>
+      <div class="video-izgara">
+        <div id="son-video"></div>
+        <ul class="video-liste" id="videolar"></ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="bolum sorun" id="sorun" aria-labelledby="sorun-baslik">
+    <div class="kap sorun-izgara">
+      <div class="belir">
+        <h2 id="sorun-baslik">Tarlanda, ahırında, bahçende ne oluyor?</h2>
+        <p class="alt">Yaşadığınız sorunu, hangi kurumun ne zaman ne istediğini somut olarak yazın.</p>
+        <ol class="adimlar">
+          <li>Sorununuzu yer ve tarih vererek yazın.</li>
+          <li>Seçtiğimiz sorunları araştırıp yetkililere soruyoruz.</li>
+          <li>Haberini yapıyoruz. Adınızı izniniz olmadan yayımlamıyoruz.</li>
+        </ol>
+      </div>
+      <form class="form" id="sorun-formu" novalidate>
+        <div><label for="ad">Ad soyad</label><input id="ad" name="ad" autocomplete="name" required></div>
+        <div><label for="yer">İl / ilçe / köy</label><input id="yer" name="yer" required placeholder="Örn. Tarsus, Sağlıklı"></div>
+        <div><label for="eposta">E-posta</label><input id="eposta" name="eposta" type="email" autocomplete="email" required></div>
+        <div><label for="telefon">Telefon (isteğe bağlı)</label><input id="telefon" name="telefon" type="tel" autocomplete="tel" inputmode="tel"></div>
+        <div class="tam"><label for="konu">Konu</label><select id="konu" name="konu"><option>Girdi maliyeti (mazot, gübre, ilaç, yem)</option><option>Ürün fiyatı ve satış</option><option>Destek ve ödemeler</option><option>Kredi ve borç</option><option>Su ve sulama</option><option>İklim, don, sel, kuraklık</option><option>Hayvancılık</option><option>Diğer</option></select></div>
+        <div class="tam"><label for="sorun-metin">Sorununuz</label><textarea id="sorun-metin" name="sorun" rows="6" required minlength="20" placeholder="Ne oldu, ne zaman, hangi kurum?"></textarea></div>
+        <div class="tam"><button type="submit">Sorunumu gönder <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div>
+        <p class="tam durum" id="sorun-durum" role="status" aria-live="polite"></p>
+        <p class="tam not">Ad, iletişim ve yazdığınız bilgiler size dönmek ve haber hazırlamak amacıyla işlenir. Ayrıntılar: <a href="/kvkk.html">KVKK Aydınlatma Metni</a>.</p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="alt-bilgi">
+  <div class="kap">
+    <div>
+      <p class="ad">Çukurova Defteri</p>
+      <p>Türkiye'nin dört bir yanındaki çiftçinin derdini kaynağıyla birlikte her gün yazıyoruz. TarımdaPusula · Tarsus, Mersin.</p>
+    </div>
+    <div>
+      <h2>Okuyun</h2>
+      <ul>
+        <li><a href="#haberler">Son haberler</a></li>
+        <li><a href="#koseler-bolum">Köşe yazıları</a></li>
+        <li><a href="/tarimda-pusula.html">Tarımda Pusula</a></li>
+        <li><a href="https://www.youtube.com/@CukurovaDefteri" target="_blank" rel="noopener">YouTube kanalı</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2>Bilgi</h2>
+      <ul>
+        <li><a href="/kvkk.html">KVKK</a></li>
+        <li><a href="/cerezler.html">Çerezler</a></li>
+        <li><a href="/veri-guvenligi.html">Veri güvenliği</a></li>
+      </ul>
+    </div>
+    <p class="dip"><span>© 2026 Çukurova Defteri.</span> <span id="guncel"></span></p>
+  </div>
+</footer>
 </body>
 </html>
