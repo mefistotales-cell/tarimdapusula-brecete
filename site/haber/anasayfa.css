@@ -309,3 +309,13 @@ html.js .belir.gorunur { opacity: 1; transform: none; transition: opacity 700ms 
 .kose-liste .kose .ozet { color: var(--soluk); font-size: 1rem; }
 .kose-liste .kose .ara { color: var(--soluk); }
 .kose-liste .kose .ara .etiket { color: var(--kiremit); }
+
+/* ---------- Video sekmeleri ---------- */
+.video-sekmeler { margin: calc(var(--b2) * -1) 0 var(--b5); }
+.video-sekmeler .konu small { font-weight: 500; opacity: 0.7; margin-left: 2px; }
+.video-liste { max-height: 34rem; overflow-y: auto; padding-right: var(--b2); scrollbar-width: thin; scrollbar-color: var(--cizgi) transparent; }
+.vsec { display: grid; grid-template-columns: 9.5rem minmax(0, 1fr); gap: var(--b3); align-items: start; width: 100%; text-align: left; background: transparent; border: 0; padding: var(--b1); border-radius: 3px; cursor: pointer; color: var(--murekkep); font: 600 0.9375rem/1.35 var(--f-arayuz); }
+.vsec:hover .vbaslik { text-decoration: underline; text-decoration-color: var(--hasat); }
+.vsec.secili { background: var(--kagit-2); outline: 2px solid var(--hasat); }
+.liste-not { font: 500 0.875rem/1.5 var(--f-arayuz); color: var(--soluk); padding: var(--b2) var(--b1); }
+.oynatici.dikey { aspect-ratio: 16 / 9; }

@@ -72,20 +72,45 @@
         '<p class="ozet">' + esc(y.ozet) + '</p>' + ara(y, 'Köşe yazısı') + '</article>';
     }).join('') || '<p class="yer-tutucu">Yakında.</p>';
 
-    var v = d.videolar || [];
-    var uzun = v.filter(function (x) { return x.tur !== 'shorts'; })[0];
-    if (uzun && $('son-video')) {
-      $('son-video').innerHTML = '<div class="oynatici"><iframe src="https://www.youtube-nocookie.com/embed/' + encodeURIComponent(uzun.id) +
-        '" title="' + esc(uzun.baslik) + '" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>' +
-        '<p class="oynatici-alt"><span>Son bölüm</span>' + esc(uzun.baslik) + '</p>';
+    // Video bölümü: oynatma listesi sekmeleri (icerik.json → videoListeleri); yoksa eski "videolar" listesi.
+    var listeler = (d.videoListeleri && d.videoListeleri.length) ? d.videoListeleri : [{ ad: 'Videolar', videolar: d.videolar || [] }];
+    var secL = 0, secV = 0;
+    function oynat() {
+      var L = listeler[secL], x = (L.videolar || [])[secV];
+      if (!x || !$('son-video')) return;
+      $('son-video').innerHTML = '<div class="oynatici' + (x.tur === 'shorts' ? ' dikey' : '') + '"><iframe src="https://www.youtube-nocookie.com/embed/' + encodeURIComponent(x.id) +
+        '" title="' + esc(x.baslik) + '" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>' +
+        '<p class="oynatici-alt"><span>' + esc(L.ad) + '</span>' + esc(x.baslik) + '</p>';
+    }
+    function videoCiz() {
+      var L = listeler[secL];
+      if ($('video-sekmeler')) {
+        $('video-sekmeler').innerHTML = listeler.length > 1 ? listeler.map(function (l, i) {
+          return '<button type="button" role="tab" class="konu" aria-selected="' + (i === secL) + '" aria-pressed="' + (i === secL) + '" data-liste="' + i + '">' + esc(l.ad) + ' <small>' + (l.videolar || []).length + '</small></button>';
+        }).join('') : '';
+      }
+      if ($('videolar')) {
+        $('videolar').innerHTML = (L.videolar || []).map(function (x, i) {
+          return '<li><button type="button" class="vsec' + (i === secV ? ' secili' : '') + '" data-video="' + i + '"><span class="kapak"><img loading="lazy" alt="" width="480" height="270" src="https://i.ytimg.com/vi/' +
+            encodeURIComponent(x.id) + '/hqdefault.jpg"></span><span><span class="vbaslik">' + esc(x.baslik) + '</span><span class="tur">' + (x.tur === 'shorts' ? 'Shorts' : 'Video') + '</span></span></button></li>';
+        }).join('') + (L.aciklama ? '<li class="liste-not">' + esc(L.aciklama) + '</li>' : '');
+      }
+      oynat();
+    }
+    if ($('video-sekmeler')) {
+      $('video-sekmeler').addEventListener('click', function (ev) {
+        var b = ev.target.closest('[data-liste]'); if (!b) return;
+        secL = +b.getAttribute('data-liste'); secV = 0; videoCiz();
+      });
     }
     if ($('videolar')) {
-      $('videolar').innerHTML = v.filter(function (x) { return x !== uzun; }).slice(0, 4).map(function (x) {
-        var url = x.tur === 'shorts' ? 'https://www.youtube.com/shorts/' + x.id : 'https://www.youtube.com/watch?v=' + x.id;
-        return '<li><a href="' + url + '" target="_blank" rel="noopener"><span class="kapak"><img loading="lazy" alt="" width="480" height="270" src="https://i.ytimg.com/vi/' +
-          encodeURIComponent(x.id) + '/hqdefault.jpg"></span><span><span class="vbaslik">' + esc(x.baslik) + '</span><span class="tur">' + (x.tur === 'shorts' ? 'Shorts' : 'Video') + '</span></span></a></li>';
-      }).join('');
+      $('videolar').addEventListener('click', function (ev) {
+        var b = ev.target.closest('[data-video]'); if (!b) return;
+        secV = +b.getAttribute('data-video'); videoCiz();
+        var o = $('son-video'); if (o && o.getBoundingClientRect().top < 0) o.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      });
     }
+    videoCiz();
     if ($('guncel')) $('guncel').textContent = 'İçerik son güncelleme: ' + tarih(d.guncelleme);
   }
 

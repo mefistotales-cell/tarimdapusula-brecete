@@ -307,5 +307,150 @@
       "tur": "shorts",
       "baslik": "Yapay zekânın okuduğu faturayı kendin kontrol et"
     }
+  ],
+  "videoListeleri": [
+    {
+      "ad": "Çiftçi sorunları",
+      "aciklama": "Faiz, borç, fiyat ve ithalat: tarlanın derdi kısa videolarla.",
+      "videolar": [
+        {
+          "id": "k7FQD-Niw7M",
+          "tur": "shorts",
+          "baslik": "Yüksek Faiz, Konkordato ve Esnafın Mücadelesi!"
+        },
+        {
+          "id": "MT1b3kfp-54",
+          "tur": "shorts",
+          "baslik": "'Sat Şu Tarlayı, Borcun Biter': Tarla Bir Kez Betona Dönerse"
+        },
+        {
+          "id": "xdhVCSKDq4A",
+          "tur": "shorts",
+          "baslik": "Çiftçinin Borcu Neden Hiç Bitmiyor?"
+        },
+        {
+          "id": "zaalKwVt0EU",
+          "tur": "shorts",
+          "baslik": "Buğdayın Maliyeti Satış Fiyatından Yüksek: Çiftçi Neden Yine Satıyor?"
+        },
+        {
+          "id": "ej4x81bMyVM",
+          "tur": "shorts",
+          "baslik": "Dalda 5 Lira, Markette 20 Katı: Aradaki Para Nereye Gidiyor?"
+        },
+        {
+          "id": "pgy3UARTJY4",
+          "tur": "shorts",
+          "baslik": "Toplasan Zarar, Bıraksan Çürür: Kırk Yıllık Ağacı Kesmek"
+        },
+        {
+          "id": "E6E-NBmLFqA",
+          "tur": "shorts",
+          "baslik": "Sofrada Görmezsin Ama Her Gün Yersin: Mısır ve Soya"
+        }
+      ]
+    },
+    {
+      "ad": "Hikâyemiz",
+      "aciklama": "Hüseyin Dede ile Zeynep'in hikâyesi: Tarladan Markete.",
+      "videolar": [
+        {
+          "id": "Rh20bkTjI1U",
+          "tur": "video",
+          "baslik": "Limon Dalda 5 Lira, Markette 100: Ürün Neden Değerinde Satılmıyor? | Tarladan Markete #1"
+        },
+        {
+          "id": "_InYjVJvOJA",
+          "tur": "video",
+          "baslik": "Buğdayın Fiyatı Maliyeti Karşılıyor mu? Rekor Soya İthalatı | Tarladan Markete #2"
+        },
+        {
+          "id": "XWK63WMRySo",
+          "tur": "video",
+          "baslik": "Çiftçi Neden Her Yıl Biraz Daha Fakirleşiyor? Kredi, Faiz ve Satılık Tarla | Tarladan Markete #3"
+        },
+        {
+          "id": "rtL7K78JRAQ",
+          "tur": "video",
+          "baslik": "Bu Günü Yaşamadan Önce İzle!"
+        }
+      ]
+    },
+    {
+      "ad": "Muhasebe",
+      "aciklama": "Fatura, KDV, stopaj ve kayıt: çiftçinin hesabını tutması için.",
+      "videolar": [
+        {
+          "id": "IErJaFSxdIA",
+          "tur": "video",
+          "baslik": "Karma Yem Faturasında KDV Neden 0 TL? | Karaca Ailesi 1"
+        },
+        {
+          "id": "UxG2h28_Cyo",
+          "tur": "video",
+          "baslik": "Yapay Zekâ ile Gübre Faturası Okuma ve Gider Takibi"
+        },
+        {
+          "id": "9wCx3UW6xbQ",
+          "tur": "video",
+          "baslik": "Luca'da Alış Faturası Kaydı: Yapay Zekâ, Cari Kart ve Mahsup Fişi"
+        },
+        {
+          "id": "bXK3-b2Dgh4",
+          "tur": "shorts",
+          "baslik": "Çiftçi Stopajı Nedir? Ürün Satışında Brüt ve Net Ödeme"
+        },
+        {
+          "id": "thhTGnU4GV4",
+          "tur": "shorts",
+          "baslik": "e-Fatura mı e-Arşiv mi? Tarım İşletmeleri İçin Farkı"
+        },
+        {
+          "id": "W8NECUJB6r4",
+          "tur": "shorts",
+          "baslik": "Alış Faturasında 3 Kontrol: VKN, KDV Oranı ve Tarih"
+        },
+        {
+          "id": "A40sUQup0xU",
+          "tur": "shorts",
+          "baslik": "Zirai İlaç Faturasında Matrah ve KDV: 780 TL'lik Örnek"
+        },
+        {
+          "id": "r4a633HSsNU",
+          "tur": "shorts",
+          "baslik": "Yapay Zekâ Faturayı Okudu: Matrah, KDV ve Toplamı Kontrol Et"
+        },
+        {
+          "id": "nSZ8kBA0v_g",
+          "tur": "shorts",
+          "baslik": "Farklı KDV Oranlı Faturayı Yapay Zekâya Satır Satır Okutma"
+        },
+        {
+          "id": "graYUGPkSQE",
+          "tur": "video",
+          "baslik": "TarımPusula'da Üyelik ve Panele İlk Giriş | Bölüm 1"
+        },
+        {
+          "id": "MlsAfRqHYbU",
+          "tur": "video",
+          "baslik": "TarımPusula'da ÇKS Belgesiyle Parsel Ekleme | Bölüm 2"
+        },
+        {
+          "id": "5IAo0gy-KpA",
+          "tur": "video",
+          "baslik": "Ekim, Hasat ve Parsel Bazında Gider Kaydı | TarımPusula 3"
+        },
+        {
+          "id": "0eACNseY1ME",
+          "tur": "video",
+          "baslik": "Sürü Kaydı, Yem Takibi ve Rasyon Hazırlama | TarımPusula 4"
+        },
+        {
+          "id": "ZaT1kou89FU",
+          "tur": "video",
+          "baslik": "B-Reçete Nasıl Olmalı? Bayide Reçete Onayı ve Stok Çıkışı"
+        }
+      ]
+    }
   ]
 }
