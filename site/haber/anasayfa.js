@@ -111,6 +111,21 @@
       });
     }
     videoCiz();
+    // Borsa fiyatları (icerik.json → borsa): her borsa için ürün, en düşük, en yüksek, ortalama.
+    var bo = d.borsa;
+    if (bo && $('borsa-tablolar')) {
+      var tl = function (v) { return v == null || v === '' ? '–' : esc(v); };
+      $('borsa-tablolar').innerHTML = (bo.borsalar || []).map(function (b) {
+        var ortVar = (b.satirlar || []).some(function (s) { return s.ort; });
+        return '<div class="borsa-kart"><h3>' + esc(b.ad) + '</h3><p class="ara">' + esc(b.tarih || '') + '</p>' +
+          '<table><thead><tr><th scope="col">Ürün</th><th scope="col" class="sayi">En düşük</th><th scope="col" class="sayi">En yüksek</th>' + (ortVar ? '<th scope="col" class="sayi">Ortalama</th>' : '') + '</tr></thead><tbody>' +
+          (b.satirlar || []).map(function (s) {
+            return '<tr><td>' + esc(s.urun) + '</td><td class="sayi">' + tl(s.enAz) + '</td><td class="sayi">' + tl(s.enCok) + '</td>' + (ortVar ? '<td class="sayi"><b>' + tl(s.ort) + '</b></td>' : '') + '</tr>';
+          }).join('') + '</tbody></table>' +
+          '<p class="borsa-kaynak">TL/kg · Kaynak: <a href="' + esc(b.kaynak) + '" target="_blank" rel="noopener nofollow">' + esc(b.ad) + '</a>' + (b.not ? ' · ' + esc(b.not) : '') + '</p></div>';
+      }).join('');
+      if ($('borsa-guncel')) $('borsa-guncel').textContent = 'Güncelleme: ' + tarih(bo.guncelleme);
+    }
     if ($('guncel')) $('guncel').textContent = 'İçerik son güncelleme: ' + tarih(d.guncelleme);
   }
 

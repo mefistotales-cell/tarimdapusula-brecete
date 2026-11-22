@@ -375,82 +375,104 @@
           "baslik": "Bu Günü Yaşamadan Önce İzle!"
         }
       ]
-    },
-    {
-      "ad": "Muhasebe",
-      "aciklama": "Fatura, KDV, stopaj ve kayıt: çiftçinin hesabını tutması için.",
-      "videolar": [
-        {
-          "id": "IErJaFSxdIA",
-          "tur": "video",
-          "baslik": "Karma Yem Faturasında KDV Neden 0 TL? | Karaca Ailesi 1"
-        },
-        {
-          "id": "UxG2h28_Cyo",
-          "tur": "video",
-          "baslik": "Yapay Zekâ ile Gübre Faturası Okuma ve Gider Takibi"
-        },
-        {
-          "id": "9wCx3UW6xbQ",
-          "tur": "video",
-          "baslik": "Luca'da Alış Faturası Kaydı: Yapay Zekâ, Cari Kart ve Mahsup Fişi"
-        },
-        {
-          "id": "bXK3-b2Dgh4",
-          "tur": "shorts",
-          "baslik": "Çiftçi Stopajı Nedir? Ürün Satışında Brüt ve Net Ödeme"
-        },
-        {
-          "id": "thhTGnU4GV4",
-          "tur": "shorts",
-          "baslik": "e-Fatura mı e-Arşiv mi? Tarım İşletmeleri İçin Farkı"
-        },
-        {
-          "id": "W8NECUJB6r4",
-          "tur": "shorts",
-          "baslik": "Alış Faturasında 3 Kontrol: VKN, KDV Oranı ve Tarih"
-        },
-        {
-          "id": "A40sUQup0xU",
-          "tur": "shorts",
-          "baslik": "Zirai İlaç Faturasında Matrah ve KDV: 780 TL'lik Örnek"
-        },
-        {
-          "id": "r4a633HSsNU",
-          "tur": "shorts",
-          "baslik": "Yapay Zekâ Faturayı Okudu: Matrah, KDV ve Toplamı Kontrol Et"
-        },
-        {
-          "id": "nSZ8kBA0v_g",
-          "tur": "shorts",
-          "baslik": "Farklı KDV Oranlı Faturayı Yapay Zekâya Satır Satır Okutma"
-        },
-        {
-          "id": "graYUGPkSQE",
-          "tur": "video",
-          "baslik": "TarımPusula'da Üyelik ve Panele İlk Giriş | Bölüm 1"
-        },
-        {
-          "id": "MlsAfRqHYbU",
-          "tur": "video",
-          "baslik": "TarımPusula'da ÇKS Belgesiyle Parsel Ekleme | Bölüm 2"
-        },
-        {
-          "id": "5IAo0gy-KpA",
-          "tur": "video",
-          "baslik": "Ekim, Hasat ve Parsel Bazında Gider Kaydı | TarımPusula 3"
-        },
-        {
-          "id": "0eACNseY1ME",
-          "tur": "video",
-          "baslik": "Sürü Kaydı, Yem Takibi ve Rasyon Hazırlama | TarımPusula 4"
-        },
-        {
-          "id": "ZaT1kou89FU",
-          "tur": "video",
-          "baslik": "B-Reçete Nasıl Olmalı? Bayide Reçete Onayı ve Stok Çıkışı"
-        }
-      ]
     }
-  ]
+  ],
+  "borsa": {
+    "guncelleme": "2026-11-22",
+    "borsalar": [
+      {
+        "ad": "Adana Ticaret Borsası",
+        "tarih": "Günlük işlem fiyatları, 20 Kasım 2026",
+        "kaynak": "https://adanatb.org.tr/",
+        "not": "Buğdayda bu gün işlem olmadı.",
+        "satirlar": [
+          {
+            "urun": "Mısır (1. sınıf, serbest piyasa)",
+            "enAz": "15,25",
+            "enCok": "15,25"
+          },
+          {
+            "urun": "Kütlü pamuk (40 rand., makine)",
+            "enAz": "38,00",
+            "enCok": "39,50"
+          },
+          {
+            "urun": "Ayçiçeği (40 rand.)",
+            "enAz": "32,50",
+            "enCok": "33,50"
+          },
+          {
+            "urun": "Soya fasulyesi",
+            "enAz": "27,00",
+            "enCok": "29,00"
+          },
+          {
+            "urun": "Çiğit",
+            "enAz": "17,50",
+            "enCok": "18,00"
+          },
+          {
+            "urun": "TMO ekmeklik buğday (1. sınıf alım)",
+            "enAz": "16,75",
+            "enCok": "16,75"
+          }
+        ]
+      },
+      {
+        "ad": "Konya Ticaret Borsası",
+        "tarih": "Son işlem günü (22 Kasım 2026'da alındı)",
+        "kaynak": "https://www.ktb.org.tr/",
+        "satirlar": [
+          {
+            "urun": "Makarnalık buğday",
+            "enAz": "16,00",
+            "enCok": "18,25",
+            "ort": "17,37"
+          },
+          {
+            "urun": "Kırmızı sert buğday",
+            "enAz": "16,30",
+            "enCok": "20,51",
+            "ort": "19,76"
+          },
+          {
+            "urun": "Beyaz sert buğday",
+            "enAz": "22,26",
+            "enCok": "22,26",
+            "ort": "22,26"
+          },
+          {
+            "urun": "Diğer kırmızı buğday",
+            "enAz": "15,00",
+            "enCok": "18,51",
+            "ort": "16,77"
+          },
+          {
+            "urun": "Diğer beyaz buğday",
+            "enAz": "16,30",
+            "enCok": "16,41",
+            "ort": "16,38"
+          },
+          {
+            "urun": "Arpa",
+            "enAz": "13,50",
+            "enCok": "15,40",
+            "ort": "14,90"
+          },
+          {
+            "urun": "Mısır",
+            "enAz": "9,89",
+            "enCok": "15,56",
+            "ort": "13,45"
+          },
+          {
+            "urun": "Kuru fasulye",
+            "enAz": "65,66",
+            "enCok": "65,66",
+            "ort": "65,66"
+          }
+        ]
+      }
+    ]
+  }
 }
