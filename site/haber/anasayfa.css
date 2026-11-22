@@ -255,3 +255,37 @@ html.js .belir.gorunur { opacity: 1; transform: none; transition: opacity 700ms 
   html.js .belir { opacity: 1; transform: none; }
   html.js .cubuk .dolu { transform: none; }
 }
+
+/* ---------- Yazı sayfası ---------- */
+.kunye-kucuk { padding-top: var(--b5); }
+.kunye-kucuk .isim { padding: 0 0 var(--b4); }
+.isim-kucuk { font: 700 clamp(2rem, 6vw, 3.2rem)/1 var(--f-baslik); letter-spacing: -0.03em; font-variation-settings: "SOFT" 30, "WONK" 1; }
+.yazi { max-width: 44rem; margin: 0 auto; padding-block: var(--b8) var(--b6); }
+.yazi .ara { margin-bottom: var(--b4); }
+.yazi h1 { font-size: clamp(2.1rem, 5.6vw, 3.9rem); line-height: 1.05; letter-spacing: -0.025em; }
+.yazi.kose-yazisi h1 { font-style: italic; font-weight: 500; }
+.yazi-ozet { margin-top: var(--b5); font: italic 400 clamp(1.2rem, 2.2vw, 1.45rem)/1.5 var(--f-metin); color: var(--soluk); padding-bottom: var(--b6); border-bottom: 1px solid var(--murekkep); }
+.yazi-video { aspect-ratio: 16 / 9; margin-top: var(--b6); background: #0C140E; }
+.yazi-video iframe { width: 100%; height: 100%; border: 0; display: block; }
+.govde { margin-top: var(--b6); font-size: 1.2rem; line-height: 1.75; }
+.govde p + p { margin-top: 1.15em; }
+.govde p:first-child::first-letter { float: left; font: 700 4.6em/0.82 var(--f-baslik); padding: 0.06em 0.1em 0 0; color: var(--kiremit); }
+.kaynaklar { margin-top: var(--b7); padding: var(--b5); background: var(--kagit-2); border: 1px solid var(--cizgi); font: 500 0.9375rem/1.5 var(--f-arayuz); }
+.kaynaklar h2 { font: 700 0.75rem/1 var(--f-arayuz); letter-spacing: 0.1em; text-transform: uppercase; color: var(--kiremit); margin-bottom: var(--b3); }
+.kaynaklar ol { margin: 0; padding-left: 1.25rem; display: grid; gap: var(--b2); }
+.kaynaklar a { color: var(--murekkep); }
+.kaynaklar a:hover { text-decoration-color: var(--hasat); text-decoration-thickness: 2px; }
+.paylas { margin-top: var(--b6); display: flex; flex-wrap: wrap; gap: var(--b2); align-items: center; font: 600 0.875rem/1 var(--f-arayuz); }
+.paylas span { color: var(--soluk); margin-right: var(--b2); }
+.paylas a, .paylas button { border: 1px solid var(--murekkep); background: transparent; color: var(--murekkep); padding: 0.6rem 0.9rem; border-radius: 99px; text-decoration: none; font: inherit; cursor: pointer; min-height: 2.5rem; display: inline-flex; align-items: center; }
+.paylas a:hover, .paylas button:hover { background: var(--kagit-2); }
+.yazi-cagri { max-width: 44rem; margin: 0 auto var(--b8); padding: var(--b5) var(--b6); background: var(--yesil-koyu); color: var(--uzerinde-koyu); display: flex; flex-wrap: wrap; gap: var(--b4); align-items: center; justify-content: space-between; }
+.yazi-cagri p { font: 600 1.15rem/1.35 var(--f-baslik); max-width: 26ch; }
+.yazi-cagri div { display: flex; flex-wrap: wrap; gap: var(--b2); }
+.cagri-dugme { background: var(--hasat); color: var(--yesil-koyu); text-decoration: none; padding: 0.8rem 1.1rem; border-radius: 3px; font: 700 0.9375rem/1 var(--f-arayuz); }
+.cagri-dugme.ikincil { background: transparent; color: var(--uzerinde-koyu); border: 1px solid rgba(243, 238, 224, 0.5); }
+.cagri-dugme:hover { filter: brightness(0.92); }
+.geri { font: 700 1rem/1 var(--f-arayuz); color: var(--yesil); }
+.haber-izgara.diger .haber { grid-column: span 4; }
+@media (max-width: 960px) { .haber-izgara.diger .haber { grid-column: span 6; } }
+@media (max-width: 640px) { .haber-izgara.diger .haber { grid-column: span 12; } .govde { font-size: 1.125rem; } }

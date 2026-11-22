@@ -2,21 +2,82 @@
 <html lang="tr">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#1f4d2e">
-<link rel="icon" type="image/png" href="/assets/favicon.png">
-<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
-<link rel="stylesheet" href="/haber/haber.css?v=2">
-<script src="/haber/haber.js?v=2" defer></script>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#12301C">
 <title>Çukurova Defteri</title>
 <meta name="description" content="Çukurova Defteri: çiftçi sorunları ve tarım politikaları.">
+<link rel="icon" type="image/png" href="/assets/favicon.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<meta property="og:type" content="article"><meta property="og:locale" content="tr_TR"><meta property="og:site_name" content="Çukurova Defteri">
+<meta property="og:image" content="https://www.cukurovadefteri.com/assets/og.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT,WONK@9..144,400..700,0..100,0..1&family=Instrument+Sans:wght@500..700&family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..500&display=swap">
+<link rel="stylesheet" href="/haber/anasayfa.css?v=2">
+<script src="/haber/yazi.js?v=1" defer></script>
 </head>
 <body>
-<div class="bar"><div class="wrap"><span>Türkiye çiftçisinin sesi</span><a href="https://www.youtube.com/@CukurovaDefteri?sub_confirmation=1" target="_blank" rel="noopener">▶ YouTube kanalımıza abone olun</a></div></div>
-<header class="mast"><div class="wrap"><a href="/"><h1>Çukurova Defteri</h1></a><p>Türkiye çiftçisinin sorunları · Yanlış hedefler, yanlış yöntemler</p></div></header>
-<nav class="sec"><div class="wrap"><a href="/#haberler-bolum">Haberler</a><a href="/#kose-bolum">Köşe yazıları</a><a href="/#youtube">YouTube</a><a href="/#sorun">Sorununu anlat</a><a href="/tarimda-pusula.html">Tarımda Pusula</a></div></nav>
-<main><div class="wrap"><article class="yazi" id="yazi"><p class="meta">Yükleniyor…</p></article>
-<p style="max-width:720px;margin:30px auto 0"><a class="btn" href="https://www.youtube.com/@CukurovaDefteri?sub_confirmation=1" target="_blank" rel="noopener">▶ YouTube'da abone ol</a> &nbsp; <a class="btn g" href="/#sorun">Sorununu anlat</a></p></div></main>
-<footer><div class="wrap"><div>© 2026 Çukurova Defteri · TarımdaPusula · Tarsus, Mersin</div><div><a href="https://www.youtube.com/@CukurovaDefteri" target="_blank" rel="noopener">YouTube</a><a href="/kvkk.html">KVKK</a><a href="/cerezler.html">Çerezler</a><a href="/veri-guvenligi.html">Veri güvenliği</a></div></div></footer>
+<header class="kunye kunye-kucuk">
+  <div class="kap">
+    <a class="isim" href="/"><span class="isim-kucuk">Çukurova Defteri</span></a>
+  </div>
+  <div class="kunye-alt">
+    <div class="kap">
+      <nav class="menu" aria-label="Ana menü">
+        <a href="/#haberler">Haberler</a>
+        <a href="/#koseler-bolum">Köşe yazıları</a>
+        <a href="/#youtube">YouTube</a>
+        <a href="/#sorun">Sorununu anlat</a>
+        <a class="one" href="/tarimda-pusula.html">Tarımda Pusula</a>
+      </nav>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="kap">
+    <article class="yazi" id="yazi" aria-live="polite"><p class="yer-tutucu">Yazı yükleniyor…</p></article>
+    <aside class="yazi-cagri" aria-label="Bize ulaşın">
+      <p>Bu konuda yaşadığınız bir şey mi var? Yazın, haberini yapalım.</p>
+      <div>
+        <a class="cagri-dugme" href="/#sorun">Sorununu anlat</a>
+        <a class="cagri-dugme ikincil" href="https://www.youtube.com/@CukurovaDefteri?sub_confirmation=1" target="_blank" rel="noopener">YouTube'da abone ol</a>
+      </div>
+    </aside>
+  </div>
+  <section class="bolum" aria-labelledby="diger-baslik">
+    <div class="kap">
+      <div class="bolum-bas"><h2 id="diger-baslik">Diğer yazılar</h2></div>
+      <div class="haber-izgara diger" id="diger"></div>
+    </div>
+  </section>
+</main>
+
+<footer class="alt-bilgi">
+  <div class="kap">
+    <div>
+      <p class="ad">Çukurova Defteri</p>
+      <p>Türkiye'nin dört bir yanındaki çiftçinin derdini kaynağıyla birlikte her gün yazıyoruz. TarımdaPusula · Tarsus, Mersin.</p>
+    </div>
+    <div>
+      <h2>Okuyun</h2>
+      <ul>
+        <li><a href="/#haberler">Son haberler</a></li>
+        <li><a href="/#koseler-bolum">Köşe yazıları</a></li>
+        <li><a href="/tarimda-pusula.html">Tarımda Pusula</a></li>
+        <li><a href="https://www.youtube.com/@CukurovaDefteri" target="_blank" rel="noopener">YouTube kanalı</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2>Bilgi</h2>
+      <ul>
+        <li><a href="/kvkk.html">KVKK</a></li>
+        <li><a href="/cerezler.html">Çerezler</a></li>
+        <li><a href="/veri-guvenligi.html">Veri güvenliği</a></li>
+      </ul>
+    </div>
+    <p class="dip"><span>© 2026 Çukurova Defteri.</span></p>
+  </div>
+</footer>
 </body>
 </html>
