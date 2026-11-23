@@ -1,6 +1,37 @@
 {
-  "guncelleme": "2026-11-22",
+  "guncelleme": "2026-11-23",
   "yazilar": [
+    {
+      "id": "2026-11-23-kose-misir-fiyat-farki",
+      "tur": "kose",
+      "tarih": "2026-11-23",
+      "yazar": "Çukurova Defteri",
+      "etiket": "Öz eleştiri",
+      "baslik": "Mısır aynı gün 9,89 lira da etti, 15,56 lira da",
+      "ozet": "Konya borsasında aynı gün mısırın kilosu 9,89 ile 15,56 lira arasında el değiştirdi; bu farkın bir bölümü tarlada ve harmanda, çiftçinin kendi elinde kapanabilir.",
+      "govde": [
+        "Konya Ticaret Borsası'nın son işlem gününe ait bülteninde mısır satırı insanı bir süre düşündürüyor. O gün mısırda 218 işlem yapılmış, 6 bin 686 ton ürün el değiştirmiş. Kilonun en düşüğü 9,89 lira, en yükseği 15,56 lira, ortalaması 13,45 lira. Aynı borsa, aynı gün, aynı ürün. Arada kilo başına 5,67 lira var ki 25 tonluk bir partide bu fark 140 bin lirayı geçer. Adana Ticaret Borsası'nda da 20 Kasım'da birinci sınıf mısır 15,25 liradan işlem görmüş.",
+        "Bu farkın hepsini tüccarın insafına, piyasanın oyununa yazmak kolay. Bize göre büyük kısmı ürünün kendisinde yatıyor. Borsada hepsine mısır deniyor ama römorktan inen her parti başka bir mısır, rutubeti de kırık tanesi de içindeki sap ve toz da sınıfı da farklı. Alıcı bunu fiyata yansıtıyor. Geçen hafta Nevşehir'de nemi yüzde 14'ü aşan kuru fasulyeyi Tarım Kredi'nin almadığını bu sayfada yazmıştık. Niteliği tutmayan ürünün pazarlığı daha kapıda kaybediliyor.",
+        "Burada kendi payımıza bakmamız lazım. Hasadı çoğu zaman kendi takvimimize göre değil, biçerdöverin ve tüccarın kamyonunun geldiği güne göre yapıyoruz. Rutubeti ölçtürmeden yüklüyor, iyi tarlanın ürününü zayıf tarlanınkiyle aynı römorka boşaltıyor, sonra ortalamanın altında bir fiyata razı oluyoruz. Analiz fişini istemeyen çok. İsteyip de okumayan daha çok. Hangi parselden hangi kalitede ürün çıktığını defterine yazan ise az, kayıt olmayınca gelecek yıl neyi düzelteceğimizi de bilemiyoruz.",
+        "Bir de ürünü tek kapıya bağlama alışkanlığı var. Gübreyi, ilacı veresiye aldığımız tüccara hasatta ürünü fiyat sormadan vermek bize en doğal şey gibi geliyor, çünkü borcun gönülde de bir ağırlığı var. Oysa Konya borsasının günlük fiyatları herkese açık, Adana borsası da her iş günü tablosunu yayımlıyor. Telefonda iki dakikalık bir bakış, tüccarla yapılacak konuşmayı değiştirir. Tek başına kurutma makinesi alamayan çiftçi, köyün öbür üreticileriyle birleşip ortak bir kurutma ve depolama düzeni de kurabilir. Bunun adı kooperatif. Biz ise kooperatife güvenmemeyi neredeyse gelenek haline getirdik.",
+        "Çiftçi buna haklı olarak itiraz edecektir. Kurutma için mazot da elektrik de pahalı, kredi taksiti hasat ayına denk geliyor, köyde depo yok, rutubeti ölçen cihaz çoğu zaman alıcının elinde. Beklemeye gücü olmayan, ürününü ilk gelen kamyona veriyor. Bunlar doğru, işin politikayla ilgili tarafını da bu sayfada ayrıca yazdık. Ama 5,67 liralık farkın bir parçası tarlada ve harmanda, yani bizim elimizde kapanıyor. O parçayı başkasına bırakmayalım.",
+        "Satmadan önce rutubeti kendin ölç, bir köy ya da ziraat odası ortak bir ölçüm cihazı alabilir. Partileri ayır, iyi tarlanın ürününü zayıfla karıştırma. Analiz sonucunu ve borsa tescil kaydını yazılı iste, sakla. Satış günü borsa fiyatına bak, en az iki teklif almadan kimseye söz verme. Ortak kurutma ve depolama için köy ya da ilçe ölçeğinde kooperatifte bir araya gel ve yönetimine sahip çık."
+      ],
+      "kaynaklar": [
+        {
+          "ad": "Konya Ticaret Borsası, günlük işlem verileri",
+          "url": "https://www.ktb.org.tr/"
+        },
+        {
+          "ad": "Adana Ticaret Borsası, günlük işlem fiyatları (20.11.2026)",
+          "url": "https://adanatb.org.tr/"
+        },
+        {
+          "ad": "Çukurova Defteri: Rutubetli kuru fasulyeyi Tarım Kredi almadı",
+          "url": "https://www.cukurovadefteri.com/yazi.html?id=2026-11-21-tzob-kuru-fasulye-rutubet-borc"
+        }
+      ]
+    },
     {
       "id": "2026-11-22-kose-ziraat-odasi-aidat",
       "tur": "kose",
@@ -378,11 +409,11 @@
     }
   ],
   "borsa": {
-    "guncelleme": "2026-11-22",
+    "guncelleme": "2026-11-23",
     "borsalar": [
       {
         "ad": "Adana Ticaret Borsası",
-        "tarih": "Günlük işlem fiyatları, 20 Kasım 2026",
+        "tarih": "Günlük işlem fiyatları, 23 Kasım 2026",
         "kaynak": "https://adanatb.org.tr/",
         "not": "Buğdayda bu gün işlem olmadı.",
         "satirlar": [
@@ -430,56 +461,68 @@
       },
       {
         "ad": "Konya Ticaret Borsası",
-        "tarih": "Son işlem günü (22 Kasım 2026'da alındı)",
+        "tarih": "Günlük işlem fiyatları, 23 Kasım 2026",
         "kaynak": "https://www.ktb.org.tr/",
         "satirlar": [
           {
             "urun": "Makarnalık buğday",
-            "enAz": "16,00",
-            "enCok": "18,25",
-            "ort": "17,37"
+            "enAz": "17,10",
+            "enCok": "17,75",
+            "ort": "17,45"
           },
           {
             "urun": "Kırmızı sert buğday",
-            "enAz": "16,30",
-            "enCok": "20,51",
-            "ort": "19,76"
+            "enAz": "16,50",
+            "enCok": "21,10",
+            "ort": "19,19"
           },
           {
             "urun": "Beyaz sert buğday",
-            "enAz": "22,26",
-            "enCok": "22,26",
-            "ort": "22,26"
+            "enAz": "22,30",
+            "enCok": "22,50",
+            "ort": "22,45"
           },
           {
             "urun": "Diğer kırmızı buğday",
-            "enAz": "15,00",
-            "enCok": "18,51",
-            "ort": "16,77"
+            "enAz": "16,10",
+            "enCok": "19,00",
+            "ort": "17,02"
           },
           {
             "urun": "Diğer beyaz buğday",
-            "enAz": "16,30",
-            "enCok": "16,41",
-            "ort": "16,38"
+            "enAz": "15,90",
+            "enCok": "18,01",
+            "ort": "17,18"
           },
           {
             "urun": "Arpa",
-            "enAz": "13,50",
-            "enCok": "15,40",
-            "ort": "14,90"
+            "enAz": "15,00",
+            "enCok": "15,30",
+            "ort": "15,22"
           },
           {
             "urun": "Mısır",
-            "enAz": "9,89",
-            "enCok": "15,56",
-            "ort": "13,45"
+            "enAz": "9,00",
+            "enCok": "15,20",
+            "ort": "13,60"
           },
           {
             "urun": "Kuru fasulye",
-            "enAz": "65,66",
-            "enCok": "65,66",
-            "ort": "65,66"
+            "enAz": "31,11",
+            "enCok": "31,11",
+            "ort": "31,11"
+          },
+          {
+            "urun": "Tritikale",
+            "enAz": "15,30",
+            "enCok": "15,30",
+            "ort": "15,30"
+          },
+          {
+            "urun": "Yulaf",
+            "enAz": "15,00",
+            "enCok": "16,00",
+            "ort": "15,65"
           }
         ]
       }
