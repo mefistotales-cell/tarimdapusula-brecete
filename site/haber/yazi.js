@@ -12,18 +12,43 @@
   function $(id) { return document.getElementById(id); }
   function okumaSuresi(y) { var k = (y.govde || []).join(' ').split(/\s+/).length; return Math.max(1, Math.round(k / 200)); }
 
+  var OG_GORSEL = 'https://www.cukurovadefteri.com/assets/og.jpg';
+  function metaEl(secici, etiket, ozellik, ad) {
+    var el = document.querySelector(secici);
+    if (!el) {
+      el = document.createElement(etiket);
+      if (ozellik && ad) el.setAttribute(ozellik, ad);
+      document.head.appendChild(el);
+    }
+    return el;
+  }
+  function paylasimMeta(baslik, aciklama, url, tur) {
+    document.title = baslik;
+    var md = document.querySelector('meta[name="description"]');
+    if (md) md.setAttribute('content', aciklama || '');
+    metaEl('link[rel="canonical"]', 'link', 'rel', 'canonical').setAttribute('href', url);
+    metaEl('meta[property="og:url"]', 'meta', 'property', 'og:url').setAttribute('content', url);
+    metaEl('meta[property="og:title"]', 'meta', 'property', 'og:title').setAttribute('content', baslik);
+    metaEl('meta[property="og:description"]', 'meta', 'property', 'og:description').setAttribute('content', aciklama || '');
+    metaEl('meta[property="og:type"]', 'meta', 'property', 'og:type').setAttribute('content', tur || 'website');
+    metaEl('meta[property="og:image"]', 'meta', 'property', 'og:image').setAttribute('content', OG_GORSEL);
+    metaEl('meta[name="twitter:card"]', 'meta', 'name', 'twitter:card').setAttribute('content', 'summary_large_image');
+    metaEl('meta[name="twitter:image"]', 'meta', 'name', 'twitter:image').setAttribute('content', OG_GORSEL);
+  }
+
   function ciz(d) {
     var id = new URLSearchParams(location.search).get('id');
     var hepsi = (d.yazilar || []).slice().sort(function (a, b) { return a.tarih < b.tarih ? 1 : a.tarih > b.tarih ? -1 : 0; });
     var y = hepsi.filter(function (x) { return x.id === id; })[0];
     var el = $('yazi');
     if (!y) {
+      paylasimMeta('Yazı bulunamadı | Çukurova Defteri', 'Aradığınız yazı kaldırılmış ya da adresi değişmiş olabilir.', location.href.split('#')[0], 'website');
       el.innerHTML = '<h1>Yazı bulunamadı</h1><p class="yazi-ozet">Aradığınız yazı kaldırılmış ya da adresi değişmiş olabilir.</p><p><a class="geri" href="/">Ana sayfaya dön</a></p>';
       return;
     }
     var kose = y.tur === 'kose';
-    document.title = y.baslik + ' | Çukurova Defteri';
-    var md = document.querySelector('meta[name="description"]'); if (md) md.setAttribute('content', y.ozet || '');
+    var sayfaUrl = 'https://www.cukurovadefteri.com/yazi.html?id=' + encodeURIComponent(y.id);
+    paylasimMeta(y.baslik + ' | Çukurova Defteri', y.ozet || '', sayfaUrl, 'article');
     var kat = katAd(y);
     var bilgi = [y.kategori ? '<span class="etiket"><a href="/kategori.html?id=' + encodeURIComponent(y.kategori) + '">' + esc(kat) + '</a></span>' : '<span class="etiket">' + esc(kat) + '</span>', esc(tarih(y.tarih))];
     if (y.yer) bilgi.push(esc(y.yer));
