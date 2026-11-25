@@ -19,5 +19,4 @@ User-agent: AhrefsBot
 Crawl-delay: 10
 
 Sitemap: https://www.cukurovadefteri.com/sitemap.xml
-
-# Auto generated, go to SEO Tools > Robots.txt Editor to change this
+Sitemap: https://www.cukurovadefteri.com/haber/yazilar-sitemap.txt

@@ -113,7 +113,7 @@ a:focus-visible, .dugme:focus-visible { outline: 3px solid var(--vurgu); outline
 .fis .kurum { font-size: 0.9rem; color: var(--soluk); }
 .fis .tarih { font-size: 0.9rem; color: var(--soluk); border-bottom: 1px dashed var(--cizgi); padding-bottom: 0.6rem; }
 .fis .urun { margin-top: 0.8rem; font-size: 0.95rem; }
-.fis .fiyat { font-family: var(--font-baslik); font-weight: 600; font-size: 3rem; line-height: 1; color: var(--murekkep); }
+.fis .fiyat { font-family: var(--font-baslik); font-weight: 600; font-size: clamp(1.7rem, 6vw, 2.15rem); line-height: 1.1; color: var(--murekkep); }
 .fis .birim { font-size: 0.95rem; color: var(--soluk); }
 .fis .not { margin-top: 0.8rem; border-top: 1px dashed var(--cizgi); padding-top: 0.6rem; font-size: 0.85rem; color: var(--soluk); }
 
@@ -182,7 +182,8 @@ th.sayi { text-align: right; }
 }
 </style>
 
-</head>
+<script src="/cerez-bandi.js?v=1" defer></script>
+<script id="wix-site-script" src="https://manage.wix.com/_api/headless-business-setup/v1/headless-business/site-script.js" data-client-id="4898efe8-c83c-4dac-8d3f-7ac7946e7be7" async></script></head>
 <body id="top">
 <header class="ust">
   <div class="kap">
@@ -210,11 +211,11 @@ th.sayi { text-align: right; }
       </div>
       <aside class="fis" aria-label="Borsa fişi">
         <p class="kurum">Adana Ticaret Borsası</p>
-        <p class="tarih">Günlük işlem fiyatı, 20 Kasım 2026</p>
-        <p class="urun">Mısır, 1. sınıf</p>
-        <p class="fiyat">15,25</p>
+        <p class="tarih">Günlük işlem fiyatı, 24 Kasım 2026</p>
+        <p class="urun">Mısır, 1. sınıf, serbest piyasa</p>
+        <p class="fiyat">15,05 ile 15,25</p>
         <p class="birim">TL / kg</p>
-        <p class="not">Ekimin sonunda üreticiden alım 15,15 TL idi.</p>
+        <p class="not">Bültendeki en düşük ve en yüksek fiyat. 30 Ekim bülteninde bu aralık 15,15 ile 15,40 TL idi.</p>
       </aside>
     </div>
   </section>
@@ -390,7 +391,7 @@ th.sayi { text-align: right; }
     <div class="kap">
       <div class="bolum-bas">
         <h2>Adana borsasında son fiyatlar</h2>
-        <p class="aciklama">Çukurova’nın iki ana ürünü. Fiyatlar her gün değişir; satıştan önce borsanın günlük tablosuna bakın.</p>
+        <p class="aciklama">Adana Ticaret Borsası’nın 24 Kasım 2026 günlük işlem fiyatları. Sütunlar en düşük ve en yüksek fiyattır. 25 Kasım bülteni henüz yayımlanmadı. Fiyatlar her gün değişir; satıştan önce borsanın tablosuna bakın.</p>
       </div>
       <div class="bolum-govde">
         <div class="tablo-kap">
@@ -399,13 +400,18 @@ th.sayi { text-align: right; }
               <tr><th scope="col">Ürün</th><th scope="col">Tarih</th><th scope="col" class="sayi">Fiyat (TL/kg)</th></tr>
             </thead>
             <tbody>
-              <tr><td>Mısır, 1. sınıf, serbest piyasa</td><td>20.11.2026</td><td class="sayi">15,25</td></tr>
-              <tr><td>Mısır, 1. sınıf, üreticiden</td><td>30.10.2026</td><td class="sayi">15,15</td></tr>
-              <tr><td>Kütlü pamuk, üreticiden</td><td>30.10.2026</td><td class="sayi">37 ile 39</td></tr>
+              <tr><td>Mısır, 1. sınıf, serbest piyasa</td><td>24.11.2026</td><td class="sayi">15,05 ile 15,25</td></tr>
+              <tr><td>Kütlü pamuk, 40 randıman, makine toplama</td><td>24.11.2026</td><td class="sayi">38,00 ile 39,50</td></tr>
+              <tr><td>Ayçiçeği, 40 randıman, serbest piyasa</td><td>24.11.2026</td><td class="sayi">32,50 ile 33,50</td></tr>
+              <tr><td>Soya fasulyesi</td><td>24.11.2026</td><td class="sayi">27,00 ile 29,00</td></tr>
+              <tr><td>Çiğit, rulo makine toplama, yüzde 5 empur</td><td>24.11.2026</td><td class="sayi">17,50 ile 18,00</td></tr>
+              <tr><td>Buğday, 2. sınıf, TÜRİB ortalama</td><td>24.11.2026</td><td class="sayi">18,50</td></tr>
+              <tr><td>Mısır, 1. sınıf, serbest piyasa (önceki bülten)</td><td>30.10.2026</td><td class="sayi">15,15 ile 15,40</td></tr>
+              <tr><td>Kütlü pamuk, 40 randıman, makine toplama (önceki bülten)</td><td>30.10.2026</td><td class="sayi">37,00 ile 39,00</td></tr>
             </tbody>
           </table>
         </div>
-        <p class="tablo-not">Kaynak: <a href="https://adanatb.org.tr/">Adana Ticaret Borsası</a> günlük işlem fiyatları.</p>
+        <p class="tablo-not">Kaynak: <a href="https://adanatb.org.tr/wp-content/uploads/2026/11/24112026.pdf">Adana Ticaret Borsası 24 Kasım 2026 günlük işlem fiyatları</a>. Önceki bülten satırları: <a href="https://adanatb.org.tr/wp-content/uploads/2026/10/30102026.pdf">30 Ekim 2026 günlük işlem fiyatları</a>.</p>
       </div>
     </div>
   </section>
