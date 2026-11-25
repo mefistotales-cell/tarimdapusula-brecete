@@ -9,7 +9,7 @@
   var GUNLER = ['Pazar', 'Pazartesi', 'Salı', 'Çarşamba', 'Perşembe', 'Cuma', 'Cumartesi'];
   function tarih(t) { var p = String(t || '').split('-'); return p.length === 3 ? (+p[2]) + ' ' + AYLAR[+p[1] - 1] + ' ' + p[0] : ''; }
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
-  var KATAD = {'sorunlar':'Sorunlar','yapilmasi-gerekenler':'Yapılması Gerekenler','destekler-ve-mevzuat':'Destekler ve Mevzuat','muhasebe-ve-vergi':'Muhasebe ve Vergi','b-recete':'B-Reçete','dunyadan':'Dünyadan','arastirma':'Araştırma','teknoloji':'Akıllı Tarla'};
+  var KATAD = {'sorunlar':'Sorunlar','yapilmasi-gerekenler':'Yapılması Gerekenler','destekler-ve-mevzuat':'Destekler ve Mevzuat','muhasebe-ve-vergi':'Muhasebe ve Vergi','b-recete':'B-Reçete','hava-ve-iklim':'Hava ve iklim','dunyadan':'Dünyadan','arastirma':'Araştırma','teknoloji':'Akıllı Tarla'};
   function link(y) { return '/yazi.html?id=' + encodeURIComponent(y.id); }
   function katLink(y) { return y.kategori ? '/kategori.html?id=' + encodeURIComponent(y.kategori) : '/#haberler'; }
   function katAd(y) { return KATAD[y.kategori] || y.etiket || 'Yazı'; }
@@ -77,8 +77,8 @@
     var haber = ana.filter(function (y) { return y.tur === 'haber'; });
     var kose = ana.filter(function (y) { return y.tur === 'kose'; });
 
-    var hepsiHaber = haber; /* manşet + yan + liste */
-    var bas = haber[0];
+    var mansetAdaylari = haber.filter(function (y) { return !y.sonYazilar; });
+    var bas = mansetAdaylari[0];
     if (bas) {
       $('manset').innerHTML = ara(bas, 'Haber') +
         '<h2><a href="' + link(bas) + '">' + esc(bas.baslik) + '</a></h2>' +
@@ -86,14 +86,15 @@
         '<a class="devam" href="' + link(bas) + '">Yazının tamamı ' + OK + '</a>';
     }
     if ($('manset-yan')) {
-      $('manset-yan').innerHTML = haber.slice(1, 3).map(function (y) {
+      $('manset-yan').innerHTML = mansetAdaylari.slice(1, 3).map(function (y) {
         return '<article class="yan-haber">' + ara(y, 'Haber') +
           '<h3><a href="' + link(y) + '">' + esc(y.baslik) + '</a></h3>' +
           '<p class="ozet">' + esc(y.ozet) + '</p></article>';
       }).join('');
     }
 
-    var kalan = haber.slice(3); /* 0 manşet, 1-2 yan */
+    var secilenler = haber.filter(function (y) { return y.sonYazilar; });
+    var kalan = secilenler.concat(mansetAdaylari.slice(3));
     var etiketler = ['Tümü'];
     kalan.forEach(function (y) { if (y.etiket && etiketler.indexOf(y.etiket) < 0) etiketler.push(y.etiket); });
     var secili = 'Tümü';

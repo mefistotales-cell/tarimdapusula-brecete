@@ -4,13 +4,14 @@
   document.documentElement.classList.add('js');
   var AYLAR = ['Ocak', 'Şubat', 'Mart', 'Nisan', 'Mayıs', 'Haziran', 'Temmuz', 'Ağustos', 'Eylül', 'Ekim', 'Kasım', 'Aralık'];
   var GUNLER = ['Pazar', 'Pazartesi', 'Salı', 'Çarşamba', 'Perşembe', 'Cuma', 'Cumartesi'];
-  var KATAD = {'sorunlar':'Sorunlar','yapilmasi-gerekenler':'Yapılması Gerekenler','destekler-ve-mevzuat':'Destekler ve Mevzuat','muhasebe-ve-vergi':'Muhasebe ve Vergi','b-recete':'B-Reçete','dunyadan':'Dünyadan','arastirma':'Araştırma','teknoloji':'Akıllı Tarla'};
+  var KATAD = {'sorunlar':'Sorunlar','yapilmasi-gerekenler':'Yapılması Gerekenler','destekler-ve-mevzuat':'Destekler ve Mevzuat','muhasebe-ve-vergi':'Muhasebe ve Vergi','b-recete':'B-Reçete','hava-ve-iklim':'Hava ve iklim','dunyadan':'Dünyadan','arastirma':'Araştırma','teknoloji':'Akıllı Tarla'};
   var KATOZET = {
     'sorunlar': 'Tarlada, piyasada ve kurum kapısında yaşanan somut sorunlar.',
     'yapilmasi-gerekenler': 'Mevzuatta yazan, sahada tutulmayan veya tutulması gereken işler.',
     'destekler-ve-mevzuat': 'Resmî kararlar, destek tutarları ve kayıt şartları.',
     'muhasebe-ve-vergi': 'Makbuz, kesinti, Katma Değer Vergisi ve defter işleri. Eğitim yazısıdır; mali müşavirlik değildir.',
     'b-recete': 'Bitki koruma ürünü satışı, reçete ve üretici kaydı.',
+    'hava-ve-iklim': 'Meteoroloji uyarıları, yağış ve tarımı etkileyen iklim haberleri.',
     'teknoloji': 'Tarım ve hayvancılıkta iş gücünden tasarruf sağlayan, Türkiye\'ye katma değer katan teknolojiler. Dron, sürü izleme ve sulama: dünyada ne işe yarıyor, Türkiye\'de kural ne, Çukurova\'da nerede tutulur.',
     'arastirma': 'Bir konuyu bölüm bölüm, kaynağıyla birlikte inceleyen dosyalar. Şu an yayımlanan dizi: Pestisit Dosyası. Dünyadaki programlar ve destekler, Türkiye\'deki çalışmalar ve Çukurova\'daki üreticinin uygulayabileceği örnekler.',
     'dunyadan': 'Amerika, Güney Amerika, Avrupa ve Çin\'de tarım ve hayvancılıktaki yeni teknolojiler, planlar ve araştırmalar. Yedi günden eski haberler Arşiv\'e geçer ama burada listelenmeye devam eder.'
