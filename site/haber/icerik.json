@@ -3003,17 +3003,27 @@
     }
   ],
   "borsa": {
-    "guncelleme": "2026-11-23",
+    "guncelleme": "2026-11-25",
     "borsalar": [
       {
         "ad": "Adana Ticaret Borsası",
-        "tarih": "Günlük işlem fiyatları, 23 Kasım 2026",
+        "tarih": "Günlük işlem fiyatları, 25 Kasım 2026",
         "kaynak": "https://adanatb.org.tr/",
-        "not": "Buğdayda bu gün işlem olmadı.",
+        "not": "Serbest piyasada buğday işlemi olmadı.",
         "satirlar": [
           {
+            "urun": "Buğday (2. sınıf, TÜRİB ort.)",
+            "enAz": "18,50",
+            "enCok": "18,50"
+          },
+          {
+            "urun": "Buğday (3. sınıf, TÜRİB ort.)",
+            "enAz": "18,25",
+            "enCok": "18,25"
+          },
+          {
             "urun": "Mısır (1. sınıf, serbest piyasa)",
-            "enAz": "15,25",
+            "enAz": "15,05",
             "enCok": "15,25"
           },
           {
@@ -3055,68 +3065,62 @@
       },
       {
         "ad": "Konya Ticaret Borsası",
-        "tarih": "Günlük işlem fiyatları, 23 Kasım 2026",
+        "tarih": "Günlük işlem fiyatları, 25 Kasım 2026",
         "kaynak": "https://www.ktb.org.tr/",
         "satirlar": [
           {
             "urun": "Makarnalık buğday",
-            "enAz": "17,10",
-            "enCok": "17,75",
-            "ort": "17,45"
+            "enAz": "17,00",
+            "enCok": "17,61",
+            "ort": "17,32"
           },
           {
             "urun": "Kırmızı sert buğday",
-            "enAz": "16,50",
-            "enCok": "21,10",
-            "ort": "19,19"
+            "enAz": "16,60",
+            "enCok": "21,20",
+            "ort": "20,03"
           },
           {
             "urun": "Beyaz sert buğday",
-            "enAz": "22,30",
-            "enCok": "22,50",
-            "ort": "22,45"
+            "enAz": "23,80",
+            "enCok": "24,05",
+            "ort": "23,93"
           },
           {
             "urun": "Diğer kırmızı buğday",
-            "enAz": "16,10",
-            "enCok": "19,00",
-            "ort": "17,02"
+            "enAz": "16,40",
+            "enCok": "18,55",
+            "ort": "17,00"
           },
           {
             "urun": "Diğer beyaz buğday",
-            "enAz": "15,90",
-            "enCok": "18,01",
-            "ort": "17,18"
+            "enAz": "17,00",
+            "enCok": "17,60",
+            "ort": "17,19"
           },
           {
             "urun": "Arpa",
-            "enAz": "15,00",
-            "enCok": "15,30",
-            "ort": "15,22"
+            "enAz": "14,90",
+            "enCok": "15,08",
+            "ort": "15,00"
           },
           {
             "urun": "Mısır",
-            "enAz": "9,00",
-            "enCok": "15,20",
-            "ort": "13,60"
+            "enAz": "9,01",
+            "enCok": "15,32",
+            "ort": "13,66"
           },
           {
             "urun": "Kuru fasulye",
-            "enAz": "31,11",
-            "enCok": "31,11",
-            "ort": "31,11"
+            "enAz": "70,00",
+            "enCok": "70,00",
+            "ort": "70,00"
           },
           {
-            "urun": "Tritikale",
-            "enAz": "15,30",
-            "enCok": "15,30",
-            "ort": "15,30"
-          },
-          {
-            "urun": "Yulaf",
+            "urun": "Çavdar",
             "enAz": "15,00",
-            "enCok": "16,00",
-            "ort": "15,65"
+            "enCok": "15,00",
+            "ort": "15,00"
           }
         ]
       }
