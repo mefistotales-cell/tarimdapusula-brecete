@@ -49,6 +49,7 @@
     if (kb) kb.addEventListener('click', function () {
       try { navigator.clipboard.writeText(location.href).then(function () { kb.textContent = 'Kopyalandı'; }); } catch (e) { kb.textContent = 'Kopyalanamadı'; }
     });
+    if (window.CD_REKLAM && typeof CD_REKLAM.yaziyaKoy === 'function') CD_REKLAM.yaziyaKoy();
     var ayni = y.dizi ? hepsi.filter(function (x) { return x.id !== y.id && x.dizi && x.dizi.ad === y.dizi.ad; }) : [];
     ayni = ayni.concat(hepsi.filter(function (x) { return x.id !== y.id && y.kategori && x.kategori === y.kategori && ayni.indexOf(x) < 0; }));
     var digerleri = ayni.concat(hepsi.filter(function (x) { return x.id !== y.id && ayni.indexOf(x) < 0; })).slice(0, 3);

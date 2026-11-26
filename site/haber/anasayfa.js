@@ -192,6 +192,7 @@
       if ($('borsa-guncel')) $('borsa-guncel').textContent = 'Güncelleme: ' + tarih(bo.guncelleme);
     }
     if ($('guncel')) $('guncel').textContent = 'İçerik son güncelleme: ' + tarih(d.guncelleme);
+    if (window.CD_REKLAM && typeof CD_REKLAM.anasayfayaKoy === 'function') CD_REKLAM.anasayfayaKoy();
   }
 
   /* Sorun bildirimi: sitedeki mevcut Wix formuna gönderilir (haber.js ile aynı form ve alanlar). */
