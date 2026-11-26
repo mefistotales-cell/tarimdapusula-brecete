@@ -288,6 +288,33 @@
       "sonYazilar": true
     },
     {
+      "id": "2026-11-26-dunya-wfp-uc-bogaz-tahil",
+      "tur": "haber",
+      "tarih": "2026-11-26",
+      "yer": "New York",
+      "etiket": "Dünyadan",
+      "kategori": "dunyadan",
+      "baslik": "Dünya Gıda Programı: İstanbul Boğazı'ndan geçen buğday ve mısır gemisi sayısı yüzde 63 azaldı",
+      "ozet": "Dünya Gıda Programı İcra Direktörü Luke J. Lindberg, 23 Kasım'da BM Güvenlik Konseyinde Hürmüz, Babülmendep ve Karadeniz'deki aksamaların gıda ile gübre akışını daralttığını söyledi. Ekim ortasına kadar İstanbul Boğazı'ndan geçen buğday ve mısır gemisi sayısı, 2025'in aynı dönemine göre yüzde 63 azalmış.",
+      "govde": [
+        "Dünya Gıda Programı İcra Direktörü Luke J. Lindberg, 23 Kasım 2026'da New York'ta BM Güvenlik Konseyine seslendi. Kuruluşun aynı gün yayımladığı metne göre Lindberg, Hürmüz Boğazı, Babülmendep Boğazı ve Karadeniz'deki aksamaların gıda, tarım ve enerji ürünlerinin geçişini etkilediğini, insani yardım maliyetini de yükselttiğini söyledi. Bu üç noktayı \"üçlü darboğaz\" diye niteledi. Açıklamada küresel gübre arzının yaklaşık yüzde 30'unun Hürmüz Boğazı'ndan geçtiği de yazıyor.",
+        "Lindberg, ekim ortasına gelindiğinde İstanbul Boğazı'ndan geçen buğday ve mısır gemisi sayısının 2025'in aynı dönemine göre yüzde 63 azaldığını bildirdi. Rusya ve Ukrayna buğdayından yaklaşık 10 milyon tonun dünya piyasalarına ulaşamayabileceğini, bunun kabaca 44 milyon kişinin gıda ihtiyacına denk geldiğini söyledi. WFP'ye göre bu yıl bu hatta 300'ü aşkın saldırı kaydedildi, en az 40 kişi öldü. \"Bu bir üretim sorunu değil, siyasi bir sorun. Tahıl var, ihtiyacı olanlara ulaşmıyor,\" dedi. Kuruluşa göre Somali ve Yemen gibi ülkeler ithal gıdaya büyük ölçüde bağlı.",
+        "Aynı konuşmada Lindberg, FAO Gıda Fiyat Endeksinin eylülde son dört yıla yakın bir tepeye çıktığını, buğday fiyatlarının ocaktan bu yana yaklaşık yüzde 10 yüksek olduğunu aktardı. Koşullar sürerse WFP 2027 ortasına kadar ek 727 milyon dolar maliyetle karşılaşabilir. Kuruluş bunun 7,3 milyon kişinin yardımını riske atabileceğini hesaplıyor. Dünyada 266 milyon kişi akut açlıkla karşı karşıya, Sudan, Güney Sudan ve Somali'nin bazı bölgelerinde kıtlık riski var. Sudan'da temel bir gıda sepetinin maliyeti şubattan bu yana yüzde 130 artmış.",
+        "Lindberg, WFP'nin hem Rusya'dan hem Ukrayna'dan insani tahıl sevkiyatına aracılık etmeye hazır olduğunu söyledi. Gıdanın ihtiyacı olanlara ulaşması ve onu taşıyanların güvende olması gerektiğini vurguladı."
+      ],
+      "kaynaklar": [
+        {
+          "ad": "World Food Programme, WFP chief warns UN Security Council that 'triple chokepoint' is driving up hunger (23 Kasım 2026)",
+          "url": "https://www.wfp.org/stories/wfp-chief-warns-un-security-council-triple-chokepoint-driving-hunger"
+        },
+        {
+          "ad": "United Nations, Winter at Ukraine's Doorstep as Energy, Shipping Attacks Send Shockwaves Worldwide, Security Council Told, SC/16517 (23 Kasım 2026)",
+          "url": "https://press.un.org/en/2026/sc16517.doc.htm"
+        }
+      ],
+      "sonYazilar": false
+    },
+    {
       "id": "2026-11-26-dunya-oecd-turkiye-tarim-politikasi-raporu",
       "tur": "haber",
       "tarih": "2026-11-26",
@@ -3439,13 +3466,13 @@
     }
   ],
   "borsa": {
-    "guncelleme": "2026-11-25",
+    "guncelleme": "2026-11-26",
     "borsalar": [
       {
         "ad": "Adana Ticaret Borsası",
-        "tarih": "Günlük işlem fiyatları, 25 Kasım 2026",
-        "kaynak": "https://adanatb.org.tr/",
-        "not": "Serbest piyasada buğday işlemi olmadı.",
+        "tarih": "Günlük işlem fiyatları, 26 Kasım 2026",
+        "kaynak": "https://adanatb.org.tr/wp-content/uploads/2026/11/26112026.pdf",
+        "not": "Serbest piyasada buğday işlemi olmadı. Mısırın en düşük serbest piyasa fiyatı 14,60 lira oldu.",
         "satirlar": [
           {
             "urun": "Buğday (2. sınıf, TÜRİB ort.)",
@@ -3453,13 +3480,13 @@
             "enCok": "18,50"
           },
           {
-            "urun": "Buğday (3. sınıf, TÜRİB ort.)",
-            "enAz": "18,25",
-            "enCok": "18,25"
+            "urun": "Mısır (1. sınıf, serbest piyasa)",
+            "enAz": "14,60",
+            "enCok": "15,25"
           },
           {
-            "urun": "Mısır (1. sınıf, serbest piyasa)",
-            "enAz": "15,05",
+            "urun": "Mısır (1. sınıf, TÜRİB ort.)",
+            "enAz": "14,60",
             "enCok": "15,25"
           },
           {
