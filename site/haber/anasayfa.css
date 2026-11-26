@@ -275,7 +275,7 @@ html.js .belir.gorunur { opacity: 1; transform: none; transition: opacity 700ms 
 .yazi-video iframe { width: 100%; height: 100%; border: 0; display: block; }
 .govde { margin-top: var(--b6); font-size: 1.2rem; line-height: 1.75; }
 .govde p + p { margin-top: 1.15em; }
-.govde p:first-child::first-letter { float: left; font: 700 4.6em/0.82 var(--f-baslik); padding: 0.06em 0.1em 0 0; color: var(--kiremit); }
+.govde > p:first-of-type::first-letter { float: left; font: 700 4.6em/0.82 var(--f-baslik); padding: 0.06em 0.1em 0 0; color: var(--kiremit); }
 .kaynaklar { margin-top: var(--b7); padding: var(--b5); background: var(--kagit-2); border: 1px solid var(--cizgi); font: 500 0.9375rem/1.5 var(--f-arayuz); }
 .kaynaklar h2 { font: 700 0.75rem/1 var(--f-arayuz); letter-spacing: 0.1em; text-transform: uppercase; color: var(--kiremit); margin-bottom: var(--b3); }
 .kaynaklar ol { margin: 0; padding-left: 1.25rem; display: grid; gap: var(--b2); }
@@ -431,3 +431,51 @@ html.js body.cerez-bosluk { scroll-padding-bottom: 8.5rem; }
 /* Akıllı Tarla bölümü */
 .akilli-tarla { border-top: 1px solid var(--cizgi); }
 .akilli-tarla-izgara { margin-top: 1.25rem; }
+
+/* Reklam alanları: otomatik reklamlar ve ileride elle birimler.
+   Yuva numarası yokken boş kutu durmaz. Dolu birimde kaymayı (CLS) azaltmak için min-height var.
+   Dolanmayan birim gizlenir. */
+.reklam-alani {
+  margin-block: var(--b6);
+  max-width: 100%;
+  overflow: hidden;
+  text-align: center;
+  clear: both;
+}
+.reklam-alani:has(ins.adsbygoogle) {
+  min-height: 90px;
+}
+ins.adsbygoogle {
+  display: block;
+  max-width: 100%;
+  overflow: hidden;
+}
+ins.adsbygoogle[data-ad-status="unfilled"] {
+  display: none !important;
+  height: 0 !important;
+  min-height: 0 !important;
+}
+.reklam-alani:has(ins.adsbygoogle[data-ad-status="unfilled"]) {
+  display: none;
+  min-height: 0;
+  margin: 0;
+}
+@media (min-width: 1200px) {
+  .yazi-kap-kenarli {
+    display: grid;
+    grid-template-columns: minmax(0, 44rem) 300px;
+    justify-content: center;
+    gap: var(--b7);
+    align-items: start;
+  }
+  .yazi-kap-kenarli .yazi { margin: 0; max-width: none; }
+  .reklam-kenar {
+    position: sticky;
+    top: 6rem;
+    margin-block: var(--b8) var(--b6);
+    min-height: 250px;
+  }
+}
+@media (max-width: 1199px) {
+  .reklam-kenar { display: none; }
+}

@@ -2,9 +2,9 @@
    İstatistik izni Wix'in belgelenmiş consentPolicyManager arayüzüyle iletilir. */
 (function () {
   'use strict';
-  var ANAHTAR = 'cd_cerez_tercihi';
+  var ANAHTAR = 'cd_cerez_tercihi_v2';
   var POLITIKA = {
-    hepsi: { functional: true, analytics: true, advertising: false, dataToThirdParty: false },
+    hepsi: { functional: true, analytics: true, advertising: true, dataToThirdParty: true },
     gerekli: { functional: false, analytics: false, advertising: false, dataToThirdParty: false }
   };
 
@@ -59,7 +59,7 @@
     b.id = 'cerez-bandi';
     b.setAttribute('role', 'region');
     b.setAttribute('aria-label', 'Çerez bildirimi');
-    b.innerHTML = '<div class="cb-ic"><p>Bu site, düzgün çalışması için gerekli çerezleri ve ziyaret sayısını anlamamıza yarayan basit istatistik çerezlerini kullanır. Reklam ya da reklam amaçlı takip yoktur. <a href="/cerezler.html">Ayrıntılar</a></p>' +
+    b.innerHTML = '<div class="cb-ic"><p>Bu sitede Google AdSense reklamları yer alır. Google, reklam göstermek için çerez, web işaretçisi ve IP adresi gibi teknik bilgiler kullanabilir. "Kabul et" derseniz istatistik çerezleri de çalışır. "Yalnızca gerekli olanlar" derseniz istatistik kapalı kalır. <a href="/cerezler.html">Ayrıntılar</a></p>' +
       '<div class="cb-dugmeler"><button type="button" class="cb-gerekli">Yalnızca gerekli olanlar</button><button type="button" class="cb-kabul">Kabul et</button></div></div>';
     document.body.appendChild(b);
     var eskiBosluk = document.body.style.paddingBottom;
