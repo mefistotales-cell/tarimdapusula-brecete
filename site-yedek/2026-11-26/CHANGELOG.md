@@ -42,3 +42,7 @@ Tarihli haber ve köşe yazılarındaki rakamlar (TÜİK endeksleri, TMO'nun 2 H
 
 - PR #10 düzeltmeleri yüklenmedi.
 - Promosyon, fiyatlandırma, site tasarımı ve yazı içeriği dışındaki dosyalar değiştirilmedi.
+
+## Ek: Tarımda Pusula fiyat fişi
+
+`tarimda-pusula.html` içindeki üst fiş ve tablo açıklaması hâlâ 24 Kasım'daydı (mısır 15,05–15,25; "25 Kasım bülteni henüz yayımlanmadı"). Tablo satırları daha önce 26 Kasım'a çekilmişti. Fiş ve açıklama aynı resmi bültene (26112026.pdf) göre düzeltildi: mısır 14,60–15,25, tarih 26 Kasım 2026. Başka tasarım değişikliği yok.
