@@ -1,0 +1,742 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mersin Ticaret Borsası</title>
+    <link href="/Images/fav.ico" rel="shortcut icon">
+    <link rel="stylesheet" href="/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="/css/site.css?v=o_DhR6HH6nXzbaOJCjmvIwV1C_E2hSyEgrtjmYmufH4" />
+    <link rel="stylesheet" href="/Alpha.MersinTicaretBorsasiMVC.styles.css?v=sjYoKIhPRQ5_lV-WbokBEOnwYG9COk_4Xg347RRKWE0" />
+    <link href="/fontawesome/fontawesome-free-6.2.1-web/css/all.min.css" rel="stylesheet" />
+    <link href="/fontawesome/fontawesome-free-6.2.1-web/css/all.css" rel="stylesheet" />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-datepicker/1.3.0/css/datepicker.css" rel="stylesheet" type="text/css" />
+    <script src="/lib/jquery/dist/jquery.min.js"></script>
+    <link href="/lib/sweetalert/sweetalert.css" rel="stylesheet" />
+
+    <link rel="stylesheet" href="//cdnjs.cloudflare.com/ajax/libs/qtip2/3.0.3/jquery.qtip.min.css" />
+
+
+</head>
+<body>
+    <header b-i3fmylrvtf>
+        <div b-i3fmylrvtf class="w-100 ">
+
+            
+<nav class="navbar navbar-expand-xl navbar-light bg-transparent layout-topbar fixed-top" role="navigation">
+    <div class="col-12">
+        <div class="row">
+            <div class="col-md-1 pt-1 mobile-pt-0">
+                <a class="navbar-brand" href="/"> <img src="/images/mersin-logo.png" class="logo-css gizle" title="Mersin Ticaret Borsası"></a>
+                <a class="navbar-brand" href="/"> <img src="/images/logo.png" class="logo-css navbar-logo d-none  mt-n4" title="Mersin Ticaret Borsası" style="width:100px"></a>
+            </div>
+            <div class="col-11 d-flex justify-content-center ">
+                <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarTogglerDemo01" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse mt-lg-n5" id="navbarNav">
+                    <div class="col-12 justify-content-center mb-3">
+                        <div class="row justify-content-center">
+                            <div class="col-10 text-white mt1 d-none d-xl-block bilgi-edinme ">
+                                <div class="row align-items-center pt-2" style="height: 38px;">
+                                    <!-- Sol Menü -->
+                                    <div class="col-md-6">
+                                        <ul class="navbar-nav d-flex flex-row align-items-center justify-content-start">
+                                            <li class="nav-item">
+                                                <a class="nav-link-white nowrap" target="_blank" href="https://webtescil.mersintb.org.tr">Online Tescil</a>
+                                            </li>
+                                            <li class="nav-item">
+                                                <a class="nav-link-white nowrap" href="/bilgi-edinme"><span class="hizli-menu-before">|</span>Bilgi Edinme</a>
+                                            </li>
+                                            <li class="nav-item">
+                                                <a class="nav-link-white nowrap" target="_blank" href="https://uye.tobb.org.tr/hizliaidatodeme.jsp"><span class="hizli-menu-before">|</span>Online Aidat Ödeme</a>
+                                            </li>
+                                            <li class="nav-item">
+                                                <a class="nav-link-white" href="/iletisim"><span class="hizli-menu-before">|</span>İletişim</a>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                    <!-- Orta Kısım (Tarih, Saat ve Telefon) -->
+                                    <!-- Sağ Menü (Sosyal Medya ve Dil Seçimi) -->
+                                    <div class="col-md-6 d-flex align-items-center justify-content-end">
+                                        <span class="mr-2 " style="font-size: 0.85rem;">26.11.2026 - 21:55</span>
+                                        <span class="d-flex align-items-center" style="font-size: 0.85rem;">
+                                            <i class="fas fa-phone-volume pr-2"></i>
+                                            03242385900
+                                        </span>
+                                        <div class="social-icons d-flex align-items-center">
+                                            <a href="https://www.facebook.com/Mersin-Ticaret-Borsası-1660568680834074" target="_blank" class="ml-2">
+                                                <img src="/images/icon/facebook-white.png" height="20px">
+                                            </a>
+                                            <a href="https://www.instagram.com/mersinticaretborsasi/" target="_blank" class="ml-2">
+                                                <img src="/images/icon/instagram-white.png" height="20px">
+                                            </a>
+                                            <a href="https://twitter.com/mersintb" target="_blank" class="ml-2">
+                                                <img src="/images/icon/twitter-white.png" height="20px">
+                                            </a>
+                                        </div>
+                                        <div class="site-search ml-2">
+                                            <form method="get" class="site-search-form" id="siteSearchForm" action="/arama">
+                                                <input type="search" name="q" id="siteSearchInput" class="site-search-input" placeholder="Ara" autocomplete="off" />
+                                                <button type="submit" class="site-search-toggle" aria-label="Ara">
+                                                    <i class="fas fa-magnifying-glass"></i>
+                                                </button>
+                                            </form>
+                                        </div>
+                                        <div class="language-switch ml-2">
+                                            <a class="btn btn-link text-white p-0" href="javascript:void(0);" onclick="changeLanguage('tr-TR')">TR</a>
+                                            <span class="text-white mx-1">/</span>
+                                            <a class="btn btn-link text-white p-0" href="javascript:void(0);" onclick="changeLanguage('en-US')">EN</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-xxl-11 col-xl-11 col-lg-12 col-md-12 col-12 text-right center  mt-lg-3 mt4 ml-6 mt7 ml42">
+                                <ul class="navbar-nav  mt-2 mt-lg-0">
+                                            <li class="nav-item">
+                                                <a class="nav-link nav-link-darkblue nowrap a-link-design" href="/home">Ana Sayfa <span class="sr-only">(current)</span></a>
+                                            </li>
+                                            <li class="nav-item">
+                                                <a class="nav-link nav-link-darkblue nowrap a-link-design" href="/detay-menu/61232/61232/genel">Organ Se&#xE7;imleri <span class="sr-only">(current)</span></a>
+                                            </li>
+                                            <li class="nav-item dropdown">
+                                                <a class="nav-link dropdown-toggle nav-link-darkblue nowrap  a-link-design" href="#" id="navbarNavDropdown" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                                    Kurumsal
+                                                </a>
+                                                <ul class="dropdown-menu" aria-labelledby="navbarNavDropdown">
+                                                            <li><a class="dropdown-item dropdown-item-color" href="/detay-menu/51142/51142/genel">Kurulu&#x15F; ve Tarih&#xE7;e</a></li>
+                                                            <li><a class="dropdown-item dropdown-item-color" href="/misyon-vizyon">Misyon &amp; Vizyon</a></li>
+                                                            <li><a class="dropdown-item dropdown-item-color" href="/detay-menu/51144/51144/genel">Politikalar&#x131;m&#x131;z</a></li>
+                                                            <li class="dropdown-submenu">
+                                                                <a class="dropdown-item dropdown-toggle dropdown-item-color" href="#">Y&#xF6;neticiler</a>
+                                                                <ul class="dropdown-menu">
+                                                                            <li><a class="dropdown-item dropdown-item-color" href="/yoneticiler/1">Y&#xF6;netim Kurulu</a></li>
+                                                                            <li><a class="dropdown-item dropdown-item-color" href="/yoneticiler/2">Meclis</a></li>
+                                                                            <li><a class="dropdown-item dropdown-item-color" href="/yoneticiler/3">Disiplin Kurulu</a></li>
+                                                                            <li><a class="dropdown-item dropdown-item-color" href="/yoneticiler/5">Meslek Komiteleri</a></li>
+                                                                </ul>
+                                                            </li>
+                                                            <li><a class="dropdown-item dropdown-item-color" href="/detay-menu/51150/51150/genel">Organizasyon &#x15E;emas&#x131;</a></li>
+                                                </ul>
+                                            </li>
+                                            <li class="nav-item dropdown">
+                                                <a class="nav-link dropdown-toggle nav-link-darkblue nowrap  a-link-design" href="#" id="navbarNavDropdown" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                                    B&#xFC;ltenler
+                                                </a>
+                                                <ul class="dropdown-menu" aria-labelledby="navbarNavDropdown">
+                                                            <li><a class="dropdown-item dropdown-item-color" href="/bulten/GUNLUK_BULTEN">G&#xFC;nl&#xFC;k B&#xFC;lten</a></li>
+                                                            <li><a class="dropdown-item dropdown-item-color" href="/bulten/AYLIK_BULTEN">Ayl&#x131;k B&#xFC;lten</a></li>
+                                                            <li><a class="dropdown-item dropdown-item-color" href="/bulten/YILLIK_BULTEN">Y&#x131;ll&#x131;k B&#xFC;lten</a></li>
+                                                            <li><a class="dropdown-item dropdown-item-color" href="https://www.tmo.gov.tr/bilgi-merkezi/gunluk-piyasa-ve-borsa-fiyatlari-bulteni">TMO G&#xFC;nl&#xFC;k Fiyat B&#xFC;lteni</a></li>
+                                                            <li><a class="dropdown-item dropdown-item-color" href="https://borsa.tobb.org.tr/index.php">TOBB Fiyat B&#xFC;lteni</a></li>
+                                                </ul>
+                                            </li>
+                                            <li class="nav-item dropdown">
+                                                <a class="nav-link dropdown-toggle nav-link-darkblue nowrap  a-link-design" href="#" id="navbarNavDropdown" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                                    Bilgi Bankas&#x131;
+                                                </a>
+                                                <ul class="dropdown-menu" aria-labelledby="navbarNavDropdown">
+                                                            <li><a class="dropdown-item dropdown-item-color" href="/yayinlar/stratejik-plan">Stratejik Plan</a></li>
+                                                            <li><a class="dropdown-item dropdown-item-color" href="/yayinlar/is-plani">&#x130;&#x15F; Plan&#x131;</a></li>
+                                                            <li><a class="dropdown-item dropdown-item-color" href="/yayinlar/FAALIYET_RAPORU">Faaliyet Raporu</a></li>
+                                                            <li><a class="dropdown-item dropdown-item-color" href="/detay-menu/61211/61211/genel">Faydal&#x131; Linkler</a></li>
+                                                            <li><a class="dropdown-item dropdown-item-color" href="/yayinlar/SEKTOREL_RAPORLAR">Sekt&#xF6;rel Raporlar</a></li>
+                                                            <li><a class="dropdown-item dropdown-item-color" href="https://ticaret.gov.tr/yurtdisi-teskilati">&#xDC;lke Raporlar&#x131;</a></li>
+                                                            <li><a class="dropdown-item dropdown-item-color" href="/detay-menu/61217/61217/genel">Yat&#x131;r&#x131;mlar, Te&#x15F;vikler, Destekler</a></li>
+                                                            <li><a class="dropdown-item dropdown-item-color" href="/yayinlar/basari-hikayeleri">Ba&#x15F;ar&#x131; Hik&#xE2;yeleri</a></li>
+                                                            <li><a class="dropdown-item dropdown-item-color" href="/detay-menu/61220/61220/genel">&#x130;hracat Yapan &#xDC;yelerimiz</a></li>
+                                                            <li><a class="dropdown-item dropdown-item-color" href="https://fuarlar.tobb.org.tr/FuarTakvimi/2025">Yurt &#x130;&#xE7;i Fuarlar</a></li>
+                                                            <li><a class="dropdown-item dropdown-item-color" href="https://www.fuartakip.com/fuartakip/ulkefuarlisteleri.asp?yil=2026">Yurt D&#x131;&#x15F;&#x131; Fuarlar</a></li>
+                                                            <li><a class="dropdown-item dropdown-item-color" href="/detay-menu/61224/61224/genel">Projelerimiz</a></li>
+                                                </ul>
+                                            </li>
+                                            <li class="nav-item dropdown">
+                                                <a class="nav-link dropdown-toggle nav-link-darkblue nowrap  a-link-design" href="#" id="navbarNavDropdown" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                                    Haberler
+                                                </a>
+                                                <ul class="dropdown-menu" aria-labelledby="navbarNavDropdown">
+                                                            <li><a class="dropdown-item dropdown-item-color" href="/haberler">Haberler</a></li>
+                                                            <li><a class="dropdown-item dropdown-item-color" href="/duyurular">Duyurular</a></li>
+                                                            <li><a class="dropdown-item dropdown-item-color" href="/etkinlik-listesi">Etkinlikler</a></li>
+                                                </ul>
+                                            </li>
+                                            <li class="nav-item dropdown">
+                                                <a class="nav-link dropdown-toggle nav-link-darkblue nowrap  a-link-design" href="#" id="navbarNavDropdown" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                                    Galeri
+                                                </a>
+                                                <ul class="dropdown-menu" aria-labelledby="navbarNavDropdown">
+                                                            <li><a class="dropdown-item dropdown-item-color" href="/galeri/all">Foto&#x11F;raf/Video Galeri</a></li>
+                                                </ul>
+                                            </li>
+                                            <li class="nav-item dropdown">
+                                                <a class="nav-link dropdown-toggle nav-link-darkblue nowrap  a-link-design" href="#" id="navbarNavDropdown" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                                    &#x130;nsan Kaynaklar&#x131;
+                                                </a>
+                                                <ul class="dropdown-menu" aria-labelledby="navbarNavDropdown">
+                                                            <li><a class="dropdown-item dropdown-item-color" href="/detay-menu/51165/51165/genel">&#x130;K Politikas&#x131;</a></li>
+                                                            <li><a class="dropdown-item dropdown-item-color" href="/detay-menu/51166/51166/genel">Ba&#x15F;vuru Formlar&#x131;</a></li>
+                                                </ul>
+                                            </li>
+                                            <li class="nav-item dropdown">
+                                                <a class="nav-link dropdown-toggle nav-link-darkblue nowrap  a-link-design" href="#" id="navbarNavDropdown" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                                    &#xDC;ye &#x130;&#x15F;lemleri
+                                                </a>
+                                                <ul class="dropdown-menu" aria-labelledby="navbarNavDropdown">
+                                                            <li><a class="dropdown-item dropdown-item-color" href="/detay-menu/51168/51168/genel">&#xDC;ye Kay&#x131;t &#x130;&#x15F;lemi</a></li>
+                                                            <li><a class="dropdown-item dropdown-item-color" href="/detay-menu/51169/51169/genel">Online Aidat &#xD6;deme</a></li>
+                                                            <li><a class="dropdown-item dropdown-item-color" href="/anket-listesi">&#xDC;ye Memnuniyet Anketi</a></li>
+                                                            <li><a class="dropdown-item dropdown-item-color" href="/uye-listesi">&#xDC;ye Listesi</a></li>
+                                                            <li><a class="dropdown-item dropdown-item-color" href="/istek-gorus-sikayet">&#x130;stek, G&#xF6;r&#xFC;&#x15F; ve &#x15E;ikayet Formu</a></li>
+                                                            <li><a class="dropdown-item dropdown-item-color" href="/uye-bilgi-guncelleme-formu">&#xDC;ye Bilgileri G&#xFC;ncelleme Formu</a></li>
+                                                            <li><a class="dropdown-item dropdown-item-color" href="/detay-menu/51182/51182/genel">Kotasyon listesi</a></li>
+                                                            <li><a class="dropdown-item dropdown-item-color" href="https://uye.tobb.org.tr/organizasyon/getInfo.jsp">&#xDC;ye Firma Giri&#x15F;i</a></li>
+                                                </ul>
+                                            </li>
+                                    <li class="nav-item  d-block d-lg-none d-xl-none"><a href="/detay-menu" class="nav-link nav-link-darkblue  a-link-design">Bilgi Edinme</a></li>
+                                    <li class="nav-item d-block d-lg-none d-xl-none ">
+                                        <a class="nav-link nav-link-darkblue a-link-design" target="_blank" href="https://uye.tobb.org.tr/hizliaidatodeme.jsp">Online Aidat &#xD6;deme</a>
+                                    </li>
+                                    <li class="nav-item d-block d-lg-none d-xl-none ">
+                                        <a class="nav-link nav-link-darkblue a-link-design" href="/iletisim">&#x130;leti&#x15F;im</a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="d-flex " style="align-items: center;
+    margin-top: -24px;">
+                    <a class="navbar-brand link-logo d-xl-block d-none" href="https://mtbtohumculuk.com.tr/" target="_blank">
+                        <img src="/images/mtb-tohumculuk-logo.png" title="Mersin Ticaret Borsası
+Tohumculuk Araştırma Sanayi ve Ticaret A.Ş.">
+                    </a>
+                    <a class="navbar-brand link-logo d-xl-block d-none" href="https://bam.org.tr/" target="_blank"> <img src="/images/bam-logo.png" title="BAKLİYAT ÜRÜNLERİ ARAŞTIRMA GELİŞTİRME VE EĞİTİM MERKEZİ"></a>
+                </div>
+            </div>
+           
+        </div>
+    </div>
+</nav>
+
+<style>
+    .site-search-form {
+        display: flex;
+        align-items: center;
+    }
+
+    .site-search-input {
+        width: 130px;
+        padding: 0 10px;
+        margin-right: 6px;
+        border: 1px solid rgba(255, 255, 255, 0.4);
+        background: rgba(255, 255, 255, 0.15);
+        color: #fff;
+        border-radius: 14px;
+        height: 26px;
+        font-size: 0.8rem;
+    }
+
+    .site-search-input::placeholder {
+        color: rgba(255, 255, 255, 0.75);
+    }
+
+    .site-search-toggle {
+        background: none;
+        border: none;
+        color: #fff;
+        padding: 0;
+        font-size: 0.85rem;
+        line-height: 1;
+    }
+</style>
+
+<script>
+    // İngilizce için CMS'te ayrı içerik girilmesi gerekmiyor: "EN" tıklanınca kullanıcı
+    // Google'ın kendi çeviri proxy servisine yönlendirilir, sayfa orada Google tarafından
+    // (sunucu tarafında) çevrilmiş olarak gösterilir. "TR" ise proxy'den çıkıp orijinal
+    // (gerçek) siteye geri döner.
+    function changeLanguage(lang) {
+        var translateHostMatch = window.location.hostname.match(/^(.+)\.translate\.goog$/);
+        var originalHost = translateHostMatch ? translateHostMatch[1].replace(/-/g, ".") : window.location.hostname;
+        var originalUrl = window.location.protocol + "//" + originalHost + window.location.pathname + window.location.search;
+
+        if (lang === "en-US") {
+            window.location.href = "https://translate.google.com/translate?sl=tr&tl=en&u=" + encodeURIComponent(originalUrl);
+        } else {
+            window.location.href = originalUrl;
+        }
+    }
+</script>;
+
+        </div>
+    </header>
+    <div b-i3fmylrvtf class="w-100">
+        <main b-i3fmylrvtf role="main" class="pb-3 pt-3">
+            
+
+
+<div class="banner">
+
+    <img src="/images/wheat2.jpg" style="min-width:100%;" class="img d-block h-100" alt="...">
+    <div class="page-title">
+        <div class="container">
+            <div class="col-12 d-block d-lg-block d-xl-block d-xxl-blok d-sm-none d-md-none ">
+                <nav aria-label="breadcrumb">
+                    <ol class="breadcrumb">
+                        <li class="breadcrumb-item"><a class="text-white" href="/Home/Index"><i class="fa fa-home mr-2" aria-hidden="true"></i>Anasayfa</a></li>
+                        <li class="breadcrumb-item active" aria-current="page">Detay Men&#xFC;</li>
+                    </ol>
+                </nav>
+            </div>
+
+        </div>
+    </div>
+</div>
+<div class="container-fluid mt-3 mt-md-5 mt-sm-2 mb-5">
+    <div class="row">
+
+        <div class="col-lg-3 d-none d-lg-block d-xl-block collapse show mb-4 pt-5 mt-md-5 mt-sm-5" id="sidebar">
+            <div class="card-sidebar">
+    <div class="card-sidebar-img">
+        <div class="card-sidebar-imgs pv delete">
+            <h4 class="card-sidebar-title d-flex justify-content-center">H&#x131;zl&#x131; Men&#xFC;</h4>
+        </div>
+    </div>
+    <div class="flex pb-2">
+        <ul class="nav flex-column flex-nowrap overflow-hidden ">
+
+
+            <li class="nav-item">
+                <a class="nav-link text-truncate " href="/Detay/BaskaninMesaji">
+                    <i class="fa-sharp fa-regular fa-circle mr-1"></i>
+                    <span class="d-none d-sm-inline">Ba&#x15F;kan&#x131;n Mesaj&#x131;</span>
+                </a>
+            </li>
+
+            <li class="nav-item">
+                <a class="nav-link text-truncate " href="/haberler">
+                    <i class="fa-sharp fa-regular fa-circle mr-1"></i>
+                    <span class="d-none d-sm-inline">Haberler</span>
+                </a>
+            </li>
+
+            <li class="nav-item">
+                <a class="nav-link text-truncate " href="/duyurular">
+                    <i class="fa-sharp fa-regular fa-circle mr-1"></i>
+                    <span class="d-none d-sm-inline">Duyuru/&#x130;lanlar</span>
+                </a>
+            </li>
+
+            <li class="nav-item">
+                <a class="nav-link text-truncate " href="/etkinlik-listesi">
+                    <i class="fa-sharp fa-regular fa-circle mr-1"></i>
+                    <span class="d-none d-sm-inline">Etkinlikler</span>
+                </a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link text-truncate " href="/galeri/all">
+                    <i class="fa-sharp fa-regular fa-circle mr-1"></i>
+                    <span class="d-none d-sm-inline">Galeri</span>
+                </a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link text-truncate" href="/iletisim">
+                    <i class="fa-sharp fa-regular fa-circle mr-1"></i>
+                    <span class="d-none d-sm-inline">&#x130;leti&#x15F;im Bilgilerimiz</span>
+                </a>
+            </li>
+
+        </ul>
+
+    </div>
+</div>
+        </div>
+
+
+
+            <div class="col-lg-9 col-md-12 col-xs-12 justify-content-center  mt-md-5 mt-sm-5">
+                <div class="col-xl-11 col-md-12 mb-5">
+
+                    <div class="cards-detay">
+                        <div class="cards_item">
+                            <div class="card-detay" tabindex="0">
+
+                                <div class="card-detay-content">
+                                    <h2 class="card-detay-title "> <strong class="ml-4">Mersin Teslimi Fiyatlar</strong></h2>
+
+                                    <div class=" float-left p-4 pt-3 mt-5">
+
+
+                                        <div class="card_image "><img src="/" alt="" class="detay-img"></div>
+
+                                    </div>
+                                    <div class="col-12">
+                                        <div class=" pt-5 mt-4">
+                                            <p style="width:100%; min-width:2000px;">
+                                                <p><em><strong>23/11/2026</strong></em></p>
+<p style="text-align: left;">Kırmızı mercimek: 42.000<br>(6% yabancı madde )</p>
+<p style="text-align: left;">Nohut : 37.000<br>(3% yabancı madde,70% 8mm &uuml;st&uuml;, bunun 20%'si 9 mm)</p>
+<p>Fas&uuml;lye : 67.000</p>
+<p>&nbsp;</p>
+<p style="text-align: left;">Buğday;</p>
+<p style="text-align: left;">&nbsp; &nbsp; &nbsp;Konya malları: 18.500</p>
+<p style="text-align: left;">&nbsp; &nbsp; &nbsp;Doğu malları:&nbsp; 19.500</p>
+<p>&nbsp;</p>
+<p><strong>&nbsp;BELİRTILEN STANDART ANALİZ&nbsp; </strong><strong>DEĞERLERİNE G&Ouml;RE </strong><strong>MERSİN TESLİMİ FİYATLARDIR.</strong></p>
+                                            </p>
+                                        </div>
+                                    </div>
+
+
+
+
+                                </div>
+
+                            </div>
+
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+    </div>
+</div>
+
+<script>
+    // Open the Modal
+    function openModal() {
+        document.getElementById("myModal").style.display = "block";
+    }
+
+    // Close the Modal
+    function closeModal() {
+        document.getElementById("myModal").style.display = "none";
+    }
+
+    var slideIndex = 0;
+    showSlides(slideIndex);
+
+    // Next/previous controls
+    function plusSlides(n) {
+        showSlides(slideIndex += n);
+    }
+
+    // Thumbnail image controls
+    function currentSlide(n) {
+
+        showSlides(slideIndex = n);
+    }
+
+    function showSlides(n) {
+        var slides = document.getElementsByClassName("mySlides");
+
+        if (slides.length < n + 1) {
+            n = 0;
+        }
+        if (n < 0) {
+            n = slides.length + n;
+        }
+
+        slideIndex = n;
+        var captionText = document.getElementById("caption");
+        for (i = 0; i < slides.length; i++) {
+            slides[i].style.display = "none";
+        }
+        slides[n].style.display = "block";
+
+    }
+
+
+    $(document).ready(function () {
+        // collect the inner blocks of all desired carousels
+        let $carouselInners = $(".carousel-equal-heights").children(".carousel-inner");
+        updateItemsHeight();
+        $(window).resize(updateItemsHeight);
+        function updateItemsHeight() {
+            $carouselInners.each(function () {
+                // collect the slides contained inside this inner block
+                let $carouselItems = $(this).children(".carousel-item");
+                // remove old height value
+                $carouselItems.height("auto");
+                // calculate new one
+                let maxHeight = 0;
+                $carouselItems.each(function () {
+                    maxHeight = Math.max(maxHeight, $(this).outerHeight());
+                });
+                // set new value
+                $carouselItems.each(function () {
+                    $(this).outerHeight(maxHeight);
+                });
+                // debug it
+                console.log("new items height", maxHeight);
+            });
+        }
+    });
+
+
+
+</script>
+        </main>
+    </div>
+
+    <footer b-i3fmylrvtf>
+        <div b-i3fmylrvtf class="w-100 p-5 resimKapsayici-footer">
+            <div b-i3fmylrvtf class="row">
+                <div b-i3fmylrvtf class="col-lg-12 d-flex justify-content-center">
+                    <div b-i3fmylrvtf class="row">
+                        <div b-i3fmylrvtf class="col-lg-4 col-md-4 col-sm-12 col-12 mt-3">
+                            <h5 b-i3fmylrvtf class="text-white fw-600 text-left pl-4"> <u b-i3fmylrvtf>Kurumsal</u></h5>
+                            <ul b-i3fmylrvtf class="list-group list-group-flush text-left">
+                                <li b-i3fmylrvtf class="list-group-item pl-0" style="border: 0px;">
+                                    <em b-i3fmylrvtf class="fas fa-location-arrow text-white fa-xs" style="transform: rotate(45deg);"></em>
+                                    <a b-i3fmylrvtf href="/detay-menu/51142/51142/genel" class="text-decoration-none pl-3 text-white fw-500">Tarih&#xE7;e</a>
+                                </li>
+                                <li b-i3fmylrvtf class="list-group-item pl-0" style="border: 0px;">
+                                    <em b-i3fmylrvtf class="fas fa-location-arrow text-white fa-xs" style="transform: rotate(45deg);"></em>
+                                    <a b-i3fmylrvtf href="/misyon-vizyon" class="text-decoration-none pl-3 text-white fw-500">Vizyon Misyon</a>
+                                </li>
+                                <li b-i3fmylrvtf class="list-group-item pl-0" style="border: 0px;">
+                                    <em b-i3fmylrvtf class="fas fa-location-arrow text-white fa-xs" style="transform: rotate(45deg);"></em>
+                                    <a b-i3fmylrvtf href="javascript:void(0);" class="text-decoration-none pl-3 text-white fw-500" onclick="git()">Faydal&#x131; Linkler</a>
+                                </li>
+                                <li b-i3fmylrvtf class="list-group-item pl-0" style="border: 0px;">
+                                    <em b-i3fmylrvtf class="fas fa-location-arrow text-white fa-xs" style="transform: rotate(45deg);"></em>
+                                    <a b-i3fmylrvtf href="/detay-menu/51144/51144/genel" class="text-decoration-none pl-3 text-white fw-500" onclick="git()">Politiklarımız</a>
+                                </li>
+                                <li b-i3fmylrvtf class="list-group-item pl-0" style="border: 0px;">
+                                    <em b-i3fmylrvtf class="fas fa-location-arrow text-white fa-xs" style="transform: rotate(45deg);"></em>
+                                    <a b-i3fmylrvtf href="/yoneticiler/1" class="text-decoration-none pl-3 text-white fw-500" onclick="git()">Yönetim Kurulu</a>
+                                </li>
+                                <li b-i3fmylrvtf class="list-group-item pl-0" style="border: 0px;">
+                                    <em b-i3fmylrvtf class="fas fa-location-arrow text-white fa-xs" style="transform: rotate(45deg);"></em>
+                                    <a b-i3fmylrvtf href="/yoneticiler/2" class="text-decoration-none pl-3 text-white fw-500" onclick="git()">Meclis</a>
+                                </li>
+                                <li b-i3fmylrvtf class="list-group-item pl-0" style="border: 0px;">
+                                    <em b-i3fmylrvtf class="fas fa-location-arrow text-white fa-xs" style="transform: rotate(45deg);"></em>
+                                    <a b-i3fmylrvtf href="/yoneticiler/3" class="text-decoration-none pl-3 text-white fw-500" onclick="git()">Disiplin Kurulu</a>
+                                </li>
+                            </ul>
+
+                        </div>
+                        <div b-i3fmylrvtf class="col-lg-4 col-md-4 col-sm-12 col-12 mt-3 text-left">
+                            <h5 b-i3fmylrvtf class="text-white fw-600 text-left pl-4"><u b-i3fmylrvtf>&#xDC;ye Listesi</u></h5>
+                            <ul b-i3fmylrvtf class="list-group list-group-flush text-left">
+                                <li b-i3fmylrvtf class="list-group-item pl-0" style="border: 0px;">
+                                    <em b-i3fmylrvtf class="fas fa-location-arrow text-white fa-xs" style="transform: rotate(45deg);"></em>
+                                    <a b-i3fmylrvtf href="/detay-menu/51168/51168/genel" class="text-decoration-none pl-3 text-white fw-500">&#xDC;ye Kay&#x131;t &#x130;&#x15F;lemi</a>
+                                </li>
+                                <li b-i3fmylrvtf class="list-group-item pl-0" style="border: 0px;">
+                                    <em b-i3fmylrvtf class="fas fa-location-arrow text-white fa-xs" style="transform: rotate(45deg);"></em>
+                                    <a b-i3fmylrvtf href="https://uye.tobb.org.tr/hizliaidatodeme.jsp" class="text-decoration-none pl-3 text-white fw-500">Online Aidat &#xD6;deme</a>
+                                </li>
+                                <li b-i3fmylrvtf class="list-group-item pl-0" style="border: 0px;">
+                                    <em b-i3fmylrvtf class="fas fa-location-arrow text-white fa-xs" style="transform: rotate(45deg);"></em>
+                                    <a b-i3fmylrvtf href="/anket-listesi" class="text-decoration-none pl-3 text-white fw-500">&#xDC;ye Memnuniyet Anketi</a>
+                                </li>
+                                <li b-i3fmylrvtf class="list-group-item pl-0" style="border: 0px;">
+                                    <em b-i3fmylrvtf class="fas fa-location-arrow text-white fa-xs" style="transform: rotate(45deg);"></em>
+                                    <a b-i3fmylrvtf href="/uye-listesi" class="text-decoration-none pl-3 text-white fw-500">&#xDC;ye Listesi</a>
+                                </li>
+                                <li b-i3fmylrvtf class="list-group-item pl-0" style="border: 0px;">
+                                    <em b-i3fmylrvtf class="fas fa-location-arrow text-white fa-xs" style="transform: rotate(45deg);"></em>
+                                    <a b-i3fmylrvtf href="/istek-gorus-sikayet" class="text-decoration-none pl-3 text-white fw-500">&#x130;stek, G&#xF6;r&#xFC;&#x15F;, &#x15E;ikayet Formu</a>
+                                </li>
+                            </ul>
+
+                        </div>
+                        <div b-i3fmylrvtf class="col-lg-4 col-md-4 col-sm-12 col-12 mt-3  text-left">
+
+                            <h5 b-i3fmylrvtf class="text-white fw-600 text-left pl-4"><u b-i3fmylrvtf>&#x130;leti&#x15F;im Bilgilerimiz</u></h5>
+                            <ul b-i3fmylrvtf class="list-group list-group-flush text-white pr-2">
+                                <li b-i3fmylrvtf class="list-group-item location" style="border: 0px;">
+
+                                    <em b-i3fmylrvtf class="fas fa-map-marker-alt text-white"></em>
+
+                                    <a b-i3fmylrvtf class="text-decoration-none fw-500 text-white pl-3" ng-reflect-router-link="/iletisim" href="/iletisim">
+
+                                        3 Ocak Mah. Turgut &#xD6;zal Blv. Liman D Kap&#x131;s&#x131; Yan&#x131; Akdeniz/Mersin
+                                        
+                                    </a>
+
+                                </li>
+                                <li b-i3fmylrvtf class="list-group-item phone" style="border: 0px;">
+                                    <em b-i3fmylrvtf class="fas fa-phone-alt text-white"></em>
+                                    <a b-i3fmylrvtf href="tel:0(324) 238 59 00" class="text-decoration-none pl-3 fw-500 text-white">03242385900</a>
+                                </li>
+                                <li b-i3fmylrvtf class="list-group-item print" style="border: 0px;">
+                                    <em b-i3fmylrvtf class="fas fa-fax text-white"></em>
+                                    <a b-i3fmylrvtf href="tel:0(324) 233 60 22" class="text-decoration-none pl-3 fw-500 text-white">03242336022</a>
+                                </li>
+                                <li b-i3fmylrvtf class="list-group-item print" style="border: 0px;">
+                                    <em b-i3fmylrvtf class="fa fa-envelope text-white"></em>
+                                    <a b-i3fmylrvtf href="mailto:posta@mersintb.org.tr" class="text-decoration-none pl-3 fw-500 text-white">posta@mersintb.org.tr</a>
+                                </li>
+                                <li b-i3fmylrvtf class="list-group-item print" style="border: 0px;">
+                                    <em b-i3fmylrvtf class="fa fa-envelope text-white"></em>
+                                    <a b-i3fmylrvtf href="mailto:mersintb@hs01.kep.tr" class="text-decoration-none pl-3 fw-500 text-white">mersintb@hs01.kep.tr</a>
+                                </li>
+                            </ul>
+                            <div b-i3fmylrvtf class="col-md-12 text-left pl-4">
+                                <h5 b-i3fmylrvtf class=" fw-600 mb-0  mt-2"> <u b-i3fmylrvtf>Sosyal Medya</u></h5>
+                                <div b-i3fmylrvtf class="row  mt-1">
+                                    <a b-i3fmylrvtf href="https://www.facebook.com/Mersin-Ticaret-Borsası-1660568680834074" target="_blank">
+                                        <img src="/images/icon/facebook.png" height="45px" class="pl-2 pr-2 mt-2">
+                                    </a>
+                                    <a b-i3fmylrvtf href="https://www.instagram.com/mersinticaretborsasi/" target="_blank">
+                                        <img src="/images/icon/instagram.png" height="45px" class="pl-2 pr-2 mt-2">
+                                    </a>
+                                    <a b-i3fmylrvtf href="https://twitter.com/mersintb" target="_blank"><img src="/images/icon/twitterX.png" height="45px" class="pl-2 pr-2 mt-2"></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+       
+            </div>
+        </div>
+        <div b-i3fmylrvtf class="col-12">
+            <div b-i3fmylrvtf class="row d-flex justify-content-center">
+                <div b-i3fmylrvtf class="col-1 mt-3  d-flex justify-content-center">
+                    <img src="/images/logo.png" alt="" class="mb-3 logo-css" style="max-width: 100px; object-fit: cover; height: 74%;" tabindex="0">
+                </div>
+                <div b-i3fmylrvtf class="col-xxl-3 col-xl-3 col-lg-3 col-12 mt-3 d-flex align-items-center ">
+                    Sitemizdeki yaz&#x131;, resim ve haberlerin her hakk&#x131; sakl&#x131;d&#x131;r, izinsiz ve kaynak g&#xF6;sterilmeden kullan&#x131;lamaz.
+                </div>
+                <div b-i3fmylrvtf class="col-xxl-5 col-xl-5 col-lg-5 col-12 mt-3 ">
+                    <h6 b-i3fmylrvtf class="d-flex justify-content-center"><b b-i3fmylrvtf> <u b-i3fmylrvtf> Banka Hesap Bilgileri</u></b></h6>
+                    <div b-i3fmylrvtf class="row justify-content-center align-items-center">
+
+                        <div b-i3fmylrvtf class="col-8">
+                            <p b-i3fmylrvtf><b b-i3fmylrvtf>HALKBANKASI T&#x130;CAR&#x130; : </b> <span b-i3fmylrvtf class="ml-1">TR63  0001 2001 3930 0016 1000 14</span></p>
+                        </div>
+                        <div b-i3fmylrvtf class="col-8">
+                            <p b-i3fmylrvtf><b b-i3fmylrvtf>AKBANK L&#x130;MAN <span b-i3fmylrvtf class="ml-5 pl-1">:</span></b> <span b-i3fmylrvtf class="ml-1">TR03  0004 6008 2488 8000 0010 81</span> </p>
+                        </div>
+
+                    </div>
+                </div>
+                <div b-i3fmylrvtf class="col-xxl-3 col-xl-3 col-lg-3 col-12 mt-3  d-flex justify-content-center align-items-center ">
+                    <img src="/images/akrdtsynborsalogo.png" class="mb-3 mr-3 logo-css height-60" tabindex="0" />
+                    <img src="/images/ssl-certificate.png" class="mb-3 logo-css height-60" />
+                </div>
+            </div>
+        </div>
+    </footer>
+    <div b-i3fmylrvtf id="cookieBanner" class="cookie-banner">
+        <p b-i3fmylrvtf>
+            Daha iyi bir deneyim için çerezleri kullanıyoruz. Detaylı bilgi için Çerez Politikamızı inceleyebilirsiniz.
+        </p>
+
+        <div b-i3fmylrvtf class="cookie-buttons">
+            <button b-i3fmylrvtf onclick="goPrivacy()">Çerez Politikalarımız</button>
+            <button b-i3fmylrvtf onclick="rejectCookies()">Reddet</button>
+            <button b-i3fmylrvtf onclick="acceptCookies()">Kabul Et</button>
+        </div>
+    </div>
+
+    <!-- Modal -->
+
+    <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/pdfmake/0.1.22/pdfmake.min.js"></script>
+    <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/0.4.1/html2canvas.min.js"></script>
+
+    <script src="/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="/js/main.js"></script>
+    <script src="/js/site.js?v=4q1jwFhaPaZgr8WAUSrux6hAuh0XDg9kPS3xIVq36I0"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-datepicker/1.3.0/js/bootstrap-datepicker.js"></script>
+    <script src="/lib/jquery/jquery.cookie.js"></script>
+    <script src="/lib/sweetalert/sweetalert.js"></script>
+
+
+
+
+
+    <script>
+        $(document).ready(function () {
+            if (!$.cookie('the_cookie2')) {
+                $('#myModal').modal('show');
+            }
+
+            $('#myModal').on('hidden.bs.modal', function () {
+                // do something…
+                $.cookie('the_cookie2', '1', { path: '/' });
+            });
+        });
+
+        function git() {
+            var hedefDiv = document.getElementById('homeFaydaliLinkler3');
+            hedefDiv.scrollIntoView({ behavior: 'smooth' });
+        }
+
+
+     function gitAnket() {
+            var hedefDiv = document.getElementById('homeAnketler');
+            hedefDiv.scrollIntoView({ behavior: 'smooth' });
+        }
+
+
+
+    </script>
+
+
+    <script>
+        function mailListesiKaydet() {
+
+            var mailAd = $("#mailAdSoyad").val();
+            var mailEposta = $("#mailEposta").val();
+            var model = { AdSoyad: mailAd, Eposta: mailEposta };
+            $.ajax({
+                url: "MailListesiKaydet",
+                type: 'POST',
+                data: model,
+                dataType: 'json',
+                success: function (result) {
+                    Swal.fire({
+                        position: 'top-end',
+                        icon: 'success',
+                        title: 'Kaydedildi',
+                        showConfirmButton: false,
+                        timer: 1500
+                    })
+
+                },
+                error: function () {
+                    Swal.fire({
+                        position: 'top-end',
+                        icon: 'error',
+                        title: 'Hata',
+                        showConfirmButton: false,
+                        timer: 1500
+                    })
+                }
+            });
+
+        }
+    </script>
+    <script>
+        function acceptCookies() {
+            localStorage.setItem("cookieConsent", "accepted");
+            document.getElementById("cookieBanner").style.display = "none";
+        }
+
+        function rejectCookies() {
+            localStorage.setItem("cookieConsent", "rejected");
+            document.getElementById("cookieBanner").style.display = "none";
+        }
+
+        function goPrivacy() {
+            window.location.href = '/Home/Privacy';
+        }
+
+        // Sayfa açılınca kontrol
+        window.onload = function () {
+            var consent = localStorage.getItem("cookieConsent");
+            if (consent) {
+                document.getElementById("cookieBanner").style.display = "none";
+            }
+        }
+    </script>
+
+    
+</body>
+</html>
