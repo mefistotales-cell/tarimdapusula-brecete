@@ -1,36 +1,49 @@
 /* Çukurova Defteri reklam yerleri.
    Otomatik reklamlar, sayfa başlığındaki AdSense koduyla çalışır.
-   Elle birim ancak AdSense panelinde alınan yuva numarası (data-ad-slot) buraya yazılırsa eklenir.
-   Boş numarayla kutu basılmaz; kırık boş birim durmaz. */
+   Elle birimler:
+   yazı içi 9577345685 (in-article, fluid),
+   yazı sonu 5829672365 (Multiplex, autorelaxed),
+   ana sayfa bölüm arası ve geniş ekran yan sütun 4252866815 (görüntülü, auto).
+   Boş numarayla kutu basılmaz. */
 (function (g) {
   'use strict';
   var MUSTERI = 'ca-pub-1162439998965680';
-  /* Mustafa AdSense'te reklam birimi oluşturunca aşağıdaki alanlara yuva numaralarını yazın. */
   var SLOTLAR = {
-    yaziIci: '',
-    yaziSonu: '',
-    anasayfaAralik: '',
-    kenar: ''
+    yaziIci: '9577345685',
+    yaziSonu: '5829672365',
+    anasayfaAralik: '4252866815',
+    kenar: '4252866815'
   };
 
-  function kutu(slot, extraClass) {
+  function kutu(slot, extraClass, bicim) {
     if (!slot) return null;
+    bicim = bicim || 'auto';
     var wrap = document.createElement('div');
     wrap.className = 'reklam-alani' + (extraClass ? ' ' + extraClass : '');
     wrap.setAttribute('aria-label', 'Reklam');
+    if (bicim === 'autorelaxed') wrap.style.minHeight = '250px';
     var ins = document.createElement('ins');
     ins.className = 'adsbygoogle';
-    ins.setAttribute('style', 'display:block');
     ins.setAttribute('data-ad-client', MUSTERI);
     ins.setAttribute('data-ad-slot', slot);
-    ins.setAttribute('data-ad-format', 'auto');
-    ins.setAttribute('data-full-width-responsive', 'true');
+    if (bicim === 'in-article') {
+      ins.setAttribute('style', 'display:block; text-align:center;');
+      ins.setAttribute('data-ad-layout', 'in-article');
+      ins.setAttribute('data-ad-format', 'fluid');
+    } else if (bicim === 'autorelaxed') {
+      ins.setAttribute('style', 'display:block');
+      ins.setAttribute('data-ad-format', 'autorelaxed');
+    } else {
+      ins.setAttribute('style', 'display:block');
+      ins.setAttribute('data-ad-format', 'auto');
+      ins.setAttribute('data-full-width-responsive', 'true');
+    }
     wrap.appendChild(ins);
     return wrap;
   }
 
-  function yerlestir(hedef, slot, konum, extraClass) {
-    var el = kutu(slot, extraClass);
+  function yerlestir(hedef, slot, konum, extraClass, bicim) {
+    var el = kutu(slot, extraClass, bicim);
     if (!el || !hedef) return false;
     var ust = hedef.parentNode;
     if (!ust) return false;
@@ -49,11 +62,11 @@
     if (govde && SLOTLAR.yaziIci) {
       var ps = govde.querySelectorAll(':scope > p');
       var idx = ps.length >= 3 ? 2 : (ps.length >= 2 ? 1 : -1);
-      if (idx >= 0) yerlestir(ps[idx], SLOTLAR.yaziIci, 'after', 'reklam-yazi-ici');
+      if (idx >= 0) yerlestir(ps[idx], SLOTLAR.yaziIci, 'after', 'reklam-yazi-ici', 'in-article');
     }
     if (SLOTLAR.yaziSonu) {
       var hedef = yazi.querySelector('.kaynaklar') || yazi.querySelector('.paylas');
-      if (hedef) yerlestir(hedef, SLOTLAR.yaziSonu, 'before', 'reklam-yazi-sonu');
+      if (hedef) yerlestir(hedef, SLOTLAR.yaziSonu, 'before', 'reklam-yazi-sonu', 'autorelaxed');
     }
     if (SLOTLAR.kenar && window.matchMedia && window.matchMedia('(min-width: 1200px)').matches) {
       var kap = yazi.closest('.kap') || yazi.parentNode;
