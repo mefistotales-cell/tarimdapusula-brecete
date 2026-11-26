@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-11-25",
+  "guncelleme": "2026-11-26",
   "yazilar": [
     {
       "id": "2026-11-25-arastirma-pestisit-ambalaj-ve-su",
@@ -2908,36 +2908,108 @@
   },
   "videolar": [
     {
-      "id": "IErJaFSxdIA",
+      "id": "B5aJ6IZO3vg",
       "tur": "video",
-      "baslik": "Yem Faturasında Vergi Neden Sıfır? | Karaca Ailesi 1. Bölüm"
+      "baslik": "Tarlada 4 Lira, Markette 42: Limonun Hesabı | Sofradan Tarlaya #1"
     },
     {
-      "id": "9wCx3UW6xbQ",
+      "id": "dRzq1ViFFEM",
       "tur": "video",
-      "baslik": "Faturayı Yapay Zekâyla Okutup Luca'ya Aktarmak"
+      "baslik": "Çukurova'yı Kim Ekecek? Yaşlanan Çiftçi, Küçülen Tarım, Umut Veren Gençler | Tarladan Markete #4"
     },
     {
-      "id": "A40sUQup0xU",
-      "tur": "shorts",
-      "baslik": "Matrah nedir, Katma Değer Vergisi nasıl hesaplanır?"
+      "id": "XWK63WMRySo",
+      "tur": "video",
+      "baslik": "Çiftçi Neden Her Yıl Biraz Daha Fakirleşiyor? Kredi, Faiz ve Satılık Tarla | Tarladan Markete #3"
     },
     {
-      "id": "nSZ8kBA0v_g",
-      "tur": "shorts",
-      "baslik": "Faturayı yapay zekâya satır satır böyle okut"
+      "id": "_InYjVJvOJA",
+      "tur": "video",
+      "baslik": "Buğdayın Fiyatı Maliyeti Karşılıyor mu? Rekor Soya İthalatı | Tarladan Markete #2"
     },
     {
-      "id": "r4a633HSsNU",
-      "tur": "shorts",
-      "baslik": "Yapay zekânın okuduğu faturayı kendin kontrol et"
+      "id": "Rh20bkTjI1U",
+      "tur": "video",
+      "baslik": "Limon Dalda 5 Lira, Markette 100: Ürün Neden Değerinde Satılmıyor? | Tarladan Markete #1"
     }
   ],
   "videoListeleri": [
     {
-      "ad": "Çiftçi sorunları",
-      "aciklama": "Faiz, borç, fiyat ve ithalat: tarlanın derdi kısa videolarla.",
+      "ad": "Sofradan Tarlaya",
+      "aciklama": "Zeynep şehre döndü: market rafındaki fiyatın ve evdeki israfın tarladaki hesabı.",
       "videolar": [
+        {
+          "id": "B5aJ6IZO3vg",
+          "tur": "video",
+          "baslik": "Tarlada 4 Lira, Markette 42: Limonun Hesabı | Sofradan Tarlaya #1"
+        },
+        {
+          "id": "fC1YOhKvjr4",
+          "tur": "shorts",
+          "baslik": "Tarlada 4 Lira, Markette 42 Lira: Aradaki Farkı Kim Ödüyor?"
+        },
+        {
+          "id": "KhQnlaDbNak",
+          "tur": "shorts",
+          "baslik": "Evde En Çok Ne Çöpe Gidiyor? Her Gün 4,7 Milyon Ekmek"
+        }
+      ]
+    },
+    {
+      "ad": "Hikâyemiz",
+      "aciklama": "Hüseyin Dede ile Zeynep'in hikâyesi: Tarladan Markete.",
+      "videolar": [
+        {
+          "id": "dRzq1ViFFEM",
+          "tur": "video",
+          "baslik": "Çukurova'yı Kim Ekecek? Yaşlanan Çiftçi, Küçülen Tarım, Umut Veren Gençler | Tarladan Markete #4"
+        },
+        {
+          "id": "XWK63WMRySo",
+          "tur": "video",
+          "baslik": "Çiftçi Neden Her Yıl Biraz Daha Fakirleşiyor? Kredi, Faiz ve Satılık Tarla | Tarladan Markete #3"
+        },
+        {
+          "id": "_InYjVJvOJA",
+          "tur": "video",
+          "baslik": "Buğdayın Fiyatı Maliyeti Karşılıyor mu? Rekor Soya İthalatı | Tarladan Markete #2"
+        },
+        {
+          "id": "Rh20bkTjI1U",
+          "tur": "video",
+          "baslik": "Limon Dalda 5 Lira, Markette 100: Ürün Neden Değerinde Satılmıyor? | Tarladan Markete #1"
+        }
+      ]
+    },
+    {
+      "ad": "Çiftçi sorunları",
+      "aciklama": "Faiz, borç, fiyat, destek ve ithalat: tarlanın derdi kısa videolarla.",
+      "videolar": [
+        {
+          "id": "n-1RyL7dkUM",
+          "tur": "shorts",
+          "baslik": "Limon 8 Liraya Mal Oluyor, Tüccar 4 Lira Veriyor"
+        },
+        {
+          "id": "Vc1oaeSuPaI",
+          "tur": "shorts",
+          "baslik": "Dede İnanmadı: Portakalın Şekerini Kesmeden Ölçüyorlar"
+        },
+        {
+          "id": "DVYzRdqxi9w",
+          "tur": "shorts",
+          "baslik": "Kanun \"yüzde 1\" diyor, çiftçiye giden binde 2,3 | Tarım destekleri"
+        },
+        {
+          "id": "DCX9szsWmBc",
+          "tur": "shorts",
+          "baslik": "Toprağı Kim Ekecek? Çiftçi Yaşlanıyor, Tarım Küçülüyor"
+        },
+        {
+          "id": "W7dBvIhYLCw",
+          "tur": "shorts",
+          "baslik": "72 Yaşında Güneş Paneli: Mazot Yerine Güneşle Sulama"
+        },
         {
           "id": "k7FQD-Niw7M",
           "tur": "shorts",
@@ -2972,32 +3044,6 @@
           "id": "E6E-NBmLFqA",
           "tur": "shorts",
           "baslik": "Sofrada Görmezsin Ama Her Gün Yersin: Mısır ve Soya"
-        }
-      ]
-    },
-    {
-      "ad": "Hikâyemiz",
-      "aciklama": "Hüseyin Dede ile Zeynep'in hikâyesi: Tarladan Markete.",
-      "videolar": [
-        {
-          "id": "Rh20bkTjI1U",
-          "tur": "video",
-          "baslik": "Limon Dalda 5 Lira, Markette 100: Ürün Neden Değerinde Satılmıyor? | Tarladan Markete #1"
-        },
-        {
-          "id": "_InYjVJvOJA",
-          "tur": "video",
-          "baslik": "Buğdayın Fiyatı Maliyeti Karşılıyor mu? Rekor Soya İthalatı | Tarladan Markete #2"
-        },
-        {
-          "id": "XWK63WMRySo",
-          "tur": "video",
-          "baslik": "Çiftçi Neden Her Yıl Biraz Daha Fakirleşiyor? Kredi, Faiz ve Satılık Tarla | Tarladan Markete #3"
-        },
-        {
-          "id": "rtL7K78JRAQ",
-          "tur": "video",
-          "baslik": "Bu Günü Yaşamadan Önce İzle!"
         }
       ]
     }
