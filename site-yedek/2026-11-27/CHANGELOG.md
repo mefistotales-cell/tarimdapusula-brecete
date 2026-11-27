@@ -30,3 +30,13 @@ Yalnızca `haber/icerik.json` yüklendi. `index.html` ve `tarimda-pusula.html` d
 ## Yayımlanmayan taslaklar
 
 Bugün sitede bir köşe yazısı (narenciye) zaten yayında olduğu için yeni haber taslakları canlı `icerik.json` dosyasına eklenmedi. Taslaklar: `../taslak/`.
+
+## 27 Kasım 2026 (öğleden önce) — iki haber yayını
+
+Mustafa'nın onayıyla iki taslak canlı `haber/icerik.json` dosyasına eklendi. Yalnızca bu dosya yüklendi. Borsa tablosu ve narenciye köşe yazısı duruyor. Sitemap, URL ve yönlendirme değişmedi.
+
+- `2026-11-27-tigem-dalaman-narenciye-satisi` (Yapılması Gerekenler) — 27 Kasım bloğunun başına
+- `2026-11-25-adana-ciftciler-birligi-10-madde` (Sorunlar) — 25 Kasım bloğunun başına
+
+Canlı: https://www.cukurovadefteri.com/yazi.html?id=2026-11-27-tigem-dalaman-narenciye-satisi
+Canlı: https://www.cukurovadefteri.com/yazi.html?id=2026-11-25-adana-ciftciler-birligi-10-madde

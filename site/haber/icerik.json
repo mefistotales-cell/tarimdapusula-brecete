@@ -2,6 +2,34 @@
   "guncelleme": "2026-11-27",
   "yazilar": [
     {
+      "id": "2026-11-27-tigem-dalaman-narenciye-satisi",
+      "tur": "haber",
+      "tarih": "2026-11-27",
+      "yer": "Dalaman, Muğla",
+      "etiket": "Yapılması Gerekenler",
+      "kategori": "yapilmasi-gerekenler",
+      "baslik": "TİGEM Dalaman 1 Aralık'ta 2.730 ton narenciyeyi tofur olarak satışa çıkarıyor",
+      "ozet": "Adana Ticaret Borsası 27 Kasım 2026'da duyurdu: TİGEM Dalaman Tarım İşletmesi, 2026 yılı üretimi tahmini 1.970 ton portakal, 40 ton mandarin ve 720 ton greyfurtu 1 Aralık Salı günü saat 14.00'te pazarlık usulü ve tofur olarak satacak. Resmi ilandaki muhammen fiyat portakalda 9,00, mandarin ve kırmızı greyfurtta 7,00 lira/kg.",
+      "govde": [
+        "Adana Ticaret Borsası 27 Kasım 2026'da üyelerine, Tarım İşletmeleri Genel Müdürlüğüne bağlı Dalaman Tarım İşletmesi Müdürlüğünün 1 Aralık 2026 Salı günü saat 14.00'te narenciye satışı yapacağını duyurdu. Satış, işletmenin ihale salonunda, Alım-Satım ve İhale Komisyonu huzurunda, pazarlık usulüyle ve partiler halinde yapılacak.",
+        "Resmi ilana göre satılacak ürün 2026 yılı üretimi, tahmini 1.970 ton portakal, 40 ton mandarin ve 720 ton greyfurt; toplam 2.730 ton. Satış tofur olarak, yani tahmini miktar üzerinden, ağaçtaki mahsul için yapılıyor. İlanın 6. maddesi miktarların tahmini olduğunu, ürün eksik kalırsa alıcının işletmeden hak talep edemeyeceğini, fazla çıkarsa idarenin de fark istemeyeceğini yazıyor.",
+        "İlandaki muhammen fiyat Washington ve Nevelina portakal partilerinde 9,00 lira/kg, Clemantin mandarin ile kırmızı greyfurt (Star Ruby ve Rio Red) partilerinde 7,00 lira/kg. Genel toplam tahmini tutar 23.050.000 lira olarak yazılmış. Bu rakamlar ihale başlangıç değeridir, gerçekleşen satış fiyatı değildir.",
+        "İhaleye katılacak gerçek veya tüzel kişilerin tebligat adresi, geçici teminat ve imza belgelerini, üzerine isim ve ihale konusu yazılmış bir zarfla, en geç ihale saatine kadar işletme genel evrak servisine teslim etmesi gerekiyor. Geçici teminat tahmin edilen bedelin yüzde 5'i, kesin teminat ihale bedelinin yüzde 10'u. İlan, mal bedelinin peşin ödenebileceğini; satış tutarının yüzde 25'i peşin, kalan yüzde 75'i için banka teminat mektubu verilmesi şartıyla sözleşme tarihinden itibaren 30, 60 ve 90 gün vadeli üç eşit taksit de uygulanabileceğini belirtiyor.",
+        "Duyuruda bu ihalenin 2886 sayılı Devlet İhale Kanunu ile 4734 sayılı Kamu İhale Kanunu'na tabi olmadığı, TİGEM Alım Satım ve İhale Yönetmeliği esaslarına göre yapılacağı yazılı. Şartname işletmede, TİGEM'in internet sayfasında, İzmir, Muğla, Antalya ve Mersin ticaret borsalarında ve ilgili ihracatçı birliklerinde görülebilir. İhale Muğla'nın Dalaman ilçesinde; Adana Borsası duyuruyu üyelerine iletti."
+      ],
+      "kaynaklar": [
+        {
+          "ad": "Adana Ticaret Borsası, Dalaman TİGEM Narenciye Satışı duyurusu (27 Kasım 2026)",
+          "url": "https://adanatb.org.tr/duyurular/ihale-duyurusu/dalaman-tigem-narenciye-satisi-4/"
+        },
+        {
+          "ad": "TİGEM Dalaman Tarım İşletmesi Müdürlüğü, Muhtelif Narenciye Satış İlanı (1 Aralık 2026 ihalesi)",
+          "url": "https://adanatb.org.tr/wp-content/uploads/2026/11/Ilan.pdf"
+        }
+      ],
+      "sonYazilar": true
+    },
+    {
       "id": "2026-11-27-narenciye-dalda-kaldi",
       "tur": "kose",
       "tarih": "2026-11-27",
@@ -464,6 +492,35 @@
         {
           "ad": "T.C. Tarım ve Orman Bakanlığı, Mersin'de Genel Müdürlüğümüzce Gübre Denetçisi Eğitimi Düzenlendi (24 Kasım 2026)",
           "url": "https://www.tarimorman.gov.tr/Haber/7399/Mersinde-Genel-Mudurlugumuzce-Gubre-Denetcisi-Egitimi-Duzenlendi"
+        }
+      ],
+      "sonYazilar": true
+    },
+    {
+      "id": "2026-11-25-adana-ciftciler-birligi-10-madde",
+      "tur": "haber",
+      "tarih": "2026-11-25",
+      "yer": "Çukurova",
+      "etiket": "Sorunlar",
+      "kategori": "sorunlar",
+      "baslik": "Adana Çiftçiler Birliği 10 madde açıkladı: kredi vadesi uzatılsın, borçlar yapılandırılsın, sulama takvimi yayınlansın",
+      "ozet": "Adana Çiftçiler Birliği Başkanı Mutlu Doğru, 25 Kasım 2026'da 10 maddelik talep listesi yayımladı. Birlik, birçok üründe satış fiyatının maliyetin altında kaldığını, sübvansiyonlu kredi vadesinin 24 aya çıkarılmasını ve Çukurova Kapalı Basınçlı Sulama Projesi için somut takvim açıklanmasını istedi.",
+      "govde": [
+        "Adana Çiftçiler Birliği Başkanı Mutlu Doğru, 25 Kasım 2026'da çiftçinin finansman, vergi, pazarlama ve altyapı taleplerini 10 başlıkta topladı. Ekonomim'in aynı gün yayımladığı habere göre Doğru, ilgili bakanlık ve kurumları ekim hazırlıkları başlamadan adım atmaya çağırdı.",
+        "Doğru'nun birlik adına aktardığı teşhis şöyle: geride kalan sezonda hava birçok üründe rekolteyi artırdı, ama üreticinin eline geçen fiyat pek çok üründe maliyetin altında kaldı. Çevredeki savaşların petrol fiyatına etkisiyle mazot ve gübre pahalandı; yüksek piyasa faizleri krediyi zorlaştırdı, iç talebin daralması ve dünya tarım ürünü fiyatlarının gerilemesi de üretici fiyatını bastırdı. Çiftçi mevcut borcunu öderken yeni sezonun tohumunu, gübresini ve mazotunu da finanse etmek zorunda, dedi.",
+        "Listenin ilk üç maddesi sübvansiyonlu krediye bakıyor. 2025 ve 2026'da kullandırılan 12 ay vadeli kredilerin, aynı faiz desteği korunarak bu yıla mahsus 24 aya uzatılması isteniyor. Doğru, bankanın kredi tahsis ücreti ile komisyonlarını 12. ayın sonunda tahsil etmesi şartını da bu talebe ekledi. Birliğe göre kararnamedeki düzenlemeye rağmen üst limitler dört yıldır artırılmamış; yeni bir kararnameyle bugünkü maliyetlere çekilmesi isteniyor. Krediye esas ürün bütçelerinin de sezon başından önce sahadan toplanacak güncel verilerle, girdi maliyeti ve enflasyon yansıtılarak yeniden hesaplanması talep ediliyor.",
+        "Vergi ve borç maddelerinde Doğru, tarımsal üretim yapan şirketler için kurumlar vergisinin yüzde 12,5'e indirilmesini olumlu bulduğunu, buna karşılık şahıs işletmesi veya adi ortaklık bünyesinde deftere tabi çiftçilerin yüzde 40'a kadar çıkan gelir vergisi oranlarına tabi olabildiğini söyledi. Bu farkın ek bir kararla giderilmesini Hazine ve Maliye Bakanlığından istedi. SGK, vergi, elektrik ve sulama birliği su borçlarının yapılandırılması, sübvansiyonlu kredide SGK ve vergi borcu olmaması şartının kaldırılması da listede. Mal varlığının tamamını mevcut kredilerine teminat gösterdiği için yeni finansman bulamayan üreticiler için Tarımsal Kredi Garanti Fonu kredisinin açıklanıp yıl sonundan önce kullandırılmaya başlanması isteniyor.",
+        "Birlik, mevsimlik tarım işçiliğinde yevmiye ve çalışma saatlerinin, Asgari Ücret Tespit Komisyonuna benzer bir mekanizmayla Çalışma ve Sosyal Güvenlik Bakanlığı ile Tarım ve Orman Bakanlığının koordinasyonunda belirlenmesini, işçi ödemelerinin işverenin beyan edip ödeyeceği uygun oranlı bir stopajla kayda alınmasını önerdi. Hal tarafında ise hale giriş zorunluluğunun kaldırılması, alış ve satış fiyatlarının dijital ortamda izlenebilmesi, hallerin soğuk hava deposu olan ve yaş meyve-sebzeyle birlikte diğer tarımsal ve hayvansal ürünlerin de satılabildiği tesislere dönüştürülmesi talep edildi.",
+        "Altyapı maddelerinde Adana, Mersin ve Hatay'ın Kars üzerinden Demir İpek Yolu'na bağlanması isteniyor. Doğru, soğutuculu konteynerle narenciye ve diğer yaş meyve-sebzelerin Rusya ve Ukrayna'ya deniz yoluna alternatifle, Azerbaycan, Özbekistan, Türkmenistan, Kazakistan ve Çin'e de daha kısa sürede ulaştırılabileceğini savundu. Çukurova Kapalı Basınçlı Sulama Projesi için de yapım takviminin kamuoyuyla paylaşılmasını, bu takvime uygun ödenek ayrılmasını ve çalışmaya başlanmasını istedi. Çağrının sonunda, finansman ve borç kararlarının ekim hazırlıkları başlamadan alınmasını, sulama ve demiryolu yatırımları için somut bir takvim açıklanmasını tekrarladı."
+      ],
+      "kaynaklar": [
+        {
+          "ad": "Ekonomim, Çiftçiler devletten 10 maddelik destek talebinde bulundu (25 Kasım 2026)",
+          "url": "https://www.ekonomim.com/sehirler/ciftciler-devletten-10-maddelik-destek-talebinde-bulundu-haberi-933262"
+        },
+        {
+          "ad": "ObjektifA, Doğru, üreticinin beklentilerini sıraladı (25 Kasım 2026)",
+          "url": "https://www.objektifa.com/haber/dogru-ureticinin-beklentilerini-siraladi-25234.html"
         }
       ],
       "sonYazilar": true
