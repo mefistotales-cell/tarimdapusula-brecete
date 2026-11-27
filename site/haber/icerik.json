@@ -3521,13 +3521,13 @@
     }
   ],
   "borsa": {
-    "guncelleme": "2026-11-26",
+    "guncelleme": "2026-11-27",
     "borsalar": [
       {
         "ad": "Adana Ticaret Borsası",
         "tarih": "Günlük işlem fiyatları, 26 Kasım 2026",
         "kaynak": "https://adanatb.org.tr/wp-content/uploads/2026/11/26112026.pdf",
-        "not": "Serbest piyasada buğday işlemi olmadı. Mısırın en düşük serbest piyasa fiyatı 14,60 lira oldu. TMO satırları 2026 alım fiyatıdır, günlük piyasa fiyatı değildir.",
+        "not": "27 Kasım günlük işlem fiyatları bülteni bu saatte henüz yayımlanmadı; tablodaki rakamlar 26 Kasım bültenine aittir. Serbest piyasada buğday işlemi olmadı. Mısırın en düşük serbest piyasa fiyatı 14,60 lira oldu. TMO satırları 2026 alım fiyatıdır, günlük piyasa fiyatı değildir.",
         "satirlar": [
           {
             "urun": "Buğday (2. sınıf, TÜRİB ort.)",
@@ -3593,63 +3593,57 @@
       },
       {
         "ad": "Konya Ticaret Borsası",
-        "tarih": "Elektronik satış salonu, 26 Kasım 2026",
+        "tarih": "Elektronik satış salonu, 27 Kasım 2026",
         "kaynak": "https://www.ktb.org.tr/anlikfiyat",
-        "not": "Satış salonu işlemleri 26 Kasım'da sona erdi. Ertesi gün yayımlanan resmi günlük bülten bu saatte henüz düşmedi; rakamlar borsanın aynı günkü anlık bülteninden alındı. Çavdar bu gün işlem görmedi.",
+        "not": "Rakamlar borsanın 27 Kasım anlık bülteninden, saat 11.34 (Europe/Istanbul) kontrolüyle alındı. Ertesi gün yayımlanan resmi günlük bülten bu saatte henüz düşmedi; satış salonu işlemleri devam ediyor olabilir. Beyaz sert buğday ve nohut bugün işlem görmedi. Kuru fasulye tek işlemle tescil edildi.",
         "satirlar": [
           {
             "urun": "Makarnalık buğday",
-            "enAz": "16,10",
-            "enCok": "19,63",
-            "ort": "17,17"
+            "enAz": "17,27",
+            "enCok": "17,65",
+            "ort": "17,45"
           },
           {
             "urun": "Kırmızı sert buğday",
-            "enAz": "15,90",
-            "enCok": "21,20",
-            "ort": "19,57"
-          },
-          {
-            "urun": "Beyaz sert buğday",
-            "enAz": "18,89",
-            "enCok": "23,25",
-            "ort": "21,48"
+            "enAz": "17,00",
+            "enCok": "21,36",
+            "ort": "18,87"
           },
           {
             "urun": "Diğer kırmızı buğday",
-            "enAz": "16,46",
-            "enCok": "18,50",
-            "ort": "17,28"
+            "enAz": "16,74",
+            "enCok": "19,22",
+            "ort": "17,70"
           },
           {
             "urun": "Diğer beyaz buğday",
-            "enAz": "17,10",
-            "enCok": "17,65",
-            "ort": "17,37"
+            "enAz": "17,31",
+            "enCok": "17,62",
+            "ort": "17,50"
           },
           {
             "urun": "Arpa",
-            "enAz": "14,85",
-            "enCok": "15,15",
-            "ort": "14,97"
+            "enAz": "14,75",
+            "enCok": "15,04",
+            "ort": "14,93"
           },
           {
             "urun": "Mısır",
-            "enAz": "10,06",
-            "enCok": "15,32",
-            "ort": "13,81"
-          },
-          {
-            "urun": "Nohut",
-            "enAz": "33,30",
-            "enCok": "33,30",
-            "ort": "33,30"
+            "enAz": "10,80",
+            "enCok": "15,30",
+            "ort": "13,60"
           },
           {
             "urun": "Kuru fasulye",
-            "enAz": "71,00",
-            "enCok": "71,00",
-            "ort": "71,00"
+            "enAz": "53,33",
+            "enCok": "53,33",
+            "ort": "53,33"
+          },
+          {
+            "urun": "Çavdar",
+            "enAz": "14,80",
+            "enCok": "14,80",
+            "ort": "14,80"
           }
         ]
       },
@@ -3657,7 +3651,7 @@
         "ad": "Polatlı Ticaret Borsası",
         "tarih": "TR Hububat Bülteni, 26 Kasım 2026, saat 14.00",
         "kaynak": "https://www.polatliborsa.org.tr/tr-hububat-bulteni/",
-        "not": "Fiyatlar borsanın 26 Kasım saat 14.00 tarihli resmi TR Hububat Bülteni'ndendir. 2. ve 3. derece kırmızı ekmeklik buğdayda az işlem vardı.",
+        "not": "Fiyatlar borsanın 26 Kasım saat 14.00 tarihli resmi TR Hububat Bülteni'ndendir. 27 Kasım bülteni resmi sayfada bu saatte henüz yayımlanmadı. 2. ve 3. derece kırmızı ekmeklik buğdayda az işlem vardı.",
         "satirlar": [
           {
             "urun": "Kırmızı ekmeklik buğday (2. derece)",
@@ -3719,7 +3713,7 @@
         "ad": "Mersin Ticaret Borsası",
         "tarih": "Mersin teslimi fiyatlar, 23 Kasım 2026",
         "kaynak": "https://mersintb.org.tr/gunlukFiyatlar/GUNLUK_FIYAT_LISTESI",
-        "not": "26 Kasım listesi borsanın sayfasında yayımlanmadı; duran liste 23 Kasım tarihli. Fiyatlar belirtilen standart analiz değerlerine göre Mersin teslimidir. Kaynakta 42.000 biçiminde yazılan tutarlar ton başına lira olup tabloda kilo başına çevrilmiştir.",
+        "not": "27 Kasım listesi borsanın sayfasında yayımlanmadı; duran liste 23 Kasım tarihli. Fiyatlar belirtilen standart analiz değerlerine göre Mersin teslimidir. Kaynakta 42.000 biçiminde yazılan tutarlar ton başına lira olup tabloda kilo başına çevrilmiştir.",
         "satirlar": [
           {
             "urun": "Buğday (Konya malları)",
