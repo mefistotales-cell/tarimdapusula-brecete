@@ -41,6 +41,18 @@
   var RSS_YOLU = '/haber/rss.xml';
   var HABER_HARITASI_YOLU = '/haber/haber-haritasi.xml';
   var BORSA_YOLU = '/borsa.html';
+  /* Çiftçinin Google'da en çok sorduğu sorulara cevap veren kalıcı yazılar (haber-seo/icerik-plani.md).
+   * seoBaslik yalnızca <title> içindir; sayfadaki H1 ve yapısal verideki başlık yazının kendi başlığıdır.
+   * seoBaslik'taki her rakam yazının gövdesinde geçer. Yazı silinirse satırı kendiliğinden atlanır. */
+  var REHBERLER = [
+    { id: '2026-11-26-mazot-gubre-temel-destek-odeme', soru: 'Mazot ve gübre desteği ne zaman yatacak, ne kadar?', seoBaslik: 'Mazot ve gübre desteği 2026 ne zaman yatacak? Temel destek dekara 367 TL' },
+    { id: '2026-11-24-temel-destek-367-lira', soru: '2026 temel destek dekar başına ne kadar?', seoBaslik: 'Temel destek 2026: dekara 367 TL, buğday ve mısırda 477,10 TL, pamukta 825,75 TL' },
+    { id: '2026-11-26-cks-kaydi-2027-son-basvuru', soru: 'ÇKS kaydı nasıl yapılır, son gün ne zaman?', seoBaslik: 'ÇKS kaydı nasıl yapılır, hangi belgeler gerekir? 2027 için son gün 31 Aralık' },
+    { id: '2026-11-24-mustahsil-makbuzu-tescil', soru: 'Müstahsil makbuzunda kesinti (stopaj) oranı kaç?', seoBaslik: 'Müstahsil makbuzu stopaj oranları: borsada tescilli yüzde 2, tescilsiz yüzde 4' },
+    { id: '2026-11-24-b-recete-kayit-sart', soru: 'B-Reçete nedir, hangi ilaçlar reçeteye bağlı?', seoBaslik: 'B-Reçete nedir? Reçete zorunlu 5 etken madde ve Bakanlık kaydı şartı' },
+    { id: '2026-11-26-tmo-urun-bedeli-ne-zaman-odenir', soru: 'TMO ürün bedeli ne zaman yatar?' }
+  ];
+  var ISARET_SSS = 'sik-sorulanlar';
 
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
   function tarih(t) { var p = String(t || '').split('-'); return p.length === 3 ? (+p[2]) + ' ' + AYLAR[+p[1] - 1] + ' ' + p[0] : ''; }
@@ -216,8 +228,9 @@
       kurulus()
     ] };
 
+    var rehber = REHBERLER.filter(function (r) { return r.id === y.id && r.seoBaslik; })[0];
     var html = sablon;
-    html = basligiDegistir(html, y.baslik + ' | ' + SITE_ADI);
+    html = basligiDegistir(html, (rehber ? rehber.seoBaslik : y.baslik) + ' | ' + SITE_ADI);
     html = metaDegistir(html, 'description', aciklama);
     html = metaDegistir(html, 'og:type', 'article', true);
     html = metaDegistir(html, 'og:title', y.baslik, true);
@@ -291,6 +304,7 @@
     html = kabiDoldur(html, 'arastirma-listesi', arastirma.slice(0, 4).map(function (y, i) { return haberKarti(y, i === 0, 'Araştırma', true); }).join(''));
     html = kabiDoldur(html, 'akilli-tarla-listesi', teknoloji.slice(0, 4).map(function (y, i) { return haberKarti(y, i === 0, 'Akıllı Tarla'); }).join(''));
     html = html.replace(/\s*<noscript><p>Yazıları görmek için tarayıcınızda JavaScript'i açın\.<\/p><\/noscript>/, '');
+    html = sikSorulanlar(html, hepsi, bo);
     if (bo && (bo.borsalar || []).length) {
       html = kabiDoldur(html, 'borsa-tablolar', borsaTablolari(bo));
       html = kabiDoldur(html, 'borsa-guncel', 'Güncelleme: ' + esc(tarih(bo.guncelleme)) + ' · <a href="' + BORSA_YOLU + '">Tüm borsa fiyatları</a>');
@@ -302,6 +316,26 @@
     ] };
     html = basaEkle(html, sosyalMeta({ url: SITE + '/' }) + '\n' + jsonLd(ld));
     return html;
+  }
+
+  /* Ana sayfada borsa bölümünden önce "Çiftçinin sık sorduğu" kutusu. Betikler bu bölüme dokunmaz.
+   * Önceki çalıştırmanın eklediği kutu işaretlerinden bulunup yenisiyle değiştirilir. */
+  function sikSorulanlar(html, hepsi, bo) {
+    html = html.replace(new RegExp('<!-- ' + ISARET_SSS + ' -->[\\s\\S]*?<!-- /' + ISARET_SSS + ' -->\\n?', 'g'), '');
+    var kartlar = REHBERLER.map(function (r) {
+      var y = hepsi.filter(function (x) { return x.id === r.id; })[0];
+      if (!y) return '';
+      return '<article class="haber"><h3><a href="' + yaziYolu(y) + '">' + esc(r.soru) + '</a></h3><p class="ozet">' + esc(kisaAciklama(y.ozet, 170)) + '</p><p class="ara"><span class="etiket"><a href="' + katLink(y) + '">' + esc(katAd(y)) + '</a></span> · ' + esc(tarih(y.tarih)) + '</p></article>';
+    }).join('');
+    if (bo && (bo.borsalar || []).length) {
+      kartlar += '<article class="haber"><h3><a href="' + BORSA_YOLU + '">Borsada mısır, pamuk ve buğday kaç lira?</a></h3><p class="ozet">Adana, Konya, Polatlı ve Mersin ticaret borsalarının son resmi fiyatları, kaynağıyla. TL/kg.</p><p class="ara"><span class="etiket"><a href="' + BORSA_YOLU + '">Borsa</a></span> · ' + esc(tarih(bo.guncelleme)) + '</p></article>';
+    }
+    if (!kartlar) return html;
+    var bolum = '<!-- ' + ISARET_SSS + ' -->\n<section class="bolum" id="sik-sorulanlar" aria-labelledby="sss-baslik"><div class="kap"><div class="bolum-bas"><div><h2 id="sss-baslik">Çiftçinin sık sorduğu</h2><p>Destek ödemeleri, kayıtlar, vergi ve fiyatlar: kaynağıyla, güncel cevaplar.</p></div></div><div class="haber-izgara diger">' + kartlar + '</div></div></section>\n<!-- /' + ISARET_SSS + ' -->\n';
+    var hedef = html.search(/<section class="bolum borsa"/);
+    if (hedef < 0) hedef = html.search(/<\/main>/);
+    if (hedef < 0) return html; /* Şablon değişmişse kutu atlanır; yayın durmaz. */
+    return html.slice(0, hedef) + bolum + html.slice(hedef);
   }
 
   /* Borsa tabloları: haber/anasayfa.js ile aynı işaretleme. */
@@ -463,6 +497,8 @@
       'Son güncelleme: ' + guncelleme + '. Toplam ' + hepsi.length + ' yazı. Yazıların tamamı ' + SITE + '/yazi/<kimlik>.html adreslerinde, düz HTML olarak durur.', '',
       '## Bölümler', '',
       Object.keys(KATAD).map(function (id) { return '- [' + KATAD[id] + '](' + SITE + katYolu(id) + '): ' + KATOZET[id]; }).join('\n'), '',
+      '## Çiftçinin sık sorduğu', '',
+      REHBERLER.map(function (r) { var y = hepsi.filter(function (x) { return x.id === r.id; })[0]; return y ? '- [' + r.soru + '](' + SITE + yaziYolu(y) + '): ' + kisaAciklama(y.ozet, 200) : ''; }).filter(Boolean).join('\n'), '',
       '## Araştırma dizileri', '',
       sirala(arastirma).map(satir).join('\n'), '',
       '## Son yazılar', '',
