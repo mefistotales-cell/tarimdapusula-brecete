@@ -53,6 +53,9 @@
     { id: '2026-11-26-tmo-urun-bedeli-ne-zaman-odenir', soru: 'TMO ürün bedeli ne zaman yatar?' }
   ];
   var ISARET_SSS = 'sik-sorulanlar';
+  var HAKKIMIZDA_YOLU = '/hakkimizda.html';
+  var VARSAYILAN_YAZAR = { ad: 'Mustafa Saygı', id: SITE + '/hakkimizda.html#mustafa-saygi' };
+  var ILETISIM_EPOSTA = 'bilgi@cukurovadefteri.com'; /* KVKK sayfasında zaten açık olan adres. */
 
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
   function tarih(t) { var p = String(t || '').split('-'); return p.length === 3 ? (+p[2]) + ' ' + AYLAR[+p[1] - 1] + ' ' + p[0] : ''; }
@@ -158,14 +161,62 @@
     ].join('\n');
   }
   function kurulus() {
-    return { '@type': 'NewsMediaOrganization', '@id': SITE + '/#kurulus', 'name': SITE_ADI, 'url': SITE + '/', 'logo': { '@type': 'ImageObject', 'url': LOGO, 'width': 512, 'height': 512 }, 'sameAs': SOSYAL, 'address': { '@type': 'PostalAddress', 'addressLocality': 'Tarsus', 'addressRegion': 'Mersin', 'addressCountry': 'TR' } };
+    return { '@type': 'NewsMediaOrganization', '@id': SITE + '/#kurulus', 'name': SITE_ADI, 'url': SITE + '/', 'logo': { '@type': 'ImageObject', 'url': LOGO, 'width': 512, 'height': 512 }, 'sameAs': SOSYAL, 'address': { '@type': 'PostalAddress', 'addressLocality': 'Tarsus', 'addressRegion': 'Mersin', 'addressCountry': 'TR' },
+      'founder': { '@id': VARSAYILAN_YAZAR.id }, 'email': ILETISIM_EPOSTA, 'publishingPrinciples': SITE + HAKKIMIZDA_YOLU + '#ilkeler', 'correctionsPolicy': SITE + HAKKIMIZDA_YOLU + '#duzeltme', 'ethicsPolicy': SITE + HAKKIMIZDA_YOLU + '#ilkeler' };
+  }
+  /* Hakkımızda sayfası: yayının kim tarafından, nasıl yapıldığı. Yalnızca site sahibinin verdiği ve sitede zaten açık olan bilgiler. */
+  function hakkimizdaSayfasi(sablon, hepsi) {
+    var url = SITE + HAKKIMIZDA_YOLU;
+    var kaynakli = hepsi.filter(function (y) { return (y.kaynaklar || []).length; }).length;
+    var ic = '<div class="govde hakkimizda">' +
+      '<h2 id="mustafa-saygi">Mustafa Saygı</h2>' +
+      '<p>Çukurova Defteri\'ni Mustafa Saygı kurdu ve yazıyor. Tarımın içinden geliyor; çiftçinin derdini masa başından değil, sorunun doğduğu yerden, tarladan, bahçeden ve kurum kapısından biliyor. Bu yayını da o yüzden kurdu: sorunu kaynağıyla yazmak ve neyin değişmesi gerektiğini açıkça söylemek için.</p>' +
+      '<h2>Çukurova Defteri ne yapar?</h2>' +
+      '<p>Tarsus, Mersin merkezli bağımsız bir tarım yayınıdır. Çukurova ve Türkiye çiftçisinin gündemini izler: destek ödemeleri, mevzuat, girdi maliyetleri, ürün fiyatları, vergi ve evrak, B-Reçete, iklim ve tarımda yeni teknolojiler. Ticaret borsalarının fiyatlarını her gün yayımlar. Aynı konular <a href="' + SOSYAL[0] + '">YouTube kanalımızda</a> videoyla da anlatılır.</p>' +
+      '<h2 id="ilkeler">Nasıl çalışıyoruz?</h2>' +
+      '<p>Her yazıda bilginin nereden geldiği yazının sonundaki kaynak listesinde gösterilir: Resmî Gazete, Bakanlık ve il müdürlüğü duyuruları, ticaret borsası bültenleri, kurum açıklamaları ve araştırmalar. Şu an yayındaki ' + hepsi.length + ' yazının ' + kaynakli + '\'inde kaynak listesi var. Rakam ve tarih, kaynağında ne yazıyorsa o yazılır; bir bilgi henüz açıklanmadıysa "açıklanmadı" diye yazılır.</p>' +
+      '<p>Haber ile görüş ayrı tutulur. Görüş yazıları "Köşe yazıları" bölümünde ve yazarının adıyla yayımlanır. Vergi ve muhasebe yazıları eğitim amaçlıdır; kişiye özel durumlarda mali müşavire danışılmalıdır.</p>' +
+      '<h2 id="duzeltme">Hata ve düzeltme</h2>' +
+      '<p>Bir yazıda hata görürseniz <a href="mailto:' + ILETISIM_EPOSTA + '">' + ILETISIM_EPOSTA + '</a> adresine yazın. Doğrulanan hata yazının içinde düzeltilir.</p>' +
+      '<h2>İletişim</h2>' +
+      '<p>E-posta: <a href="mailto:' + ILETISIM_EPOSTA + '">' + ILETISIM_EPOSTA + '</a><br>Yaşadığınız bir sorunu haber yapmamızı istiyorsanız <a href="/#sorun">"Sorununu anlat" formunu</a> kullanın. Adınızı izniniz olmadan yayımlamıyoruz.<br>Kişisel verilerin işlenmesi: <a href="/kvkk.html">KVKK Aydınlatma Metni</a>.</p>' +
+      '</div>';
+    var ld = { '@context': 'https://schema.org', '@graph': [
+      { '@type': 'AboutPage', '@id': url, 'url': url, 'name': 'Hakkımızda | ' + SITE_ADI, 'inLanguage': 'tr-TR', 'isPartOf': { '@id': SITE + '/#site' }, 'about': { '@id': SITE + '/#kurulus' }, 'mainEntity': { '@id': VARSAYILAN_YAZAR.id } },
+      kisi(),
+      kurulus()
+    ] };
+    var html = sablon;
+    html = basligiDegistir(html, 'Hakkımızda: Mustafa Saygı ve Çukurova Defteri | ' + SITE_ADI);
+    html = metaDegistir(html, 'description', 'Çukurova Defteri\'ni tarımın içinden gelen Mustafa Saygı kurdu ve yazıyor. Tarsus merkezli bağımsız tarım yayını: nasıl çalışıyoruz, kaynak ve düzeltme ilkeleri, iletişim.');
+    html = betikKaldir(html, 'kategori');
+    html = basaEkle(html, sosyalMeta({ url: url }) + '\n' + jsonLd(ld) + '\n<style>.hakkimizda h2{margin-top:1.8em}</style>');
+    html = kabiDoldur(html, 'kat-yol', '<a href="/">Ana sayfa</a> · Hakkımızda');
+    html = kabiDoldur(html, 'kat-baslik', 'Hakkımızda');
+    html = kabiDoldur(html, 'kat-ozet', 'Tarımın içinden, sorunun kaynağından yazan bağımsız bir yayın.');
+    html = html.replace(/<div class="haber-izgara"( id="kat-liste")/, '<div class="yazi"$1');
+    html = kabiDoldur(html, 'kat-liste', ic);
+    html = kabiDoldur(html, 'guncel', '');
+    return html;
+  }
+  /* Yazar alanı boş ya da yayının adı yazılı olan yazılarda yazar, yayını kuran ve yazan Mustafa Saygı'dır
+   * (site sahibinin 29 Kasım 2026 talimatı). Başka bir kişi adı yazılıysa o kullanılır. */
+  function yazarAdi(y) {
+    var ad = (y.yazar || '').trim();
+    return !ad || ad === SITE_ADI ? VARSAYILAN_YAZAR.ad : ad;
   }
   function yazarNesnesi(y) {
-    var ad = (y.yazar || '').trim();
-    if (!ad || ad === SITE_ADI) return { '@id': SITE + '/#kurulus' };
+    var ad = yazarAdi(y);
+    if (ad === VARSAYILAN_YAZAR.ad) return { '@id': VARSAYILAN_YAZAR.id };
     return { '@type': 'Person', 'name': ad };
   }
-  function yazarAdi(y) { return (y.yazar || '').trim() || SITE_ADI; }
+  function kisi() {
+    return { '@type': 'Person', '@id': VARSAYILAN_YAZAR.id, 'name': VARSAYILAN_YAZAR.ad, 'url': SITE + HAKKIMIZDA_YOLU, 'jobTitle': 'Kurucu ve yazar', 'worksFor': { '@id': SITE + '/#kurulus' }, 'sameAs': SOSYAL, 'knowsAbout': ['Tarım', 'Çiftçi sorunları', 'Tarımsal destekler', 'Çukurova'] };
+  }
+  function yazarBag(y) {
+    var ad = yazarAdi(y);
+    return ad === VARSAYILAN_YAZAR.ad ? '<a href="' + HAKKIMIZDA_YOLU + '" rel="author">' + esc(ad) + '</a>' : esc(ad);
+  }
 
   /* Ana sayfa ve liste kartları: haber/anasayfa.js ile aynı biçim, sabit adreslerle. */
   function ara(y, varsayilan) {
@@ -189,7 +240,7 @@
     var bilgi = [y.kategori ? '<span class="etiket"><a href="' + katYolu(y.kategori) + '">' + esc(kat) + '</a></span>' : '<span class="etiket">' + esc(kat) + '</span>',
       '<time datetime="' + esc(y.tarih) + '">' + esc(tarih(y.tarih)) + '</time>'];
     if (y.yer) bilgi.push(esc(y.yer));
-    bilgi.push('Yazan: ' + esc(yazarAdi(y)));
+    bilgi.push('Yazan: ' + yazarBag(y));
     bilgi.push(okumaSuresi(y) + ' dk okuma');
     var paylas = encodeURIComponent(url);
     var video = y.video ? '<div class="yazi-video"><iframe src="https://www.youtube-nocookie.com/embed/' + encodeURIComponent(y.video) + '" title="' + esc(y.baslik) + '" allowfullscreen loading="lazy"></iframe></div>' : '';
@@ -225,7 +276,8 @@
         { '@type': 'ListItem', 'position': 1, 'name': 'Ana sayfa', 'item': SITE + '/' },
         { '@type': 'ListItem', 'position': 2, 'name': kat, 'item': SITE + (y.kategori ? katYolu(y.kategori) : '/') },
         { '@type': 'ListItem', 'position': 3, 'name': y.baslik } ] },
-      kurulus()
+      kurulus(),
+      kisi()
     ] };
 
     var rehber = REHBERLER.filter(function (r) { return r.id === y.id && r.seoBaslik; })[0];
@@ -450,13 +502,15 @@
     });
     /* Menüdeki "Borsa" bağlantısı sabit borsa sayfasına. */
     html = html.split('href="/#borsa"').join('href="' + BORSA_YOLU + '"');
+    /* Alt bilgideki "Bilgi" listesine Hakkımızda bağlantısı (bir kez). */
+    if (html.indexOf('href="' + HAKKIMIZDA_YOLU + '"') < 0) html = html.replace('<li><a href="/kvkk.html">KVKK</a></li>', '<li><a href="' + HAKKIMIZDA_YOLU + '">Hakkımızda</a></li>\n        <li><a href="/kvkk.html">KVKK</a></li>');
     var ilk = html.search(/<script src="\/haber\/(?:arsiv-kural|reklam|anasayfa|arsiv|kategori|yazi)\.js/);
     if (ilk < 0) throw new Error('Sayfa betiği bulunamadı');
     return html.slice(0, ilk) + '<script src="/haber/statik.js?v=' + surum + '" defer></script>\n' + html.slice(ilk);
   }
 
   function siteHaritasi(hepsi) {
-    var adresler = [SITE + '/', SITE + BORSA_YOLU, SITE + '/arsiv.html', SITE + '/tarimda-pusula.html', SITE + '/blog/tarimsal-yazilim-pilot-saha-testleri.html'];
+    var adresler = [SITE + '/', SITE + BORSA_YOLU, SITE + HAKKIMIZDA_YOLU, SITE + '/arsiv.html', SITE + '/tarimda-pusula.html', SITE + '/blog/tarimsal-yazilim-pilot-saha-testleri.html'];
     Object.keys(KATAD).forEach(function (id) { adresler.push(SITE + katYolu(id)); });
     hepsi.forEach(function (y) { adresler.push(SITE + yaziYolu(y)); });
     adresler.push(SITE + '/kvkk.html', SITE + '/cerezler.html', SITE + '/veri-guvenligi.html');
@@ -513,6 +567,7 @@
       hepsi.filter(function (y) { return !y.dizi; }).slice(0, 25).map(satir).join('\n'), '',
       '## Diğer', '',
       '- [Borsa fiyatları](' + SITE + BORSA_YOLU + '): Adana, Konya, Polatlı ve Mersin ticaret borsalarında mısır, pamuk, buğday ve arpa fiyatları, kaynağıyla; her gün güncellenir.',
+      '- [Hakkımızda](' + SITE + HAKKIMIZDA_YOLU + '): Kurucu ve yazar Mustafa Saygı; kaynak gösterme ve düzeltme ilkeleri, iletişim.',
       '- [Yazı arşivi](' + SITE + '/arsiv.html): Yedi günden eski bütün yazılar, ay ay.',
       '- [Tarımda Pusula](' + SITE + '/tarimda-pusula.html): Girdi maliyetleri, TMO ve borsa fiyatları, destekler.',
       '- [Site haritası](' + SITE + '/haber/yazilar-sitemap.txt)',
@@ -534,6 +589,7 @@
     Object.keys(KATAD).forEach(function (id) { cikti['kategori/' + id + '.html'] = kategoriSayfasi(katSablon, id, hepsi, icerik.guncelleme); });
     cikti['index.html'] = anaSayfa(htmlBetikleri(d['index.html'], surum), hepsi, bugun, icerik.borsa);
     if (icerik.borsa && (icerik.borsa.borsalar || []).length) cikti['borsa.html'] = borsaSayfasi(katSablon, icerik.borsa);
+    cikti['hakkimizda.html'] = hakkimizdaSayfasi(katSablon, hepsi);
     cikti['arsiv.html'] = arsivSayfasi(htmlBetikleri(d['arsiv.html'], surum), hepsi, bugun, icerik.guncelleme);
     cikti['yazi.html'] = noindexEkle(yaziSablon);
     cikti['kategori.html'] = noindexEkle(katSablon);

@@ -46,7 +46,7 @@ test('her yazı ve kategori için sabit sayfa üretir, metin ham HTML içindedir
   assert.ok(c['kategori/sorunlar.html'].includes('/yazi/2026-11-28-b.html'));
   const kose = JSON.parse(c['yazi/2026-11-28-b.html'].match(/ld\+json">(.*?)<\/script>/)[1])['@graph'][0];
   assert.strictEqual(kose['@type'], 'OpinionNewsArticle');
-  assert.deepStrictEqual(kose.author, [{ '@type': 'Person', name: 'Mustafa Saygı' }]);
+  assert.deepStrictEqual(kose.author, [{ '@id': 'https://www.cukurovadefteri.com/hakkimizda.html#mustafa-saygi' }]);
 });
 
 test('ana sayfa ve arşiv ham HTML\'de yazı bağlantısı taşır, noscript uyarısı kalkar', () => {
@@ -151,6 +151,27 @@ test('?id= şablonları noindex olur, sabit sayfalara noindex geçmez (ikinci ç
     assert.strictEqual(ikinci[yol], ilk[yol], yol + ' ikinci çalıştırmada değişmemeli');
   }
   assert.strictEqual(ikinci['yazi.html'].split('content="noindex, follow"').length - 1, 1, 'işaret çoğalmamalı');
+});
+
+test('yazar boşsa Mustafa Saygı, Hakkımızda sayfasına bağlanır; Hakkımızda sayfası ve alt bilgi bağlantısı üretilir', () => {
+  const kvkkli = Object.assign({}, dosyalar);
+  for (const p of ['yazi.html', 'kategori.html', 'index.html', 'arsiv.html']) kvkkli[p] = dosyalar[p].replace('</body>', '<ul><li><a href="/kvkk.html">KVKK</a></li></ul></body>');
+  const c = uret({ icerik, dosyalar: kvkkli, bugun: '2026-11-29' }).dosyalar;
+  const s = c['yazi/2026-11-29-a.html'];
+  assert.match(s, /Yazan: <a href="\/hakkimizda\.html" rel="author">Mustafa Saygı<\/a>/);
+  const g = JSON.parse(s.match(/ld\+json">(.*?)<\/script>/)[1])['@graph'];
+  assert.deepStrictEqual(g[0].author, [{ '@id': 'https://www.cukurovadefteri.com/hakkimizda.html#mustafa-saygi' }]);
+  assert.ok(g.some(x => x['@type'] === 'Person' && x.name === 'Mustafa Saygı'));
+  assert.match(c['yazi/2026-11-28-b.html'], /Yazan: <a href="\/hakkimizda\.html" rel="author">Mustafa Saygı<\/a>/);
+  assert.match(c['hakkimizda.html'], /<h2 id="mustafa-saygi">Mustafa Saygı<\/h2>/);
+  assert.match(c['hakkimizda.html'], /<link rel="canonical" href="https:\/\/www\.cukurovadefteri\.com\/hakkimizda\.html">/);
+  assert.match(c['hakkimizda.html'], /"@type":"AboutPage"/);
+  assert.strictEqual(s.split('href="/hakkimizda.html">Hakkımızda</a>').length - 1, 1, 'alt bilgi bağlantısı bir kez');
+  assert.match(c['haber/yazilar-sitemap.txt'], /\/hakkimizda\.html/);
+  assert.match(c['haber/rss.xml'], /<dc:creator>Mustafa Saygı<\/dc:creator>/);
+  const ikinci = uret({ icerik, dosyalar: Object.assign({}, kvkkli, { 'yazi.html': c['yazi.html'], 'kategori.html': c['kategori.html'] }), bugun: '2026-11-29' }).dosyalar;
+  assert.strictEqual(ikinci['yazi/2026-11-29-a.html'], s, 'ikinci çalıştırma aynı');
+  assert.strictEqual(ikinci['hakkimizda.html'], c['hakkimizda.html']);
 });
 
 test('meta açıklama 160 karakteri geçmez, sayılardaki noktada bölünmez', () => {
