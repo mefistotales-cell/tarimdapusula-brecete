@@ -40,6 +40,7 @@
   var INDEXNOW_ANAHTAR = '304ac7f3048b8f8f89041ce19ff2ebf9';
   var RSS_YOLU = '/haber/rss.xml';
   var HABER_HARITASI_YOLU = '/haber/haber-haritasi.xml';
+  var BORSA_YOLU = '/borsa.html';
 
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
   function tarih(t) { var p = String(t || '').split('-'); return p.length === 3 ? (+p[2]) + ' ' + AYLAR[+p[1] - 1] + ' ' + p[0] : ''; }
@@ -262,7 +263,7 @@
     return html;
   }
 
-  function anaSayfa(sablon, hepsi, bugun) {
+  function anaSayfa(sablon, hepsi, bugun, bo) {
     var dunya = hepsi.filter(function (y) { return y.kategori === 'dunyadan'; });
     var arastirma = hepsi.filter(function (y) { return y.kategori === 'arastirma'; });
     var teknoloji = hepsi.filter(function (y) { return y.kategori === 'teknoloji'; });
@@ -290,12 +291,58 @@
     html = kabiDoldur(html, 'arastirma-listesi', arastirma.slice(0, 4).map(function (y, i) { return haberKarti(y, i === 0, 'Araştırma', true); }).join(''));
     html = kabiDoldur(html, 'akilli-tarla-listesi', teknoloji.slice(0, 4).map(function (y, i) { return haberKarti(y, i === 0, 'Akıllı Tarla'); }).join(''));
     html = html.replace(/\s*<noscript><p>Yazıları görmek için tarayıcınızda JavaScript'i açın\.<\/p><\/noscript>/, '');
+    if (bo && (bo.borsalar || []).length) {
+      html = kabiDoldur(html, 'borsa-tablolar', borsaTablolari(bo));
+      html = kabiDoldur(html, 'borsa-guncel', 'Güncelleme: ' + esc(tarih(bo.guncelleme)) + ' · <a href="' + BORSA_YOLU + '">Tüm borsa fiyatları</a>');
+    }
     var ld = { '@context': 'https://schema.org', '@graph': [
       kurulus(),
       { '@type': 'WebSite', '@id': SITE + '/#site', 'url': SITE + '/', 'name': SITE_ADI, 'inLanguage': 'tr-TR', 'publisher': { '@id': SITE + '/#kurulus' },
         'description': 'Tarımdaki sorunları ve hayata geçmesi gereken konuları kaynağıyla yazan bağımsız tarım yayını. Tarsus, Mersin.' }
     ] };
     html = basaEkle(html, sosyalMeta({ url: SITE + '/' }) + '\n' + jsonLd(ld));
+    return html;
+  }
+
+  /* Borsa tabloları: haber/anasayfa.js ile aynı işaretleme. */
+  function borsaTablolari(bo) {
+    var tl = function (v) { return v == null || v === '' ? '–' : esc(v); };
+    return (bo.borsalar || []).map(function (b) {
+      var ortVar = (b.satirlar || []).some(function (s) { return s.ort; });
+      return '<div class="borsa-kart"><h3>' + esc(b.ad) + '</h3><p class="ara">' + esc(b.tarih || '') + '</p>' +
+        '<table><thead><tr><th scope="col">Ürün</th><th scope="col" class="sayi">En düşük</th><th scope="col" class="sayi">En yüksek</th>' + (ortVar ? '<th scope="col" class="sayi">Ortalama</th>' : '') + '</tr></thead><tbody>' +
+        (b.satirlar || []).map(function (s) {
+          return '<tr><td>' + esc(s.urun) + '</td><td class="sayi">' + tl(s.enAz) + '</td><td class="sayi">' + tl(s.enCok) + '</td>' + (ortVar ? '<td class="sayi"><b>' + tl(s.ort) + '</b></td>' : '') + '</tr>';
+        }).join('') + '</tbody></table>' +
+        '<p class="borsa-kaynak">TL/kg · Kaynak: <a href="' + esc(b.kaynak) + '" target="_blank" rel="noopener nofollow">' + esc(b.ad) + '</a>' + (b.not ? ' · ' + esc(b.not) : '') + '</p></div>';
+    }).join('');
+  }
+  /* "Adana ticaret borsası mısır fiyatları", "pamuk fiyatı" gibi aramalar için sabit borsa sayfası. */
+  function borsaSayfasi(sablon, bo) {
+    var url = SITE + BORSA_YOLU;
+    var adlar = (bo.borsalar || []).map(function (b) { return b.ad.replace(' Ticaret Borsası', ''); });
+    var baslik = 'Borsa fiyatları: ' + adlar.join(', ') + ' (' + tarih(bo.guncelleme) + ')';
+    var urunler = ['mısır', 'pamuk', 'buğday', 'arpa', 'ayçiçeği'].filter(function (u) { return JSON.stringify(bo).toLocaleLowerCase('tr').indexOf(u) >= 0; });
+    var aciklama = kisaAciklama(adlar.join(', ') + ' ticaret borsalarında ' + urunler.join(', ') + ' fiyatları: en düşük, en yüksek ve ortalama TL/kg. Son güncelleme ' + tarih(bo.guncelleme) + '.');
+    var ozet = 'Adana, Konya, Polatlı ve Mersin ticaret borsalarının son yayımlanan resmi fiyatları, kaynağıyla. Fiyatlar TL/kg; her tablonun altında bültenin tarihi ve bağlantısı vardır. Son güncelleme: ' + tarih(bo.guncelleme) + '.';
+    var ld = { '@context': 'https://schema.org', '@graph': [
+      { '@type': 'WebPage', '@id': url, 'url': url, 'name': baslik, 'description': aciklama, 'inLanguage': 'tr-TR', 'dateModified': bo.guncelleme, 'isPartOf': { '@id': SITE + '/#site' }, 'publisher': { '@id': SITE + '/#kurulus' } },
+      { '@type': 'BreadcrumbList', 'itemListElement': [
+        { '@type': 'ListItem', 'position': 1, 'name': 'Ana sayfa', 'item': SITE + '/' },
+        { '@type': 'ListItem', 'position': 2, 'name': 'Borsa fiyatları' } ] }
+    ] };
+    var html = sablon;
+    html = basligiDegistir(html, baslik + ' | ' + SITE_ADI);
+    html = metaDegistir(html, 'description', aciklama);
+    html = betikKaldir(html, 'kategori');
+    html = basaEkle(html, sosyalMeta({ url: url }) + '\n' + jsonLd(ld));
+    html = kabiDoldur(html, 'kat-yol', '<a href="/">Ana sayfa</a> · Borsa fiyatları');
+    html = kabiDoldur(html, 'kat-baslik', esc('Borsa fiyatları: mısır, pamuk, buğday'));
+    html = kabiDoldur(html, 'kat-ozet', esc(ozet));
+    /* Kategori ızgarası yerine borsa ızgarası (iç içe ızgara tabloları dar sütuna sıkıştırıyor). */
+    html = html.replace(/<div class="haber-izgara"( id="kat-liste")/, '<div class="borsa-izgara"$1');
+    html = kabiDoldur(html, 'kat-liste', borsaTablolari(bo));
+    html = kabiDoldur(html, 'guncel', 'Borsa güncelleme: ' + esc(tarih(bo.guncelleme)));
     return html;
   }
 
@@ -353,13 +400,15 @@
     html = html.replace(/(<script src="\/haber\/(?:anasayfa|arsiv|kategori|yazi)\.js)\?v=[^"]*(" defer><\/script>)/g, '$1?v=' + surum + '$2');
     /* Menü ve alt bilgideki kategori bağlantıları sabit adrese. */
     html = html.replace(/\/kategori\.html\?id=([a-z0-9-]+)/g, function (tam, id) { return KATAD[id] ? katYolu(id) : tam; });
+    /* Menüdeki "Borsa" bağlantısı sabit borsa sayfasına. */
+    html = html.split('href="/#borsa"').join('href="' + BORSA_YOLU + '"');
     var ilk = html.search(/<script src="\/haber\/(?:arsiv-kural|reklam|anasayfa|arsiv|kategori|yazi)\.js/);
     if (ilk < 0) throw new Error('Sayfa betiği bulunamadı');
     return html.slice(0, ilk) + '<script src="/haber/statik.js?v=' + surum + '" defer></script>\n' + html.slice(ilk);
   }
 
   function siteHaritasi(hepsi) {
-    var adresler = [SITE + '/', SITE + '/arsiv.html', SITE + '/tarimda-pusula.html', SITE + '/blog/tarimsal-yazilim-pilot-saha-testleri.html'];
+    var adresler = [SITE + '/', SITE + BORSA_YOLU, SITE + '/arsiv.html', SITE + '/tarimda-pusula.html', SITE + '/blog/tarimsal-yazilim-pilot-saha-testleri.html'];
     Object.keys(KATAD).forEach(function (id) { adresler.push(SITE + katYolu(id)); });
     hepsi.forEach(function (y) { adresler.push(SITE + yaziYolu(y)); });
     adresler.push(SITE + '/kvkk.html', SITE + '/cerezler.html', SITE + '/veri-guvenligi.html');
@@ -413,6 +462,7 @@
       '## Son yazılar', '',
       hepsi.filter(function (y) { return !y.dizi; }).slice(0, 25).map(satir).join('\n'), '',
       '## Diğer', '',
+      '- [Borsa fiyatları](' + SITE + BORSA_YOLU + '): Adana, Konya, Polatlı ve Mersin ticaret borsalarında mısır, pamuk, buğday ve arpa fiyatları, kaynağıyla; her gün güncellenir.',
       '- [Yazı arşivi](' + SITE + '/arsiv.html): Yedi günden eski bütün yazılar, ay ay.',
       '- [Tarımda Pusula](' + SITE + '/tarimda-pusula.html): Girdi maliyetleri, TMO ve borsa fiyatları, destekler.',
       '- [Site haritası](' + SITE + '/haber/yazilar-sitemap.txt)',
@@ -432,7 +482,8 @@
     var katSablon = htmlBetikleri(d['kategori.html'], surum);
     hepsi.forEach(function (y) { cikti['yazi/' + y.id + '.html'] = yaziSayfasi(yaziSablon, y, hepsi); });
     Object.keys(KATAD).forEach(function (id) { cikti['kategori/' + id + '.html'] = kategoriSayfasi(katSablon, id, hepsi, icerik.guncelleme); });
-    cikti['index.html'] = anaSayfa(htmlBetikleri(d['index.html'], surum), hepsi, bugun);
+    cikti['index.html'] = anaSayfa(htmlBetikleri(d['index.html'], surum), hepsi, bugun, icerik.borsa);
+    if (icerik.borsa && (icerik.borsa.borsalar || []).length) cikti['borsa.html'] = borsaSayfasi(katSablon, icerik.borsa);
     cikti['arsiv.html'] = arsivSayfasi(htmlBetikleri(d['arsiv.html'], surum), hepsi, bugun, icerik.guncelleme);
     cikti['yazi.html'] = yaziSablon;
     cikti['kategori.html'] = katSablon;

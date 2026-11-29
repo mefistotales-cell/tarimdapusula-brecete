@@ -93,6 +93,19 @@ test('RSS, Google Haberler haritası ve IndexNow anahtarı üretilir', () => {
   assert.match(s.dosyalar['yazi/2026-11-29-a.html'], /application\/rss\+xml/);
 });
 
+test('borsa tabloları ana sayfaya ve sabit borsa sayfasına yazılır', () => {
+  const borsaliIndex = dosyalar['index.html'].replace('</body>', '<span id="borsa-guncel"></span><div class="borsa-izgara" id="borsa-tablolar"></div><a href="/#borsa">Borsa</a></body>');
+  const bo = { guncelleme: '2026-11-28', borsalar: [{ ad: 'Adana Ticaret Borsası', tarih: '27 Kasım 2026', kaynak: 'https://adanatb.org.tr/', satirlar: [{ urun: 'Mısır', enAz: '14,70', enCok: '15,10' }] }] };
+  const c = uret({ icerik: Object.assign({}, icerik, { borsa: bo }), dosyalar: Object.assign({}, dosyalar, { 'index.html': borsaliIndex }), bugun: '2026-11-29' }).dosyalar;
+  assert.match(c['index.html'], /<td>Mısır<\/td><td class="sayi">14,70<\/td>/);
+  assert.match(c['index.html'], /href="\/borsa\.html">Tüm borsa fiyatları/);
+  assert.doesNotMatch(c['index.html'], /href="\/#borsa"/, 'menü sabit borsa sayfasına gitmeli');
+  assert.match(c['borsa.html'], /<title>Borsa fiyatları: Adana \(28 Kasım 2026\) \| Çukurova Defteri<\/title>/);
+  assert.match(c['borsa.html'], /<link rel="canonical" href="https:\/\/www\.cukurovadefteri\.com\/borsa\.html">/);
+  assert.match(c['haber/yazilar-sitemap.txt'], /\/borsa\.html/);
+  assert.ok(!('borsa.html' in uret({ icerik, dosyalar, bugun: '2026-11-29' }).dosyalar), 'borsa verisi yoksa sayfa üretilmez');
+});
+
 test('meta açıklama 160 karakteri geçmez, sayılardaki noktada bölünmez', () => {
   const uzun = 'TİGEM işletmesi narenciyeyi 1 Aralık\'ta saat 10.00\'te pazarlık usulü ve tofur olarak satacak. Resmi ilandaki muhammen fiyat portakalda 9,00, mandarin ve kırmızı greyfurtta 7,00 lira/kg. Üçüncü cümle burada.';
   const k = kisaAciklama(uzun);
