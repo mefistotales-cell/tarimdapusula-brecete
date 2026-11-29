@@ -118,6 +118,27 @@ test('Google Fonts sayfanın çizilmesini bekletmeyecek biçimde yüklenir ve ik
   assert.strictEqual(ikinci['yazi/2026-11-29-a.html'], s, 'ikinci çalıştırma aynı sonucu vermeli');
 });
 
+test('rehber yazılarında arama başlığı ayrı, H1 aynı; ana sayfada sık sorulanlar kutusu tek kez durur', () => {
+  const rehberli = Object.assign({}, icerik, { yazilar: icerik.yazilar.concat([{ id: '2026-11-24-mustahsil-makbuzu-tescil', tur: 'haber', tarih: '2026-11-24', kategori: 'muhasebe-ve-vergi', baslik: 'Müstahsil makbuzundaki kesinti, borsada tescil edilirse yarıya iniyor', ozet: 'Kesinti oranı tescile göre değişir.', govde: ['Tescilli alımda yüzde 2, tescilsiz alımda yüzde 4 kesilir.'] }]) });
+  const borsaliIndex = dosyalar['index.html'].replace('</body>', '<section class="bolum borsa" id="borsa"><span id="borsa-guncel"></span><div class="borsa-izgara" id="borsa-tablolar"></div></section></body>');
+  const bo = { guncelleme: '2026-11-28', borsalar: [{ ad: 'Adana Ticaret Borsası', tarih: '27 Kasım', kaynak: 'https://adanatb.org.tr/', satirlar: [{ urun: 'Mısır', enAz: '14,70', enCok: '15,10' }] }] };
+  const girdi = { icerik: Object.assign({}, rehberli, { borsa: bo }), dosyalar: Object.assign({}, dosyalar, { 'index.html': borsaliIndex }), bugun: '2026-11-29' };
+  const c = uret(girdi).dosyalar;
+  const s = c['yazi/2026-11-24-mustahsil-makbuzu-tescil.html'];
+  assert.match(s, /<title>Müstahsil makbuzu stopaj oranları: borsada tescilli yüzde 2, tescilsiz yüzde 4 \| Çukurova Defteri<\/title>/);
+  assert.match(s, /<h1>Müstahsil makbuzundaki kesinti, borsada tescil edilirse yarıya iniyor<\/h1>/);
+  assert.match(s, /"headline":"Müstahsil makbuzundaki kesinti/);
+  assert.match(c['index.html'], /<h2 id="sss-baslik">Çiftçinin sık sorduğu<\/h2>/);
+  assert.match(c['index.html'], /href="\/yazi\/2026-11-24-mustahsil-makbuzu-tescil\.html">Müstahsil makbuzunda kesinti \(stopaj\) oranı kaç\?/);
+  assert.match(c['index.html'], /href="\/borsa\.html">Borsada mısır/);
+  assert.ok(c['index.html'].indexOf('id="sik-sorulanlar"') < c['index.html'].indexOf('class="bolum borsa"'), 'kutu borsadan önce');
+  assert.doesNotMatch(c['index.html'], /2026-11-26-mazot-gubre/, 'sitede olmayan rehber atlanır');
+  assert.match(c['llms.txt'], /## Çiftçinin sık sorduğu/);
+  const ikinci = uret(Object.assign({}, girdi, { dosyalar: Object.assign({}, girdi.dosyalar, { 'index.html': c['index.html'] }) })).dosyalar['index.html'];
+  assert.strictEqual(ikinci.split('id="sik-sorulanlar"').length - 1, 1, 'kutu ikinci çalıştırmada çoğalmaz');
+  assert.strictEqual(ikinci, c['index.html']);
+});
+
 test('meta açıklama 160 karakteri geçmez, sayılardaki noktada bölünmez', () => {
   const uzun = 'TİGEM işletmesi narenciyeyi 1 Aralık\'ta saat 10.00\'te pazarlık usulü ve tofur olarak satacak. Resmi ilandaki muhammen fiyat portakalda 9,00, mandarin ve kırmızı greyfurtta 7,00 lira/kg. Üçüncü cümle burada.';
   const k = kisaAciklama(uzun);

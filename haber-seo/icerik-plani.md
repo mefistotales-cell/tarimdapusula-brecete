@@ -2,6 +2,8 @@
 
 Kaynak: Google'ın Türkçe otomatik tamamlama önerileri (`hl=tr`, `gl=tr`), 29 Kasım 2026. Bunlar arama hacmi değil, insanların yazmaya başladığı sorulardır; hangisinin daha çok arandığını Search Console verisi birikince göreceğiz (cumartesi raporları).
 
+> **Düzeltme (29 Kasım 2026, akşam):** İlk taslakta destek ve kayıt konularında "sitede kalıcı cevap sayfası yok" yazmıştım; yanlıştı. Sitede bu soruların çoğuna cevap veren kaynaklı yazılar zaten var: "Mazot ve gübre desteği nasıl alınır, ödeme ne zaman yatar?" (26 Kasım), "2026 temel desteği dekar başına 367 lira" (24 Kasım), "ÇKS kaydı nasıl yapılır?" (26 Kasım), "Müstahsil makbuzundaki kesinti…" (24 Kasım), "B-Reçete ile ilaç almak için artık Bakanlık kaydı şart" (24 Kasım), "TMO ürün bedeli ne zaman yatar?" (26 Kasım). Aynı konuya ikinci sayfa açmak iki sayfayı Google'da birbirine rakip yapar. Bu yüzden yeni sayfa açılmadı; bu altı yazıya `uret.js` içindeki `REHBERLER` listesiyle aranan ifadeye uyan bir `<title>` verildi (H1 aynı kaldı) ve ana sayfaya "Çiftçinin sık sorduğu" kutusu eklendi. Aşağıdaki tablolarda "Yapılacak" sütunu bu duruma göre okunmalı: yeni yazı yalnızca gerçekten boş kalan konular için (hayvancılık destekleri rehberi, narenciye fiyatları derlemesi).
+
 Siteye uyan aramalar üç kümede toplanıyor. Her biri için önerilen sayfa, sitede şu an ne olduğu ve yapılacak iş yazılı. Yeni yazılar yine kaynaklı yazılmalı; tarih ve tutar uydurulmaz.
 
 ## 1. Destek ödemeleri: "ne zaman yatacak, ne kadar, nasıl başvurulur"
