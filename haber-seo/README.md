@@ -14,7 +14,7 @@
 | `haber/statik.js` | Sabit sayfası olan yazı ve kategorilerin listesi |
 | `haber/{anasayfa,arsiv,kategori,yazi}.js` | Bağlantıları sabit adrese çevirir. `yazi.html?id=…` ve `kategori.html?id=…` adresleri sabit sayfaya yönlenir. Sabit sayfası henüz üretilmemiş yazı eski adresinde açılmaya devam eder |
 | `haber/yazilar-sitemap.txt` | Site haritası (robots.txt bu dosyayı gösterir). Wix, yüklenen `.xml` site haritalarını sunmuyor; `.txt` sunuluyor |
-| `llms.txt` | Yapay zekâ ajanları için site özeti. **Wix kendi dosyasını sunduğu için yüklenen dosya kullanılmıyor**; aşağıya bak |
+| `llms.txt` | Yapay zekâ ajanları için site özeti. Wix kendi `llms.txt` dosyasını sunar; yüklenen dosyanın içeriği Wix'in Llms Txt API'siyle (`PUT /promote-seo-robots-server/v2/llms`, `manuallyEdited: true`) Wix'e yazılır |
 
 Kaynak dosyalara dokunmaz. İkinci kez çalıştırıldığında aynı sonucu verir (önceki eklemeleri tanır, iki kez eklemez).
 
@@ -35,9 +35,12 @@ Claude ile: "haber-seo üretecini Wix'te yeniden çalıştır" demek yeterli. Ü
 
 Test: `node --test test/haber-seo.test.js`
 
-## Elle yapılacaklar
+## Yayın ve elle yapılacaklar
 
-1. **llms.txt:** Wix panelinde SEO & GEO → Tools and settings → Go to llms.txt → More Actions → Edit file. İçeriği bu klasördeki `llms.txt` ile değiştir, kaydet. Bundan sonra Wix bu dosyayı kendiliğinden güncellemez; yazı listesi değiştikçe üretecin çıktısını yeniden yapıştırmak gerekir.
+Siteye yükleme doğrudan Claude tarafından yapılır (site sahibinin 29 Kasım 2026 kararı); bu iş için çekme isteği açılmaz.
+
+
+1. **llms.txt:** 29 Kasım 2026'da API ile Wix'e yazıldı; Wix artık kendiliğinden güncellemiyor. Üreteç her çalıştığında yeni içerik aynı API ile yeniden yazılmalı (Claude ile çalıştırınca bu adım dahildir). Wix'in varsayılanına dönmek için aynı çağrıda `default: true` gönderilir.
 2. **Search Console:** Wix üzerinden bağlanır (sahibin Google hesabıyla onay). Sonra site doğrulanır, mülk eklenir, `https://www.cukurovadefteri.com/haber/yazilar-sitemap.txt` gönderilir.
 3. **Yazar adları:** 103 yazının 6'sında `yazar` alanı dolu. Boş olanlarda sayfada ve JSON-LD'de "Çukurova Defteri" yazar. Gerçek bir yazar adı E-E-A-T ve yapay zekâ alıntısı için daha güçlü bir işarettir; `icerik.json`'a eklenirse üreteç kullanır.
 
