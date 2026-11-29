@@ -106,6 +106,18 @@ test('borsa tabloları ana sayfaya ve sabit borsa sayfasına yazılır', () => {
   assert.ok(!('borsa.html' in uret({ icerik, dosyalar, bugun: '2026-11-29' }).dosyalar), 'borsa verisi yoksa sayfa üretilmez');
 });
 
+test('Google Fonts sayfanın çizilmesini bekletmeyecek biçimde yüklenir ve ikinci çalıştırmada bozulmaz', () => {
+  const href = 'https://fonts.googleapis.com/css2?family=Fraunces&amp;display=swap';
+  const fontlu = Object.assign({}, dosyalar, { 'yazi.html': dosyalar['yazi.html'].replace('</head>', '<link rel="stylesheet" href="' + href + '">\n</head>') });
+  const ilk = uret({ icerik, dosyalar: fontlu, bugun: '2026-11-29' }).dosyalar;
+  const s = ilk['yazi/2026-11-29-a.html'];
+  assert.ok(s.includes('<link rel="preload" as="style" href="' + href + '" onload="this.onload=null;this.rel=\'stylesheet\'">'));
+  assert.ok(s.includes('<noscript><link rel="stylesheet" href="' + href + '"></noscript>'));
+  assert.doesNotMatch(s.replace(/<noscript>.*?<\/noscript>/g, ''), /<link rel="stylesheet" href="https:\/\/fonts/);
+  const ikinci = uret({ icerik, dosyalar: Object.assign({}, fontlu, { 'yazi.html': ilk['yazi.html'] }), bugun: '2026-11-29' }).dosyalar;
+  assert.strictEqual(ikinci['yazi/2026-11-29-a.html'], s, 'ikinci çalıştırma aynı sonucu vermeli');
+});
+
 test('meta açıklama 160 karakteri geçmez, sayılardaki noktada bölünmez', () => {
   const uzun = 'TİGEM işletmesi narenciyeyi 1 Aralık\'ta saat 10.00\'te pazarlık usulü ve tofur olarak satacak. Resmi ilandaki muhammen fiyat portakalda 9,00, mandarin ve kırmızı greyfurtta 7,00 lira/kg. Üçüncü cümle burada.';
   const k = kisaAciklama(uzun);
