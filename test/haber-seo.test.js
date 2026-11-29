@@ -165,7 +165,9 @@ test('yazar boşsa Mustafa Saygı, Hakkımızda sayfasına bağlanır; Hakkımı
   assert.match(c['yazi/2026-11-28-b.html'], /Yazan: <a href="\/hakkimizda\.html" rel="author">Mustafa Saygı<\/a>/);
   assert.match(c['hakkimizda.html'], /<h2 id="mustafa-saygi">Mustafa Saygı<\/h2>/);
   assert.match(c['hakkimizda.html'], /<link rel="canonical" href="https:\/\/www\.cukurovadefteri\.com\/hakkimizda\.html">/);
-  assert.match(c['hakkimizda.html'], /"@type":"AboutPage"/);
+  assert.match(c['hakkimizda.html'], /"@type":"ProfilePage"/);
+  assert.doesNotMatch(c['hakkimizda.html'], /Nasıl çalışıyoruz/);
+  assert.match(c['hakkimizda.html'], /<h2>Köşe yazıları<\/h2><ul><li><a href="\/yazi\/2026-11-28-b\.html">Köşe<\/a>/);
   assert.strictEqual(s.split('href="/hakkimizda.html">Hakkımızda</a>').length - 1, 1, 'alt bilgi bağlantısı bir kez');
   assert.match(c['haber/yazilar-sitemap.txt'], /\/hakkimizda\.html/);
   assert.match(c['haber/rss.xml'], /<dc:creator>Mustafa Saygı<\/dc:creator>/);
