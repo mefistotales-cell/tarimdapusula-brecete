@@ -139,6 +139,20 @@ test('rehber yazılarında arama başlığı ayrı, H1 aynı; ana sayfada sık s
   assert.strictEqual(ikinci, c['index.html']);
 });
 
+test('?id= şablonları noindex olur, sabit sayfalara noindex geçmez (ikinci çalıştırmada da)', () => {
+  const ilk = uret({ icerik, dosyalar, bugun: '2026-11-29' }).dosyalar;
+  assert.match(ilk['yazi.html'], /<meta name="robots" content="noindex, follow">/);
+  assert.match(ilk['kategori.html'], /<meta name="robots" content="noindex, follow">/);
+  const yeniden = Object.assign({}, dosyalar, { 'yazi.html': ilk['yazi.html'], 'kategori.html': ilk['kategori.html'] });
+  const ikinci = uret({ icerik, dosyalar: yeniden, bugun: '2026-11-29' }).dosyalar;
+  for (const yol of ['yazi/2026-11-29-a.html', 'kategori/sorunlar.html']) {
+    assert.doesNotMatch(ikinci[yol], /noindex/, yol + ' noindex almamalı');
+    assert.match(ikinci[yol], /content="index, follow/);
+    assert.strictEqual(ikinci[yol], ilk[yol], yol + ' ikinci çalıştırmada değişmemeli');
+  }
+  assert.strictEqual(ikinci['yazi.html'].split('content="noindex, follow"').length - 1, 1, 'işaret çoğalmamalı');
+});
+
 test('meta açıklama 160 karakteri geçmez, sayılardaki noktada bölünmez', () => {
   const uzun = 'TİGEM işletmesi narenciyeyi 1 Aralık\'ta saat 10.00\'te pazarlık usulü ve tofur olarak satacak. Resmi ilandaki muhammen fiyat portakalda 9,00, mandarin ve kırmızı greyfurtta 7,00 lira/kg. Üçüncü cümle burada.';
   const k = kisaAciklama(uzun);

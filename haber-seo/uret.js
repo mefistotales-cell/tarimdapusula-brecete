@@ -429,7 +429,15 @@
     return m;
   }
   /* HTML'de statik.js'i sayfa betiklerinden önce yükler ve güncellenen betiklerin önbelleğini tazeler. */
+  /* yazi.html ve kategori.html, ?id= ile açılan eski şablon sayfalarıdır. Wix'in kendi site haritası bunları
+   * parametresiz gönderiyor ve parametresiz hâlleri "Yazı bulunamadı" diyor. Bu ikisi dizine alınmaz;
+   * sabit sayfalar bu şablonlardan üretildiği için işaret şablon okunurken her seferinde önce sökülür. */
+  var ISARET_NOINDEX = 'sorgu-sablonu-noindex';
+  function noindexSok(html) { return html.replace(new RegExp('<!-- ' + ISARET_NOINDEX + ' -->[\\s\\S]*?<!-- /' + ISARET_NOINDEX + ' -->\\n?', 'g'), ''); }
+  function noindexEkle(html) { return tekDegistir(noindexSok(html), '</head>', '<!-- ' + ISARET_NOINDEX + ' -->\n<meta name="robots" content="noindex, follow">\n<!-- /' + ISARET_NOINDEX + ' -->\n</head>', '</head>'); }
+
   function htmlBetikleri(html, surum) {
+    html = noindexSok(html);
     html = html.replace(/<script src="\/haber\/statik\.js[^"]*" defer><\/script>\n?/g, '');
     html = html.replace(/(<script src="\/haber\/(?:anasayfa|arsiv|kategori|yazi)\.js)\?v=[^"]*(" defer><\/script>)/g, '$1?v=' + surum + '$2');
     /* Menü ve alt bilgideki kategori bağlantıları sabit adrese. */
@@ -527,8 +535,8 @@
     cikti['index.html'] = anaSayfa(htmlBetikleri(d['index.html'], surum), hepsi, bugun, icerik.borsa);
     if (icerik.borsa && (icerik.borsa.borsalar || []).length) cikti['borsa.html'] = borsaSayfasi(katSablon, icerik.borsa);
     cikti['arsiv.html'] = arsivSayfasi(htmlBetikleri(d['arsiv.html'], surum), hepsi, bugun, icerik.guncelleme);
-    cikti['yazi.html'] = yaziSablon;
-    cikti['kategori.html'] = katSablon;
+    cikti['yazi.html'] = noindexEkle(yaziSablon);
+    cikti['kategori.html'] = noindexEkle(katSablon);
     ['anasayfa', 'arsiv', 'kategori', 'yazi'].forEach(function (ad) { cikti['haber/' + ad + '.js'] = betikGuncelle(ad, d['haber/' + ad + '.js']); });
     var statik = { yazi: {}, kategori: {} };
     hepsi.forEach(function (y) { statik.yazi[y.id] = 1; });
