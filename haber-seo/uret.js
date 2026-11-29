@@ -53,6 +53,21 @@
     { id: '2026-11-26-tmo-urun-bedeli-ne-zaman-odenir', soru: 'TMO ürün bedeli ne zaman yatar?' }
   ];
   var ISARET_SSS = 'sik-sorulanlar';
+  /* YouTube videosu konusu aynı olan yazıya gömülür (yazının kendi video alanı boşsa).
+   * Eşleşmeler başlık ve yazı içeriği karşılaştırılarak, yalnızca konusu açıkça örtüşen çiftler için yapıldı.
+   * dikey: YouTube Shorts (kapak görseli 1080x1920). */
+  var VIDEOLAR = {
+    '2026-11-22-kose-yuzde-bir-kurali': { id: 'DVYzRdqxi9w', dikey: true },
+    '2026-11-22-kose-faiz-konkordato': { id: 'k7FQD-Niw7M', dikey: true },
+    '2026-11-14-bugday-mazot-alim-gucu': { id: 'zaalKwVt0EU', dikey: true },
+    '2026-11-29-tzob-ciftci-borclari-yapilandirma-talebi': { id: 'xdhVCSKDq4A', dikey: true },
+    '2026-11-25-narenciye-ureticisinin-sesi': { id: 'n-1RyL7dkUM', dikey: true },
+    '2026-11-27-narenciye-dalda-kaldi': { id: 'pgy3UARTJY4', dikey: true },
+    '2026-11-24-tbmm-tarimsal-borc-yapilandirma-teklifi': { id: 'XWK63WMRySo', dikey: false },
+    '2026-11-24-girdi-fiyati-yuzde-32-turuncgil-yuzde-58-dustu': { id: 'B5aJ6IZO3vg', dikey: false },
+    '2026-11-19-narenciye-karadeniz-ihracat-dalda': { id: 'Rh20bkTjI1U', dikey: false }
+  };
+  var VIDEO_ADLARI = {};
   var HAKKIMIZDA_YOLU = '/hakkimizda.html';
   var VARSAYILAN_YAZAR = { ad: 'Mustafa Saygı', id: SITE + '/hakkimizda.html#mustafa-saygi' };
   var ILETISIM_EPOSTA = 'bilgi@cukurovadefteri.com'; /* KVKK sayfasında zaten açık olan adres. */
@@ -174,7 +189,8 @@
     var seriListesi = seriler.length ? '<ul>' + seriler.map(function (l) { return '<li><b>' + esc(l.ad) + '</b>' + (l.aciklama ? ': ' + esc(l.aciklama) : '') + '</li>'; }).join('') + '</ul>' : '';
     var ic = '<div class="govde hakkimizda">' +
       '<h2 id="mustafa-saygi">Mustafa Saygı</h2>' +
-      '<p>Çukurova Defteri\'ni Mustafa Saygı kurdu ve yazıyor. Tarımın içinden geliyor; çiftçinin derdini masa başından değil, sorunun doğduğu yerden, tarladan, bahçeden ve kurum kapısından biliyor. Bu yayını da o yüzden kurdu: sorunu kaynağıyla yazmak ve neyin değişmesi gerektiğini açıkça söylemek için.</p>' +
+      '<p>Çukurova Defteri\'ni Mustafa Saygı kurdu ve yazıyor. 15 yıldır tarım sektöründe çalışıyor. Tarımın içinden geliyor; çiftçinin derdini masa başından değil, sorunun doğduğu yerden, tarladan, bahçeden, ahırdan ve kurum kapısından biliyor.</p>' +
+      '<p>Bu yıllar boyunca tarımdaki ve hayvancılıktaki eksikleri sahada gördü; ne işlediğini, neyin işlemediğini yaşayarak öğrendi, bu konularda fikir ve tecrübe sahibi oldu. Çukurova Defteri\'ni de o yüzden kurdu: sorunu kaynağıyla yazmak ve neyin değişmesi gerektiğini açıkça söylemek için.</p>' +
       '<p>Yazılarında çiftçinin hesabını tarladan başlatıyor: ürünün dalda kalması, ekimin pazar belli olmadan yapılması, aynı gün aynı üründe oluşan fiyat uçurumu, yüksek faiz ve borç, ziraat odasının çiftçiye bakışı, kanunda yazan destek hedefinin neden tutmadığı. Çukurova üreticisinin sesini Tarsus\'tan duyuruyor.</p>' +
       (koseListesi ? '<h2>Köşe yazıları</h2>' + koseListesi : '') +
       '<h2>YouTube\'da</h2>' +
@@ -194,7 +210,7 @@
     ] };
     var html = sablon;
     html = basligiDegistir(html, 'Mustafa Saygı: Çukurova Defteri\'nin kurucusu ve yazarı | ' + SITE_ADI);
-    html = metaDegistir(html, 'description', 'Tarımın içinden gelen, çiftçinin derdini sorunun kaynağından bilen Mustafa Saygı: köşe yazıları, YouTube serileri ve iletişim.');
+    html = metaDegistir(html, 'description', '15 yıldır tarım sektöründe çalışan, tarımdaki ve hayvancılıktaki eksikleri sahada gören Mustafa Saygı: köşe yazıları, YouTube serileri, iletişim.');
     html = betikKaldir(html, 'kategori');
     html = basaEkle(html, sosyalMeta({ url: url }) + '\n' + jsonLd(ld) + '\n<style>.hakkimizda h2{margin-top:1.8em}.hakkimizda li{margin:.45em 0}.hakkimizda li .ara{white-space:nowrap}</style>');
     html = kabiDoldur(html, 'kat-yol', '<a href="/">Ana sayfa</a> · Hakkımızda');
@@ -217,7 +233,7 @@
     return { '@type': 'Person', 'name': ad };
   }
   function kisi() {
-    return { '@type': 'Person', '@id': VARSAYILAN_YAZAR.id, 'name': VARSAYILAN_YAZAR.ad, 'url': SITE + HAKKIMIZDA_YOLU, 'jobTitle': 'Kurucu ve yazar', 'description': 'Tarımın içinden gelen, çiftçinin derdini sorunun kaynağından bilen yazar; Çukurova Defteri\'nin kurucusu.', 'worksFor': { '@id': SITE + '/#kurulus' }, 'sameAs': SOSYAL, 'knowsAbout': ['Tarım', 'Çiftçi sorunları', 'Tarımsal destekler', 'Çukurova'] };
+    return { '@type': 'Person', '@id': VARSAYILAN_YAZAR.id, 'name': VARSAYILAN_YAZAR.ad, 'url': SITE + HAKKIMIZDA_YOLU, 'jobTitle': 'Kurucu ve yazar', 'description': '15 yıldır tarım sektöründe çalışan, tarımdaki ve hayvancılıktaki eksikleri sahada gören yazar; Çukurova Defteri\'nin kurucusu.', 'worksFor': { '@id': SITE + '/#kurulus' }, 'sameAs': SOSYAL, 'knowsAbout': ['Tarım', 'Hayvancılık', 'Çiftçi sorunları', 'Tarımsal destekler', 'Çukurova'] };
   }
   function yazarBag(y) {
     var ad = yazarAdi(y);
@@ -249,7 +265,15 @@
     bilgi.push('Yazan: ' + yazarBag(y));
     bilgi.push(okumaSuresi(y) + ' dk okuma');
     var paylas = encodeURIComponent(url);
-    var video = y.video ? '<div class="yazi-video"><iframe src="https://www.youtube-nocookie.com/embed/' + encodeURIComponent(y.video) + '" title="' + esc(y.baslik) + '" allowfullscreen loading="lazy"></iframe></div>' : '';
+    var video = '';
+    if (y.video) {
+      video = '<div class="yazi-video"><iframe src="https://www.youtube-nocookie.com/embed/' + encodeURIComponent(y.video) + '" title="' + esc(y.baslik) + '" allowfullscreen loading="lazy"></iframe></div>';
+    } else if (VIDEOLAR[y.id]) {
+      var v = VIDEOLAR[y.id];
+      var vAd = VIDEO_ADLARI[v.id] || y.baslik;
+      video = '<div class="yazi-video"' + (v.dikey ? ' style="aspect-ratio:9/16;max-width:340px;margin-left:auto;margin-right:auto"' : '') + '><iframe src="https://www.youtube-nocookie.com/embed/' + encodeURIComponent(v.id) + '" title="' + esc(vAd) + '" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>' +
+        '<p class="ara" style="text-align:center">Video: <a href="https://www.youtube.com/' + (v.dikey ? 'shorts/' : 'watch?v=') + encodeURIComponent(v.id) + '">' + esc(vAd) + '</a> · Çukurova Defteri YouTube</p>';
+    }
     var makale = '<article class="yazi' + (kose ? ' kose-yazisi' : '') + '" id="yazi">' +
       (y.kategori ? '<p class="kırıntı"><a href="/">Ana sayfa</a> · <a href="' + katYolu(y.kategori) + '">' + esc(kat) + '</a></p>' : '') +
       '<p class="ara">' + bilgi.join(' · ') + '</p>' +
@@ -587,6 +611,9 @@
     var bugun = girdi.bugun || icerik.guncelleme;
     var surum = 'statik-' + String(icerik.guncelleme || bugun).replace(/-/g, '');
     var hepsi = sirala(icerik.yazilar || []);
+    VIDEO_ADLARI = {};
+    (icerik.videoListeleri || []).forEach(function (l) { (l.videolar || []).forEach(function (x) { if (x && x.id && x.baslik) VIDEO_ADLARI[x.id] = x.baslik; }); });
+    (icerik.videolar || []).forEach(function (x) { if (x && x.id && x.baslik) VIDEO_ADLARI[x.id] = x.baslik; });
     hepsi.forEach(function (y) { if (!/^[a-z0-9-]+$/.test(y.id)) throw new Error('Yazı kimliği adres için uygun değil: ' + y.id); });
     var cikti = {};
     var yaziSablon = htmlBetikleri(d['yazi.html'], surum);
