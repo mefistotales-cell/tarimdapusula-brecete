@@ -212,3 +212,28 @@ test('arşiv kuralı haber/arsiv-kural.js ile aynı: yayın gününden önce ya 
   assert.strictEqual(arsivdeMi({ tarih: '2026-11-24' }, '2026-11-30'), false);
   assert.strictEqual(arsivdeMi({ tarih: '2026-11-24' }, '2026-12-01'), true);
 });
+
+test('ürün fiyat sayfaları ve konu sayfaları üretilir, yazılardan ve haritadan bağlanır', () => {
+  const bo = { guncelleme: '2026-11-28', borsalar: [{ ad: 'Adana Ticaret Borsası', tarih: '27 Kasım 2026', kaynak: 'https://adanatb.org.tr/', satirlar: [
+    { urun: 'Mısır (1. sınıf)', enAz: '14,70', enCok: '15,10' }, { urun: 'Kütlü pamuk', enAz: '38,00', enCok: '39,50' }, { urun: 'Pamuk lifi', enAz: '92,00', enCok: '94,00' }] }] };
+  const ek = [{ id: '2026-11-27-narenciye-dalda', tur: 'haber', tarih: '2026-11-27', kategori: 'sorunlar', baslik: 'Narenciye dalda kaldı', ozet: 'Üretici zor durumda.', govde: ['Metin.'] },
+    { id: '2026-11-26-misir-fiyat-farki', tur: 'haber', tarih: '2026-11-26', kategori: 'sorunlar', baslik: 'Mısır aynı gün iki fiyattan satıldı', ozet: 'Fark büyük.', govde: ['Metin.'] }];
+  const borsaliIndex = dosyalar['index.html'].replace('</body>', '<section class="bolum borsa" id="borsa"><span id="borsa-guncel"></span><div class="borsa-izgara" id="borsa-tablolar"></div></section></body>');
+  const c = uret({ icerik: Object.assign({}, icerik, { borsa: bo, yazilar: icerik.yazilar.concat(ek) }), dosyalar: Object.assign({}, dosyalar, { 'index.html': borsaliIndex }), bugun: '2026-11-29' }).dosyalar;
+  assert.match(c['index.html'], /Konular: <a href="\/konu\/ciftci-borc-yapilandirma\.html">/);
+  const m = c['borsa/misir.html'];
+  assert.match(m, /<title>Mısır fiyatı bugün: Adana borsası \(28 Kasım 2026\) \| Çukurova Defteri<\/title>/);
+  assert.match(m, /mısır kilosu 14,70 ile 15,10 lira arasında/);
+  assert.match(m, /href="\/yazi\/2026-11-26-misir-fiyat-farki\.html"/);
+  assert.match(c['borsa/pamuk.html'], /kütlü pamuk kilosu 38,00 ile 39,50 lira arasında, pamuk lifi kilosu 92,00 ile 94,00/);
+  assert.ok(!('borsa/arpa.html' in c), 'fiyatı olmayan ürüne sayfa açılmaz');
+  const n = c['konu/narenciye.html'];
+  assert.match(n, /<title>Narenciye: fiyat, ihracat ve üreticinin son durumu \| Çukurova Defteri<\/title>/);
+  assert.match(n, /href="\/yazi\/2026-11-27-narenciye-dalda\.html"/);
+  assert.doesNotMatch(n, /misir-fiyat-farki/);
+  assert.match(c['yazi/2026-11-27-narenciye-dalda.html'], /class="konu-bag"[^>]*><a href="\/konu\/narenciye\.html">/);
+  assert.match(c['yazi/2026-11-26-misir-fiyat-farki.html'], /href="\/borsa\/misir\.html">Güncel mısır fiyatı/);
+  assert.match(c['haber/yazilar-sitemap.txt'], /\/konu\/narenciye\.html\n/);
+  assert.match(c['haber/yazilar-sitemap.txt'], /\/borsa\/misir\.html\n/);
+  assert.match(c['llms.txt'], /## Konu sayfaları/);
+});
