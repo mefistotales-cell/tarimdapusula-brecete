@@ -1,0 +1,96 @@
+/* haber-seo/uret.js testleri. Çalıştırma: node --test test/haber-seo.test.js */
+const test = require('node:test');
+const assert = require('node:assert');
+const { uret, kisaAciklama, arsivdeMi } = require('../haber-seo/uret.js');
+
+const SABLON_BAS = '<!doctype html><html lang="tr"><head><meta charset="utf-8"><title>Çukurova Defteri</title>' +
+  '<meta name="description" content="x"><meta property="og:type" content="website"><meta property="og:title" content="x"><meta property="og:description" content="x">\n';
+const BETIK = (ad) => '<script src="/haber/' + ad + '.js?v=1" defer></script>\n';
+const MENU = '<nav><a href="/kategori.html?id=sorunlar">Sorunlar</a><a href="/kategori.html?id=arastirma">Araştırma</a></nav>';
+const dosyalar = {
+  'yazi.html': SABLON_BAS + BETIK('reklam') + BETIK('yazi') + '</head><body>' + MENU + '<main><article class="yazi" id="yazi" aria-live="polite"><p class="yer-tutucu">Yazı yükleniyor…</p></article><div class="haber-izgara diger" id="diger"></div></main></body></html>',
+  'kategori.html': SABLON_BAS + BETIK('kategori') + '</head><body>' + MENU + '<p class="ara" id="kat-yol">Kategori</p><h1 id="kat-baslik">Kategori</h1><p class="kat-ozet" id="kat-ozet"></p><div class="haber-izgara" id="kat-liste" aria-live="polite"><p class="yer-tutucu">Yazılar yükleniyor…</p></div><span id="guncel"></span></body></html>',
+  'index.html': SABLON_BAS + BETIK('arsiv-kural') + BETIK('anasayfa') + '</head><body>' + MENU +
+    '<div class="manset" id="manset" aria-live="polite"><p class="yer-tutucu">Manşet yükleniyor…</p></div><div class="manset-yan" id="manset-yan"></div>' +
+    '<div class="haber-izgara" id="haber-listesi" aria-live="polite"></div>\n        <noscript><p>Yazıları görmek için tarayıcınızda JavaScript\'i açın.</p></noscript><p class="arsiv-bag" id="arsiv-bag"></p>' +
+    '<div class="kose-liste" id="koseler"></div><div id="dunya-listesi"></div><div id="arastirma-listesi"></div><div id="akilli-tarla-listesi"></div></body></html>',
+  'arsiv.html': SABLON_BAS + BETIK('arsiv-kural') + BETIK('arsiv') + '</head><body>' + MENU + '<p class="kat-ozet" id="arsiv-ozet">x</p><div id="arsiv-liste" aria-live="polite"><p class="yer-tutucu">Yazılar yükleniyor…</p></div><span id="guncel"></span></body></html>',
+  'haber/anasayfa.js': "  function link(y) { return '/yazi.html?id=' + encodeURIComponent(y.id); }\n  function katLink(y) { return y.kategori ? '/kategori.html?id=' + encodeURIComponent(y.kategori) : '/#haberler'; }\n  function $(id) { return document.getElementById(id); }\n",
+  'haber/arsiv.js': "  function link(y) { return '/yazi.html?id=' + encodeURIComponent(y.id); }\n  function $(id) { return document.getElementById(id); }\n",
+  'haber/kategori.js': "  function link(y) { return '/yazi.html?id=' + encodeURIComponent(y.id); }\n  function $(id) { return document.getElementById(id); }\n  document.addEventListener('DOMContentLoaded', function () {\n  });\n",
+  'haber/yazi.js': "  function link(y) { return '/yazi.html?id=' + encodeURIComponent(y.id); }\n  function $(id) { return document.getElementById(id); }\n    var id = new URLSearchParams(location.search).get('id');\n  document.addEventListener('DOMContentLoaded', function () {\n  });\n"
+};
+const icerik = {
+  guncelleme: '2026-11-29',
+  yazilar: [
+    { id: '2026-11-29-a', tur: 'haber', tarih: '2026-11-29', kategori: 'sorunlar', etiket: 'Sorunlar', yer: 'Tarsus', baslik: 'Başlık <A>', ozet: 'Kısa özet. İkinci cümle.', govde: ['Birinci paragraf.', 'İkinci paragraf.'], kaynaklar: [{ ad: 'Kaynak', url: 'https://ornek.gov.tr/a' }] },
+    { id: '2026-11-28-b', tur: 'kose', tarih: '2026-11-28', kategori: 'sorunlar', yazar: 'Mustafa Saygı', baslik: 'Köşe', ozet: 'Özet.', govde: ['Metin.'] },
+    { id: '2026-11-20-c', tur: 'haber', tarih: '2026-11-20', kategori: 'arastirma', dizi: { ad: 'Pestisit Dosyası', bolum: 1 }, baslik: 'Eski', ozet: 'Eski özet.', govde: ['Metin.'] }
+  ]
+};
+
+test('her yazı ve kategori için sabit sayfa üretir, metin ham HTML içindedir', () => {
+  const { dosyalar: c, ozet } = uret({ icerik, dosyalar, bugun: '2026-11-29' });
+  assert.strictEqual(ozet.yazi, 3);
+  const s = c['yazi/2026-11-29-a.html'];
+  assert.match(s, /<h1>Başlık &lt;A&gt;<\/h1>/);
+  assert.match(s, /<p>İkinci paragraf\.<\/p>/);
+  assert.match(s, /<link rel="canonical" href="https:\/\/www\.cukurovadefteri\.com\/yazi\/2026-11-29-a\.html">/);
+  assert.match(s, /<title>Başlık &lt;A&gt; \| Çukurova Defteri<\/title>/);
+  assert.doesNotMatch(s, /\/haber\/yazi\.js/, 'sabit sayfa yazi.js yüklememeli');
+  assert.doesNotMatch(s, /kategori\.html\?id=/, 'menü sabit adrese çevrilmeli');
+  const ld = JSON.parse(s.match(/<script type="application\/ld\+json">(.*?)<\/script>/)[1]);
+  const makale = ld['@graph'][0];
+  assert.strictEqual(makale['@type'], 'NewsArticle');
+  assert.strictEqual(makale.citation[0].url, 'https://ornek.gov.tr/a');
+  assert.ok(c['kategori/sorunlar.html'].includes('/yazi/2026-11-28-b.html'));
+  const kose = JSON.parse(c['yazi/2026-11-28-b.html'].match(/ld\+json">(.*?)<\/script>/)[1])['@graph'][0];
+  assert.strictEqual(kose['@type'], 'OpinionNewsArticle');
+  assert.deepStrictEqual(kose.author, [{ '@type': 'Person', name: 'Mustafa Saygı' }]);
+});
+
+test('ana sayfa ve arşiv ham HTML\'de yazı bağlantısı taşır, noscript uyarısı kalkar', () => {
+  const { dosyalar: c } = uret({ icerik, dosyalar, bugun: '2026-11-29' });
+  assert.match(c['index.html'], /href="\/yazi\/2026-11-29-a\.html"/);
+  assert.doesNotMatch(c['index.html'], /JavaScript'i açın/);
+  assert.match(c['arsiv.html'], /href="\/yazi\/2026-11-20-c\.html"/);
+  assert.match(c['index.html'], /"@type":"WebSite"/);
+  assert.ok(c['index.html'].indexOf('statik.js') < c['index.html'].indexOf('arsiv-kural.js'), 'statik.js önce yüklenmeli');
+});
+
+test('betikler sabit adrese yönlenir, sabit sayfası olmayan yazı eski adreste kalır', () => {
+  const { dosyalar: c } = uret({ icerik, dosyalar, bugun: '2026-11-29' });
+  const window = {};
+  new Function('window', c['haber/statik.js'])(window);
+  const link = new Function('window', c['haber/anasayfa.js'] + '; return link;')(window);
+  assert.strictEqual(link({ id: '2026-11-29-a' }), '/yazi/2026-11-29-a.html');
+  assert.strictEqual(link({ id: 'yeni-yazi' }), '/yazi.html?id=yeni-yazi');
+  const katLink = new Function('window', c['haber/anasayfa.js'] + '; return katLink;')(window);
+  assert.strictEqual(katLink({ kategori: 'sorunlar' }), '/kategori/sorunlar.html');
+  assert.match(c['haber/yazi.js'], /location\.replace\('\/yazi\/'/);
+  assert.match(c['haber/kategori.js'], /location\.replace\('\/kategori\/'/);
+});
+
+test('ikinci çalıştırma aynı sonucu verir (blok iki kez eklenmez)', () => {
+  const ilk = uret({ icerik, dosyalar, bugun: '2026-11-29' }).dosyalar;
+  const yeniden = Object.assign({}, dosyalar, { 'index.html': ilk['index.html'], 'arsiv.html': ilk['arsiv.html'], 'yazi.html': ilk['yazi.html'], 'kategori.html': ilk['kategori.html'], 'haber/anasayfa.js': ilk['haber/anasayfa.js'], 'haber/arsiv.js': ilk['haber/arsiv.js'], 'haber/kategori.js': ilk['haber/kategori.js'], 'haber/yazi.js': ilk['haber/yazi.js'] });
+  const ikinci = uret({ icerik, dosyalar: yeniden, bugun: '2026-11-29' }).dosyalar;
+  for (const yol of Object.keys(ilk)) assert.strictEqual(ikinci[yol], ilk[yol], yol);
+});
+
+test('meta açıklama 160 karakteri geçmez, sayılardaki noktada bölünmez', () => {
+  const uzun = 'TİGEM işletmesi narenciyeyi 1 Aralık\'ta saat 10.00\'te pazarlık usulü ve tofur olarak satacak. Resmi ilandaki muhammen fiyat portakalda 9,00, mandarin ve kırmızı greyfurtta 7,00 lira/kg. Üçüncü cümle burada.';
+  const k = kisaAciklama(uzun);
+  assert.ok(k.length <= 160, k.length);
+  assert.ok(k.startsWith('TİGEM işletmesi'), k);
+  assert.strictEqual(kisaAciklama('Kısa.'), 'Kısa.');
+});
+
+test('arşiv kuralı haber/arsiv-kural.js ile aynı: yayın gününden önce ya da 7 günden eski', () => {
+  assert.strictEqual(arsivdeMi({ tarih: '2026-11-23' }, '2026-11-25'), true);
+  assert.strictEqual(arsivdeMi({ tarih: '2026-11-24' }, '2026-11-25'), false);
+  assert.strictEqual(arsivdeMi({ tarih: '2026-11-23' }, '2026-11-29'), true, 'yayın gününden önceki yazı her zaman arşivde');
+  assert.strictEqual(arsivdeMi({ tarih: '2026-11-22' }, '2026-11-29'), true);
+  assert.strictEqual(arsivdeMi({ tarih: '2026-11-24' }, '2026-11-30'), false);
+  assert.strictEqual(arsivdeMi({ tarih: '2026-11-24' }, '2026-12-01'), true);
+});
