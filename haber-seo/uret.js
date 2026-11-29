@@ -254,7 +254,7 @@
       '<p class="ozet">' + esc(y.ozet) + '</p>' + ara(y, varsayilan) + '</article>';
   }
 
-  function yaziSayfasi(sablon, y, hepsi) {
+  function yaziSayfasi(sablon, y, hepsi, bo) {
     var kose = y.tur === 'kose';
     var url = SITE + yaziYolu(y);
     var kat = katAd(y);
@@ -280,7 +280,7 @@
       (y.dizi ? '<p class="dizi-etiket"><a href="' + katYolu('arastirma') + '">' + esc(y.dizi.ad) + ' · Bölüm ' + esc(y.dizi.bolum) + '</a></p>' : '') +
       '<h1>' + esc(y.baslik) + '</h1>' +
       '<p class="yazi-ozet">' + esc(y.ozet) + '</p>' + video +
-      '<div class="govde">' + (y.govde || []).map(function (p) { return '<p>' + esc(p) + '</p>'; }).join('') + '</div>' +
+      '<div class="govde">' + (y.govde || []).map(function (p) { return '<p>' + esc(p) + '</p>'; }).join('') + '</div>' + konuBaglari(y, hepsi, bo) +
       ((y.kaynaklar || []).length ? '<aside class="kaynaklar" aria-labelledby="kaynak-baslik"><h2 id="kaynak-baslik">Kaynaklar</h2><ol>' + y.kaynaklar.map(function (k) { return '<li><a href="' + esc(k.url) + '" target="_blank" rel="noopener nofollow">' + esc(k.ad) + '</a></li>'; }).join('') + '</ol></aside>' : '') +
       '<div class="paylas"><span>Paylaş</span>' +
       '<a href="https://wa.me/?text=' + encodeURIComponent(y.baslik + ' ') + paylas + '" target="_blank" rel="noopener">WhatsApp</a>' +
@@ -413,7 +413,7 @@
       kartlar += '<article class="haber"><h3><a href="' + BORSA_YOLU + '">Borsada mısır, pamuk ve buğday kaç lira?</a></h3><p class="ozet">Adana, Konya, Polatlı ve Mersin ticaret borsalarının son resmi fiyatları, kaynağıyla. TL/kg.</p><p class="ara"><span class="etiket"><a href="' + BORSA_YOLU + '">Borsa</a></span> · ' + esc(tarih(bo.guncelleme)) + '</p></article>';
     }
     if (!kartlar) return html;
-    var bolum = '<!-- ' + ISARET_SSS + ' -->\n<section class="bolum" id="sik-sorulanlar" aria-labelledby="sss-baslik"><div class="kap"><div class="bolum-bas"><div><h2 id="sss-baslik">Çiftçinin sık sorduğu</h2><p>Destek ödemeleri, kayıtlar, vergi ve fiyatlar: kaynağıyla, güncel cevaplar.</p></div></div><div class="haber-izgara diger">' + kartlar + '</div></div></section>\n<!-- /' + ISARET_SSS + ' -->\n';
+    var bolum = '<!-- ' + ISARET_SSS + ' -->\n<section class="bolum" id="sik-sorulanlar" aria-labelledby="sss-baslik"><div class="kap"><div class="bolum-bas"><div><h2 id="sss-baslik">Çiftçinin sık sorduğu</h2><p>Destek ödemeleri, kayıtlar, vergi ve fiyatlar: kaynağıyla, güncel cevaplar.</p></div></div><div class="haber-izgara diger">' + kartlar + '</div><p class="konu-bag" style="margin-top:1.2em">Konular: ' + KONULAR.map(function (k) { return '<a href="' + konuYolu(k.id) + '">' + esc(k.ad) + '</a>'; }).join(' · ') + (urunListesi(bo).length ? '<br>Fiyatlar: ' + urunListesi(bo).map(function (u) { return '<a href="' + urunYolu(u.id) + '">' + esc(u.ad) + '</a>'; }).join(' · ') : '') + '</p></div></section>\n<!-- /' + ISARET_SSS + ' -->\n';
     var hedef = html.search(/<section class="bolum borsa"/);
     if (hedef < 0) hedef = html.search(/<\/main>/);
     if (hedef < 0) return html; /* Şablon değişmişse kutu atlanır; yayın durmaz. */
@@ -454,12 +454,141 @@
     html = basaEkle(html, sosyalMeta({ url: url }) + '\n' + jsonLd(ld));
     html = kabiDoldur(html, 'kat-yol', '<a href="/">Ana sayfa</a> · Borsa fiyatları');
     html = kabiDoldur(html, 'kat-baslik', esc('Borsa fiyatları: mısır, pamuk, buğday'));
-    html = kabiDoldur(html, 'kat-ozet', esc(ozet));
+    var urunBag = urunListesi(bo).map(function (u) { return '<a href="' + urunYolu(u.id) + '">' + esc(u.ad) + ' fiyatı</a>'; }).join(' · ');
+    html = kabiDoldur(html, 'kat-ozet', esc(ozet) + (urunBag ? '<br>Ürüne göre: ' + urunBag : ''));
     /* Kategori ızgarası yerine borsa ızgarası (iç içe ızgara tabloları dar sütuna sıkıştırıyor). */
     html = html.replace(/<div class="haber-izgara"( id="kat-liste")/, '<div class="borsa-izgara"$1');
     html = kabiDoldur(html, 'kat-liste', borsaTablolari(bo));
     html = kabiDoldur(html, 'guncel', 'Borsa güncelleme: ' + esc(tarih(bo.guncelleme)));
     return html;
+  }
+
+  /* Ürün başına fiyat sayfaları: "mısır fiyatı", "pamuk fiyatı" gibi aramalar için. Satırlar borsa verisinden süzülür. */
+  var URUNLER = [
+    { id: 'misir', ad: 'Mısır', satir: /mısır/i, yazi: /mısır/i },
+    { id: 'pamuk', ad: 'Pamuk', satir: /pamuk|çiğit/i, yazi: /pamuk|çiğit/i, gruplar: [{ ad: 'kütlü pamuk', re: /kütlü/i }, { ad: 'pamuk lifi', re: /lif/i }, { ad: 'çiğit', re: /çiğit/i }] },
+    { id: 'bugday', ad: 'Buğday', satir: /buğday/i, yazi: /buğday|TMO|hububat/i },
+    { id: 'arpa', ad: 'Arpa', satir: /arpa\b/i, yazi: /arpa\b/i }
+  ];
+  /* Konu sayfaları: birden çok kategoriye dağılmış yazıları tek kalıcı adreste toplar. Eşleşme yalnızca başlığa bakar. */
+  var KONULAR = [
+    { id: 'ciftci-borc-yapilandirma', ad: 'Çiftçi borç yapılandırması', baslik: 'Çiftçi borç yapılandırması: son durum',
+      re: /borç|borc|yapılandırma|konkordato/i,
+      ozet: 'Çiftçinin Ziraat Bankası ve Tarım Kredi borçlarının yapılandırılması, ertelenmesi ve faiz yükü: Meclis\'teki teklifler, TZOB\'un ve ziraat odalarının talepleri, Bakanlığın cevabı. Yeni gelişme oldukça bu sayfaya eklenir.' },
+    { id: 'narenciye', ad: 'Narenciye', baslik: 'Narenciye: fiyat, ihracat ve üreticinin son durumu',
+      re: /narenciye|turunçgil|portakal|limon|mandalina|greyfurt/i,
+      ozet: 'Çukurova ve Akdeniz narenciyesinde son durum: dalda kalan ürün, tarla ile market arasındaki fiyat farkı, Rusya ve Karadeniz ihracatı, ihracat desteği, meyve sineği ve diğer zararlılarla mücadele.' },
+    { id: 'hayvancilik', ad: 'Hayvancılık', baslik: 'Hayvancılık: destekler, çiğ süt, hastalıklar ve maliyetler',
+      re: /hayvan|büyükbaş|küçükbaş|çiğ süt|\bsüt\b|besici|şap |kuş gribi|kanatlı|sığır|koyun|keçi|küspe|tavuk|yumurta/i,
+      ozet: 'Hayvancılık destekleri ve şartları, çiğ süt fiyatı, yem ve küspe maliyeti, şap, kuş gribi ve koyun-keçi çiçeği gibi salgınlar, karantina ve pazar kararları; Türkiye\'den ve dünyadan.' },
+    { id: 'tarimsal-destek-odemeleri', ad: 'Tarımsal destek ödemeleri', baslik: 'Tarımsal destek ödemeleri 2026: temel destek, mazot, gübre, ÇKS',
+      re: /destek|ödeme|mazot|ÇKS|hibe/i, haric: function (y) { return y.kategori === 'dunyadan'; },
+      ozet: 'Temel destek, mazot ve gübre ödemeleri ne zaman yatar, dekar başına ne kadar; ÇKS kaydı, hibe ve ihracat destekleri, başvuru şartları ve son günler. Her yazının sonunda resmî kaynak bağlantısı vardır.' }
+  ];
+  function urunYolu(id) { return '/borsa/' + id + '.html'; }
+  function konuYolu(id) { return '/konu/' + id + '.html'; }
+  function konuYazilari(k, hepsi) { return hepsi.filter(function (y) { return k.re.test(y.baslik) && !(k.haric && k.haric(y)); }); }
+  function urunYazilari(u, hepsi) { return hepsi.filter(function (y) { return u.yazi.test(y.baslik); }); }
+  function sayi(v) { var n = parseFloat(String(v == null ? '' : v).replace(/\./g, '').replace(',', '.')); return isFinite(n) ? n : null; }
+  function tlYaz(n) { return n.toFixed(2).replace('.', ','); }
+  function urunSatirlari(u, bo) {
+    var sonuc = [];
+    (bo.borsalar || []).forEach(function (b) { (b.satirlar || []).forEach(function (s) { if (u.satir.test(s.urun)) sonuc.push({ borsa: b, s: s }); }); });
+    return sonuc;
+  }
+  /* Var olan ürün sayfaları (en az bir fiyat satırı olanlar). */
+  function urunListesi(bo) { return bo && (bo.borsalar || []).length ? URUNLER.filter(function (u) { return urunSatirlari(u, bo).length; }) : []; }
+  function yaziListesi(liste) {
+    return liste.map(function (y) {
+      return '<article class="haber"><h3><a href="' + yaziYolu(y) + '">' + esc(y.baslik) + '</a></h3><p class="ozet">' + esc(y.ozet) + '</p><p class="ara"><span class="etiket"><a href="' + katLink(y) + '">' + esc(katAd(y)) + '</a></span> · ' + esc(tarih(y.tarih)) + (y.yer ? ' · ' + esc(y.yer) : '') + '</p></article>';
+    }).join('');
+  }
+  function urunSayfasi(sablon, u, bo, hepsi) {
+    var url = SITE + urunYolu(u.id);
+    var satirlar = urunSatirlari(u, bo);
+    var borsaAdlari = [];
+    satirlar.forEach(function (r) { var a = r.borsa.ad.replace(' Ticaret Borsası', ''); if (borsaAdlari.indexOf(a) < 0) borsaAdlari.push(a); });
+    var gruplar = u.gruplar || [{ ad: u.ad.toLocaleLowerCase('tr'), re: /./ }];
+    var parcalar = gruplar.map(function (g) {
+      var d = [];
+      satirlar.forEach(function (r) { if (g.re.test(r.s.urun)) [r.s.enAz, r.s.enCok].forEach(function (v) { var n = sayi(v); if (n != null && n > 0) d.push(n); }); });
+      if (!d.length) return '';
+      var en = Math.min.apply(null, d), ust = Math.max.apply(null, d);
+      return g.ad + ' kilosu ' + (en === ust ? tlYaz(en) + ' lira' : tlYaz(en) + ' ile ' + tlYaz(ust) + ' lira arasında');
+    }).filter(Boolean);
+    var aralik = parcalar.length ? parcalar.join(', ') : u.ad.toLocaleLowerCase('tr') + ' son bültenlerde işlem görmedi';
+    var tek = borsaAdlari.length === 1;
+    var cevap = tarih(bo.guncelleme) + ' itibarıyla ' + borsaAdlari.join(', ') + (tek ? ' Ticaret Borsası\'nda ' : ' ticaret borsalarında ') + aralik + '. Fiyat, ürünün sınıfına ve borsasına göre değişir; aşağıdaki tabloda her satırın en düşük, en yüksek ve varsa ortalama fiyatı, bültenin tarihi ve kaynağı var.';
+    var baslik = u.ad + ' fiyatı bugün: ' + borsaAdlari.join(', ') + (tek ? ' borsası' : ' borsaları') + ' (' + tarih(bo.guncelleme) + ')';
+    var ortVar = satirlar.some(function (r) { return r.s.ort; });
+    var tl = function (v) { return v == null || v === '' ? '–' : esc(v); };
+    var tablo = '<div class="borsa-kart" style="grid-column:1/-1"><h2>' + esc(u.ad) + ' borsa fiyatları (TL/kg)</h2>' +
+      '<table><thead><tr><th scope="col">Borsa</th><th scope="col">Ürün</th><th scope="col" class="sayi">En düşük</th><th scope="col" class="sayi">En yüksek</th>' + (ortVar ? '<th scope="col" class="sayi">Ortalama</th>' : '') + '</tr></thead><tbody>' +
+      satirlar.map(function (r) {
+        return '<tr><td><a href="' + esc(r.borsa.kaynak) + '" target="_blank" rel="noopener nofollow">' + esc(r.borsa.ad.replace(' Ticaret Borsası', '')) + '</a><br><span class="ara">' + esc(r.borsa.tarih || '') + '</span></td><td>' + esc(r.s.urun) + '</td><td class="sayi">' + tl(r.s.enAz) + '</td><td class="sayi">' + tl(r.s.enCok) + '</td>' + (ortVar ? '<td class="sayi"><b>' + tl(r.s.ort) + '</b></td>' : '') + '</tr>';
+      }).join('') + '</tbody></table>' +
+      '<p class="borsa-kaynak">Kaynak: ilgili ticaret borsasının günlük bülteni. <a href="' + BORSA_YOLU + '">Bütün borsa fiyatları</a></p></div>';
+    var diger = urunListesi(bo).filter(function (x) { return x.id !== u.id; }).map(function (x) { return '<a href="' + urunYolu(x.id) + '">' + esc(x.ad) + ' fiyatı</a>'; }).join(' · ');
+    var yazilar = urunYazilari(u, hepsi).slice(0, 12);
+    var ic = tablo +
+      (yazilar.length ? '<div style="grid-column:1/-1"><h2>' + esc(u.ad) + ' ile ilgili yazılar</h2><div class="haber-izgara diger">' + yaziListesi(yazilar) + '</div></div>' : '') +
+      (diger ? '<p style="grid-column:1/-1">Diğer ürünler: ' + diger + '</p>' : '');
+    var ld = { '@context': 'https://schema.org', '@graph': [
+      { '@type': 'WebPage', '@id': url, 'url': url, 'name': baslik, 'description': kisaAciklama(cevap), 'inLanguage': 'tr-TR', 'dateModified': bo.guncelleme, 'isPartOf': { '@id': SITE + '/#site' }, 'publisher': { '@id': SITE + '/#kurulus' } },
+      { '@type': 'BreadcrumbList', 'itemListElement': [
+        { '@type': 'ListItem', 'position': 1, 'name': 'Ana sayfa', 'item': SITE + '/' },
+        { '@type': 'ListItem', 'position': 2, 'name': 'Borsa fiyatları', 'item': SITE + BORSA_YOLU },
+        { '@type': 'ListItem', 'position': 3, 'name': u.ad + ' fiyatı' } ] }
+    ] };
+    var html = sablon;
+    html = basligiDegistir(html, baslik + ' | ' + SITE_ADI);
+    html = metaDegistir(html, 'description', kisaAciklama(cevap));
+    html = betikKaldir(html, 'kategori');
+    html = basaEkle(html, sosyalMeta({ url: url }) + '\n' + jsonLd(ld));
+    html = kabiDoldur(html, 'kat-yol', '<a href="/">Ana sayfa</a> · <a href="' + BORSA_YOLU + '">Borsa fiyatları</a> · ' + esc(u.ad));
+    html = kabiDoldur(html, 'kat-baslik', esc(u.ad + ' fiyatı bugün'));
+    html = kabiDoldur(html, 'kat-ozet', esc(cevap));
+    html = html.replace(/<div class="haber-izgara"( id="kat-liste")/, '<div class="borsa-izgara"$1');
+    html = kabiDoldur(html, 'kat-liste', ic);
+    html = kabiDoldur(html, 'guncel', 'Borsa güncelleme: ' + esc(tarih(bo.guncelleme)));
+    return html;
+  }
+  function konuSayfasi(sablon, k, hepsi, guncelleme) {
+    var url = SITE + konuYolu(k.id);
+    var liste = konuYazilari(k, hepsi);
+    var son = liste[0];
+    var sonGelisme = son ? '<div class="yazi" style="grid-column:1/-1"><h2>Son gelişme (' + esc(tarih(son.tarih)) + ')</h2><p><a href="' + yaziYolu(son) + '"><b>' + esc(son.baslik) + '</b></a></p><p>' + esc(son.ozet) + '</p></div>' : '';
+    var digerKonular = KONULAR.filter(function (x) { return x.id !== k.id; }).map(function (x) { return '<a href="' + konuYolu(x.id) + '">' + esc(x.ad) + '</a>'; }).join(' · ');
+    var ic = sonGelisme +
+      '<div style="grid-column:1/-1"><h2>Bu konudaki bütün yazılar (' + liste.length + ')</h2><div class="haber-izgara diger">' + (yaziListesi(liste) || '<p class="yer-tutucu">Bu konuda henüz yazı yok.</p>') + '</div></div>' +
+      '<p style="grid-column:1/-1">Diğer konular: ' + digerKonular + '</p>';
+    var aciklama = kisaAciklama(k.ozet);
+    var ld = { '@context': 'https://schema.org', '@graph': [
+      { '@type': 'CollectionPage', '@id': url, 'url': url, 'name': k.baslik + ' | ' + SITE_ADI, 'description': aciklama, 'inLanguage': 'tr-TR', 'dateModified': son ? son.tarih : guncelleme, 'isPartOf': { '@id': SITE + '/#site' }, 'about': { '@type': 'Thing', 'name': k.ad },
+        'mainEntity': { '@type': 'ItemList', 'numberOfItems': liste.length, 'itemListElement': liste.slice(0, 50).map(function (y, i) { return { '@type': 'ListItem', 'position': i + 1, 'url': SITE + yaziYolu(y), 'name': y.baslik }; }) } },
+      { '@type': 'BreadcrumbList', 'itemListElement': [
+        { '@type': 'ListItem', 'position': 1, 'name': 'Ana sayfa', 'item': SITE + '/' },
+        { '@type': 'ListItem', 'position': 2, 'name': k.ad } ] }
+    ] };
+    var html = sablon;
+    html = basligiDegistir(html, k.baslik + ' | ' + SITE_ADI);
+    html = metaDegistir(html, 'description', aciklama);
+    html = betikKaldir(html, 'kategori');
+    html = basaEkle(html, sosyalMeta({ url: url }) + '\n' + jsonLd(ld));
+    html = kabiDoldur(html, 'kat-yol', '<a href="/">Ana sayfa</a> · Konu · ' + esc(k.ad));
+    html = kabiDoldur(html, 'kat-baslik', esc(k.baslik));
+    html = kabiDoldur(html, 'kat-ozet', esc(k.ozet));
+    html = html.replace(/<div class="haber-izgara"( id="kat-liste")/, '<div class="borsa-izgara"$1');
+    html = kabiDoldur(html, 'kat-liste', ic);
+    html = kabiDoldur(html, 'guncel', 'Son yazı: ' + esc(tarih(son ? son.tarih : guncelleme)));
+    return html;
+  }
+  /* Yazının altına: girdiği konu ve ürün sayfalarına bağlantı (iç bağlantı ağı). */
+  function konuBaglari(y, hepsi, bo) {
+    var bag = [];
+    KONULAR.forEach(function (k) { if (konuYazilari(k, [y]).length) bag.push('<a href="' + konuYolu(k.id) + '">' + esc(k.ad) + ': bu konudaki bütün yazılar</a>'); });
+    urunListesi(bo).forEach(function (u) { if (u.yazi.test(y.baslik)) bag.push('<a href="' + urunYolu(u.id) + '">Güncel ' + esc(u.ad.toLocaleLowerCase('tr')) + ' fiyatı</a>'); });
+    return bag.length ? '<p class="konu-bag" style="margin:1.5em 0;padding:.8em 1em;border-left:3px solid currentColor">' + bag.join('<br>') + '</p>' : '';
   }
 
   function arsivSayfasi(sablon, hepsi, bugun, guncelleme) {
@@ -539,9 +668,11 @@
     return html.slice(0, ilk) + '<script src="/haber/statik.js?v=' + surum + '" defer></script>\n' + html.slice(ilk);
   }
 
-  function siteHaritasi(hepsi) {
+  function siteHaritasi(hepsi, bo) {
     var adresler = [SITE + '/', SITE + BORSA_YOLU, SITE + HAKKIMIZDA_YOLU, SITE + '/arsiv.html', SITE + '/tarimda-pusula.html', SITE + '/blog/tarimsal-yazilim-pilot-saha-testleri.html'];
     Object.keys(KATAD).forEach(function (id) { adresler.push(SITE + katYolu(id)); });
+    KONULAR.forEach(function (k) { adresler.push(SITE + konuYolu(k.id)); });
+    urunListesi(bo).forEach(function (u) { adresler.push(SITE + urunYolu(u.id)); });
     hepsi.forEach(function (y) { adresler.push(SITE + yaziYolu(y)); });
     adresler.push(SITE + '/kvkk.html', SITE + '/cerezler.html', SITE + '/veri-guvenligi.html');
     return adresler.join('\n') + '\n';
@@ -580,7 +711,7 @@
       }).join('\n') + '\n</urlset>\n';
   }
 
-  function llmsTxt(hepsi, guncelleme) {
+  function llmsTxt(hepsi, guncelleme, bo) {
     var arastirma = hepsi.filter(function (y) { return y.dizi; });
     var satir = function (y) { return '- [' + y.baslik + '](' + SITE + yaziYolu(y) + '): ' + kisaAciklama(y.ozet, 200); };
     return [
@@ -595,6 +726,10 @@
       sirala(arastirma).map(satir).join('\n'), '',
       '## Son yazılar', '',
       hepsi.filter(function (y) { return !y.dizi; }).slice(0, 25).map(satir).join('\n'), '',
+      '## Konu sayfaları', '',
+      KONULAR.map(function (k) { return '- [' + k.baslik + '](' + SITE + konuYolu(k.id) + '): ' + k.ozet; }).join('\n'), '',
+      '## Ürün fiyatları', '',
+      urunListesi(bo).map(function (u) { return '- [' + u.ad + ' fiyatı](' + SITE + urunYolu(u.id) + '): ' + u.ad + ' için ticaret borsalarının son fiyatları, TL/kg, kaynağıyla; her gün güncellenir.'; }).join('\n'), '',
       '## Diğer', '',
       '- [Borsa fiyatları](' + SITE + BORSA_YOLU + '): Adana, Konya, Polatlı ve Mersin ticaret borsalarında mısır, pamuk, buğday ve arpa fiyatları, kaynağıyla; her gün güncellenir.',
       '- [Hakkımızda](' + SITE + HAKKIMIZDA_YOLU + '): Kurucu ve yazar Mustafa Saygı; köşe yazıları, YouTube serileri, iletişim.',
@@ -618,10 +753,12 @@
     var cikti = {};
     var yaziSablon = htmlBetikleri(d['yazi.html'], surum);
     var katSablon = htmlBetikleri(d['kategori.html'], surum);
-    hepsi.forEach(function (y) { cikti['yazi/' + y.id + '.html'] = yaziSayfasi(yaziSablon, y, hepsi); });
+    hepsi.forEach(function (y) { cikti['yazi/' + y.id + '.html'] = yaziSayfasi(yaziSablon, y, hepsi, icerik.borsa); });
     Object.keys(KATAD).forEach(function (id) { cikti['kategori/' + id + '.html'] = kategoriSayfasi(katSablon, id, hepsi, icerik.guncelleme); });
     cikti['index.html'] = anaSayfa(htmlBetikleri(d['index.html'], surum), hepsi, bugun, icerik.borsa);
     if (icerik.borsa && (icerik.borsa.borsalar || []).length) cikti['borsa.html'] = borsaSayfasi(katSablon, icerik.borsa);
+    urunListesi(icerik.borsa).forEach(function (u) { cikti['borsa/' + u.id + '.html'] = urunSayfasi(katSablon, u, icerik.borsa, hepsi); });
+    KONULAR.forEach(function (k) { cikti['konu/' + k.id + '.html'] = konuSayfasi(katSablon, k, hepsi, icerik.guncelleme); });
     cikti['hakkimizda.html'] = hakkimizdaSayfasi(katSablon, hepsi, icerik.videoListeleri);
     cikti['arsiv.html'] = arsivSayfasi(htmlBetikleri(d['arsiv.html'], surum), hepsi, bugun, icerik.guncelleme);
     cikti['yazi.html'] = noindexEkle(yaziSablon);
@@ -631,12 +768,12 @@
     hepsi.forEach(function (y) { statik.yazi[y.id] = 1; });
     Object.keys(KATAD).forEach(function (id) { statik.kategori[id] = 1; });
     cikti['haber/statik.js'] = '/* Otomatik üretilir (haber-seo/uret.js). Sabit sayfası olan yazı ve kategoriler. */\nwindow.CDStatik = ' + JSON.stringify(statik) + ';\n';
-    cikti['haber/yazilar-sitemap.txt'] = siteHaritasi(hepsi);
-    cikti['llms.txt'] = llmsTxt(hepsi, icerik.guncelleme);
+    cikti['haber/yazilar-sitemap.txt'] = siteHaritasi(hepsi, icerik.borsa);
+    cikti['llms.txt'] = llmsTxt(hepsi, icerik.guncelleme, icerik.borsa);
     cikti['haber/rss.xml'] = rss(hepsi, icerik.guncelleme);
     cikti['haber/haber-haritasi.xml'] = haberHaritasi(hepsi, bugun);
     cikti[INDEXNOW_ANAHTAR + '.txt'] = INDEXNOW_ANAHTAR;
-    return { dosyalar: cikti, indexNow: { anahtar: INDEXNOW_ANAHTAR, adresler: siteHaritasi(hepsi).trim().split('\n') }, ozet: { yazi: hepsi.length, kategori: Object.keys(KATAD).length, dosya: Object.keys(cikti).length, surum: surum } };
+    return { dosyalar: cikti, indexNow: { anahtar: INDEXNOW_ANAHTAR, adresler: siteHaritasi(hepsi, icerik.borsa).trim().split('\n') }, ozet: { yazi: hepsi.length, kategori: Object.keys(KATAD).length, dosya: Object.keys(cikti).length, surum: surum } };
   }
 
   var disa = { uret: uret, kisaAciklama: kisaAciklama, arsivdeMi: arsivdeMi, KATAD: KATAD };
