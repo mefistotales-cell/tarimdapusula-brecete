@@ -400,6 +400,12 @@
     html = html.replace(/(<script src="\/haber\/(?:anasayfa|arsiv|kategori|yazi)\.js)\?v=[^"]*(" defer><\/script>)/g, '$1?v=' + surum + '$2');
     /* Menü ve alt bilgideki kategori bağlantıları sabit adrese. */
     html = html.replace(/\/kategori\.html\?id=([a-z0-9-]+)/g, function (tam, id) { return KATAD[id] ? katYolu(id) : tam; });
+    /* Google Fonts stil dosyası sayfanın çizilmesini bekletiyordu (mobilde LCP 4,6 sn). Bekletmeden yükle;
+     * yazı tipi gelene kadar metin yedek yazı tipiyle görünür (display=swap). JavaScript kapalıysa noscript yedeği. */
+    if (html.indexOf('<link rel="preload" as="style" href="https://fonts.googleapis.com/') < 0) html = html.replace(/<link rel="stylesheet" href="(https:\/\/fonts\.googleapis\.com\/css2\?[^"]+)">/, function (_, href) {
+      return '<link rel="preload" as="style" href="' + href + '" onload="this.onload=null;this.rel=\'stylesheet\'">' +
+        '<noscript><link rel="stylesheet" href="' + href + '"></noscript>';
+    });
     /* Menüdeki "Borsa" bağlantısı sabit borsa sayfasına. */
     html = html.split('href="/#borsa"').join('href="' + BORSA_YOLU + '"');
     var ilk = html.search(/<script src="\/haber\/(?:arsiv-kural|reklam|anasayfa|arsiv|kategori|yazi)\.js/);
