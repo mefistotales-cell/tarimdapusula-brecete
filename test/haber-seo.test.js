@@ -176,6 +176,26 @@ test('yazar boşsa Mustafa Saygı, Hakkımızda sayfasına bağlanır; Hakkımı
   assert.strictEqual(ikinci['hakkimizda.html'], c['hakkimizda.html']);
 });
 
+test('eşleşen YouTube videosu yazıya gömülür, dikey olanlar dar kutuda', () => {
+  const vIcerik = Object.assign({}, icerik, {
+    yazilar: icerik.yazilar.concat([
+      { id: '2026-11-22-kose-yuzde-bir-kurali', tur: 'kose', tarih: '2026-11-22', kategori: 'sorunlar', baslik: 'Yüzde 1', ozet: 'Ö.', govde: ['G.'] },
+      { id: '2026-11-24-tbmm-tarimsal-borc-yapilandirma-teklifi', tur: 'haber', tarih: '2026-11-24', kategori: 'sorunlar', baslik: 'Borç', ozet: 'Ö.', govde: ['G.'] }
+    ]),
+    videoListeleri: [{ ad: 'Çiftçi sorunları', videolar: [{ id: 'DVYzRdqxi9w', baslik: 'Kanun yüzde 1 diyor' }] }]
+  });
+  const c = uret({ icerik: vIcerik, dosyalar, bugun: '2026-11-29' }).dosyalar;
+  const d = c['yazi/2026-11-22-kose-yuzde-bir-kurali.html'];
+  assert.match(d, /youtube-nocookie\.com\/embed\/DVYzRdqxi9w/);
+  assert.match(d, /aspect-ratio:9\/16/);
+  assert.match(d, /href="https:\/\/www\.youtube\.com\/shorts\/DVYzRdqxi9w">Kanun yüzde 1 diyor<\/a>/);
+  const y = c['yazi/2026-11-24-tbmm-tarimsal-borc-yapilandirma-teklifi.html'];
+  assert.match(y, /embed\/XWK63WMRySo/);
+  assert.doesNotMatch(y, /aspect-ratio:9\/16/);
+  assert.doesNotMatch(c['yazi/2026-11-29-a.html'], /youtube-nocookie/, 'eşleşmesi olmayan yazıya video girmez');
+  assert.match(c['hakkimizda.html'], /15 yıldır tarım sektöründe çalışıyor/);
+});
+
 test('meta açıklama 160 karakteri geçmez, sayılardaki noktada bölünmez', () => {
   const uzun = 'TİGEM işletmesi narenciyeyi 1 Aralık\'ta saat 10.00\'te pazarlık usulü ve tofur olarak satacak. Resmi ilandaki muhammen fiyat portakalda 9,00, mandarin ve kırmızı greyfurtta 7,00 lira/kg. Üçüncü cümle burada.';
   const k = kisaAciklama(uzun);
