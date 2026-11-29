@@ -36,6 +36,10 @@
   var YAYIN_GUNU = '2026-11-24';
   var OK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
   var ISARET = 'statik-sayfa';
+  /* IndexNow (Bing, Yandex, Seznam, Naver) anahtarı. Gizli değildir: sitenin kökünde <anahtar>.txt olarak durur. */
+  var INDEXNOW_ANAHTAR = '304ac7f3048b8f8f89041ce19ff2ebf9';
+  var RSS_YOLU = '/haber/rss.xml';
+  var HABER_HARITASI_YOLU = '/haber/haber-haritasi.xml';
 
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
   function tarih(t) { var p = String(t || '').split('-'); return p.length === 3 ? (+p[2]) + ' ' + AYLAR[+p[1] - 1] + ' ' + p[0] : ''; }
@@ -136,7 +140,8 @@
       '<meta property="og:image:width" content="1200">',
       '<meta property="og:image:height" content="630">',
       '<meta name="twitter:card" content="summary_large_image">',
-      '<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">'
+      '<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">',
+      '<link rel="alternate" type="application/rss+xml" title="' + SITE_ADI + '" href="' + SITE + RSS_YOLU + '">'
     ].join('\n');
   }
   function kurulus() {
@@ -361,6 +366,39 @@
     return adresler.join('\n') + '\n';
   }
 
+  function xmlEsc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&apos;' }[c]; }); }
+  var GUN_AD = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
+  var AY_AD = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+  /* Yazı saati tutulmuyor; gün başı İstanbul saatiyle (+0300) yazılır. */
+  function rssTarih(t) {
+    var p = String(t).split('-');
+    var d = new Date(Date.UTC(+p[0], +p[1] - 1, +p[2]));
+    return GUN_AD[d.getUTCDay()] + ', ' + ('0' + p[2]).slice(-2) + ' ' + AY_AD[+p[1] - 1] + ' ' + p[0] + ' 00:00:00 +0300';
+  }
+  function rss(hepsi, guncelleme) {
+    var ogeler = hepsi.slice(0, 50).map(function (y) {
+      var url = SITE + yaziYolu(y);
+      return '<item><title>' + xmlEsc(y.baslik) + '</title><link>' + url + '</link><guid isPermaLink="true">' + url + '</guid>' +
+        '<pubDate>' + rssTarih(y.tarih) + '</pubDate><category>' + xmlEsc(katAd(y)) + '</category>' +
+        '<dc:creator>' + xmlEsc(yazarAdi(y)) + '</dc:creator><description>' + xmlEsc(y.ozet) + '</description></item>';
+    }).join('\n');
+    return '<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">\n<channel>\n' +
+      '<title>' + SITE_ADI + '</title><link>' + SITE + '/</link><language>tr-TR</language>\n' +
+      '<description>Tarımdaki sorunları ve hayata geçmesi gereken konuları kaynağıyla yazan bağımsız tarım yayını. Tarsus, Mersin.</description>\n' +
+      '<atom:link href="' + SITE + RSS_YOLU + '" rel="self" type="application/rss+xml"/>\n' +
+      '<lastBuildDate>' + rssTarih(guncelleme) + '</lastBuildDate>\n' + ogeler + '\n</channel>\n</rss>\n';
+  }
+  /* Google Haberler site haritası: yalnızca son iki günün yazıları (Google'ın kuralı). */
+  function haberHaritasi(hepsi, bugun) {
+    var sinir = gunTarihi(bugun) - 864e5;
+    var yeni = hepsi.filter(function (y) { return gunTarihi(y.tarih) >= sinir; });
+    return '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">\n' +
+      yeni.map(function (y) {
+        return '<url><loc>' + SITE + yaziYolu(y) + '</loc><news:news><news:publication><news:name>' + SITE_ADI + '</news:name><news:language>tr</news:language></news:publication>' +
+          '<news:publication_date>' + y.tarih + '</news:publication_date><news:title>' + xmlEsc(y.baslik) + '</news:title></news:news></url>';
+      }).join('\n') + '\n</urlset>\n';
+  }
+
   function llmsTxt(hepsi, guncelleme) {
     var arastirma = hepsi.filter(function (y) { return y.dizi; });
     var satir = function (y) { return '- [' + y.baslik + '](' + SITE + yaziYolu(y) + '): ' + kisaAciklama(y.ozet, 200); };
@@ -405,7 +443,10 @@
     cikti['haber/statik.js'] = '/* Otomatik üretilir (haber-seo/uret.js). Sabit sayfası olan yazı ve kategoriler. */\nwindow.CDStatik = ' + JSON.stringify(statik) + ';\n';
     cikti['haber/yazilar-sitemap.txt'] = siteHaritasi(hepsi);
     cikti['llms.txt'] = llmsTxt(hepsi, icerik.guncelleme);
-    return { dosyalar: cikti, ozet: { yazi: hepsi.length, kategori: Object.keys(KATAD).length, dosya: Object.keys(cikti).length, surum: surum } };
+    cikti['haber/rss.xml'] = rss(hepsi, icerik.guncelleme);
+    cikti['haber/haber-haritasi.xml'] = haberHaritasi(hepsi, bugun);
+    cikti[INDEXNOW_ANAHTAR + '.txt'] = INDEXNOW_ANAHTAR;
+    return { dosyalar: cikti, indexNow: { anahtar: INDEXNOW_ANAHTAR, adresler: siteHaritasi(hepsi).trim().split('\n') }, ozet: { yazi: hepsi.length, kategori: Object.keys(KATAD).length, dosya: Object.keys(cikti).length, surum: surum } };
   }
 
   var disa = { uret: uret, kisaAciklama: kisaAciklama, arsivdeMi: arsivdeMi, KATAD: KATAD };

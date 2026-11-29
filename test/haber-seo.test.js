@@ -78,6 +78,21 @@ test('ikinci çalıştırma aynı sonucu verir (blok iki kez eklenmez)', () => {
   for (const yol of Object.keys(ilk)) assert.strictEqual(ikinci[yol], ilk[yol], yol);
 });
 
+test('RSS, Google Haberler haritası ve IndexNow anahtarı üretilir', () => {
+  const s = uret({ icerik, dosyalar, bugun: '2026-11-29' });
+  const r = s.dosyalar['haber/rss.xml'];
+  assert.match(r, /<link>https:\/\/www\.cukurovadefteri\.com\/yazi\/2026-11-29-a\.html<\/link>/);
+  assert.match(r, /<title>Başlık &lt;A&gt;<\/title>/);
+  assert.match(r, /<pubDate>Sun, 29 Nov 2026 00:00:00 \+0300<\/pubDate>/);
+  const h = s.dosyalar['haber/haber-haritasi.xml'];
+  assert.match(h, /2026-11-29-a\.html/);
+  assert.match(h, /2026-11-28-b\.html/);
+  assert.doesNotMatch(h, /2026-11-20-c\.html/, 'iki günden eski yazı haber haritasına girmez');
+  assert.strictEqual(s.dosyalar[s.indexNow.anahtar + '.txt'], s.indexNow.anahtar);
+  assert.ok(s.indexNow.adresler.includes('https://www.cukurovadefteri.com/yazi/2026-11-29-a.html'));
+  assert.match(s.dosyalar['yazi/2026-11-29-a.html'], /application\/rss\+xml/);
+});
+
 test('meta açıklama 160 karakteri geçmez, sayılardaki noktada bölünmez', () => {
   const uzun = 'TİGEM işletmesi narenciyeyi 1 Aralık\'ta saat 10.00\'te pazarlık usulü ve tofur olarak satacak. Resmi ilandaki muhammen fiyat portakalda 9,00, mandarin ve kırmızı greyfurtta 7,00 lira/kg. Üçüncü cümle burada.';
   const k = kisaAciklama(uzun);

@@ -14,6 +14,9 @@
 | `haber/statik.js` | Sabit sayfası olan yazı ve kategorilerin listesi |
 | `haber/{anasayfa,arsiv,kategori,yazi}.js` | Bağlantıları sabit adrese çevirir. `yazi.html?id=…` ve `kategori.html?id=…` adresleri sabit sayfaya yönlenir. Sabit sayfası henüz üretilmemiş yazı eski adresinde açılmaya devam eder |
 | `haber/yazilar-sitemap.txt` | Site haritası (robots.txt bu dosyayı gösterir). Wix, yüklenen `.xml` site haritalarını sunmuyor; `.txt` sunuluyor |
+| `haber/rss.xml` | Son 50 yazının RSS akışı; her sayfanın başında `rel=alternate` ile duyurulur. Search Console'a da gönderilir |
+| `haber/haber-haritasi.xml` | Google Haberler site haritası: son iki günün yazıları. Wix, adında `sitemap` geçen `.xml` dosyalarını sunmuyor; bu ad sunuluyor |
+| `304ac7f3048b8f8f89041ce19ff2ebf9.txt` | IndexNow anahtarı (gizli değil). Yeni adresler `api.indexnow.org` ve `yandex.com/indexnow` üzerinden Bing ve Yandex'e bildirilir |
 | `llms.txt` | Yapay zekâ ajanları için site özeti. Wix kendi `llms.txt` dosyasını sunar; yüklenen dosyanın içeriği Wix'in Llms Txt API'siyle (`PUT /promote-seo-robots-server/v2/llms`, `manuallyEdited: true`) Wix'e yazılır |
 
 Kaynak dosyalara dokunmaz. İkinci kez çalıştırıldığında aynı sonucu verir (önceki eklemeleri tanır, iki kez eklemez).
@@ -31,7 +34,9 @@ node haber-seo/cli.mjs <site-klasoru> <cikti-klasoru>
 # Çıktı klasöründeki dosyaları siteye yükle (diğer dosyalar korunarak).
 ```
 
-Claude ile: "haber-seo üretecini Wix'te yeniden çalıştır" demek yeterli. Üreteç Wix'in betik ortamında da aynen çalışır: dosyaları siteden okur, üretir, yalnızca değişenleri yazar.
+Claude ile: "haber-seo üretecini Wix'te yeniden çalıştır" demek yeterli. Üreteç Wix'in betik ortamında da aynen çalışır: dosyaları siteden okur, üretir, yalnızca değişenleri yazar. Wix ortamı dosyadan okunan kodu (`new Function`) çalıştırmadığı için üretecin metni çalıştırma koduna gömülür.
+
+Her akşam 22:13'te (İstanbul) zamanlanmış bir görev bunu kendiliğinden yapar: yeni yazı varsa sayfaları üretip yükler, llms.txt'yi yazar, haritaları Search Console'a gönderir, yeni adresleri IndexNow ile bildirir; cumartesi günleri Search Console ve ziyaret raporu çıkarır.
 
 Test: `node --test test/haber-seo.test.js`
 
