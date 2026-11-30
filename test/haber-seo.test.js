@@ -237,3 +237,22 @@ test('ürün fiyat sayfaları ve konu sayfaları üretilir, yazılardan ve harit
   assert.match(c['haber/yazilar-sitemap.txt'], /\/borsa\/misir\.html\n/);
   assert.match(c['llms.txt'], /## Konu sayfaları/);
 });
+
+test('borsa fiyat geçmişi birikir, aynı gün yeniden yazılır, ürün sayfasında son günler tablosu çıkar', () => {
+  const borsaliIndex = dosyalar['index.html'].replace('</body>', '<section class="bolum borsa" id="borsa"><span id="borsa-guncel"></span><div class="borsa-izgara" id="borsa-tablolar"></div></section></body>');
+  const bo = (g, a, b) => ({ guncelleme: g, borsalar: [{ ad: 'Adana Ticaret Borsası', tarih: g, kaynak: 'https://adanatb.org.tr/', satirlar: [{ urun: 'Mısır', enAz: a, enCok: b }] }] });
+  const d = Object.assign({}, dosyalar, { 'index.html': borsaliIndex });
+  const ilk = uret({ icerik: Object.assign({}, icerik, { borsa: bo('2026-11-27', '14,00', '15,00') }), dosyalar: d, bugun: '2026-11-29' }).dosyalar;
+  assert.match(ilk['borsa/misir.html'], /tarihinden itibaren birikiyor/);
+  const g1 = JSON.parse(ilk['haber/borsa-gecmis.json']);
+  assert.strictEqual(g1.kayitlar.length, 1);
+  const ikinci = uret({ icerik: Object.assign({}, icerik, { borsa: bo('2026-11-28', '14,50', '15,50') }), dosyalar: Object.assign({}, d, { 'haber/borsa-gecmis.json': ilk['haber/borsa-gecmis.json'] }), bugun: '2026-11-29' }).dosyalar;
+  const g2 = JSON.parse(ikinci['haber/borsa-gecmis.json']);
+  assert.deepStrictEqual(g2.kayitlar.map((k) => k.tarih), ['2026-11-27', '2026-11-28']);
+  assert.match(ikinci['borsa/misir.html'], /Son 30 gün: mısır/);
+  assert.match(ikinci['borsa/misir.html'], /14,50<\/td><td class="sayi">15,50/);
+  const tekrar = uret({ icerik: Object.assign({}, icerik, { borsa: bo('2026-11-28', '14,60', '15,60') }), dosyalar: Object.assign({}, d, { 'haber/borsa-gecmis.json': ikinci['haber/borsa-gecmis.json'] }), bugun: '2026-11-29' }).dosyalar;
+  const g3 = JSON.parse(tekrar['haber/borsa-gecmis.json']);
+  assert.strictEqual(g3.kayitlar.length, 2, 'aynı gün iki kez eklenmez');
+  assert.strictEqual(g3.kayitlar[1].urunler.misir.en, 14.6);
+});

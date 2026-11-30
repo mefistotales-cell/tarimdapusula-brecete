@@ -68,6 +68,11 @@ Son güncelleme: 2026-11-30. Toplam 110 yazı. Yazıların tamamı https://www.c
 - [Hayvancılık: destekler, çiğ süt, hastalıklar ve maliyetler](https://www.cukurovadefteri.com/konu/hayvancilik.html): Hayvancılık destekleri ve şartları, çiğ süt fiyatı, yem ve küspe maliyeti, şap, kuş gribi ve koyun-keçi çiçeği gibi salgınlar, karantina ve pazar kararları; Türkiye'den ve dünyadan.
 - [Tarımsal destek ödemeleri 2026: temel destek, mazot, gübre, ÇKS](https://www.cukurovadefteri.com/konu/tarimsal-destek-odemeleri.html): Temel destek, mazot ve gübre ödemeleri ne zaman yatar, dekar başına ne kadar; ÇKS kaydı, hibe ve ihracat destekleri, başvuru şartları ve son günler. Her yazının sonunda resmî kaynak bağlantısı vardır.
 
+## Hesaplayıcılar
+
+- [Müstahsil makbuzu kesinti hesaplama](https://www.cukurovadefteri.com/araclar/mustahsil-kesinti-hesaplama.html): Ürün bedeli üzerinden yapılan gelir vergisi kesintisini (stopaj) hesaplayın ve borsada tescilin eline geçen parayı ne kadar artırdığını görün. Oranlar 2009/14592 sayılı Bakanlar Kurulu Kararı'na göredir.
+- [Temel destek hesaplama 2026](https://www.cukurovadefteri.com/araclar/temel-destek-hesaplama.html): 2026 üretim yılı temel desteğini ürününüze ve ekim alanınıza göre hesaplayın. Katsayı değeri dekar başına 367 lira; ürün katsayıları 8859 sayılı Cumhurbaşkanı Kararı'ndaki tabloya göredir.
+
 ## Ürün fiyatları
 
 - [Mısır fiyatı](https://www.cukurovadefteri.com/borsa/misir.html): Mısır için ticaret borsalarının son fiyatları, TL/kg, kaynağıyla; her gün güncellenir.

@@ -1,0 +1,26 @@
+{
+  "aciklama": "Ürün başına borsa fiyat aralığı (TL/kg), borsa güncelleme tarihine göre. haber-seo/uret.js yazar.",
+  "kayitlar": [
+    {
+      "tarih": "2026-11-28",
+      "urunler": {
+        "misir": {
+          "en": 10.8,
+          "ust": 15.3
+        },
+        "pamuk": {
+          "en": 38,
+          "ust": 39.5
+        },
+        "bugday": {
+          "en": 15.75,
+          "ust": 22.24
+        },
+        "arpa": {
+          "en": 13.31,
+          "ust": 15.04
+        }
+      }
+    }
+  ]
+}

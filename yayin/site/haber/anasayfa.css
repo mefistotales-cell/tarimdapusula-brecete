@@ -479,3 +479,17 @@ ins.adsbygoogle[data-ad-status="unfilled"] {
 .son-gelisme p:first-of-type a b { font-weight: 600; }
 .son-gelisme p:first-of-type a:hover { color: var(--kiremit); }
 .son-gelisme p + p { margin-top: var(--b3); color: var(--soluk); }
+
+/* ---------- Hesaplayıcılar ---------- */
+.arac { grid-column: 1 / -1; max-width: 46rem; }
+.hesap { margin-top: var(--b2); accent-color: var(--yesil); }
+.hesap .secim { align-self: end; }
+.hesap .secim label { display: flex; gap: var(--b2); align-items: flex-start; font-weight: 600; line-height: 1.4; }
+.hesap .secim input { width: 1.15rem; height: 1.15rem; flex: none; margin-top: 0.1rem; }
+@media (max-width: 640px) { .hesap { grid-template-columns: 1fr; padding: var(--b5); } }
+.hesap select { font-size: 0.9375rem; }
+#h-sonuc table { width: 100%; border-collapse: collapse; font: 500 0.9375rem/1.4 var(--f-arayuz); font-variant-numeric: tabular-nums; }
+#h-sonuc th, #h-sonuc td { padding: 0.55rem 0; border-bottom: 1px solid var(--cizgi); text-align: left; font-weight: 500; }
+#h-sonuc td.sayi { text-align: right; }
+#h-sonuc b { font-weight: 700; color: var(--yesil); }
+.hesap-fark { margin-top: var(--b3); font: 600 0.9375rem/1.5 var(--f-arayuz); }

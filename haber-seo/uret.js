@@ -413,7 +413,7 @@
       kartlar += '<article class="haber"><h3><a href="' + BORSA_YOLU + '">Borsada mısır, pamuk ve buğday kaç lira?</a></h3><p class="ozet">Adana, Konya, Polatlı ve Mersin ticaret borsalarının son resmi fiyatları, kaynağıyla. TL/kg.</p><p class="ara"><span class="etiket"><a href="' + BORSA_YOLU + '">Borsa</a></span> · ' + esc(tarih(bo.guncelleme)) + '</p></article>';
     }
     if (!kartlar) return html;
-    var bolum = '<!-- ' + ISARET_SSS + ' -->\n<section class="bolum" id="sik-sorulanlar" aria-labelledby="sss-baslik"><div class="kap"><div class="bolum-bas"><div><h2 id="sss-baslik">Çiftçinin sık sorduğu</h2><p>Destek ödemeleri, kayıtlar, vergi ve fiyatlar: kaynağıyla, güncel cevaplar.</p></div></div><div class="haber-izgara diger">' + kartlar + '</div><p class="konu-bag" style="margin-top:1.2em">Konular: ' + KONULAR.map(function (k) { return '<a href="' + konuYolu(k.id) + '">' + esc(k.ad) + '</a>'; }).join(' · ') + (urunListesi(bo).length ? '<br>Fiyatlar: ' + urunListesi(bo).map(function (u) { return '<a href="' + urunYolu(u.id) + '">' + esc(u.ad) + '</a>'; }).join(' · ') : '') + '</p></div></section>\n<!-- /' + ISARET_SSS + ' -->\n';
+    var bolum = '<!-- ' + ISARET_SSS + ' -->\n<section class="bolum" id="sik-sorulanlar" aria-labelledby="sss-baslik"><div class="kap"><div class="bolum-bas"><div><h2 id="sss-baslik">Çiftçinin sık sorduğu</h2><p>Destek ödemeleri, kayıtlar, vergi ve fiyatlar: kaynağıyla, güncel cevaplar.</p></div></div><div class="haber-izgara diger">' + kartlar + '</div><p class="konu-bag" style="margin-top:1.2em">Konular: ' + KONULAR.map(function (k) { return '<a href="' + konuYolu(k.id) + '">' + esc(k.ad) + '</a>'; }).join(' · ') + '<br>Hesapla: ' + ARACLAR.map(function (a) { return '<a href="' + aracYolu(a.id) + '">' + esc(a.kisa) + '</a>'; }).join(' · ') + (urunListesi(bo).length ? '<br>Fiyatlar: ' + urunListesi(bo).map(function (u) { return '<a href="' + urunYolu(u.id) + '">' + esc(u.ad) + '</a>'; }).join(' · ') : '') + '</p></div></section>\n<!-- /' + ISARET_SSS + ' -->\n';
     var hedef = html.search(/<section class="bolum borsa"/);
     if (hedef < 0) hedef = html.search(/<\/main>/);
     if (hedef < 0) return html; /* Şablon değişmişse kutu atlanır; yayın durmaz. */
@@ -503,7 +503,7 @@
       return '<article class="haber"><h3><a href="' + yaziYolu(y) + '">' + esc(y.baslik) + '</a></h3><p class="ozet">' + esc(y.ozet) + '</p><p class="ara"><span class="etiket"><a href="' + katLink(y) + '">' + esc(katAd(y)) + '</a></span> · ' + esc(tarih(y.tarih)) + (y.yer ? ' · ' + esc(y.yer) : '') + '</p></article>';
     }).join('');
   }
-  function urunSayfasi(sablon, u, bo, hepsi) {
+  function urunSayfasi(sablon, u, bo, hepsi, gecmis) {
     var url = SITE + urunYolu(u.id);
     var satirlar = urunSatirlari(u, bo);
     var borsaAdlari = [];
@@ -530,7 +530,7 @@
       '<p class="borsa-kaynak">Kaynak: ilgili ticaret borsasının günlük bülteni. <a href="' + BORSA_YOLU + '">Bütün borsa fiyatları</a></p></div>';
     var diger = urunListesi(bo).filter(function (x) { return x.id !== u.id; }).map(function (x) { return '<a href="' + urunYolu(x.id) + '">' + esc(x.ad) + ' fiyatı</a>'; }).join(' · ');
     var yazilar = urunYazilari(u, hepsi).slice(0, 12);
-    var ic = tablo +
+    var ic = tablo + gecmisTablosu(u, gecmis) +
       (yazilar.length ? '<div style="grid-column:1/-1"><h2>' + esc(u.ad) + ' ile ilgili yazılar</h2><div class="haber-izgara diger">' + yaziListesi(yazilar) + '</div></div>' : '') +
       (diger ? '<p style="grid-column:1/-1">Diğer ürünler: ' + diger + '</p>' : '');
     var ld = { '@context': 'https://schema.org', '@graph': [
@@ -587,6 +587,7 @@
   function konuBaglari(y, hepsi, bo) {
     var bag = [];
     KONULAR.forEach(function (k) { if (konuYazilari(k, [y]).length) bag.push('<a href="' + konuYolu(k.id) + '">' + esc(k.ad) + ': bu konudaki bütün yazılar</a>'); });
+    ARACLAR.forEach(function (a) { if (a.kaynakYazi === y.id) bag.push('<a href="' + aracYolu(a.id) + '">Hesapla: ' + esc(a.ad) + '</a>'); });
     urunListesi(bo).forEach(function (u) { if (u.yazi.test(y.baslik)) bag.push('<a href="' + urunYolu(u.id) + '">Güncel ' + esc(u.ad.toLocaleLowerCase('tr')) + ' fiyatı</a>'); });
     return bag.length ? '<p class="konu-bag">' + bag.join('<br>') + '</p>' : '';
   }
@@ -611,14 +612,112 @@
     return html;
   }
 
+  /* Hesaplayıcılar: kurallar sitedeki kaynaklı yazılardan (müstahsil makbuzu kesintisi, 2026 temel destek). */
+  var ARACLAR = [
+    { id: 'mustahsil-kesinti-hesaplama', ad: 'Müstahsil makbuzu kesinti hesaplama', kisa: 'Müstahsil kesintisi',
+      baslik: 'Müstahsil makbuzu kesinti hesaplama: borsada tescilli ve tescilsiz stopaj',
+      ozet: 'Ürün bedeli üzerinden yapılan gelir vergisi kesintisini (stopaj) hesaplayın ve borsada tescilin eline geçen parayı ne kadar artırdığını görün. Oranlar 2009/14592 sayılı Bakanlar Kurulu Kararı\'na göredir.',
+      kaynakYazi: '2026-11-24-mustahsil-makbuzu-tescil' },
+    { id: 'temel-destek-hesaplama', ad: 'Temel destek hesaplama 2026', kisa: 'Temel destek',
+      baslik: 'Temel destek hesaplama 2026: dekara 367 TL, ürününüze göre ne kadar alırsınız?',
+      ozet: '2026 üretim yılı temel desteğini ürününüze ve ekim alanınıza göre hesaplayın. Katsayı değeri dekar başına 367 lira; ürün katsayıları 8859 sayılı Cumhurbaşkanı Kararı\'ndaki tabloya göredir.',
+      kaynakYazi: '2026-11-24-temel-destek-367-lira' }
+  ];
+  function aracYolu(id) { return '/araclar/' + id + '.html'; }
+  function aracFormu(a) {
+    if (a.id === 'mustahsil-kesinti-hesaplama') {
+      return '<form class="form hesap" id="hesap" novalidate>' +
+        '<div class="tam"><label for="h-tur">Ürün türü</label><select id="h-tur"><option value="bitkisel">Bitkisel ürün (buğday, mısır, pamuk, narenciye…)</option><option value="hayvansal">Hayvan ve hayvansal ürün (süt, et, yumurta…)</option></select></div>' +
+        '<div><label for="h-miktar">Miktar (kg)</label><input id="h-miktar" type="number" inputmode="decimal" min="0" step="any" placeholder="ör. 20000"></div>' +
+        '<div><label for="h-fiyat">Birim fiyat (TL/kg)</label><input id="h-fiyat" type="number" inputmode="decimal" min="0" step="any" placeholder="ör. 14,70"></div>' +
+        '<div class="tam" id="h-sonuc" aria-live="polite"><p class="ara">Miktar ve fiyatı yazınca sonuç burada çıkar.</p></div>' +
+        '</form>';
+    }
+    return '<form class="form hesap" id="hesap" novalidate>' +
+      '<div class="tam"><label for="h-urun">Ürün</label><select id="h-urun">' +
+      '<option value="1">Katsayı 1: mercimek, nohut, patates, kuru soğan, aspir, diğer</option>' +
+      '<option value="1.3" selected>Katsayı 1,3: buğday, arpa, dane mısır, yonca</option>' +
+      '<option value="1.5">Katsayı 1,5: ayçiçeği, soya, kuru fasulye, kolza, fındık, çay</option>' +
+      '<option value="2.25">Katsayı 2,25: kütlü pamuk, çeltik</option>' +
+      '<option value="0.3">Katsayı 0,30: nadas alanı</option></select></div>' +
+      '<div><label for="h-dekar">Alan (dekar)</label><input id="h-dekar" type="number" inputmode="decimal" min="0" step="any" placeholder="ör. 50"></div>' +
+      '<div class="secim"><label for="h-gubre"><input id="h-gubre" type="checkbox"> Katı organik veya organomineral gübre kullandım (ayrı ödeme, katsayı 0,32)</label></div>' +
+      '<div class="tam" id="h-sonuc" aria-live="polite"><p class="ara">Alanı yazınca sonuç burada çıkar.</p></div>' +
+      '</form>';
+  }
+  function aracBetigi(a) {
+    var ortak = "var f=new Intl.NumberFormat('tr-TR',{minimumFractionDigits:2,maximumFractionDigits:2});function s(i){var v=parseFloat(String(document.getElementById(i).value).replace(',','.'));return isFinite(v)&&v>0?v:0;}";
+    if (a.id === 'mustahsil-kesinti-hesaplama') {
+      return '<script>(function(){' + ortak + "function h(){var t=document.getElementById('h-tur').value,m=s('h-miktar'),p=s('h-fiyat'),o=document.getElementById('h-sonuc');if(!m||!p){o.innerHTML='<p class=\"ara\">Miktar ve fiyatı yazınca sonuç burada çıkar.</p>';return;}var b=m*p,r1=t==='hayvansal'?0.01:0.02,r2=t==='hayvansal'?0.02:0.04,k1=b*r1,k2=b*r2;o.innerHTML='<table><tbody><tr><th scope=\"row\">Ürün bedeli</th><td class=\"sayi\">'+f.format(b)+' TL</td></tr><tr><th scope=\"row\">Borsada tescilli: kesinti (%'+(r1*100)+')</th><td class=\"sayi\">'+f.format(k1)+' TL</td></tr><tr><th scope=\"row\">Borsada tescilli: eline geçen</th><td class=\"sayi\"><b>'+f.format(b-k1)+' TL</b></td></tr><tr><th scope=\"row\">Tescilsiz: kesinti (%'+(r2*100)+')</th><td class=\"sayi\">'+f.format(k2)+' TL</td></tr><tr><th scope=\"row\">Tescilsiz: eline geçen</th><td class=\"sayi\">'+f.format(b-k2)+' TL</td></tr></tbody></table><p class=\"hesap-fark\">Borsada tescil ettirirsen kesinti <b>'+f.format(k2-k1)+' TL</b> daha az olur.</p>';}['h-tur','h-miktar','h-fiyat'].forEach(function(i){document.getElementById(i).addEventListener('input',h);});})();</script>";
+    }
+    return '<script>(function(){' + ortak + "function h(){var k=parseFloat(document.getElementById('h-urun').value),d=s('h-dekar'),g=document.getElementById('h-gubre').checked,o=document.getElementById('h-sonuc');if(!d){o.innerHTML='<p class=\"ara\">Alanı yazınca sonuç burada çıkar.</p>';return;}var td=367*k*d,gd=g?367*0.32*d:0;o.innerHTML='<table><tbody><tr><th scope=\"row\">Dekar başına temel destek</th><td class=\"sayi\">'+f.format(367*k)+' TL</td></tr><tr><th scope=\"row\">Temel destek ('+f.format(d)+' dekar)</th><td class=\"sayi\">'+f.format(td)+' TL</td></tr>'+(g?'<tr><th scope=\"row\">Organik/organomineral gübre desteği</th><td class=\"sayi\">'+f.format(gd)+' TL</td></tr>':'')+'<tr><th scope=\"row\">Toplam</th><td class=\"sayi\"><b>'+f.format(td+gd)+' TL</b></td></tr></tbody></table>';}['h-urun','h-dekar','h-gubre'].forEach(function(i){document.getElementById(i).addEventListener('input',h);document.getElementById(i).addEventListener('change',h);});})();</script>";
+  }
+  function aracSayfasi(sablon, a, hepsi) {
+    var url = SITE + aracYolu(a.id);
+    var y = hepsi.filter(function (x) { return x.id === a.kaynakYazi; })[0];
+    var notlar = a.id === 'mustahsil-kesinti-hesaplama'
+      ? '<p>Kesinti, ürünü alan tüccar, kooperatif, şirket ya da kamu kurumu tarafından ödeme sırasında yapılır (Gelir Vergisi Kanunu madde 94). Bu hesap yalnızca gelir vergisi kesintisini gösterir; makbuzda başka kesintiler de bulunabilir. Doğrudan gelir desteği gibi ödemelerde oran yüzde 0\'dır.</p>'
+      : '<p>Ödeme için ilgili üretim yılında Bakanlığın kayıt sistemlerine (ÇKS) kayıtlı olmak gerekir. Planlama kapsamındaki ürünler yalnızca Tarımsal Üretimin Planlanması Kurulu\'nun belirlediği havzalarda desteklenir. Kapalı ortamda üretim yapan kadın çiftçiler ile 41 yaşından gün almamış çiftçilere katsayısı 3 olan ilave destek ödenir; bu hesapta yoktur. 2027 için katsayı değeri dekar başına 442 liradır.</p>';
+    var ic = '<div class="arac">' + aracFormu(a) +
+      '<div class="govde" style="margin-top:var(--b6)">' + notlar +
+      (y ? '<p>Hesabın dayandığı kurallar ve resmî kaynaklar: <a href="' + yaziYolu(y) + '">' + esc(y.baslik) + '</a></p>' : '') +
+      '<p class="ara">Bu araç bilgi içindir; kişiye ve olaya göre değişen durumlar için mali müşavirinize ya da il/ilçe tarım müdürlüğüne danışın.</p></div>' +
+      '<p class="konu-bag">Diğer araç: ' + ARACLAR.filter(function (x) { return x.id !== a.id; }).map(function (x) { return '<a href="' + aracYolu(x.id) + '">' + esc(x.ad) + '</a>'; }).join(' · ') + '</p></div>';
+    var ld = { '@context': 'https://schema.org', '@graph': [
+      { '@type': 'WebPage', '@id': url, 'url': url, 'name': a.baslik, 'description': kisaAciklama(a.ozet), 'inLanguage': 'tr-TR', 'isPartOf': { '@id': SITE + '/#site' }, 'publisher': { '@id': SITE + '/#kurulus' } },
+      { '@type': 'BreadcrumbList', 'itemListElement': [
+        { '@type': 'ListItem', 'position': 1, 'name': 'Ana sayfa', 'item': SITE + '/' },
+        { '@type': 'ListItem', 'position': 2, 'name': a.ad } ] }
+    ] };
+    var html = sablon;
+    html = basligiDegistir(html, a.baslik + ' | ' + SITE_ADI);
+    html = metaDegistir(html, 'description', kisaAciklama(a.ozet));
+    html = betikKaldir(html, 'kategori');
+    html = basaEkle(html, sosyalMeta({ url: url }) + '\n' + jsonLd(ld));
+    html = kabiDoldur(html, 'kat-yol', '<a href="/">Ana sayfa</a> · Araçlar · ' + esc(a.kisa));
+    html = kabiDoldur(html, 'kat-baslik', esc(a.ad));
+    html = kabiDoldur(html, 'kat-ozet', esc(a.ozet));
+    html = html.replace(/<div class="haber-izgara"( id="kat-liste")/, '<div class="borsa-izgara"$1');
+    html = kabiDoldur(html, 'kat-liste', ic);
+    html = kabiDoldur(html, 'guncel', '');
+    return tekDegistir(html, '</body>', aracBetigi(a) + '\n</body>', '</body>');
+  }
+
+  /* Ürünün bir borsa günündeki fiyat aralığı (pamukta kütlü pamuk). */
+  function urunAraligi(u, bo) {
+    var re = (u.gruplar && u.gruplar[0].re) || /./;
+    var d = [];
+    urunSatirlari(u, bo).forEach(function (r) { if (re.test(r.s.urun)) [r.s.enAz, r.s.enCok].forEach(function (v) { var n = sayi(v); if (n != null && n > 0) d.push(n); }); });
+    return d.length ? { en: Math.min.apply(null, d), ust: Math.max.apply(null, d) } : null;
+  }
+  /* Fiyat geçmişi: her borsa günü için ürün aralıkları. Aynı tarih yeniden üretilirse üzerine yazılır. */
+  function gecmisGuncelle(gecmis, bo) {
+    var g = { aciklama: 'Ürün başına borsa fiyat aralığı (TL/kg), borsa güncelleme tarihine göre. haber-seo/uret.js yazar.', kayitlar: ((gecmis && gecmis.kayitlar) || []).slice() };
+    if (!bo || !(bo.borsalar || []).length || !bo.guncelleme) return g;
+    var urunler = {};
+    URUNLER.forEach(function (u) { var a = urunAraligi(u, bo); if (a) urunler[u.id] = { en: Math.round(a.en * 100) / 100, ust: Math.round(a.ust * 100) / 100 }; });
+    if (!Object.keys(urunler).length) return g;
+    g.kayitlar = g.kayitlar.filter(function (k) { return k.tarih !== bo.guncelleme; });
+    g.kayitlar.push({ tarih: bo.guncelleme, urunler: urunler });
+    g.kayitlar.sort(function (a, b) { return a.tarih < b.tarih ? -1 : a.tarih > b.tarih ? 1 : 0; });
+    g.kayitlar = g.kayitlar.slice(-400);
+    return g;
+  }
+  function gecmisTablosu(u, gecmis) {
+    var satirlar = ((gecmis && gecmis.kayitlar) || []).filter(function (k) { return k.urunler && k.urunler[u.id]; }).slice(-30).reverse();
+    if (satirlar.length < 2) return '<p class="ara" style="grid-column:1/-1">Fiyat geçmişi ' + esc(tarih('2026-11-28')) + ' tarihinden itibaren birikiyor; birkaç gün sonra burada son 30 günün tablosu görünecek.</p>';
+    var ad = u.gruplar ? u.gruplar[0].ad : u.ad.toLocaleLowerCase('tr');
+    return '<div class="borsa-kart" style="grid-column:1/-1"><h2>Son 30 gün: ' + esc(ad) + ' (TL/kg)</h2><table><thead><tr><th scope="col">Bülten günü</th><th scope="col" class="sayi">En düşük</th><th scope="col" class="sayi">En yüksek</th></tr></thead><tbody>' +
+      satirlar.map(function (k) { var v = k.urunler[u.id]; return '<tr><td>' + esc(tarih(k.tarih)) + '</td><td class="sayi">' + tlYaz(v.en) + '</td><td class="sayi">' + tlYaz(v.ust) + '</td></tr>'; }).join('') +
+      '</tbody></table><p class="borsa-kaynak">Bütün borsaların o günkü bültenlerindeki en düşük ve en yüksek fiyat.</p></div>';
+  }
+
   /* Sayfa başındaki piyasa bandı: her ürünün (pamukta kütlü) bütün borsalardaki en düşük-en yüksek fiyatı. */
   function piyasaBandi(bo) {
     var ogeler = urunListesi(bo).map(function (u) {
-      var re = (u.gruplar && u.gruplar[0].re) || /./;
-      var d = [];
-      urunSatirlari(u, bo).forEach(function (r) { if (re.test(r.s.urun)) [r.s.enAz, r.s.enCok].forEach(function (v) { var n = sayi(v); if (n != null && n > 0) d.push(n); }); });
-      if (!d.length) return '';
-      var en = Math.min.apply(null, d), ust = Math.max.apply(null, d);
+      var a = urunAraligi(u, bo);
+      if (!a) return '';
+      var en = a.en, ust = a.ust;
       var ad = u.gruplar ? u.gruplar[0].ad.charAt(0).toLocaleUpperCase('tr') + u.gruplar[0].ad.slice(1) : u.ad;
       return '<li><a href="' + urunYolu(u.id) + '">' + esc(ad) + ' <b>' + tlYaz(en) + (ust > en ? '–' + tlYaz(ust) : '') + '</b></a></li>';
     }).filter(Boolean);
@@ -707,6 +806,7 @@
     var adresler = [SITE + '/', SITE + BORSA_YOLU, SITE + HAKKIMIZDA_YOLU, SITE + '/arsiv.html', SITE + '/tarimda-pusula.html', SITE + '/blog/tarimsal-yazilim-pilot-saha-testleri.html'];
     Object.keys(KATAD).forEach(function (id) { adresler.push(SITE + katYolu(id)); });
     KONULAR.forEach(function (k) { adresler.push(SITE + konuYolu(k.id)); });
+    ARACLAR.forEach(function (a) { adresler.push(SITE + aracYolu(a.id)); });
     urunListesi(bo).forEach(function (u) { adresler.push(SITE + urunYolu(u.id)); });
     hepsi.forEach(function (y) { adresler.push(SITE + yaziYolu(y)); });
     adresler.push(SITE + '/kvkk.html', SITE + '/cerezler.html', SITE + '/veri-guvenligi.html');
@@ -777,6 +877,8 @@
       hepsi.filter(function (y) { return !y.dizi; }).slice(0, 25).map(satir).join('\n'), '',
       '## Konu sayfaları', '',
       KONULAR.map(function (k) { return '- [' + k.baslik + '](' + SITE + konuYolu(k.id) + '): ' + k.ozet; }).join('\n'), '',
+      '## Hesaplayıcılar', '',
+      ARACLAR.map(function (a) { return '- [' + a.ad + '](' + SITE + aracYolu(a.id) + '): ' + a.ozet; }).join('\n'), '',
       '## Ürün fiyatları', '',
       urunListesi(bo).map(function (u) { return '- [' + u.ad + ' fiyatı](' + SITE + urunYolu(u.id) + '): ' + u.ad + ' için ticaret borsalarının son fiyatları, TL/kg, kaynağıyla; her gün güncellenir.'; }).join('\n'), '',
       '## Diğer', '',
@@ -806,9 +908,12 @@
     Object.keys(KATAD).forEach(function (id) { cikti['kategori/' + id + '.html'] = kategoriSayfasi(katSablon, id, hepsi, icerik.guncelleme); });
     cikti['index.html'] = anaSayfa(htmlBetikleri(d['index.html'], surum), hepsi, bugun, icerik.borsa);
     if (icerik.borsa && (icerik.borsa.borsalar || []).length) cikti['borsa.html'] = borsaSayfasi(katSablon, icerik.borsa);
-    urunListesi(icerik.borsa).forEach(function (u) { cikti['borsa/' + u.id + '.html'] = urunSayfasi(katSablon, u, icerik.borsa, hepsi); });
+    var gecmis = gecmisGuncelle(d['haber/borsa-gecmis.json'] ? JSON.parse(d['haber/borsa-gecmis.json']) : null, icerik.borsa);
+    cikti['haber/borsa-gecmis.json'] = JSON.stringify(gecmis, null, 2) + '\n';
+    urunListesi(icerik.borsa).forEach(function (u) { cikti['borsa/' + u.id + '.html'] = urunSayfasi(katSablon, u, icerik.borsa, hepsi, gecmis); });
     KONULAR.forEach(function (k) { cikti['konu/' + k.id + '.html'] = konuSayfasi(katSablon, k, hepsi, icerik.guncelleme); });
     cikti['404.html'] = bulunamadiSayfasi(katSablon, hepsi);
+    ARACLAR.forEach(function (a) { cikti['araclar/' + a.id + '.html'] = aracSayfasi(katSablon, a, hepsi); });
     cikti['hakkimizda.html'] = hakkimizdaSayfasi(katSablon, hepsi, icerik.videoListeleri);
     cikti['arsiv.html'] = arsivSayfasi(htmlBetikleri(d['arsiv.html'], surum), hepsi, bugun, icerik.guncelleme);
     cikti['yazi.html'] = noindexEkle(yaziSablon);
