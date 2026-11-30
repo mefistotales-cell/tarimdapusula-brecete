@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://www.cukurovadefteri.com/sitemap.xml
+Sitemap: https://www.cukurovadefteri.com/haber/rss.xml
+Sitemap: https://www.cukurovadefteri.com/haber/haber-haritasi.xml
