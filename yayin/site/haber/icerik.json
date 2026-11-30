@@ -2,6 +2,44 @@
   "guncelleme": "2026-11-30",
   "yazilar": [
     {
+      "id": "2026-11-30-tmo-aralik-4-milyon-ton-hububat-satisi",
+      "tur": "haber",
+      "tarih": "2026-11-30",
+      "yer": "Ankara",
+      "etiket": "Destekler ve Mevzuat",
+      "kategori": "destekler-ve-mevzuat",
+      "baslik": "TMO aralıkta yaklaşık 4 milyon ton hububat satacak: satış fiyatları artmıyor, arpa ve yemlik buğday satışı sürüyor",
+      "ozet": "Toprak Mahsulleri Ofisi 30 Kasım 2026 tarihli açıklamasında aralık ayında yaklaşık 4 milyon ton hububatı satışa sunduğunu, hasat döneminde açıklanan satış fiyatlarını korumaya devam edeceğini bildirdi. Arpanın yanında yemlik vasıftaki ekmeklik ve makarnalık buğday da satılmaya devam edecek.",
+      "govde": [
+        "Toprak Mahsulleri Ofisi (TMO), 30 Kasım 2026 tarihli kamuoyu açıklamasıyla aralık ayı satış programını duyurdu. Kuruma göre aralıkta yaklaşık 4 milyon ton hububat satışa sunuldu. TMO, satışların hasat döneminde açıklanan fiyatlardan sürdüğünü, bugüne kadar fiyat artışı yapılmadığını ve aralıkta da mevcut fiyatların korunacağını belirtti. Eylül ayında başlayan satışlarla sektörlerin ham madde ihtiyacının düzenli karşılandığı da açıklamada yer alıyor.",
+        "Satış iki yoldan yapılıyor. Lisanslı depolardaki stoklar Türkiye Ürün İhtisas Borsası (TÜRİB) üzerinden elektronik ürün senedi (ELÜS) olarak herkese, TMO'nun kendi depolarındaki stoklar ise doğrudan kullanıcı sektörlere satılıyor. Hayvancılığın yem ham maddesi ihtiyacı için arpanın yanında yemlik vasıftaki ekmeklik ve makarnalık buğday da satışa sunulmaya devam edecek. TMO, bu satışlarla un, ekmek, et ve süt gibi temel gıdaların üretim maliyetini desteklemeyi amaçladığını bildiriyor.",
+        "Kasım programıyla karşılaştırıldığında aralıkta piyasaya sürülen miktar daha az. TMO 30 Ekim'de kasım ayında 5,5 milyon ton hububat arz edeceğini açıklamış, o tarihte besici, yetiştirici ve yem fabrikalarına arpa satışlarının sürdüğünü, 1 milyon ton düşük vasıflı yemlik buğdayın da vade farksız 90 gün vadeyle ya da kredi kartına üç taksitle satışa açıldığını duyurmuştu. Aralık açıklamasında bu vade imkânının sürüp sürmediğine ilişkin bir bilgi yok.",
+        "Çukurova'da serbest piyasa bu sırada durgun görünüyor. Adana Ticaret Borsası'nın 30 Kasım 2026 günlük bülteninde üç buğday sınıfında da işlem gerçekleşmedi; birinci sınıf mısır kilogramı 14,60 ile 15,10 lira arasında el değiştirdi. Yem hesabı yapan besicinin, aralıkta arpa ve yemlik buğday alım şartlarını ve bölgedeki stok durumunu TMO'nun bağlı olduğu şubeden öğrenmesi, elinde buğday bekleten üreticinin de fiyatı artmayan TMO satışlarının piyasaya etkisini hesaba katması gerekiyor."
+      ],
+      "kaynaklar": [
+        {
+          "ad": "TMO'dan aralık ayında 4 milyon tonluk hububat arzı! Satış fiyatlarına zam yapılmayacak (TMO açıklamasının tam metni). Merceknet, 30.11.2026",
+          "url": "https://www.merceknet.com/tr/2026/11/30/tmodan-aralik-ayinda-4-milyon-tonluk-hububat-arzi-satis-fiyatlarina-zam-yapilmayacak/"
+        },
+        {
+          "ad": "TMO, Aralık'ta yaklaşık 4 milyon ton hububat satacak. İGFA (Breaking News), 30.11.2026",
+          "url": "https://www.breakingnews.com.tr/ekonomi/tmo-aralik-ta-yaklasik-4-milyon-ton-hububat-satacak-1248257"
+        },
+        {
+          "ad": "TMO, aralıkta yaklaşık 4 milyon ton hububat satacak. Türkiye Ajansı, 30.11.2026",
+          "url": "https://www.turkiyeajansi.com/haber/tmo-aralikta-yaklasik-4-milyon-ton-hububat-satacak-022078"
+        },
+        {
+          "ad": "TMO, Kasım'da piyasaya 5,5 milyon ton hububat arz edecek. Bloomberg HT, 30.10.2026",
+          "url": "https://www.bloomberght.com/tmo-kasim-da-piyasaya-5-5-milyon-ton-hububat-arz-edecek-3792957"
+        },
+        {
+          "ad": "30 Kasım 2026 günlük işlem fiyatları. Adana Ticaret Borsası, 30.11.2026",
+          "url": "https://adanatb.org.tr/wp-content/uploads/2026/11/30112026.pdf"
+        }
+      ]
+    },
+    {
       "id": "2026-11-30-arastirma-pestisit-bayi-ve-danisman",
       "tur": "haber",
       "tarih": "2026-11-30",
