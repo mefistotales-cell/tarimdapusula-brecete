@@ -1,0 +1,9 @@
+# cukurovadefteri.com Worker. Gizli anahtar (BREVO_API_KEY) burada DEĞİL; panelden ya da `wrangler secret put` ile konur.
+name = "cukurovadefteri"
+main = "worker.js"
+compatibility_date = "2026-11-01"
+account_id = "a48b67cc313c48d75bdcb3893d543a25"
+workers_dev = true
+
+[build]
+command = "node paketle.mjs"
