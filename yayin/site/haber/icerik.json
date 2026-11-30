@@ -2,6 +2,148 @@
   "guncelleme": "2026-11-30",
   "yazilar": [
     {
+      "id": "2026-11-30-akilli-tarla-ahir-kamerasiyla-topallik",
+      "tur": "haber",
+      "tarih": "2026-11-30",
+      "yer": "Çukurova",
+      "etiket": "Akıllı Tarla",
+      "kategori": "teknoloji",
+      "baslik": "Ahır kamerası topallığı nasıl fark eder, nerede yanılabilir?",
+      "ozet": "Sağım çıkışındaki kamera, önce hangi ineğe bakılacağını gösterebilir. İngiltere'deki saha doğrulamasında ağrı verebilecek tırnak lezyonlarının yarısından biraz fazlasını yakaladı. Uyarının değeri veteriner kontrolüne ve yerel doğrulamaya bağlı.",
+      "govde": [
+        "Sağım çıkışındaki bir kamera, ineğin yürüyüşündeki bozulmayı insan gözünden önce yakalayabilir mi? Aşağıdaki çalışmalara bakılırsa bir ölçüde evet. Ama ekranda yükselen hareket puanı tırnakta ne olduğunu söylemez, hangi ineğe önce bakılacağını gösterir. Çukurova'daki süt işletmesi için de belirleyici olan, gelen uyarıyı ahırda kimin ve ne zaman kontrol edeceği.",
+        "Kamera neye bakıyor?",
+        "Bu sistemler görüntüden hayvanın sırt duruşunu ve adımlarını çıkarır. Sıradan video ile termal ya da derinlik kamerası aynı şeyi ölçmez, birinin başarı oranı ötekine taşınamaz. Kameranın uyarısı teşhis sayılmaz. Veteriner hekimin muayenesini başlatan bir işarettir.",
+        "Dünyadaki örnekler",
+        "En ayrıntılı saha doğrulaması İngiltere'den geliyor. Liverpool Üniversitesi araştırmacıları Kasım 2020 ile Şubat 2021 arasında Kuzeybatı İngiltere ve Kuzey Galler'deki üç süt işletmesinde, sağım çıkışına kurulu CattleEye kamerasının verdiği 6.040 hareket puanını iki veteriner hekimin puanlarıyla karşılaştırdı. Sonuçlar 2023'te yayımlandı. Tırnak kesimi kaydı olan hayvanlarda kamera, ağrı verebilecek tırnak lezyonlarını yüzde 52 duyarlılık ve yüzde 81 özgüllükle yakaladı. Aynı karşılaştırmada deneyimli veteriner hekimin değerleri yüzde 29 ve yüzde 89'du. Kamera daha çok hasta ineği yakalamış, ama daha çok yanlış uyarı da vermiş. Çalışmayı CattleEye firması finanse etmiş ve son metni onaylamış. Makaleye göre firma tasarım görüşmelerine katılmış, veri toplama ve analize katılmamış.",
+        "ABD'de Cornell Üniversitesinin CAST merkezi, aynı sistemi saha koşullarında denediğini tarihsiz bir sayfada bildiriyor. Sıradan bir güvenlik kamerası sağımhane çıkış geçidinin üstüne takılıyor, görüntüyü bulutta çalışan yazılım işliyor. Sayfada sonuç ya da kazanç hesabı yok, deneme sürüyor.",
+        "Japonya'da tarım araştırma kurumu NARO'nun 2025 araştırma özeti, Wisconsin Üniversitesiyle birlikte yürütülen bir çalışmayı anlatıyor. Üstten çekilen görüntüde ineğin on noktası izleniyor, bu noktaların hareketinden yürüme hızı ile sırt ve kalça açısındaki değişim hesaplanıyor. Kuruma göre makine öğrenmesi bu verilerle topal ineklerin yüzde 82'sini yakaladı. Kurum, farklı çiftliklerin görüntüleriyle yapılacak ek eğitimin doğruluğu artıracağını öngörüyor. Işığı ve geçidi farklı bir Çukurova ahırında yerel doğrulama bu yüzden şart.",
+        "Brezilya'da 2020'de yayımlanan deneyde ise 29 Nelore düvesinde, yani et ırkı sığırda, laminit deneysel olarak oluşturuldu. Videoya alınmış yürüyüş puanı, termal görüntü ve kuvvet platformu karşılaştırıldı. Ahıra kurulan ticari bir kamera burada denenmedi. Güney Afrika'da 2024'te yayımlanan anket de KwaZulu-Natal'daki 11 süt işletmesinde çalışanların topallık bilgisini ölçtü ve çalışan eğitimini gerekli gördü. Uyarıyı ahırda karşılayacak olan yine insan.",
+        "Türkiye'de uygulanabilir mi?",
+        "Türkiye'den bulabildiğimiz en yakın çalışma, Coşkun ve arkadaşlarının 2023'te yayımladığı araştırma. 33 Esmer ineğin bukağılık eklemi termal görüntüsü ve yürüyüş puanı birlikte değerlendirilmiş. Yazarlar daha çok hayvanla daha kapsamlı çalışma öneriyor. Termal kamerayla yapılmış bu küçük çalışmadan, sıradan bir güvenlik kamerasının Türkiye'deki ahırlarda aynı sonucu vereceği çıkmaz.",
+        "Tarsus ya da Adana'da bir pilot, ineklerin her gün geçtiği sağım çıkışında kurulabilir. Bu bizim önerdiğimiz bir senaryo, burada yapılmış bir çalışma yok. Kaymayan ve hayvanı sıkıştırmayan bir geçit, sabit ışık, temiz mercek, kesintisiz elektrik ve görüntüyü doğru hayvanla eşleştiren bir kayıt gerekir. Görüntünün kimde saklanacağı, kimin erişeceği ve internet kesildiğinde kaydın ne olacağı da baştan yazılmalı.",
+        "İş gücü ve katma değer",
+        "Kameranın vaadi, çalışanın her ineği tek tek izlemek yerine önce uyarı gelenlere bakmasıdır. Liverpool makalesi de gözle hareket puanlamanın emek isteyen, kişiden kişiye değişen bir iş olduğunu yazıyor. Yanlış uyarıları ayıklamak da merceği temizlemek de zaman alır. Ölçülmesi gereken iki şey var: toplam çalışan süresi ve uyarıdan veteriner kontrolüne kadar geçen gün sayısı. Katma değer, topal ineğin erken fark edilip tedaviye alınmasından gelir. Temiz zemin ve düzenli tırnak bakımı yoksa kamera bunu tek başına sağlamaz.",
+        "Yatırım ve resmi destek",
+        "Bütçe yalnız kameradan ibaret değil. Montaj, ağ, yazılım aboneliği, depolama, bakım, çalışan eğitimi ve veteriner doğrulaması da hesaba girer. Güncel yerel teklif görmeden lira tutarı ya da geri ödeme süresi vermek doğru olmaz.",
+        "Destek tarafında eski duyuruya güvenmemek gerekir. Rize İl Tarım ve Orman Müdürlüğünün 30 Haziran 2026 duyurusu, Kırsal Kalkınma Yatırım Programı hibe başvurularının 3 Temmuz 2026 saat 23.59'a uzatıldığını bildiriyordu. O başvuru dönemi kapandı. Kamera ve yazılımın bir projede hibeye uygun gider sayılıp sayılmadığı, yeni çağrının uygulama rehberinden ayrıca kontrol edilmeli.",
+        "Çiftçi, kooperatif ve devlet için öneriler",
+        "Pilotta kamera puanları aynı haftalarda eğitimli bir gözlemcinin puanlarıyla karşılaştırılmalı. Uyarı gelmeyen ineklerden bir kısmı da muayene edilmeli, yoksa kameranın kaçırdığı topal inek hiç görünmez. Çiftçi her uyarının sonucunu deftere yazabilir. Kooperatif çalışan eğitimini ve ortak teknik hizmeti üstlenebilir. Kamu ve üniversiteler bağımsız ölçümü destekleyebilir, bir destek programı tasarlanacaksa eğitime ve sonuç değerlendirmesine de pay ayrılabilir. Buzağı izlemeyi ayrı tutmak gerekiyor: Yetişkin ineğin yürüyüşüyle eğitilmiş model buzağı sağlığı için kullanılamaz."
+      ],
+      "kaynaklar": [
+        {
+          "ad": "Anagnostopoulos ve arkadaşları (Liverpool Üniversitesi), Initial validation of an intelligent video surveillance system for automatic detection of dairy cattle lameness, Frontiers in Veterinary Science (13 Haziran 2023)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10299827/"
+        },
+        {
+          "ad": "Cornell Üniversitesi CALS, Livestock Tech at CAST (tarihsiz sayfa)",
+          "url": "https://cals.cornell.edu/cast-farm-future/technology/livestock-tech-cast"
+        },
+        {
+          "ad": "NARO, bilgisayarlı görüyle sığırda yürüyüş değerlendirme ve topallık tespiti, 2025 araştırma özeti",
+          "url": "https://www.naro.go.jp/project/results/5th_laboratory/niah/2025/niah25_s20.html"
+        },
+        {
+          "ad": "Sousa ve arkadaşları, Nelore sığırında termal görüntü, kuvvet platformu ve videolu yürüyüş puanı, PLoS One (2020)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/32628702/"
+        },
+        {
+          "ad": "Matshetsheni ve Jaja, Dairy farmworkers' knowledge of the causes, risk factors, and clinical signs of bovine lameness, Veterinary World (20 Ağustos 2024)",
+          "url": "https://veterinaryworld.org/Vol.17/August-2024/15.php"
+        },
+        {
+          "ad": "Coşkun ve arkadaşları, Esmer ineklerde termal kamera ve görüntü işlemeyle topallık teşhisi, Tropical Animal Health and Production (2023)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36708370/"
+        },
+        {
+          "ad": "Rize İl Tarım ve Orman Müdürlüğü, Acil Duyuru: KKYP hibe başvuru süresi uzatıldı (30 Haziran 2026)",
+          "url": "https://rize.tarimorman.gov.tr/Duyuru/351/Acil-Duyuru"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-osmaniye-yer-fistigi-panel-kayip-erkenci-cesit",
+      "tur": "haber",
+      "tarih": "2026-11-30",
+      "yer": "Osmaniye",
+      "etiket": "Sorunlar",
+      "kategori": "sorunlar",
+      "baslik": "Osmaniye Valiliği: yer fıstığında kayıp yüzde 25 civarında, erkenci iki çeşidin tohumluk ekimine 2027'de başlanması hedefleniyor",
+      "ozet": "Vali Mehmet Fatih Serdengeçti, 28 Kasım'da Osmaniye Ticaret Borsasındaki Yer Fıstığı Panelinde, ekimdeki yoğun yağışlar yüzünden 45 bin ton civarında beklenen rekoltede ilk saha sonuçlarına göre yüzde 25 civarında kayıp olduğunu söyledi. Temel Destek kapsamında 1.377 üreticiye yaklaşık 21 milyon 700 bin lira ödenecek.",
+      "govde": [
+        "Tüm Kuruyemiş Sanayicileri ve İş Adamları Derneğinin (TÜKSİAD) düzenlediği Yer Fıstığı Paneli, 28 Kasım 2026'da Osmaniye Ticaret Borsası konferans salonunda yapıldı. Osmaniye Valiliğinin yayımladığı konuşmaya göre Vali Mehmet Fatih Serdengeçti, 2026 hasat sezonunun üretici için çetin geçtiğini söyledi. Ekim ayında on ayrı günde metrekareye yaklaşık 120 milimetre yağış düştü, söküm ve kurutma ciddi biçimde aksadı. Vali, 45 bin ton civarında beklenen rekoltede saha çalışmalarının ilk sonuçlarına göre yüzde 25 civarında kayıp olduğunu açıkladı.",
+        "Sitemizde 24 Kasım'da yer verdiğimiz haberde Osmaniye Milletvekili Asu Kaya, Osmaniye Ticaret Borsasının tespitlerine dayanarak düşüşü yüzde 30 olarak aktarmıştı. Valiliğin rakamı ise saha çalışmalarının ilk sonucu olarak verildi; kesin rekolte rakamı bu konuşmada yer almıyor.",
+        "Vali, 2026 üretim sezonunda Temel Destek kapsamında 1.377 üreticiye yaklaşık 21 milyon 700 bin lira ödeme yapılacağını söyledi. Yağlı Tohumlar Araştırma Enstitüsüyle bu alanda çalışmalar yürütüldüğünü belirten Vali, yağışlı döneme yakalanmadan hasat edilebilecek erkenci ve yüksek verimli GÜNBU80 ile MOR80 çeşitlerinin üretim izinlerinin alındığını, tohumluk ekimlerine 2027'de başlanmasının beklendiğini söyledi. Ülke genelinde sertifikalı tohum kullanımının yüzde 5'ler düzeyinde kaldığını ve hızla artırılması gerektiğini vurguladı. Değerlendirme aşamasındaki Mekanik Kurutma ve Kontrollü Depolama Tesisi projesi ile Kalkınma Ajansına sunulan Dijital İzlenebilirlik Projesinden de söz etti. Bu projelerin bütçesi ve takvimi konuşmada açıklanmadı.",
+        "Vali, hasadın gelişmiş hava tahminlerine göre planlanmasını ve nemi güvenli düzeye inmemiş ürünün depoya alınmamasını istedi. Panelde aflatoksinle mücadele, hasat sonrası kurutma ve depolama da konuşuldu. Valiliğe göre Osmaniye, geçen yıl 128 bin dekarı aşkın alanda 46 bin 752 ton üretimle Türkiye'nin ikinci büyük yer fıstığı üreticisi; ilde 160'ı aşkın işleme tesisi ve 100'ü aşkın satış işletmesi bulunuyor. Yeni çeşitlerin tohumluğunun üreticiye ne zaman ve hangi yolla ulaşacağı henüz açıklanmadı; bu konuda il ve ilçe tarım müdürlüklerine danışılabilir."
+      ],
+      "kaynaklar": [
+        {
+          "ad": "T.C. Osmaniye Valiliği, TÜKSİAD tarafından “Yer Fıstığı Paneli” düzenlendi (28 Kasım 2026)",
+          "url": "https://www.osmaniye.gov.tr/yer-fistigi-paneli"
+        },
+        {
+          "ad": "Sabır Gazetesi, Vali Serdengeçti: Yer fıstığında bu yıl yüzde 25 civarında kayıp var (28 Kasım 2026)",
+          "url": "https://www.sabirgazetesi.com/vali-serdengecti-yer-fistiginda-bu-yil-yuzde-25-civarinda-kayip-var"
+        },
+        {
+          "ad": "Çukurova Defteri, Osmaniye'de yer fıstığı rekoltesi yüzde 30 düştü: tohumluk ithalatında vergi ve gözetimin altı ay kaldırılması istendi (24 Kasım 2026)",
+          "url": "https://www.cukurovadefteri.com/yazi/2026-11-24-osmaniye-yer-fistigi-tohumluk-vergi-talebi.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-turkiye-misir-bitki-karantinasi-mutabakat",
+      "tur": "haber",
+      "tarih": "2026-11-30",
+      "yer": "Ankara",
+      "etiket": "Destekler ve Mevzuat",
+      "kategori": "destekler-ve-mevzuat",
+      "baslik": "Türkiye ile Mısır arasındaki bitki karantinası mutabakatı onaylandı: her sevkiyata İngilizce ve düzeltmesiz bitki sağlığı sertifikası",
+      "ozet": "Kahire'de 4 Şubat 2026'da imzalanan bitki karantinası mutabakat zaptı, 27 Kasım 2026 tarihli Resmî Gazete'de yayımlanan Cumhurbaşkanı Kararıyla onaylandı. Zapt; sertifika, bilgi paylaşımı ve zararlı çıkan sevkiyatın akıbeti için kurallar koyuyor.",
+      "govde": [
+        "Türkiye ile Mısır arasında bitki karantinası alanındaki mutabakat zaptı, 26 Kasım 2026 tarihli ve 12020 sayılı Cumhurbaşkanı Kararıyla onaylandı. Karar, 27 Kasım 2026 tarihli ve 33443 sayılı Resmî Gazete'de yayımlandı. Zapt, 4 Şubat 2026'da Kahire'de Dışişleri Bakanı Hakan Fidan ile Mısır Dışişleri, Göç ve Yurt Dışındaki Mısırlılar Bakanı Badr Abdelatty tarafından imzalanmıştı. Uygulamadan Türkiye adına Tarım ve Orman Bakanlığı, Mısır adına Tarım ve Arazi Islahı Bakanlığı sorumlu.",
+        "İhracatçıyı en çok ilgilendiren hüküm belge düzeni. Her sevkiyata, ihracatçı ülkenin ulusal bitki koruma kuruluşunun düzenlediği bitki sağlığı sertifikası eşlik edecek. Sertifika İngilizce doldurulacak, asıl nüsha olacak, düzeltme ya da silinti taşımayacak ve mühürlü olacak. Alıcı ülke ek beyan ya da başka belge isteyebilecek. Yeniden ihracatta menşe ülkenin sertifikasının onaylı sureti eklenecek. Gönderilen bütün bitki ve bitkisel ürünler alıcı ülkenin mevzuatına uymak zorunda.",
+        "Zararlı çıkarsa ne olacak? Ürün karantinaya tabi bir zararlıyla ya da alıcı ülkede bulunan ve mücadeleye tabi bir zararlıyla bulaşık çıkarsa sevkiyatın girişi engellenecek. Talep edilirse, bir kereye mahsus ve masrafı ilgili tarafça karşılanmak üzere gümrüklü alanda onaylı fümigasyon ya da dezenfeksiyon yapılabilecek. Yeniden yapılan resmî kontrolde temiz çıkan ürün içeri alınacak, çıkmazsa en geç on gün içinde ihracatçı ülkeye geri gönderilecek. Doğal toprağın ithali yasak; saman, kuru ot gibi bitki kısımlarının ambalaj malzemesi olarak kullanılması da alıcı ülkenin gereksinimine göre engellenecek.",
+        "Taraflar karantina zararlılarının durumu, yeni bir zararlının görülmesi ve mevzuat değişiklikleri konusunda birbirini bilgilendirecek. Zapt beş yıl yürürlükte kalacak ve taraflardan biri en az altı ay önce yazılı bildirimde bulunmadıkça beşer yıl uzayacak. Yürürlük, iki tarafın iç onay işlemlerini tamamladığını bildiren son yazılı bildirimin alındığı gün başlıyor; Resmî Gazete'deki metinde bu tarih yer almıyor. Metinde ürün listesi, kota ya da ticaret hacmine ilişkin bir hüküm bulunmuyor."
+      ],
+      "kaynaklar": [
+        {
+          "ad": "Resmî Gazete, 27 Kasım 2026 tarihli ve 33443 sayılı nüsha, Milletlerarası Andlaşmalar bölümü",
+          "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261127.htm"
+        },
+        {
+          "ad": "Resmî Gazete, Türkiye Cumhuriyeti Hükümeti ile Mısır Arap Cumhuriyeti Hükümeti Arasında Bitki Karantinası Alanında Mutabakat Zaptı'nın Onaylanması Hakkında Karar (Karar Sayısı: 12020, 26 Kasım 2026; yayım 27 Kasım 2026)",
+          "url": "https://www.resmigazete.gov.tr/eskiler/2026/11/20261127-7.pdf"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-dunyadan-fransa-iklim-riski-hayvancilik-bolgesel",
+      "tur": "haber",
+      "tarih": "2026-11-30",
+      "yer": "Clermont-Ferrand, Fransa",
+      "etiket": "Dünyadan",
+      "kategori": "dunyadan",
+      "baslik": "Fransa'da araştırma: iklim riski hayvancılığı bölgeye ve hayvan türüne göre farklı etkiliyor",
+      "ozet": "Fransa Ulusal Tarım, Gıda ve Çevre Araştırma Enstitüsü (INRAE) 25 Kasım'da duyurduğu çalışmada, kuraklık ve sıcak hava dalgasının geviş getiren hayvan yetiştiricisini en çok yem tarafından, domuz ve kanatlı işletmesini ise bina ve hayvan sağlığı tarafından zorladığını gösterdi.",
+      "govde": [
+        "Fransa Ulusal Tarım, Gıda ve Çevre Araştırma Enstitüsü (INRAE), 25 Kasım 2026'da Fransız hayvancılığında iklim risklerinin bölgeden bölgeye nasıl değiştiğini inceleyen bir çalışmayı duyurdu. Laurine Coré-Brazier, Patrick Veysset ve Francesco Accatino'nun çalışması Agricultural Systems dergisinde yayımlandı. Araştırmacılar, 2010-2025 arasında Fransa'da çıkan 85 teknik rapor ve meslek yayınını taradı; 2025'te farklı bölgelerde yetiştirici, danışman, mühendis ve veteriner hekimlerle 27 görüşme yaptı.",
+        "İncelenen kaynakların yüzde 82'sinde kuraklık, yüzde 55'inde sıcak hava dalgası anılıyor; bunlar en sık geçen iklim olayları. Tepkiler ise bölgeye ve üretim koluna göre ayrışıyor. Auvergne-Rhône-Alpes'te sığır, koyun ve keçi gibi geviş getiren hayvanların yetiştiricisini en çok yeterli kalitede kaba yem bulmak düşündürüyor; bazıları süt ineği yerine otu daha iyi değerlendiren koyun ve keçiye geçmeyi tartışıyor. Çoğu Bretanya'da bulunan domuz ve kanatlı işletmelerinde ise sorun hayvan sağlığı ve refahı. Bu binalar tarihsel olarak soğuğa karşı tasarlandığı için sıcak hava dalgaları beklenmedik bir şok gibi yaşanıyor ve binaların yeniden düzenlenmesi gündeme geliyor.",
+        "Çalışma yerel ayrıntıları da ortaya koyuyor: Hauts-de-France'ta rüzgâr meraların kurumasını hızlandırıyor, Bourgogne-Franche-Comté'de artan tarla faresi nüfusu biçme düzenini değiştirmeyi gerektiriyor. Araştırmacılara göre bölge düzeyinde bakış, riskin yerelde ele alınmasına ve komşu bölgelerin birbirinden öğrenmesine yol açıyor. Bu nitel bir derleme; risklerin parasal karşılığını ya da bir önlemin verime etkisini ölçmüyor.",
+        "Türkiye'de uygulanabilir mi? Tarım ve Orman Bakanlığının IV. Tarım Orman Şûrası için hazırlanan İklim Değişikliğine Uyum ve Azaltım çalışma grubu raporu, tarımda iklim risk haritalarının çıkarılmasını, bölgesel uyum planlarının hazırlanmasını, il ve ilçe üretim deseni ile hayvancılık sistemi rehberlerinin oluşturulmasını ve iklime dayanıklı çeşit, tür ve ırkların geliştirilmesini öneriyor. Raporun son hâli 28-30 Nisan 2025'teki Şûra toplantısında verildi. Bu öneriler Fransa'daki bölgesel bakışla örtüşüyor; ancak bunlar öneri düzeyinde. Hayvancılık için bölge ve hayvan türü ayrımıyla yapılmış benzer bir iklim riski derlemesi ya da sahada başlamış bir uygulama bulamadık. Türkiye'de bu konuda yayımlanmış bir uygulama ya da deneme bulunamadı."
+      ],
+      "kaynaklar": [
+        {
+          "ad": "INRAE, Changement climatique et élevage : impacts variables sur le territoire national [İklim değişikliği ve hayvancılık: ülke genelinde değişken etkiler] (25 Kasım 2026)",
+          "url": "https://www.inrae.fr/actualites/changement-climatique-elevage-impacts-variables-territoire-national"
+        },
+        {
+          "ad": "T.C. Tarım ve Orman Bakanlığı, IV. Tarım Orman Şûrası 7. Çalışma Grubu, İklim Değişikliğine Uyum ve Azaltım çalışma belgesi (son hâli 28-30 Nisan 2025)",
+          "url": "https://cdniys.tarimorman.gov.tr/api/File/GetGaleriFile/505/DosyaGaleri/8547/iv._tarim_orman_surasi__7.grup_iklim_degisikligine_uyum_ve_azaltim_calisma_belgesi.pdf"
+        }
+      ]
+    },
+    {
       "id": "2026-11-30-rehber-hayvancilik-destekleri-2026",
       "tur": "haber",
       "tarih": "2026-11-30",
