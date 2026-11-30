@@ -7,3 +7,9 @@ workers_dev = true
 
 [build]
 command = "node uret.mjs && node paketle.mjs"
+
+# Form e-postası cukurovadefteri Worker'ının iç kapısından (Posta sınıfı) gider; internete açık değildir.
+[[services]]
+binding = "POSTA"
+service = "cukurovadefteri"
+entrypoint = "Posta"
