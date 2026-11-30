@@ -332,6 +332,12 @@ html.js .belir.gorunur { opacity: 1; transform: none; transition: opacity 700ms 
 .borsa-kart td { padding: 0.6rem 0; border-bottom: 1px solid var(--cizgi); }
 .borsa-kart .sayi { text-align: right; white-space: nowrap; padding-left: var(--b3); }
 .borsa-kart td b { color: var(--yesil); }
+.borsa-kart td + td:not(.sayi), .borsa-kart th + th:not(.sayi) { padding-left: var(--b3); }
+@media (max-width: 640px) {
+  .borsa-kart { overflow-x: auto; scrollbar-width: thin; }
+  .borsa-kart table { min-width: 34rem; }
+  .borsa-kart td, .borsa-kart th { white-space: nowrap; }
+}
 .borsa-kaynak { margin-top: var(--b3); font: 500 0.8125rem/1.5 var(--f-arayuz); color: var(--soluk); }
 .borsa-kaynak a { color: var(--soluk); }
 
