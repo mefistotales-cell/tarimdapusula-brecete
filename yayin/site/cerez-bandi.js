@@ -59,7 +59,7 @@
     b.id = 'cerez-bandi';
     b.setAttribute('role', 'region');
     b.setAttribute('aria-label', 'Çerez bildirimi');
-    b.innerHTML = '<div class="cb-ic"><p>Bu sitede Google AdSense reklamları yer alır. Google, reklam göstermek için çerez, web işaretçisi ve IP adresi gibi teknik bilgiler kullanabilir. "Kabul et" derseniz istatistik çerezleri de çalışır. "Yalnızca gerekli olanlar" derseniz istatistik kapalı kalır. <a href="/cerezler.html">Ayrıntılar</a></p>' +
+    b.innerHTML = '<div class="cb-ic"><p>Bu sitede Google AdSense reklamları yer alır. Google, reklam göstermek için çerez, web işaretçisi ve IP adresi gibi teknik bilgiler kullanabilir. Ziyaret istatistiğimiz çerez kullanmaz. <a href="/cerezler.html">Ayrıntılar</a></p>' +
       '<div class="cb-dugmeler"><button type="button" class="cb-gerekli">Yalnızca gerekli olanlar</button><button type="button" class="cb-kabul">Kabul et</button></div></div>';
     document.body.appendChild(b);
     var eskiBosluk = document.body.style.paddingBottom;
