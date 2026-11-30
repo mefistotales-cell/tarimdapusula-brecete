@@ -2,7 +2,7 @@
 
 > Tarımdaki sorunları ve hayata geçmesi gereken konuları kaynağıyla yazan bağımsız tarım yayını. Tarsus, Mersin merkezli; Çukurova ve Türkiye çiftçisinin destek, mevzuat, maliyet, vergi, B-Reçete, iklim ve teknoloji gündemini izler. Her haberin sonunda kaynak listesi vardır.
 
-Son güncelleme: 2026-11-29. Toplam 109 yazı. Yazıların tamamı https://www.cukurovadefteri.com/yazi/<kimlik>.html adreslerinde, düz HTML olarak durur.
+Son güncelleme: 2026-11-30. Toplam 110 yazı. Yazıların tamamı https://www.cukurovadefteri.com/yazi/<kimlik>.html adreslerinde, düz HTML olarak durur.
 
 ## Bölümler
 
@@ -35,6 +35,7 @@ Son güncelleme: 2026-11-29. Toplam 109 yazı. Yazıların tamamı https://www.c
 
 ## Son yazılar
 
+- [İngiltere'de kuş gribi yayılıyor: sezonun vaka sayısı 18'e çıktı, 50 ve üzeri kanatlı içeride tutulacak](https://www.cukurovadefteri.com/yazi/2026-11-30-dunyadan-ingiltere-kus-gribi-kumes-kapatma.html): İngiltere'de 28 ve 29 Kasım'da üç ticari kümeste daha H5N1 kuş gribi doğrulandı; hükümet 13 Kasım'dan beri 50 ve daha fazla kanatlı besleyenlerin hayvanlarını kapalı alanda tutmasını zorunlu tutuyor.
 - [Çiftçi Üretiyor, Tüketici Pahalıya Alıyor: Türkiye'nin Hal Sistemi Neden Yeniden Yapılandırılmalı?](https://www.cukurovadefteri.com/yazi/2026-11-29-hal-sistemi-food-hub.html): Dünyada Food Hub modeliyle yüzlerce üretici ortak satış ve dağıtım ağları kurarken Türkiye'de çiftçi neden hâlâ ürününe pazar bulmakta zorlanıyor?
 - [Bir traktör, on çiftçi: Fransa’nın CUMA modeli Türkiye’de makine borcunu azaltabilir mi?](https://www.cukurovadefteri.com/yazi/2026-11-29-arastirma-cuma-ortak-makine.html): Ortak makine yatırımı, profesyonel işletme ve dijital planlama: Fransa örneğinden Türkiye için bir çözüm modeli.
 - [Tarsus’ta narı güneş yanığından korumak: 50 meyveye torba takmak masrafını çıkarır mı?](https://www.cukurovadefteri.com/yazi/2026-11-29-tarsusta-nar-torbalama-denemesi.html): Çin’de meyve torbaları narda güneş yanığını azalttı. Tarsus için asıl soru, birinci sınıfa çıkan meyvenin işçiliği karşılayıp karşılamadığı. Bunu bir bahçede nasıl ölçebiliriz?
@@ -59,7 +60,6 @@ Son güncelleme: 2026-11-29. Toplam 109 yazı. Yazıların tamamı https://www.c
 - [Adana'da Kırsal Kalkınma 17. etap: yedekten asile geçenlerin sözleşme süresi 30 Kasım'da bitiyor](https://www.cukurovadefteri.com/yazi/2026-11-26-adana-kkyp-17-etap-sozlesme-30-kasim.html): Adana İl Tarım ve Orman Müdürlüğü, 2026 başvuru döneminde yedek listeden asil hak sahibi yapılan yatırımcıların hibe sözleşmesini 30 Kasım 2026'dan önce imzalaması gerektiğini duyurdu.
 - [Bakan Yumaklı: TMO ürün bedelini 2027'de 21. günde ödeyecek, 13 üründe 15 ilde kalıntı planı yürüyor](https://www.cukurovadefteri.com/yazi/2026-11-26-yumakli-komisyon-tmo-odeme-kalinti-plani.html): Tarım ve Orman Bakanı İbrahim Yumaklı, 25 Kasım akşamı Plan ve Bütçe Komisyonundaki soru-cevapta TMO'nun bu yıl 12,6 milyon ton ürün alıp 231,5 milyar lira ödediğini, gelecek yıl ödemelerin 21.…
 - [Eskişehir'de şap nedeniyle hayvan pazarı kapatıldı, Aydın'da 102 mahallede karantina sürüyor](https://www.cukurovadefteri.com/yazi/2026-11-26-sap-eskisehir-hayvan-pazari-aydin-karantina.html): Eskişehir İl Tarım ve Orman Müdürlüğü, Tepebaşı'na bağlı Hasanbey Mahallesi'nde saptanan şap vakası üzerine Büyükşehir Hayvan Pazarı'nı 24 Kasım'da ikinci duyuruya kadar kapattı.
-- [Bakanlık ekim bülteni: ülke genelinde yaygın tarımsal kuraklık görülmedi, bazı havzalarda izleme sürecek](https://www.cukurovadefteri.com/yazi/2026-11-26-ekim-bulteni-yaygin-kuraklik-yok.html): Tarım Reformu Genel Müdürlüğünün 24 Kasım'da yayımladığı ekim bültenine göre 2026-2027 sezonu yağışlı açıldı, ülke genelinde yaygın tarımsal kuraklık ve ciddi bir hastalık-zararlı baskısı tespit…
 
 ## Konu sayfaları
 
