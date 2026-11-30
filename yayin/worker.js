@@ -5,6 +5,7 @@
    - Olmayan adres 404.html'i 404 koduyla gösterir.
    - /api/sorun: "Sorununu anlat" formu (functions/api/sorun.js).
    - *.workers.dev önizlemesi arama motorlarına kapalıdır. */
+import { WorkerEntrypoint } from 'cloudflare:workers';
 import { VARLIKLAR } from './.derleme/varliklar.js';
 import { onRequestPost as sorunGonder } from './functions/api/sorun.js';
 
@@ -75,3 +76,17 @@ export default {
     return yanit;
   }
 };
+
+/* İç e-posta kapısı: yalnızca aynı hesaptaki Worker'lar servis bağlantısıyla çağırabilir, internetten erişilemez.
+   konkordatotakip Worker'ı görüşme formunu bununla gönderir; Brevo anahtarı tek yerde (bu Worker'da) kalır. */
+const IZINLI_ALICI = new Set(['smmm.sahbaz33@hotmail.com', 'bilgi@cukurovadefteri.com']);
+export class Posta extends WorkerEntrypoint {
+  async gonder(govde) {
+    if (!this.env.BREVO_API_KEY || !govde || !Array.isArray(govde.to) || !govde.to.every((a) => IZINLI_ALICI.has(a.email))) return false;
+    const r = await fetch('https://api.brevo.com/v3/smtp/email', {
+      method: 'POST', headers: { 'api-key': this.env.BREVO_API_KEY, 'Content-Type': 'application/json', 'Accept': 'application/json' },
+      body: JSON.stringify({ ...govde, sender: { name: govde.sender?.name || 'Form', email: 'bilgi@cukurovadefteri.com' } })
+    });
+    return r.ok;
+  }
+}
