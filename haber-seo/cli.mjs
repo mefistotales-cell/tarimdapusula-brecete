@@ -19,6 +19,7 @@ const oku = (p) => readFileSync(join(kaynak, p), 'utf8').replace(/<script id="wi
 const dosyalar = {};
 for (const p of ['index.html', 'arsiv.html', 'kategori.html', 'yazi.html', 'haber/anasayfa.js', 'haber/arsiv.js', 'haber/kategori.js', 'haber/yazi.js']) dosyalar[p] = oku(p);
 const icerik = JSON.parse(oku('haber/icerik.json'));
+try { dosyalar['haber/borsa-gecmis.json'] = oku('haber/borsa-gecmis.json'); } catch (e) { /* ilk çalıştırma: geçmiş yok */ }
 const sonuc = uret({ icerik, dosyalar, bugun });
 for (const [yol, metin] of Object.entries(sonuc.dosyalar)) {
   const hedef = join(cikti, yol);
