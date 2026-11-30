@@ -8,6 +8,7 @@
 import { WorkerEntrypoint } from 'cloudflare:workers';
 import { VARLIKLAR } from './.derleme/varliklar.js';
 import { onRequestPost as sorunGonder } from './functions/api/sorun.js';
+import { eskiHedef, onbellek } from './yonlendirmeler.js';
 
 const ASIL = 'www.cukurovadefteri.com';
 const ikili = {};
@@ -20,13 +21,6 @@ function govde(v) {
     ikili[v.b.length + v.t] = dizi;
   }
   return ikili[v.b.length + v.t];
-}
-function onbellek(yol) {
-  if (yol.startsWith('/assets/')) return 'public, max-age=2592000';
-  if (yol.endsWith('.css')) return 'public, max-age=86400';
-  if (yol === '/sw.js') return 'no-cache';
-  if (yol === '/haber/icerik.json') return 'public, max-age=300';
-  return 'public, max-age=300';
 }
 function basliklar(ek) {
   const h = new Headers(ek);
@@ -60,6 +54,8 @@ async function isle(istek, env) {
   }
   if (yol === '/index.html') return yonlendir(url, '/' + url.search);
   if (yol.endsWith('/')) yol += 'index.html';
+  const eski = eskiHedef(yol);
+  if (eski) return yonlendir(url, eski);
   if (VARLIKLAR[yol]) return sun(yol, istek);
   if (!/\.[a-z0-9]+$/i.test(yol) && VARLIKLAR[yol + '.html']) return yonlendir(url, yol + '.html' + url.search);
   return sun('/404.html', istek, 404);

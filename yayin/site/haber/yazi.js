@@ -28,7 +28,7 @@
     var kat = katAd(y);
     var bilgi = [y.kategori ? '<span class="etiket"><a href="/kategori.html?id=' + encodeURIComponent(y.kategori) + '">' + esc(kat) + '</a></span>' : '<span class="etiket">' + esc(kat) + '</span>', esc(tarih(y.tarih))];
     if (y.yer) bilgi.push(esc(y.yer));
-    if (kose && y.yazar) bilgi.push(esc(y.yazar));
+    if (kose) bilgi.push(esc(y.yazar || 'Çukurova Defteri'));
     bilgi.push(okumaSuresi(y) + ' dk okuma');
     var video = y.video ? '<div class="yazi-video"><iframe src="https://www.youtube-nocookie.com/embed/' + encodeURIComponent(y.video) + '" title="' + esc(y.baslik) + '" allowfullscreen loading="lazy"></iframe></div>' : '';
     var paylasUrl = encodeURIComponent(location.href);

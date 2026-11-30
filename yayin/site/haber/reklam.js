@@ -55,25 +55,44 @@
     return true;
   }
 
+  /* Sayfada duran boş yuvayı doldurur; yoksa eski gibi yeni kutu basar. */
+  function yuvayiDoldur(yer, slot, bicim) {
+    if (!yer || !slot || yer.querySelector('ins.adsbygoogle')) return false;
+    var el = kutu(slot, '', bicim);
+    if (!el) return false;
+    yer.innerHTML = el.innerHTML;
+    try { (g.adsbygoogle = g.adsbygoogle || []).push({}); } catch (e) {}
+    return true;
+  }
+
   function yaziyaKoy() {
     var yazi = document.getElementById('yazi');
     if (!yazi) return;
     var govde = yazi.querySelector('.govde');
     if (govde && SLOTLAR.yaziIci) {
-      var ps = govde.querySelectorAll(':scope > p');
-      var idx = ps.length >= 3 ? 2 : (ps.length >= 2 ? 1 : -1);
-      if (idx >= 0) yerlestir(ps[idx], SLOTLAR.yaziIci, 'after', 'reklam-yazi-ici', 'in-article');
+      var yer = yazi.querySelector('.reklam-yazi-ici');
+      if (!yuvayiDoldur(yer, SLOTLAR.yaziIci, 'in-article')) {
+        var ps = govde.querySelectorAll(':scope > p');
+        var idx = ps.length >= 3 ? 2 : (ps.length >= 2 ? 1 : -1);
+        if (idx >= 0) yerlestir(ps[idx], SLOTLAR.yaziIci, 'after', 'reklam-yazi-ici', 'in-article');
+      }
     }
     if (SLOTLAR.yaziSonu) {
-      var hedef = yazi.querySelector('.kaynaklar') || yazi.querySelector('.paylas');
-      if (hedef) yerlestir(hedef, SLOTLAR.yaziSonu, 'before', 'reklam-yazi-sonu', 'autorelaxed');
+      var son = yazi.querySelector('.reklam-yazi-sonu');
+      if (!yuvayiDoldur(son, SLOTLAR.yaziSonu, 'autorelaxed')) {
+        var hedef = yazi.querySelector('.kaynaklar') || yazi.querySelector('.paylas');
+        if (hedef) yerlestir(hedef, SLOTLAR.yaziSonu, 'before', 'reklam-yazi-sonu', 'autorelaxed');
+      }
     }
     if (SLOTLAR.kenar && window.matchMedia && window.matchMedia('(min-width: 1200px)').matches) {
       var kap = yazi.closest('.kap') || yazi.parentNode;
-      if (kap && !kap.querySelector('.reklam-kenar')) {
-        var kenar = kutu(SLOTLAR.kenar, 'reklam-kenar');
+      if (!kap) return;
+      kap.classList.add('yazi-kap-kenarli');
+      var kenar = kap.querySelector('.reklam-kenar');
+      if (kenar) yuvayiDoldur(kenar, SLOTLAR.kenar, 'auto');
+      else if (!kap.querySelector('.reklam-kenar')) {
+        kenar = kutu(SLOTLAR.kenar, 'reklam-kenar');
         if (kenar) {
-          kap.classList.add('yazi-kap-kenarli');
           kap.appendChild(kenar);
           try { (g.adsbygoogle = g.adsbygoogle || []).push({}); } catch (e) {}
         }

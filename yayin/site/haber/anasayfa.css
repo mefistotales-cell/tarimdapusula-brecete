@@ -13,12 +13,16 @@
   --hasat: #C8902E;
   --uzerinde-koyu: #F3EEE0;
   --uzerinde-koyu-soluk: #B9C4B4;
-  --f-baslik: "Fraunces", Georgia, "Times New Roman", serif;
-  --f-metin: "Newsreader", Georgia, "Times New Roman", serif;
-  --f-arayuz: "Instrument Sans", "Segoe UI", system-ui, sans-serif;
+  --f-baslik: "Fraunces", "Fraunces Fallback", Georgia, "Times New Roman", serif;
+  --f-metin: "Newsreader", "Newsreader Fallback", Georgia, "Times New Roman", serif;
+  --f-arayuz: "Instrument Sans", "Instrument Sans Fallback", "Segoe UI", system-ui, sans-serif;
   --kap: 76rem;
   --b1: 0.25rem; --b2: 0.5rem; --b3: 0.75rem; --b4: 1rem; --b5: 1.5rem; --b6: 2rem; --b7: 3rem; --b8: 4.5rem; --b9: 6rem;
 }
+/* Yedek yazı tipi ölçüleri: Google Fonts gelene kadar metin kaymasını (CLS) azaltır. */
+@font-face { font-family: "Fraunces Fallback"; src: local("Georgia"); size-adjust: 105%; ascent-override: 90%; descent-override: 22%; line-gap-override: 0%; }
+@font-face { font-family: "Newsreader Fallback"; src: local("Georgia"); size-adjust: 100%; ascent-override: 92%; descent-override: 24%; line-gap-override: 0%; }
+@font-face { font-family: "Instrument Sans Fallback"; src: local("Segoe UI"), local("Arial"); size-adjust: 100%; ascent-override: 95%; descent-override: 22%; line-gap-override: 0%; }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
     --kagit: #121612; --kagit-2: #1A201A; --murekkep: #ECE6D6; --soluk: #A9B2A3; --cizgi: #333A31;
@@ -468,7 +472,10 @@ ins.adsbygoogle[data-ad-status="unfilled"] {
     margin-block: var(--b8) var(--b6);
     min-height: 250px;
   }
+  .yazi-kap-kenarli .yazi-cagri { grid-column: 1 / -1; max-width: none; }
 }
+.reklam-yazi-ici { min-height: 280px; }
+.reklam-yazi-sonu { min-height: 250px; }
 @media (max-width: 1199px) {
   .reklam-kenar { display: none; }
 }

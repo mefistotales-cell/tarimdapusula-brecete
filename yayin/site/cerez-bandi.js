@@ -1,38 +1,13 @@
-/* Çukurova Defteri çerez bandı. Seçim tarayıcıda saklanır, bir kez seçilince bant bir daha çıkmaz.
-   İstatistik izni Wix'in belgelenmiş consentPolicyManager arayüzüyle iletilir. */
+/* Çukurova Defteri çerez bandı. Seçim tarayıcıda saklanır, bir kez seçilince bant bir daha çıkmaz. */
 (function () {
   'use strict';
   var ANAHTAR = 'cd_cerez_tercihi_v2';
-  var POLITIKA = {
-    hepsi: { functional: true, analytics: true, advertising: true, dataToThirdParty: true },
-    gerekli: { functional: false, analytics: false, advertising: false, dataToThirdParty: false }
-  };
 
   function oku() {
     try { return localStorage.getItem(ANAHTAR); } catch (e) { return null; }
   }
   function yaz(deger) {
     try { localStorage.setItem(ANAHTAR, deger); } catch (e) {}
-  }
-
-  /* Wix'in izin yöneticisi sayfaya biraz geç gelebilir; on saniye kadar bekler. */
-  function wixIzniUygula(secim) {
-    var hedef = POLITIKA[secim] || POLITIKA.gerekli;
-    var n = 0;
-    (function dene() {
-      var m = window.consentPolicyManager;
-      if (m && typeof m.setConsentPolicy === 'function' && typeof m.getCurrentConsentPolicy === 'function') {
-        try {
-          var simdiki = (m.getCurrentConsentPolicy() || {}).policy || {};
-          if (simdiki.analytics !== hedef.analytics || simdiki.functional !== hedef.functional ||
-              simdiki.advertising !== hedef.advertising || simdiki.dataToThirdParty !== hedef.dataToThirdParty) {
-            m.setConsentPolicy(hedef);
-          }
-        } catch (e) {}
-        return;
-      }
-      if (++n < 40) setTimeout(dene, 250);
-    })();
   }
 
   var stil = '' +
@@ -66,7 +41,6 @@
     document.body.style.paddingBottom = b.offsetHeight + 'px';
     function sec(deger) {
       yaz(deger);
-      wixIzniUygula(deger);
       b.parentNode && b.parentNode.removeChild(b);
       document.body.style.paddingBottom = eskiBosluk;
     }
@@ -75,12 +49,7 @@
   }
 
   var secim = oku();
-  if (secim === 'hepsi' || secim === 'gerekli') {
-    wixIzniUygula(secim);
-    return;
-  }
-  /* Seçim yapılana kadar yalnızca gerekli olanlar geçerli. */
-  wixIzniUygula('gerekli');
+  if (secim === 'hepsi' || secim === 'gerekli') return;
   if (document.readyState === 'loading') {
     document.addEventListener('DOMContentLoaded', bandiGoster);
   } else {

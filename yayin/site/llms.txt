@@ -89,7 +89,7 @@ Son güncelleme: 2026-11-30. Toplam 112 yazı. Yazıların tamamı https://www.c
 ## Diğer
 
 - [Borsa fiyatları](https://www.cukurovadefteri.com/borsa.html): Adana, Konya, Polatlı ve Mersin ticaret borsalarında mısır, pamuk, buğday ve arpa fiyatları, kaynağıyla; her gün güncellenir.
-- [Hakkımızda](https://www.cukurovadefteri.com/hakkimizda.html): Kurucu ve yazar Mustafa Saygı; köşe yazıları, YouTube serileri, iletişim.
+- [Hakkımızda](https://www.cukurovadefteri.com/hakkimizda.html): Tarsus, Mersin merkezli bağımsız tarım yayını; köşe yazıları, YouTube serileri, iletişim.
 - [Yazı arşivi](https://www.cukurovadefteri.com/arsiv.html): Yedi günden eski bütün yazılar, ay ay.
 - [Tarımda Pusula](https://www.cukurovadefteri.com/tarimda-pusula.html): Girdi maliyetleri, TMO ve borsa fiyatları, destekler.
 - [Site haritası](https://www.cukurovadefteri.com/haber/yazilar-sitemap.txt)

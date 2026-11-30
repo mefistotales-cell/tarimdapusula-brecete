@@ -24,7 +24,7 @@ const icerik = {
   guncelleme: '2026-11-29',
   yazilar: [
     { id: '2026-11-29-a', tur: 'haber', tarih: '2026-11-29', kategori: 'sorunlar', etiket: 'Sorunlar', yer: 'Tarsus', baslik: 'Başlık <A>', ozet: 'Kısa özet. İkinci cümle.', govde: ['Birinci paragraf.', 'İkinci paragraf.'], kaynaklar: [{ ad: 'Kaynak', url: 'https://ornek.gov.tr/a' }] },
-    { id: '2026-11-28-b', tur: 'kose', tarih: '2026-11-28', kategori: 'sorunlar', yazar: 'Mustafa Saygı', baslik: 'Köşe', ozet: 'Özet.', govde: ['Metin.'] },
+    { id: '2026-11-28-b', tur: 'kose', tarih: '2026-11-28', kategori: 'sorunlar', yazar: 'Çukurova Defteri', baslik: 'Köşe', ozet: 'Özet.', govde: ['Metin.'] },
     { id: '2026-11-20-c', tur: 'haber', tarih: '2026-11-20', kategori: 'arastirma', dizi: { ad: 'Pestisit Dosyası', bolum: 1 }, baslik: 'Eski', ozet: 'Eski özet.', govde: ['Metin.'] }
   ]
 };
@@ -46,7 +46,7 @@ test('her yazı ve kategori için sabit sayfa üretir, metin ham HTML içindedir
   assert.ok(c['kategori/sorunlar.html'].includes('/yazi/2026-11-28-b.html'));
   const kose = JSON.parse(c['yazi/2026-11-28-b.html'].match(/ld\+json">(.*?)<\/script>/)[1])['@graph'][0];
   assert.strictEqual(kose['@type'], 'OpinionNewsArticle');
-  assert.deepStrictEqual(kose.author, [{ '@id': 'https://www.cukurovadefteri.com/hakkimizda.html#mustafa-saygi' }]);
+  assert.deepStrictEqual(kose.author, [{ '@id': 'https://www.cukurovadefteri.com/#kurulus' }]);
 });
 
 test('ana sayfa ve arşiv ham HTML\'de yazı bağlantısı taşır, noscript uyarısı kalkar', () => {
@@ -153,24 +153,26 @@ test('?id= şablonları noindex olur, sabit sayfalara noindex geçmez (ikinci ç
   assert.strictEqual(ikinci['yazi.html'].split('content="noindex, follow"').length - 1, 1, 'işaret çoğalmamalı');
 });
 
-test('yazar boşsa Mustafa Saygı, Hakkımızda sayfasına bağlanır; Hakkımızda sayfası ve alt bilgi bağlantısı üretilir', () => {
+test('yazar boşsa Çukurova Defteri, Hakkımızda sayfasına bağlanır; Hakkımızda sayfası ve alt bilgi bağlantısı üretilir', () => {
   const kvkkli = Object.assign({}, dosyalar);
   for (const p of ['yazi.html', 'kategori.html', 'index.html', 'arsiv.html']) kvkkli[p] = dosyalar[p].replace('</body>', '<ul><li><a href="/kvkk.html">KVKK</a></li></ul></body>');
   const c = uret({ icerik, dosyalar: kvkkli, bugun: '2026-11-29' }).dosyalar;
   const s = c['yazi/2026-11-29-a.html'];
-  assert.match(s, /Yazan: <a href="\/hakkimizda\.html" rel="author">Mustafa Saygı<\/a>/);
+  assert.match(s, /Yazan: <a href="\/hakkimizda\.html" rel="author">Çukurova Defteri<\/a>/);
   const g = JSON.parse(s.match(/ld\+json">(.*?)<\/script>/)[1])['@graph'];
-  assert.deepStrictEqual(g[0].author, [{ '@id': 'https://www.cukurovadefteri.com/hakkimizda.html#mustafa-saygi' }]);
-  assert.ok(g.some(x => x['@type'] === 'Person' && x.name === 'Mustafa Saygı'));
-  assert.match(c['yazi/2026-11-28-b.html'], /Yazan: <a href="\/hakkimizda\.html" rel="author">Mustafa Saygı<\/a>/);
-  assert.match(c['hakkimizda.html'], /<h2 id="mustafa-saygi">Mustafa Saygı<\/h2>/);
+  assert.deepStrictEqual(g[0].author, [{ '@id': 'https://www.cukurovadefteri.com/#kurulus' }]);
+  assert.ok(g.some(x => x['@type'] === 'NewsMediaOrganization' && x.name === 'Çukurova Defteri'));
+  assert.ok(!g.some(x => x['@type'] === 'Person'));
+  assert.match(c['yazi/2026-11-28-b.html'], /Yazan: <a href="\/hakkimizda\.html" rel="author">Çukurova Defteri<\/a>/);
+  assert.match(c['hakkimizda.html'], /<h2 id="yayin">Çukurova Defteri<\/h2>/);
   assert.match(c['hakkimizda.html'], /<link rel="canonical" href="https:\/\/www\.cukurovadefteri\.com\/hakkimizda\.html">/);
-  assert.match(c['hakkimizda.html'], /"@type":"ProfilePage"/);
+  assert.match(c['hakkimizda.html'], /"@type":"AboutPage"/);
+  assert.doesNotMatch(c['hakkimizda.html'], /ProfilePage|Mustafa Saygı|mustafa-saygi/);
   assert.doesNotMatch(c['hakkimizda.html'], /Nasıl çalışıyoruz/);
   assert.match(c['hakkimizda.html'], /<h2>Köşe yazıları<\/h2><ul><li><a href="\/yazi\/2026-11-28-b\.html">Köşe<\/a>/);
   assert.strictEqual(s.split('href="/hakkimizda.html">Hakkımızda</a>').length - 1, 1, 'alt bilgi bağlantısı bir kez');
   assert.match(c['haber/yazilar-sitemap.txt'], /\/hakkimizda\.html/);
-  assert.match(c['haber/rss.xml'], /<dc:creator>Mustafa Saygı<\/dc:creator>/);
+  assert.match(c['haber/rss.xml'], /<dc:creator>Çukurova Defteri<\/dc:creator>/);
   const ikinci = uret({ icerik, dosyalar: Object.assign({}, kvkkli, { 'yazi.html': c['yazi.html'], 'kategori.html': c['kategori.html'] }), bugun: '2026-11-29' }).dosyalar;
   assert.strictEqual(ikinci['yazi/2026-11-29-a.html'], s, 'ikinci çalıştırma aynı');
   assert.strictEqual(ikinci['hakkimizda.html'], c['hakkimizda.html']);
@@ -193,7 +195,7 @@ test('eşleşen YouTube videosu yazıya gömülür, dikey olanlar dar kutuda', (
   assert.match(y, /embed\/XWK63WMRySo/);
   assert.doesNotMatch(y, /aspect-ratio:9\/16/);
   assert.doesNotMatch(c['yazi/2026-11-29-a.html'], /youtube-nocookie/, 'eşleşmesi olmayan yazıya video girmez');
-  assert.match(c['hakkimizda.html'], /15 yıldır tarım sektöründe çalışıyor/);
+  assert.match(c['hakkimizda.html'], /15 yıldır tarım sektörünün içinden gelen bir bakışla yazılıyor/);
 });
 
 test('meta açıklama 160 karakteri geçmez, sayılardaki noktada bölünmez', () => {

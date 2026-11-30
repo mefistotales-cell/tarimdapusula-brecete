@@ -71,7 +71,7 @@
   };
   var VIDEO_ADLARI = {};
   var HAKKIMIZDA_YOLU = '/hakkimizda.html';
-  var VARSAYILAN_YAZAR = { ad: 'Mustafa Saygı', id: SITE + '/hakkimizda.html#mustafa-saygi' };
+  var VARSAYILAN_YAZAR = { ad: SITE_ADI, id: SITE + '/#kurulus' };
   var ILETISIM_EPOSTA = 'bilgi@cukurovadefteri.com'; /* KVKK sayfasında zaten açık olan adres. */
 
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
@@ -179,10 +179,10 @@
   }
   function kurulus() {
     return { '@type': 'NewsMediaOrganization', '@id': SITE + '/#kurulus', 'name': SITE_ADI, 'url': SITE + '/', 'logo': { '@type': 'ImageObject', 'url': LOGO, 'width': 512, 'height': 512 }, 'sameAs': SOSYAL, 'address': { '@type': 'PostalAddress', 'addressLocality': 'Tarsus', 'addressRegion': 'Mersin', 'addressCountry': 'TR' },
-      'founder': { '@id': VARSAYILAN_YAZAR.id }, 'email': ILETISIM_EPOSTA, 'correctionsPolicy': SITE + HAKKIMIZDA_YOLU + '#duzeltme' };
+      'email': ILETISIM_EPOSTA, 'correctionsPolicy': SITE + HAKKIMIZDA_YOLU + '#duzeltme' };
   }
-  /* Hakkımızda sayfası: Mustafa Saygı'yı kendi işleriyle (köşe yazıları, YouTube serileri) tanıtır.
-   * Yalnızca site sahibinin verdiği bilgiler ve sitede zaten yayımlanmış olanlar kullanılır. */
+  /* Hakkımızda sayfası: yayını, köşe yazılarını ve YouTube serilerini tanıtır.
+   * Kişisel ad ve unvan kullanılmaz. */
   function hakkimizdaSayfasi(sablon, hepsi, videoListeleri) {
     var url = SITE + HAKKIMIZDA_YOLU;
     var koseler = hepsi.filter(function (y) { return y.tur === 'kose' && yazarAdi(y) === VARSAYILAN_YAZAR.ad; });
@@ -190,13 +190,14 @@
     var seriler = (videoListeleri || []).filter(function (l) { return l && l.ad; });
     var seriListesi = seriler.length ? '<ul>' + seriler.map(function (l) { return '<li><b>' + esc(l.ad) + '</b>' + (l.aciklama ? ': ' + esc(l.aciklama) : '') + '</li>'; }).join('') + '</ul>' : '';
     var ic = '<div class="govde hakkimizda">' +
-      '<h2 id="mustafa-saygi">Mustafa Saygı</h2>' +
-      '<p>Çukurova Defteri\'ni Mustafa Saygı kurdu ve yazıyor. 15 yıldır tarım sektöründe çalışıyor. Tarımın içinden geliyor; çiftçinin derdini masa başından değil, sorunun doğduğu yerden, tarladan, bahçeden, ahırdan ve kurum kapısından biliyor.</p>' +
-      '<p>Bu yıllar boyunca tarımdaki ve hayvancılıktaki eksikleri sahada gördü; ne işlediğini, neyin işlemediğini yaşayarak öğrendi, bu konularda fikir ve tecrübe sahibi oldu. Çukurova Defteri\'ni de o yüzden kurdu: sorunu kaynağıyla yazmak ve neyin değişmesi gerektiğini açıkça söylemek için.</p>' +
-      '<p>Yazılarında çiftçinin hesabını tarladan başlatıyor: ürünün dalda kalması, ekimin pazar belli olmadan yapılması, aynı gün aynı üründe oluşan fiyat uçurumu, yüksek faiz ve borç, ziraat odasının çiftçiye bakışı, kanunda yazan destek hedefinin neden tutmadığı. Çukurova üreticisinin sesini Tarsus\'tan duyuruyor.</p>' +
+      '<h2 id="yayin">Çukurova Defteri</h2>' +
+      '<p>Tarsus, Mersin merkezli bağımsız bir tarım yayınıyız. Çukurova ve çevresindeki üretim, pazar ve tarım politikasını yerinden izler; çiftçinin, tüccarın ve meraklı okurun aynı metinden yararlanmasını isteriz.</p>' +
+      '<p>Yayın, 15 yıldır tarım sektörünün içinden gelen bir bakışla yazılıyor. Çiftçinin derdini masa başından değil, sorunun doğduğu yerden yazar: tarladan, bahçeden, ahırdan ve kurum kapısından.</p>' +
+      '<p>Tarımdaki ve hayvancılıktaki eksikleri sahada görmek, neyin işleyip işlemediğini yaşayarak izlemek bu yayının çıkış noktasıdır: sorunu kaynağıyla yazmak ve neyin değişmesi gerektiğini açıkça söylemek.</p>' +
+      '<p>Yazılarda çiftçinin hesabı tarladan başlar: ürünün dalda kalması, ekimin pazar belli olmadan yapılması, aynı gün aynı üründe oluşan fiyat uçurumu, yüksek faiz ve borç, ziraat odasının çiftçiye bakışı, kanunda yazan destek hedefinin neden tutmadığı. Çukurova üreticisinin sesi Tarsus\'tan duyurulur.</p>' +
       (koseListesi ? '<h2>Köşe yazıları</h2>' + koseListesi : '') +
       '<h2>YouTube\'da</h2>' +
-      '<p>Aynı dertleri <a href="' + SOSYAL[0] + '">Çukurova Defteri YouTube kanalında</a> videoyla anlatıyor' + (seriListesi ? ':' : '.') + '</p>' + seriListesi +
+      '<p>Aynı dertler <a href="' + SOSYAL[0] + '">Çukurova Defteri YouTube kanalında</a> videoyla anlatılır' + (seriListesi ? ':' : '.') + '</p>' + seriListesi +
       '<p>Kısa videolar ve sahadan notlar <a href="' + SOSYAL[1] + '">Instagram\'da</a>.</p>' +
       '<h2>Çukurova Defteri</h2>' +
       '<p>Tarsus, Mersin merkezli bağımsız bir tarım yayını. Çukurova ve Türkiye çiftçisinin gündemini izler: destek ödemeleri, mevzuat, girdi maliyetleri, ürün fiyatları, vergi ve evrak, B-Reçete, iklim ve tarımda yeni teknolojiler. Ticaret borsalarının fiyatlarını her gün yayımlar.</p>' +
@@ -206,13 +207,12 @@
       '<p>E-posta: <a href="mailto:' + ILETISIM_EPOSTA + '">' + ILETISIM_EPOSTA + '</a><br>Yaşadığınız bir sorunu haber yapmamızı istiyorsanız <a href="/#sorun">"Sorununu anlat" formunu</a> kullanın. Adınızı izniniz olmadan yayımlamıyoruz.<br>Kişisel verilerin işlenmesi: <a href="/kvkk.html">KVKK Aydınlatma Metni</a>.</p>' +
       '</div>';
     var ld = { '@context': 'https://schema.org', '@graph': [
-      { '@type': 'ProfilePage', '@id': url, 'url': url, 'name': 'Hakkımızda | ' + SITE_ADI, 'inLanguage': 'tr-TR', 'isPartOf': { '@id': SITE + '/#site' }, 'about': { '@id': SITE + '/#kurulus' }, 'mainEntity': { '@id': VARSAYILAN_YAZAR.id } },
-      kisi(),
+      { '@type': 'AboutPage', '@id': url, 'url': url, 'name': 'Hakkımızda | ' + SITE_ADI, 'inLanguage': 'tr-TR', 'isPartOf': { '@id': SITE + '/#site' }, 'about': { '@id': SITE + '/#kurulus' }, 'mainEntity': { '@id': SITE + '/#kurulus' } },
       kurulus()
     ] };
     var html = sablon;
-    html = basligiDegistir(html, 'Mustafa Saygı: Çukurova Defteri\'nin kurucusu ve yazarı | ' + SITE_ADI);
-    html = metaDegistir(html, 'description', '15 yıldır tarım sektöründe çalışan, tarımdaki ve hayvancılıktaki eksikleri sahada gören Mustafa Saygı: köşe yazıları, YouTube serileri, iletişim.');
+    html = basligiDegistir(html, 'Hakkımızda | ' + SITE_ADI);
+    html = metaDegistir(html, 'description', 'Tarsus, Mersin merkezli bağımsız tarım yayını: köşe yazıları, YouTube serileri, iletişim.');
     html = betikKaldir(html, 'kategori');
     html = basaEkle(html, sosyalMeta({ url: url }) + '\n' + jsonLd(ld) + '\n<style>.hakkimizda h2{margin-top:1.8em}.hakkimizda li{margin:.45em 0}.hakkimizda li .ara{white-space:nowrap}</style>');
     html = kabiDoldur(html, 'kat-yol', '<a href="/">Ana sayfa</a> · Hakkımızda');
@@ -223,19 +223,16 @@
     html = kabiDoldur(html, 'guncel', '');
     return html;
   }
-  /* Yazar alanı boş ya da yayının adı yazılı olan yazılarda yazar, yayını kuran ve yazan Mustafa Saygı'dır
-   * (site sahibinin 29 Kasım 2026 talimatı). Başka bir kişi adı yazılıysa o kullanılır. */
+  /* Yazar alanı boş, yayının adı ya da kaldırılmış kurucu adı yazılıysa yazar Çukurova Defteri'dir.
+   * Başka bir kişi adı yazılıysa o kullanılır. */
   function yazarAdi(y) {
     var ad = (y.yazar || '').trim();
-    return !ad || ad === SITE_ADI ? VARSAYILAN_YAZAR.ad : ad;
+    return !ad || ad === SITE_ADI || ad === 'Mustafa Saygı' ? VARSAYILAN_YAZAR.ad : ad;
   }
   function yazarNesnesi(y) {
     var ad = yazarAdi(y);
     if (ad === VARSAYILAN_YAZAR.ad) return { '@id': VARSAYILAN_YAZAR.id };
     return { '@type': 'Person', 'name': ad };
-  }
-  function kisi() {
-    return { '@type': 'Person', '@id': VARSAYILAN_YAZAR.id, 'name': VARSAYILAN_YAZAR.ad, 'url': SITE + HAKKIMIZDA_YOLU, 'jobTitle': 'Kurucu ve yazar', 'description': '15 yıldır tarım sektöründe çalışan, tarımdaki ve hayvancılıktaki eksikleri sahada gören yazar; Çukurova Defteri\'nin kurucusu.', 'worksFor': { '@id': SITE + '/#kurulus' }, 'sameAs': SOSYAL, 'knowsAbout': ['Tarım', 'Hayvancılık', 'Çiftçi sorunları', 'Tarımsal destekler', 'Çukurova'] };
   }
   function yazarBag(y) {
     var ad = yazarAdi(y);
@@ -246,7 +243,7 @@
   function ara(y, varsayilan) {
     var parca = ['<span class="etiket"><a href="' + katLink(y) + '">' + esc(katAd(y, varsayilan)) + '</a></span>', esc(tarih(y.tarih))];
     if (y.yer) parca.push(esc(y.yer));
-    if (y.yazar && y.tur === 'kose') parca.push(esc(y.yazar));
+    if (y.tur === 'kose') parca.push(esc(yazarAdi(y)));
     return '<p class="ara">' + parca.join(' · ') + '</p>';
   }
   function haberKarti(y, buyuk, varsayilan, dizi) {
@@ -282,7 +279,12 @@
       (y.dizi ? '<p class="dizi-etiket"><a href="' + katYolu('arastirma') + '">' + esc(y.dizi.ad) + ' · Bölüm ' + esc(y.dizi.bolum) + '</a></p>' : '') +
       '<h1>' + esc(y.baslik) + '</h1>' +
       '<p class="yazi-ozet">' + esc(y.ozet) + '</p>' + video +
-      '<div class="govde">' + (y.govde || []).map(function (p) { return '<p>' + esc(p) + '</p>'; }).join('') + '</div>' + konuBaglari(y, hepsi, bo) +
+      '<div class="govde">' + (function () {
+        var ps = (y.govde || []).map(function (p) { return '<p>' + esc(p) + '</p>'; });
+        if (ps.length >= 2) ps.splice(ps.length >= 3 ? 3 : 2, 0, '<div class="reklam-alani reklam-yazi-ici" aria-label="Reklam"></div>');
+        return ps.join('');
+      })() + '</div>' + konuBaglari(y, hepsi, bo) +
+      '<div class="reklam-alani reklam-yazi-sonu" aria-label="Reklam"></div>' +
       ((y.kaynaklar || []).length ? '<aside class="kaynaklar" aria-labelledby="kaynak-baslik"><h2 id="kaynak-baslik">Kaynaklar</h2><ol>' + y.kaynaklar.map(function (k) { return '<li><a href="' + esc(k.url) + '" target="_blank" rel="noopener nofollow">' + esc(k.ad) + '</a></li>'; }).join('') + '</ol></aside>' : '') +
       '<div class="paylas"><span>Paylaş</span>' +
       '<a href="https://wa.me/?text=' + encodeURIComponent(y.baslik + ' ') + paylas + '" target="_blank" rel="noopener">WhatsApp</a>' +
@@ -308,8 +310,7 @@
         { '@type': 'ListItem', 'position': 1, 'name': 'Ana sayfa', 'item': SITE + '/' },
         { '@type': 'ListItem', 'position': 2, 'name': kat, 'item': SITE + (y.kategori ? katYolu(y.kategori) : '/') },
         { '@type': 'ListItem', 'position': 3, 'name': y.baslik } ] },
-      kurulus(),
-      kisi()
+      kurulus()
     ] };
 
     var rehber = REHBERLER.filter(function (r) { return r.id === y.id && r.seoBaslik; })[0];
@@ -324,6 +325,9 @@
       '\n<script>document.documentElement.classList.add(\'js\');document.addEventListener(\'DOMContentLoaded\',function(){if(window.CD_REKLAM&&CD_REKLAM.yaziyaKoy)CD_REKLAM.yaziyaKoy();var b=document.getElementById(\'kopyala\');if(b)b.addEventListener(\'click\',function(){try{navigator.clipboard.writeText(location.href).then(function(){b.textContent=\'Kopyalandı\';});}catch(e){b.textContent=\'Kopyalanamadı\';}});});</script>');
     html = html.replace(/<article class="yazi" id="yazi"[^>]*>[\s\S]*?<\/article>/, function () { return makale; });
     if (html.indexOf(makale) < 0) throw new Error('yazi.html şablonunda #yazi bulunamadı');
+    /* Kenar reklam yuvası ilk boyamada durur; JS sonradan sınıf ekleyince sütun kaymaz. */
+    html = html.replace('<div class="kap">\n    <article class="yazi', '<div class="kap yazi-kap-kenarli">\n    <article class="yazi');
+    if (html.indexOf('reklam-kenar') < 0) html = html.replace('</article>', '</article>\n    <div class="reklam-alani reklam-kenar" aria-label="Reklam"></div>');
     html = kabiDoldur(html, 'diger', diger);
     return html;
   }
@@ -337,7 +341,7 @@
         (y.dizi ? '<p class="dizi-etiket">' + esc(y.dizi.ad) + ' · Bölüm ' + esc(y.dizi.bolum) + '</p>' : '') +
         '<h3><a href="' + yaziYolu(y) + '">' + esc(y.baslik) + '</a></h3>' +
         '<p class="ozet">' + esc(y.ozet) + '</p>' +
-        '<p class="ara">' + esc(tarih(y.tarih)) + (y.yer ? ' · ' + esc(y.yer) : '') + (y.yazar ? ' · ' + esc(y.yazar) : '') + '</p></article>';
+        '<p class="ara">' + esc(tarih(y.tarih)) + (y.yer ? ' · ' + esc(y.yer) : '') + (y.tur === 'kose' ? ' · ' + esc(yazarAdi(y)) : '') + '</p></article>';
     }).join('') || '<p class="yer-tutucu">Bu kategoride henüz yazı yok.</p>';
     var aciklama = kisaAciklama(ad + ': ' + KATOZET[id]);
     var ld = { '@context': 'https://schema.org', '@graph': [
@@ -969,7 +973,7 @@
       urunListesi(bo).map(function (u) { return '- [' + u.ad + ' fiyatı](' + SITE + urunYolu(u.id) + '): ' + u.ad + ' için ticaret borsalarının son fiyatları, TL/kg, kaynağıyla; her gün güncellenir.'; }).concat(halListesi(HAL_GUNCEL).map(function (u) { return '- [' + u.ad + ' fiyatı](' + SITE + urunYolu(u.id) + '): Mersin ve Tarsus hallerinde ' + u.ad.toLocaleLowerCase('tr') + ' toptan fiyatları, cins cins, Mersin Büyükşehir Belediyesi bülteninden; her gün güncellenir.'; })).join('\n'), '',
       '## Diğer', '',
       '- [Borsa fiyatları](' + SITE + BORSA_YOLU + '): Adana, Konya, Polatlı ve Mersin ticaret borsalarında mısır, pamuk, buğday ve arpa fiyatları, kaynağıyla; her gün güncellenir.',
-      '- [Hakkımızda](' + SITE + HAKKIMIZDA_YOLU + '): Kurucu ve yazar Mustafa Saygı; köşe yazıları, YouTube serileri, iletişim.',
+      '- [Hakkımızda](' + SITE + HAKKIMIZDA_YOLU + '): Tarsus, Mersin merkezli bağımsız tarım yayını; köşe yazıları, YouTube serileri, iletişim.',
       '- [Yazı arşivi](' + SITE + '/arsiv.html): Yedi günden eski bütün yazılar, ay ay.',
       '- [Tarımda Pusula](' + SITE + '/tarimda-pusula.html): Girdi maliyetleri, TMO ve borsa fiyatları, destekler.',
       '- [Site haritası](' + SITE + '/haber/yazilar-sitemap.txt)',
