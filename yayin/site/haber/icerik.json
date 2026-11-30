@@ -4607,12 +4607,12 @@
     }
   ],
   "borsa": {
-    "guncelleme": "2026-11-28",
+    "guncelleme": "2026-11-30",
     "borsalar": [
       {
         "ad": "Adana Ticaret Borsası",
-        "tarih": "Günlük işlem fiyatları, 27 Kasım 2026",
-        "kaynak": "https://adanatb.org.tr/category/bultenler/",
+        "tarih": "Günlük işlem fiyatları, 30 Kasım 2026",
+        "kaynak": "https://adanatb.org.tr/bultenler/gunluk-islem/30-11-2026/",
         "not": "Serbest piyasada üç buğday sınıfında da işlem gerçekleşmedi. TMO satırları 2026 alım fiyatlarını gösterir.",
         "satirlar": [
           {
@@ -4622,12 +4622,12 @@
           },
           {
             "urun": "Mısır (1. sınıf, serbest piyasa)",
-            "enAz": "14,70",
+            "enAz": "14,60",
             "enCok": "15,10"
           },
           {
             "urun": "Mısır (1. sınıf, TÜRİB ort.)",
-            "enAz": "14,70",
+            "enAz": "14,60",
             "enCok": "15,10"
           },
           {
@@ -4753,63 +4753,63 @@
       },
       {
         "ad": "Polatlı Ticaret Borsası",
-        "tarih": "TR Hububat Bülteni, 26 Kasım 2026, saat 14.00",
-        "kaynak": "https://www.polatliborsa.org.tr/tr-hububat-bulteni/",
-        "not": "Fiyatlar borsanın 26 Kasım saat 14.00 tarihli resmi TR Hububat Bülteni'ndendir. 27 Kasım bülteni resmi sayfada bu saatte henüz yayımlanmadı. 2. ve 3. derece kırmızı ekmeklik buğdayda az işlem vardı.",
+        "tarih": "Günlük bülten, 30 Kasım 2026",
+        "kaynak": "https://bulten.polatliborsa.org.tr/gunluk-bulten.html",
+        "not": "Fiyatlar borsanın resmi günlük bültenindendir (30 Kasım 2026). 28 ve 29 Kasım için bülten yayımlanmadı. Miktarların en yükseği düşük vasıflı kırmızı ekmeklik buğdayda (1.108 ton) ve standart dışı mısırda (925 ton).",
         "satirlar": [
           {
             "urun": "Kırmızı ekmeklik buğday (2. derece)",
-            "enAz": "19,85",
-            "enCok": "19,85",
-            "ort": "19,85"
-          },
-          {
-            "urun": "Kırmızı ekmeklik buğday (3. derece)",
-            "enAz": "18,26",
-            "enCok": "18,26",
-            "ort": "18,26"
+            "enAz": "19,93",
+            "enCok": "21,18",
+            "ort": "20,555"
           },
           {
             "urun": "Düşük vasıflı kırmızı ekmeklik buğday",
-            "enAz": "16,54",
-            "enCok": "21,30",
-            "ort": "19,37"
+            "enAz": "16,25",
+            "enCok": "21,65",
+            "ort": "19,381"
           },
           {
             "urun": "Standart dışı buğday",
-            "enAz": "16,57",
-            "enCok": "21,72",
-            "ort": "19,43"
+            "enAz": "16,08",
+            "enCok": "21,36",
+            "ort": "18,507"
           },
           {
             "urun": "Beyaz arpa (1. grup)",
-            "enAz": "14,60",
-            "enCok": "15,03",
-            "ort": "14,87"
+            "enAz": "14,85",
+            "enCok": "15,01",
+            "ort": "14,963"
           },
           {
             "urun": "Beyaz arpa (2. grup)",
-            "enAz": "14,85",
-            "enCok": "14,93",
-            "ort": "14,91"
+            "enAz": "14,78",
+            "enCok": "14,92",
+            "ort": "14,859"
           },
           {
             "urun": "Standart dışı arpa",
-            "enAz": "13,31",
-            "enCok": "14,80",
-            "ort": "14,46"
+            "enAz": "14,70",
+            "enCok": "14,87",
+            "ort": "14,807"
           },
           {
-            "urun": "Çavdar (2. grup)",
-            "enAz": "15,04",
-            "enCok": "15,04",
-            "ort": "15,04"
+            "urun": "Standart dışı çavdar",
+            "enAz": "14,85",
+            "enCok": "14,85",
+            "ort": "14,85"
+          },
+          {
+            "urun": "Yulaf (2. grup)",
+            "enAz": "16,49",
+            "enCok": "16,66",
+            "ort": "16,609"
           },
           {
             "urun": "Standart dışı mısır",
-            "enAz": "12,50",
-            "enCok": "13,52",
-            "ort": "13,06"
+            "enAz": "11,96",
+            "enCok": "13,60",
+            "ort": "12,783"
           }
         ]
       },
@@ -4817,7 +4817,7 @@
         "ad": "Mersin Ticaret Borsası",
         "tarih": "Mersin teslimi fiyatlar, 23 Kasım 2026",
         "kaynak": "https://mersintb.org.tr/gunlukFiyatlar/GUNLUK_FIYAT_LISTESI",
-        "not": "27 Kasım listesi borsanın sayfasında yayımlanmadı; duran liste 23 Kasım tarihli. Fiyatlar belirtilen standart analiz değerlerine göre Mersin teslimidir. Kaynakta 42.000 biçiminde yazılan tutarlar ton başına lira olup tabloda kilo başına çevrilmiştir.",
+        "not": "30 Kasım 2026 itibarıyla borsanın resmi sayfasında duran liste hâlâ 23 Kasım 2026 tarihli. 27–30 Kasım için yeni liste yayımlanmadı. Fiyatlar belirtilen standart analiz değerlerine göre Mersin teslimidir. Kaynakta 42.000 biçiminde yazılan tutarlar ton başına lira olup tabloda kilo başına çevrilmiştir.",
         "satirlar": [
           {
             "urun": "Buğday (Konya malları)",
