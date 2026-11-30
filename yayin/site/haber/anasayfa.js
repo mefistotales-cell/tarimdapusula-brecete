@@ -80,13 +80,16 @@
 
     var mansetAdaylari = haber.filter(function (y) { return !y.sonYazilar; });
     var bas = mansetAdaylari[0];
-    if (bas) {
+    /* Manşet sayfanın ham HTML'inde (haber-seo/uret.js) zaten hazırsa yeniden çizme: aynı içeriği
+       ikinci kez çizmek, Google'ın ölçtüğü "en büyük içerik görünme" süresini saniyelerce geciktiriyordu. */
+    var mansetHazir = bas && $('manset') && $('manset').querySelector('h2 a[href="' + link(bas) + '"]');
+    if (bas && !mansetHazir) {
       $('manset').innerHTML = ara(bas, 'Haber') +
         '<h2><a href="' + link(bas) + '">' + esc(bas.baslik) + '</a></h2>' +
         '<p class="ozet">' + esc(bas.ozet) + '</p>' +
         '<a class="devam" href="' + link(bas) + '">Yazının tamamı ' + OK + '</a>';
     }
-    if ($('manset-yan')) {
+    if ($('manset-yan') && !mansetHazir) {
       $('manset-yan').innerHTML = mansetAdaylari.slice(1, 3).map(function (y) {
         return '<article class="yan-haber">' + ara(y, 'Haber') +
           '<h3><a href="' + link(y) + '">' + esc(y.baslik) + '</a></h3>' +
@@ -152,7 +155,7 @@
       var L = listeler[secL];
       if ($('video-sekmeler')) {
         $('video-sekmeler').innerHTML = listeler.length > 1 ? listeler.map(function (l, i) {
-          return '<button type="button" role="tab" class="konu" aria-selected="' + (i === secL) + '" aria-pressed="' + (i === secL) + '" data-liste="' + i + '">' + esc(l.ad) + ' <small>' + (l.videolar || []).length + '</small></button>';
+          return '<button type="button" role="tab" class="konu" aria-selected="' + (i === secL) + '" data-liste="' + i + '">' + esc(l.ad) + ' <small>' + (l.videolar || []).length + '</small></button>';
         }).join('') : '';
       }
       if ($('videolar')) {
