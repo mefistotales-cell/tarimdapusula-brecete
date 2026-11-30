@@ -2,7 +2,7 @@
 
 > Tarımdaki sorunları ve hayata geçmesi gereken konuları kaynağıyla yazan bağımsız tarım yayını. Tarsus, Mersin merkezli; Çukurova ve Türkiye çiftçisinin destek, mevzuat, maliyet, vergi, B-Reçete, iklim ve teknoloji gündemini izler. Her haberin sonunda kaynak listesi vardır.
 
-Son güncelleme: 2026-11-30. Toplam 116 yazı. Yazıların tamamı https://www.cukurovadefteri.com/yazi/<kimlik>.html adreslerinde, düz HTML olarak durur.
+Son güncelleme: 2026-11-30. Toplam 118 yazı. Yazıların tamamı https://www.cukurovadefteri.com/yazi/<kimlik>.html adreslerinde, düz HTML olarak durur.
 
 ## Bölümler
 
@@ -37,6 +37,8 @@ Son güncelleme: 2026-11-30. Toplam 116 yazı. Yazıların tamamı https://www.c
 
 ## Son yazılar
 
+- [Dünya Bankası destekli TARGET projesinde ilk çağrı önümüzdeki aylarda: tarım ve gıda yatırımına yüzde 80'e kadar, 7 yıl vadeli kredi](https://www.cukurovadefteri.com/yazi/2026-11-30-target-projesi-tarim-gida-kredisi-ilk-cagri.html): Tarım ve gıda yatırımlarına uzun vadeli kredi sağlayacak TARGET projesinin ilk başvuru çağrısı önümüzdeki aylarda yapılacak ve organize tarım bölgelerine öncelik verilecek.
+- [“Bir Sürü Olsun” projesinde kesin liste açıklandı: hak sahipleri gebe etçi düveleri Et ve Süt Kurumunun çağrısıyla alacak](https://www.cukurovadefteri.com/yazi/2026-11-30-bir-suru-olsun-kesin-hak-sahipleri-listesi.html): Hayvancılık Genel Müdürlüğü, 15 gebe etçi düve ve 1 damızlık erkekten oluşan gruplar için hak sahipleri listesinin kesinleştiğini duyurdu.
 - [Ahır kamerası topallığı nasıl fark eder, nerede yanılabilir?](https://www.cukurovadefteri.com/yazi/2026-11-30-akilli-tarla-ahir-kamerasiyla-topallik.html): Sağım çıkışındaki kamera, önce hangi ineğe bakılacağını gösterebilir. İngiltere'deki saha doğrulamasında ağrı verebilecek tırnak lezyonlarının yarısından biraz fazlasını yakaladı.
 - [Osmaniye Valiliği: yer fıstığında kayıp yüzde 25 civarında, erkenci iki çeşidin tohumluk ekimine 2027'de başlanması hedefleniyor](https://www.cukurovadefteri.com/yazi/2026-11-30-osmaniye-yer-fistigi-panel-kayip-erkenci-cesit.html): Vali Mehmet Fatih Serdengeçti, 28 Kasım'da Osmaniye Ticaret Borsasındaki Yer Fıstığı Panelinde, ekimdeki yoğun yağışlar yüzünden 45 bin ton civarında beklenen rekoltede ilk saha sonuçlarına göre…
 - [Türkiye ile Mısır arasındaki bitki karantinası mutabakatı onaylandı: her sevkiyata İngilizce ve düzeltmesiz bitki sağlığı sertifikası](https://www.cukurovadefteri.com/yazi/2026-11-30-turkiye-misir-bitki-karantinasi-mutabakat.html): Kahire'de 4 Şubat 2026'da imzalanan bitki karantinası mutabakat zaptı, 27 Kasım 2026 tarihli Resmî Gazete'de yayımlanan Cumhurbaşkanı Kararıyla onaylandı.
@@ -60,8 +62,6 @@ Son güncelleme: 2026-11-30. Toplam 116 yazı. Yazıların tamamı https://www.c
 - [Tarım bütçesi komisyondan geçti, TİGEM’in çiğ süt ihalesi 2 Aralık’ta](https://www.cukurovadefteri.com/yazi/2026-11-28-turkiye-tarim-ve-hayvancilik-gundemi.html): 28 Kasım tarım gündeminde 2027 bütçesi, mandalina hasadı ve çiğ süt satışı var. Tokat’ta süt desteği kayıtları, Ordu’da kırkım makinesi başvuruları için süre işliyor.
 - [Karadeniz’de tahıl stokları birikiyor, hayvancılıkta küspe maliyeti öne çıkıyor](https://www.cukurovadefteri.com/yazi/2026-11-28-dunyadan-tahil-yem-ve-sut.html): FAO’nun kasım raporu tahıl stoklarındaki artışla sevkiyat güçlüklerini birlikte ele alıyor. ABD süt sektöründe ise peynir altı suyu proteinine talep, peynir üreticilerinin gelirini etkiliyor.
 - [TİGEM Dalaman 1 Aralık'ta 2.730 ton narenciyeyi tofur olarak satışa çıkarıyor](https://www.cukurovadefteri.com/yazi/2026-11-27-tigem-dalaman-narenciye-satisi.html): Adana Ticaret Borsası 27 Kasım 2026'da duyurdu: TİGEM Dalaman Tarım İşletmesi, 2026 yılı üretimi tahmini 1.970 ton portakal, 40 ton mandarin ve 720 ton greyfurtu 1 Aralık Salı günü saat 14.00'te…
-- [Çukurova'da narenciye dalında kaldı, üretici yalnız bırakıldı: bu sistem sürdürülebilir değil](https://www.cukurovadefteri.com/yazi/2026-11-27-narenciye-dalda-kaldi.html): Çukurova'da erkenci narenciye dalında kalıyor, çözüm üretilmiyor, üretici yalnız bırakılıyor. TÜİK'e göre ekimde turunçgil üretici fiyatı bir yılda yüzde 57,83 düştü.
-- [ÇKS kaydı nasıl yapılır? 2027 başvurusu 31 Aralık'ta bitiyor](https://www.cukurovadefteri.com/yazi/2026-11-26-cks-kaydi-2027-son-basvuru.html): 2027 üretim yılı Çiftçi Kayıt Sistemi başvuruları 1 Eylül 2026'da başladı, son gün 31 Aralık 2026 mesai bitimi.
 
 ## Konu sayfaları
 
