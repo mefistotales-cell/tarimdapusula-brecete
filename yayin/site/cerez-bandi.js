@@ -11,18 +11,18 @@
   }
 
   var stil = '' +
-    '#cerez-bandi{position:fixed;left:0;right:0;bottom:0;z-index:60;background:#12301C;color:#F3EEE0;' +
-    'border-top:3px solid #C8902E;box-shadow:0 -6px 24px rgba(0,0,0,.18);' +
-    'font:500 15px/1.5 "Instrument Sans","Segoe UI",system-ui,sans-serif;padding:14px 16px calc(14px + env(safe-area-inset-bottom))}' +
+    '#cerez-bandi{position:fixed;left:0;right:0;bottom:0;z-index:60;background:#0D2417;color:#F4F7F1;' +
+    'border-top:3px solid #F2B33D;box-shadow:0 -6px 24px rgba(0,0,0,.18);' +
+    'font:500 15px/1.5 "Bricolage Grotesque","Segoe UI",system-ui,sans-serif;padding:14px 16px calc(14px + env(safe-area-inset-bottom))}' +
     '#cerez-bandi .cb-ic{max-width:76rem;margin:0 auto;display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px}' +
-    '#cerez-bandi p{margin:0;flex:1 1 28rem;color:#F3EEE0}' +
-    '#cerez-bandi a{color:#F3EEE0;text-decoration:underline;text-underline-offset:2px;font-weight:700}' +
+    '#cerez-bandi p{margin:0;flex:1 1 28rem;color:#F4F7F1}' +
+    '#cerez-bandi a{color:#F4F7F1;text-decoration:underline;text-underline-offset:2px;font-weight:700}' +
     '#cerez-bandi .cb-dugmeler{display:flex;flex-wrap:wrap;gap:8px}' +
-    '#cerez-bandi button{font:700 14px/1 "Instrument Sans","Segoe UI",system-ui,sans-serif;cursor:pointer;' +
-    'border-radius:999px;padding:11px 18px;border:2px solid #C8902E;min-height:44px}' +
-    '#cerez-bandi .cb-kabul{background:#C8902E;color:#12301C}' +
-    '#cerez-bandi .cb-gerekli{background:transparent;color:#F3EEE0;border-color:#B9C4B4}' +
-    '#cerez-bandi button:focus-visible,#cerez-bandi a:focus-visible{outline:3px solid #F3EEE0;outline-offset:2px}' +
+    '#cerez-bandi button{font:700 14px/1 "Bricolage Grotesque","Segoe UI",system-ui,sans-serif;cursor:pointer;' +
+    'border-radius:999px;padding:11px 18px;border:2px solid #F2B33D;min-height:44px}' +
+    '#cerez-bandi .cb-kabul{background:#F2B33D;color:#0D2417}' +
+    '#cerez-bandi .cb-gerekli{background:transparent;color:#F4F7F1;border-color:#B7C8BA}' +
+    '#cerez-bandi button:focus-visible,#cerez-bandi a:focus-visible{outline:3px solid #F4F7F1;outline-offset:2px}' +
     '@media (max-width:600px){#cerez-bandi{font-size:14px}#cerez-bandi .cb-dugmeler{width:100%}#cerez-bandi button{flex:1 1 auto}}';
 
   function bandiGoster() {
