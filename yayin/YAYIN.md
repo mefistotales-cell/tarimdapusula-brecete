@@ -16,6 +16,7 @@ Yazı bağlantısı biçimi: `https://www.cukurovadefteri.com/yazi/<id>.html` (e
 3. **Üret ve dene:**
    ```bash
    node haber-seo/hal-cek.mjs yayin/site            # Mersin/Tarsus hal narenciye fiyatları (resmî bülten); veri yoksa dosyaya dokunmaz
+   node haber-seo/adana-hal-cek.mjs yayin/site      # Adana Büyükşehir resmi hal rayiçleri; veri yoksa dosyaya dokunmaz
    node haber-seo/cli.mjs yayin/site yayin/site "$(TZ=Europe/Istanbul date +%F)"
    node --test test/haber-seo.test.js
    ```
@@ -33,3 +34,6 @@ Yazı bağlantısı biçimi: `https://www.cukurovadefteri.com/yazi/<id>.html` (e
    Aynısı `https://yandex.com/indexnow` için. 200/202 başarıdır.
 
 Bir adım iki-üç denemede olmazsa dur ve bildir; yarım ya da bozuk JSON asla yayımlama.
+
+## Kısa başlık kuralı
+`<title>` en fazla 60 karakterdir. Üreteç kısaltır; yazının H1 başlığı ve `icerik.json` içindeki `baslik` olduğu gibi kalır. İstersen yazıya `seoBaslik` ekleyerek arama başlığını sen seç (bu alan da 60 karakteri aşarsa kelime sınırında kesilir). Site adı sığarsa sonda kalır.

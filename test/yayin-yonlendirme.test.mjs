@@ -16,6 +16,8 @@ test('eski Wix kısa adresleri yeni sayfalara gider', () => {
   assert.strictEqual(eskiHedef('/yazilar-sitemap.xml'), '/sitemap.xml');
   assert.strictEqual(eskiHedef('/pages-sitemap.xml'), '/sitemap.xml');
   assert.strictEqual(eskiHedef('/pricing-plans-sitemap.xml'), '/');
+  assert.strictEqual(eskiHedef('/yazi.html'), '/arsiv.html');
+  assert.strictEqual(eskiHedef('/yazi'), '/arsiv.html');
   assert.strictEqual(eskiHedef('/yazi/abc.html'), null);
   assert.ok(Object.keys(ESKI_YOLLAR).length >= 10);
 });

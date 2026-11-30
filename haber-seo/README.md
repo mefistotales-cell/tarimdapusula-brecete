@@ -59,3 +59,6 @@ Siteye yükleme doğrudan Claude tarafından yapılır (site sahibinin 29 Kasım
 ## Yedek
 
 `yedek/2026-11-29/` Wix dönemindeki ilk üretimden önce değiştirilen dosyaların hâlini tutar (tarihî yedek). Canlı yayın `yayin/` klasöründen yapılır.
+
+## Arama başlığı (`<title>`)
+En fazla 60 karakter. `kisaTitle` üreteçte bunu zorlar. H1 ve yazının kendi başlığı değişmez. Rehber yazılarda `seoBaslik` varsa o kullanılır; uzunsa yine kesilir.

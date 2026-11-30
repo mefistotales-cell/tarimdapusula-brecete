@@ -21,6 +21,7 @@ for (const p of ['index.html', 'arsiv.html', 'kategori.html', 'yazi.html', 'habe
 const icerik = JSON.parse(oku('haber/icerik.json'));
 try { dosyalar['haber/borsa-gecmis.json'] = oku('haber/borsa-gecmis.json'); } catch (e) { /* ilk çalıştırma: geçmiş yok */ }
 try { dosyalar['haber/hal.json'] = oku('haber/hal.json'); } catch (e) { /* hal verisi yok */ }
+try { dosyalar['haber/adana-hal.json'] = oku('haber/adana-hal.json'); } catch (e) { /* Adana hali yok */ }
 const sonuc = uret({ icerik, dosyalar, bugun });
 for (const [yol, metin] of Object.entries(sonuc.dosyalar)) {
   const hedef = join(cikti, yol);

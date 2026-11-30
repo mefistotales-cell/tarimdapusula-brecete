@@ -1,7 +1,7 @@
 /* haber-seo/uret.js testleri. Çalıştırma: node --test test/haber-seo.test.js */
 const test = require('node:test');
 const assert = require('node:assert');
-const { uret, kisaAciklama, arsivdeMi } = require('../haber-seo/uret.js');
+const { uret, kisaAciklama, kisaTitle, arsivdeMi } = require('../haber-seo/uret.js');
 
 const SABLON_BAS = '<!doctype html><html lang="tr"><head><meta charset="utf-8"><title>Çukurova Defteri</title>' +
   '<meta name="description" content="x"><meta property="og:type" content="website"><meta property="og:title" content="x"><meta property="og:description" content="x">\n';
@@ -125,7 +125,8 @@ test('rehber yazılarında arama başlığı ayrı, H1 aynı; ana sayfada sık s
   const girdi = { icerik: Object.assign({}, rehberli, { borsa: bo }), dosyalar: Object.assign({}, dosyalar, { 'index.html': borsaliIndex }), bugun: '2026-11-29' };
   const c = uret(girdi).dosyalar;
   const s = c['yazi/2026-11-24-mustahsil-makbuzu-tescil.html'];
-  assert.match(s, /<title>Müstahsil makbuzu stopaj oranları: borsada tescilli yüzde 2, tescilsiz yüzde 4 \| Çukurova Defteri<\/title>/);
+  assert.match(s, /<title>Müstahsil makbuzu stopaj oranları \| Çukurova Defteri<\/title>/);
+  assert.ok([...s.match(/<title>([^<]*)<\/title>/)][1].length <= 60);
   assert.match(s, /<h1>Müstahsil makbuzundaki kesinti, borsada tescil edilirse yarıya iniyor<\/h1>/);
   assert.match(s, /"headline":"Müstahsil makbuzundaki kesinti/);
   assert.match(c['index.html'], /<h2 id="sss-baslik">Çiftçinin sık sorduğu<\/h2>/);
@@ -224,13 +225,13 @@ test('ürün fiyat sayfaları ve konu sayfaları üretilir, yazılardan ve harit
   const c = uret({ icerik: Object.assign({}, icerik, { borsa: bo, yazilar: icerik.yazilar.concat(ek) }), dosyalar: Object.assign({}, dosyalar, { 'index.html': borsaliIndex }), bugun: '2026-11-29' }).dosyalar;
   assert.match(c['index.html'], /Konular: <a href="\/konu\/ciftci-borc-yapilandirma\.html">/);
   const m = c['borsa/misir.html'];
-  assert.match(m, /<title>Mısır fiyatı bugün: Adana borsası \(28 Kasım 2026\) \| Çukurova Defteri<\/title>/);
+  assert.match(m, /<title>Mısır fiyatı bugün: Adana borsası \| Çukurova Defteri<\/title>/);
   assert.match(m, /mısır kilosu 14,70 ile 15,10 lira arasında/);
   assert.match(m, /href="\/yazi\/2026-11-26-misir-fiyat-farki\.html"/);
   assert.match(c['borsa/pamuk.html'], /kütlü pamuk kilosu 38,00 ile 39,50 lira arasında, pamuk lifi kilosu 92,00 ile 94,00/);
   assert.ok(!('borsa/arpa.html' in c), 'fiyatı olmayan ürüne sayfa açılmaz');
   const n = c['konu/narenciye.html'];
-  assert.match(n, /<title>Narenciye: fiyat, ihracat ve üreticinin son durumu \| Çukurova Defteri<\/title>/);
+  assert.match(n, /<title>Narenciye: fiyat, ihracat ve üreticinin \| Çukurova Defteri<\/title>/);
   assert.match(n, /href="\/yazi\/2026-11-27-narenciye-dalda\.html"/);
   assert.doesNotMatch(n, /misir-fiyat-farki/);
   assert.match(c['yazi/2026-11-27-narenciye-dalda.html'], /class="konu-bag"[^>]*><a href="\/konu\/narenciye\.html">/);
@@ -267,7 +268,7 @@ test('narenciye hal fiyatları: ürün sayfası, bant, geçmiş ve narenciye yaz
   const ek = [{ id: '2026-11-27-narenciye-dalda', tur: 'haber', tarih: '2026-11-27', kategori: 'sorunlar', baslik: 'Narenciye dalda kaldı', ozet: 'Üretici zor durumda.', govde: ['Metin.'] }];
   const c = uret({ icerik: Object.assign({}, icerik, { yazilar: icerik.yazilar.concat(ek) }), dosyalar: Object.assign({}, dosyalar, { 'haber/hal.json': JSON.stringify(hal) }), bugun: '2026-11-30' }).dosyalar;
   const l = c['borsa/limon.html'];
-  assert.match(l, /<title>Limon fiyatı bugün: Mersin ve Tarsus hali \(30 Kasım 2026\) \| Çukurova Defteri<\/title>/);
+  assert.match(l, /<title>Limon fiyatı bugün: Mersin ve Tarsus \| Çukurova Defteri<\/title>/);
   assert.match(l, /limonun kilosu ortalama Merkez halinde 5,73 lira, Tarsus halinde 4,49 lira işlem gördü/);
   assert.match(l, /<td>Tarsus<\/td><td>Diğer<\/td><td>Geleneksel<\/td>/);
   assert.match(c['borsa/mandalina.html'], /<td>İyi tarım<\/td>/);
@@ -275,4 +276,36 @@ test('narenciye hal fiyatları: ürün sayfası, bant, geçmiş ve narenciye yaz
   assert.match(c['yazi/2026-11-27-narenciye-dalda.html'], /href="\/borsa\/limon\.html">Güncel narenciye hal fiyatları/);
   assert.match(c['haber/yazilar-sitemap.txt'], /\/borsa\/limon\.html\n/);
   assert.strictEqual(JSON.parse(c['haber/borsa-gecmis.json']).kayitlar[0].urunler.limon.en, 4.49);
+});
+
+test('arama başlığı 60 karakteri geçmez, H1 uzun kalabilir', () => {
+  const uzun = 'Müstahsil makbuzu stopaj oranları: borsada tescilli yüzde 2, tescilsiz yüzde 4 | Çukurova Defteri';
+  const k = kisaTitle(uzun);
+  assert.ok(k.length <= 60, k);
+  assert.match(k, /Çukurova Defteri/);
+  assert.equal(kisaTitle('Kısa başlık | Çukurova Defteri'), 'Kısa başlık | Çukurova Defteri');
+  const c = uret({ icerik, dosyalar, bugun: '2026-11-29' }).dosyalar;
+  const s = c['yazi/2026-11-29-a.html'];
+  assert.match(s, /<title>Başlık &lt;A&gt; \| Çukurova Defteri<\/title>/);
+});
+
+test('Adana hali sayfası resmi kaynağı ve tarihi yazar, fiyat uydurmaz', () => {
+  const veri = { guncelleme: '2026-11-30', ad: 'Adana Büyükşehir Belediyesi hal fiyatları', kaynak: 'https://www.adana.bel.tr/tr/hal-fiyat-listesi', bulten: 'https://www.adana.bel.tr/tr/hal-detay/2792', bultenBaslik: '30/11/2026 Tarihli Günlük Raiç Bedeli', not: 'Toptan rayiç.', satirlar: [{ urun: 'LİMON(MAYER)', birim: 'KG', enAz: 3, enCok: 7 }] };
+  const c = uret({ icerik, dosyalar: Object.assign({}, dosyalar, { 'haber/adana-hal.json': JSON.stringify(veri) }), bugun: '2026-11-29' }).dosyalar;
+  const s = c['hal/adana.html'];
+  assert.match(s, /hal-detay\/2792/);
+  assert.match(s, /LİMON\(MAYER\)/);
+  assert.match(s, /3,00/);
+  assert.match(s, /7,00/);
+  assert.match(s, /30 Kasım 2026/);
+  assert.match(c['sitemap.xml'], /\/hal\/adana\.html/);
+});
+
+test('destek konusu sayfasında yattı mı / ne kadar kutusu resmi kaynaklıdır', () => {
+  const c = uret({ icerik, dosyalar, bugun: '2026-11-29' }).dosyalar;
+  const s = c['konu/tarimsal-destek-odemeleri.html'];
+  assert.match(s, /Destek yattı mı, ne kadar alırım\?/);
+  assert.match(s, /11781 sayılı Cumhurbaşkanı Kararı/);
+  assert.match(s, /367 lira/);
+  assert.doesNotMatch(s, /Mustafa/);
 });

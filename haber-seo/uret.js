@@ -107,6 +107,34 @@
     return kes + '…';
   }
 
+  /* Arama başlığı: en fazla 60 karakter, kelime sınırında. H1 değişmez.
+     Site adı sığarsa sonda kalır. */
+  function kisaTitle(baslik, sinir) {
+    sinir = sinir || 60;
+    var t = String(baslik || '').replace(/\s+/g, ' ').trim();
+    if (t.length <= sinir) return t;
+    var ek = ' | ' + SITE_ADI;
+    var govde = t.length > ek.length && t.slice(-ek.length) === ek ? t.slice(0, -ek.length).replace(/\s+$/, '') : t;
+    var butce = sinir - ek.length;
+    function kelimedeKes(s, butce) {
+      if (s.length <= butce) return s.replace(/[,;:.\s]+$/, '');
+      var kes = s.slice(0, butce);
+      var bos = kes.lastIndexOf(' ');
+      while (bos >= 16) {
+        var aday = kes.slice(0, bos).replace(/[,;:.\s]+$/, '');
+        if (!/\($/.test(aday) && !/\(\d+$/.test(aday)) return aday;
+        kes = kes.slice(0, bos);
+        bos = kes.lastIndexOf(' ');
+      }
+      return kes.replace(/[,;:.\s]+$/, '');
+    }
+    if (butce >= 24) {
+      var kes = kelimedeKes(govde, butce);
+      if (kes) return kes + ek;
+    }
+    return kelimedeKes(t, sinir);
+  }
+
   function gunTarihi(t) { var p = String(t || '').split('-'); return p.length === 3 ? Date.UTC(+p[0], +p[1] - 1, +p[2]) : null; }
   function arsivdeMi(y, bugun) {
     var t = gunTarihi(y && y.tarih);
@@ -152,8 +180,15 @@
     return html.replace(re, '<meta ' + nitelik + '="' + ad + '" content="' + esc(deger) + '">');
   }
   function basligiDegistir(html, baslik) {
+    baslik = kisaTitle(baslik);
     if (!/<title>[^<]*<\/title>/.test(html)) throw new Error('title bulunamadı');
     return html.replace(/<title>[^<]*<\/title>/, '<title>' + esc(baslik) + '</title>');
+  }
+  function markayiH2Yap(html) {
+    var eski = '<a class="isim" href="/">\n      <h1>Çukurova Defteri</h1>';
+    var yeni = '<a class="isim" href="/">\n      <h2>Çukurova Defteri</h2>';
+    if (html.indexOf(eski) >= 0) return html.split(eski).join(yeni);
+    return html.replace(/<a class="isim" href="\/">\s*<h1>Çukurova Defteri<\/h1>/, '<a class="isim" href="/"><h2>Çukurova Defteri</h2>');
   }
   /* Daha önceki bir çalıştırmanın eklediği bloğu kaldırıp yenisini </head> öncesine koyar. */
   function basaEkle(html, ek) {
@@ -419,7 +454,7 @@
       kartlar += '<article class="haber"><h3><a href="' + BORSA_YOLU + '">Borsada mısır, pamuk ve buğday kaç lira?</a></h3><p class="ozet">Adana, Konya, Polatlı ve Mersin ticaret borsalarının son resmi fiyatları, kaynağıyla. TL/kg.</p><p class="ara"><span class="etiket"><a href="' + BORSA_YOLU + '">Borsa</a></span> · ' + esc(tarih(bo.guncelleme)) + '</p></article>';
     }
     if (!kartlar) return html;
-    var bolum = '<!-- ' + ISARET_SSS + ' -->\n<section class="bolum" id="sik-sorulanlar" aria-labelledby="sss-baslik"><div class="kap"><div class="bolum-bas"><div><h2 id="sss-baslik">Çiftçinin sık sorduğu</h2><p>Destek ödemeleri, kayıtlar, vergi ve fiyatlar: kaynağıyla, güncel cevaplar.</p></div></div><div class="haber-izgara diger">' + kartlar + '</div><p class="konu-bag" style="margin-top:1.2em">Konular: ' + KONULAR.map(function (k) { return '<a href="' + konuYolu(k.id) + '">' + esc(k.ad) + '</a>'; }).join(' · ') + '<br>Hesapla: ' + ARACLAR.map(function (a) { return '<a href="' + aracYolu(a.id) + '">' + esc(a.kisa) + '</a>'; }).join(' · ') + (urunListesi(bo).length ? '<br>Fiyatlar: ' + urunListesi(bo).map(function (u) { return '<a href="' + urunYolu(u.id) + '">' + esc(u.ad) + '</a>'; }).join(' · ') : '') + '</p></div></section>\n<!-- /' + ISARET_SSS + ' -->\n';
+    var bolum = '<!-- ' + ISARET_SSS + ' -->\n<section class="bolum" id="sik-sorulanlar" aria-labelledby="sss-baslik"><div class="kap"><div class="bolum-bas"><div><h2 id="sss-baslik">Çiftçinin sık sorduğu</h2><p>Destek ödemeleri, kayıtlar, vergi ve fiyatlar: kaynağıyla, güncel cevaplar.</p></div></div><div class="haber-izgara diger">' + kartlar + '</div><p class="konu-bag" style="margin-top:1.2em">Konular: ' + KONULAR.map(function (k) { return '<a href="' + konuYolu(k.id) + '">' + esc(k.ad) + '</a>'; }).join(' · ') + '<br>Hesapla: ' + ARACLAR.map(function (a) { return '<a href="' + aracYolu(a.id) + '">' + esc(a.kisa) + '</a>'; }).join(' · ') + (urunListesi(bo).length ? '<br>Fiyatlar: ' + urunListesi(bo).map(function (u) { return '<a href="' + urunYolu(u.id) + '">' + esc(u.ad) + '</a>'; }).join(' · ') + ' · <a href="/hal/adana.html">Adana hali</a>' : '<br><a href="/hal/adana.html">Adana hali resmi fiyatları</a>') + '</p></div></section>\n<!-- /' + ISARET_SSS + ' -->\n';
     var hedef = html.search(/<section class="bolum borsa"/);
     if (hedef < 0) hedef = html.search(/<\/main>/);
     if (hedef < 0) return html; /* Şablon değişmişse kutu atlanır; yayın durmaz. */
@@ -461,7 +496,7 @@
     html = kabiDoldur(html, 'kat-yol', '<a href="/">Ana sayfa</a> · Borsa fiyatları');
     html = kabiDoldur(html, 'kat-baslik', esc('Borsa fiyatları: mısır, pamuk, buğday'));
     var urunBag = urunListesi(bo).map(function (u) { return '<a href="' + urunYolu(u.id) + '">' + esc(u.ad) + ' fiyatı</a>'; }).join(' · ');
-    html = kabiDoldur(html, 'kat-ozet', esc(ozet) + (urunBag ? '<br>Ürüne göre: ' + urunBag : ''));
+    html = kabiDoldur(html, 'kat-ozet', esc(ozet) + (urunBag ? '<br>Ürüne göre: ' + urunBag : '') + '<br><a href="/hal/adana.html">Adana hali resmi rayiç bedelleri</a>');
     /* Kategori ızgarası yerine borsa ızgarası (iç içe ızgara tabloları dar sütuna sıkıştırıyor). */
     html = html.replace(/<div class="haber-izgara"( id="kat-liste")/, '<div class="borsa-izgara"$1');
     html = kabiDoldur(html, 'kat-liste', borsaTablolari(bo));
@@ -559,14 +594,67 @@
     html = kabiDoldur(html, 'guncel', 'Borsa güncelleme: ' + esc(tarih(bo.guncelleme)));
     return html;
   }
+
+  function destekYanitKutusu() {
+    return '<div class="yanit-kutu" style="grid-column:1/-1">' +
+      '<h2>Destek yattı mı, ne kadar alırım?</h2>' +
+      '<p>2026 üretim yılı temel desteği, dekar başına <b>367 lira</b> katsayı değeri üzerinden hesaplanıyor. Bu tutar, 8 Eylül 2026 tarihli ve 33364 sayılı Resmî Gazete\'de yayımlanan <a href="https://www.resmigazete.gov.tr/eskiler/2026/09/20260908-7.pdf">11781 sayılı Cumhurbaşkanı Kararı</a>yla belirlendi; 1 Ocak 2026\'dan geçerli. Ödenecek miktar, bu değerin ürün katsayısıyla çarpılmasıyla bulunur. Buğday, arpa ve dane mısırda katsayı 1,3\'tür (dekara 477,10 lira); kütlü pamuk ve çeltikte katsayı 2,25\'tir (dekara 825,75 lira). Hesabı <a href="/araclar/temel-destek-hesaplama.html">temel destek hesaplama</a> sayfasında, karardaki katsayılarla yapabilirsiniz. Ayrıntı: <a href="/yazi/2026-11-24-temel-destek-367-lira.html">2026 temel desteği nasıl hesaplanıyor</a>.</p>' +
+      '<p>Çiftçinin "mazot ve gübre desteği" diye aradığı ödeme, 2025-2027 modelinde temel destek adıyla yatıyor. Bunu <a href="https://www.tarimorman.gov.tr/Sayfalar/Detay.aspx?TermId=fb841593-eb13-4a7b-90e6-762d1dc46795&amp;TermStoreId=368e785b-af33-487d-a98d-c11d5495130b&amp;UrlSuffix=6375%2FBitkisel-Uretimde-Yeni-Destekleme-Modeli-Uygulamada">Tarım ve Orman Bakanlığı 29 Ağustos 2024\'te</a> açıkladı. 26 Kasım 2026\'ya kadar taranan resmî duyurularda, 2026 üretim yılı için ayrı bir ödeme takvimi yoktu. Yeni bir resmî takvim yayımlanırsa bu sayfa güncellenir. <a href="/yazi/2026-11-26-mazot-gubre-temel-destek-odeme.html">Mazot ve gübre desteği nasıl alınır</a>.</p>' +
+      '<p>2027 üretim yılı <a href="/yazi/2026-11-26-cks-kaydi-2027-son-basvuru.html">ÇKS kaydı</a> başvuruları 1 Eylül 2026\'da başladı; il müdürlüklerinin duyurusuna göre son gün 31 Aralık 2026 mesai bitimi. 2026 yılı birinci dönem buzağı, malak, kuzu ve oğlak desteği başvurularının son günü, il müdürlüklerinin duyurusuna göre 1 Aralık 2026 mesai bitimidir. <a href="/yazi/2026-11-30-rehber-hayvancilik-destekleri-2026.html">Hayvancılık destekleri 2026</a>.</p>' +
+      '<p class="ara">Kaynaklar resmî metinlerdir; bu kutu özetler, yazılar ayrıntıyı ve şartları verir.</p>' +
+      '</div>';
+  }
+  function tlVirgul(n) {
+    return Number(n).toFixed(2).replace('.', ',');
+  }
+  function adanaHalSayfasi(sablon, veri, hepsi, guncelleme) {
+    var url = SITE + '/hal/adana.html';
+    var satirlar = (veri && veri.satirlar) || [];
+    var tarihMetin = veri && veri.guncelleme ? tarih(veri.guncelleme) : '';
+    var tablo = satirlar.length ? '<table class="hal-tablo"><thead><tr><th>Ürün</th><th>Birim</th><th>En düşük</th><th>En yüksek</th></tr></thead><tbody>' +
+      satirlar.map(function (s) {
+        return '<tr><td>' + esc(s.urun) + '</td><td>' + esc(s.birim) + '</td><td>' + esc(tlVirgul(s.enAz)) + '</td><td>' + esc(tlVirgul(s.enCok)) + '</td></tr>';
+      }).join('') + '</tbody></table>' : '';
+    var kaynak = veri ? '<p>Kaynak: <a href="' + esc(veri.bulten || veri.kaynak) + '">' + esc(veri.bultenBaslik || veri.ad || 'Adana Büyükşehir Belediyesi günlük hal rayiç bedeli') + '</a>' +
+      (veri.kaynak ? ' · <a href="' + esc(veri.kaynak) + '">hal fiyat listesi</a>' : '') + '.</p>' : '';
+    var ic = '<div class="yazi" style="grid-column:1/-1">' +
+      (veri && tarihMetin ? '<p>Aşağıdaki fiyatlar, Adana Büyükşehir Belediyesinin <b>' + esc(tarihMetin) + '</b> tarihli günlük hal rayiç bedeli bülteninden alındı. Bunlar haldeki toptan fiyatlardır; market veya pazar fiyatı değildir. Sıfır yazılan satırlar bültende böyle duruyor.</p>' : '<p>Adana hali günlük rayiç bedelleri belediyenin resmî sayfasında yayımlanır. Bu turda bülten satırları alınamadı; fiyat uydurulmaz. Güncel liste için <a href="https://www.adana.bel.tr/tr/hal-fiyat-listesi">Adana Büyükşehir Belediyesi hal fiyat listesine</a> bakın.</p>') +
+      tablo + kaynak +
+      (veri && veri.not ? '<p class="ara">' + esc(veri.not) + '</p>' : '') +
+      '<p>Mersin ve Tarsus hali narenciye fiyatları: <a href="/borsa/limon.html">limon</a> · <a href="/borsa/mandalina.html">mandalina</a> · <a href="/borsa/portakal.html">portakal</a> · <a href="/borsa/greyfurt.html">greyfurt</a>. Ticaret borsası fiyatları: <a href="/borsa.html">borsa sayfası</a>.</p>' +
+      '</div>';
+    var aciklama = veri && tarihMetin
+      ? kisaAciklama('Adana hali toptan rayiç bedelleri, ' + tarihMetin + ' tarihli resmi bülten. Kaynak: Adana Büyükşehir Belediyesi.')
+      : kisaAciklama('Adana hali resmi günlük rayiç bedelleri. Kaynak: Adana Büyükşehir Belediyesi hal fiyat listesi.');
+    var ld = { '@context': 'https://schema.org', '@graph': [
+      { '@type': 'CollectionPage', '@id': url, 'url': url, 'name': 'Adana hal fiyatları | ' + SITE_ADI, 'description': aciklama, 'inLanguage': 'tr-TR', 'dateModified': (veri && veri.guncelleme) || guncelleme, 'isPartOf': { '@id': SITE + '/#site' }, 'about': { '@type': 'Thing', 'name': 'Adana hali fiyatları' } },
+      { '@type': 'BreadcrumbList', 'itemListElement': [
+        { '@type': 'ListItem', 'position': 1, 'name': 'Ana sayfa', 'item': SITE + '/' },
+        { '@type': 'ListItem', 'position': 2, 'name': 'Adana hali' } ] }
+    ] };
+    var html = sablon;
+    html = basligiDegistir(html, 'Adana hal fiyatları' + (tarihMetin ? ' (' + tarihMetin + ')' : '') + ' | ' + SITE_ADI);
+    html = metaDegistir(html, 'description', aciklama);
+    html = betikKaldir(html, 'kategori');
+    html = basaEkle(html, sosyalMeta({ url: url }) + '\n' + jsonLd(ld));
+    html = kabiDoldur(html, 'kat-yol', '<a href="/">Ana sayfa</a> · <a href="/borsa.html">Borsa</a> · Adana hali');
+    html = kabiDoldur(html, 'kat-baslik', 'Adana hali fiyatları' + (tarihMetin ? ' (' + esc(tarihMetin) + ')' : ''));
+    html = kabiDoldur(html, 'kat-ozet', 'Adana Büyükşehir Belediyesinin resmi günlük hal rayiç bedelleri, kaynağı ve tarihiyle.');
+    html = html.replace(/<div class="haber-izgara"( id="kat-liste")/, '<div class="borsa-izgara"$1');
+    html = kabiDoldur(html, 'kat-liste', ic);
+    html = kabiDoldur(html, 'guncel', veri && tarihMetin ? 'Bülten tarihi: ' + esc(tarihMetin) : '');
+    return html;
+  }
   function konuSayfasi(sablon, k, hepsi, guncelleme) {
+
     var url = SITE + konuYolu(k.id);
     var liste = konuYazilari(k, hepsi);
     var son = liste[0];
     var sonGelisme = son ? '<div class="son-gelisme"><h2>Son gelişme (' + esc(tarih(son.tarih)) + ')</h2><p><a href="' + yaziYolu(son) + '"><b>' + esc(son.baslik) + '</b></a></p><p>' + esc(son.ozet) + '</p></div>' : '';
     var digerKonular = KONULAR.filter(function (x) { return x.id !== k.id; }).map(function (x) { return '<a href="' + konuYolu(x.id) + '">' + esc(x.ad) + '</a>'; }).join(' · ');
-    var halKutu = k.id === 'narenciye' && HAL_GUNCEL && halListesi(HAL_GUNCEL).length ? '<p class="konu-bag" style="grid-column:1/-1">Bugünün hal fiyatları (' + esc(tarih(HAL_GUNCEL.guncelleme)) + ', Mersin ve Tarsus hali): ' + halListesi(HAL_GUNCEL).map(function (u) { return '<a href="' + urunYolu(u.id) + '">' + esc(u.ad) + '</a>'; }).join(' · ') + '</p>' : '';
-    var ic = sonGelisme + halKutu +
+    var halKutu = k.id === 'narenciye' && HAL_GUNCEL && halListesi(HAL_GUNCEL).length ? '<p class="konu-bag" style="grid-column:1/-1">Bugünün hal fiyatları (' + esc(tarih(HAL_GUNCEL.guncelleme)) + ', Mersin ve Tarsus hali): ' + halListesi(HAL_GUNCEL).map(function (u) { return '<a href="' + urunYolu(u.id) + '">' + esc(u.ad) + '</a>'; }).join(' · ') + ' · <a href="/hal/adana.html">Adana hali</a></p>' : (k.id === 'narenciye' ? '<p class="konu-bag" style="grid-column:1/-1"><a href="/hal/adana.html">Adana hali resmi fiyatları</a></p>' : '');
+    var destekKutu = k.id === 'tarimsal-destek-odemeleri' ? destekYanitKutusu() : '';
+    var ic = sonGelisme + destekKutu + halKutu +
       '<div style="grid-column:1/-1"><h2>Bu konudaki bütün yazılar (' + liste.length + ')</h2><div class="haber-izgara diger">' + (yaziListesi(liste) || '<p class="yer-tutucu">Bu konuda henüz yazı yok.</p>') + '</div></div>' +
       '<p style="grid-column:1/-1">Diğer konular: ' + digerKonular + '</p>';
     var aciklama = kisaAciklama(k.ozet);
@@ -899,7 +987,7 @@
     urunListesi(bo).forEach(function (u) { adresler.push(SITE + urunYolu(u.id)); });
     halListesi(HAL_GUNCEL).forEach(function (u) { adresler.push(SITE + urunYolu(u.id)); });
     hepsi.forEach(function (y) { adresler.push(SITE + yaziYolu(y)); });
-    adresler.push(SITE + '/kvkk.html', SITE + '/cerezler.html', SITE + '/veri-guvenligi.html');
+    adresler.push(SITE + '/hal/adana.html', SITE + '/kvkk.html', SITE + '/cerezler.html', SITE + '/veri-guvenligi.html');
     return adresler.join('\n') + '\n';
   }
 
@@ -973,6 +1061,7 @@
       urunListesi(bo).map(function (u) { return '- [' + u.ad + ' fiyatı](' + SITE + urunYolu(u.id) + '): ' + u.ad + ' için ticaret borsalarının son fiyatları, TL/kg, kaynağıyla; her gün güncellenir.'; }).concat(halListesi(HAL_GUNCEL).map(function (u) { return '- [' + u.ad + ' fiyatı](' + SITE + urunYolu(u.id) + '): Mersin ve Tarsus hallerinde ' + u.ad.toLocaleLowerCase('tr') + ' toptan fiyatları, cins cins, Mersin Büyükşehir Belediyesi bülteninden; her gün güncellenir.'; })).join('\n'), '',
       '## Diğer', '',
       '- [Borsa fiyatları](' + SITE + BORSA_YOLU + '): Adana, Konya, Polatlı ve Mersin ticaret borsalarında mısır, pamuk, buğday ve arpa fiyatları, kaynağıyla; her gün güncellenir.',
+      '- [Adana hali fiyatları](' + SITE + '/hal/adana.html): Adana Büyükşehir Belediyesinin resmi günlük hal rayiç bedelleri, kaynağıyla.',
       '- [Hakkımızda](' + SITE + HAKKIMIZDA_YOLU + '): Tarsus, Mersin merkezli bağımsız tarım yayını; köşe yazıları, YouTube serileri, iletişim.',
       '- [Yazı arşivi](' + SITE + '/arsiv.html): Yedi günden eski bütün yazılar, ay ay.',
       '- [Tarımda Pusula](' + SITE + '/tarimda-pusula.html): Girdi maliyetleri, TMO ve borsa fiyatları, destekler.',
@@ -989,6 +1078,7 @@
     var hepsi = sirala(icerik.yazilar || []);
     VIDEO_ADLARI = {};
     HAL_GUNCEL = d['haber/hal.json'] ? JSON.parse(d['haber/hal.json']) : null;
+    var ADANA_HAL = d['haber/adana-hal.json'] ? JSON.parse(d['haber/adana-hal.json']) : null;
     (icerik.videoListeleri || []).forEach(function (l) { (l.videolar || []).forEach(function (x) { if (x && x.id && x.baslik) VIDEO_ADLARI[x.id] = x.baslik; }); });
     (icerik.videolar || []).forEach(function (x) { if (x && x.id && x.baslik) VIDEO_ADLARI[x.id] = x.baslik; });
     hepsi.forEach(function (y) { if (!/^[a-z0-9-]+$/.test(y.id)) throw new Error('Yazı kimliği adres için uygun değil: ' + y.id); });
@@ -1012,6 +1102,7 @@
     ARACLAR.forEach(function (a) { cikti['araclar/' + a.id + '.html'] = aracSayfasi(katSablon, a, hepsi); });
     cikti['hakkimizda.html'] = hakkimizdaSayfasi(katSablon, hepsi, icerik.videoListeleri);
     cikti['arsiv.html'] = arsivSayfasi(htmlBetikleri(d['arsiv.html'], surum), hepsi, bugun, icerik.guncelleme);
+    cikti['hal/adana.html'] = adanaHalSayfasi(katSablon, ADANA_HAL, hepsi, icerik.guncelleme);
     cikti['yazi.html'] = noindexEkle(yaziSablon);
     cikti['kategori.html'] = noindexEkle(katSablon);
     ['anasayfa', 'arsiv', 'kategori', 'yazi'].forEach(function (ad) { cikti['haber/' + ad + '.js'] = betikGuncelle(ad, d['haber/' + ad + '.js']); });
@@ -1028,6 +1119,7 @@
     cikti[INDEXNOW_ANAHTAR + '.txt'] = INDEXNOW_ANAHTAR;
     var bant = icerik.borsa ? piyasaBandi(icerik.borsa) : '';
     Object.keys(cikti).forEach(function (yol) {
+      if (/\.html$/.test(yol) && yol !== 'index.html') cikti[yol] = markayiH2Yap(cikti[yol]);
       if (/\.html$/.test(yol) && cikti[yol].indexOf('id="piyasa-bant"') >= 0) cikti[yol] = kabiDoldur(cikti[yol], 'piyasa-bant', bant);
       /* Menüde bulunulan bölümü işaretle (yalnızca üstteki Bölümler menüsünde). */
       var m = /<nav class="menu" aria-label="Bölümler">[\s\S]*?<\/nav>/.exec(cikti[yol] || '');
@@ -1039,7 +1131,7 @@
     return { dosyalar: cikti, indexNow: { anahtar: INDEXNOW_ANAHTAR, adresler: siteHaritasi(hepsi, icerik.borsa).trim().split('\n') }, ozet: { yazi: hepsi.length, kategori: Object.keys(KATAD).length, dosya: Object.keys(cikti).length, surum: surum } };
   }
 
-  var disa = { uret: uret, kisaAciklama: kisaAciklama, arsivdeMi: arsivdeMi, KATAD: KATAD };
+  var disa = { uret: uret, kisaAciklama: kisaAciklama, kisaTitle: kisaTitle, arsivdeMi: arsivdeMi, KATAD: KATAD };
   if (typeof module !== 'undefined' && module.exports) module.exports = disa;
   else kok.HaberSeo = disa;
 })(typeof globalThis !== 'undefined' ? globalThis : this);

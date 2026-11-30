@@ -83,7 +83,7 @@ p { margin: 0; }
 .alt-bilgi .sosyal { display: flex; margin: var(--b4) 0 0; }
 .alt-bilgi .sosyal a { color: var(--uzerinde-koyu); font-weight: 600; }
 .isim { display: block; text-align: center; text-decoration: none; padding: var(--b5) 0 var(--b4); }
-.isim h1 {
+.isim h1, .isim h2 {
   font-family: var(--f-baslik); font-weight: 700; font-optical-sizing: auto;
   font-size: clamp(2.6rem, 8vw, 5.4rem); line-height: 0.95; letter-spacing: -0.03em;
   font-variation-settings: "SOFT" 30, "WONK" 1;
@@ -506,3 +506,12 @@ ins.adsbygoogle[data-ad-status="unfilled"] {
 #h-sonuc td.sayi { text-align: right; }
 #h-sonuc b { font-weight: 700; color: var(--yesil); }
 .hesap-fark { margin-top: var(--b3); font: 600 0.9375rem/1.5 var(--f-arayuz); }
+
+.yanit-kutu { background: var(--kagit); border: 1px solid var(--murekkep); padding: 1.2rem 1.25rem 1rem; margin: 0 0 1.4rem; }
+.yanit-kutu h2 { font-size: clamp(1.35rem, 3vw, 1.8rem); letter-spacing: -0.02em; margin: 0 0 .7rem; }
+.yanit-kutu p { margin: 0 0 .85em; }
+.yanit-kutu p:last-child { margin-bottom: 0; }
+.hal-tablo { width: 100%; border-collapse: collapse; margin: 1rem 0 1.2rem; font-size: 0.95rem; }
+.hal-tablo th, .hal-tablo td { border-bottom: 1px solid var(--murekkep); padding: 0.4rem 0.5rem; text-align: left; }
+.hal-tablo th:nth-child(3), .hal-tablo td:nth-child(3),
+.hal-tablo th:nth-child(4), .hal-tablo td:nth-child(4) { text-align: right; font-variant-numeric: tabular-nums; }

@@ -20,7 +20,9 @@ export const ESKI_YOLLAR = {
   '/cerez-politikasi.html': '/cerezler.html',
   '/yazilar-sitemap.xml': '/sitemap.xml',
   '/pages-sitemap.xml': '/sitemap.xml',
-  '/pricing-plans-sitemap.xml': '/'
+  '/pricing-plans-sitemap.xml': '/',
+  '/yazi.html': '/arsiv.html',
+  '/yazi': '/arsiv.html'
 };
 
 export function eskiHedef(yol) {
