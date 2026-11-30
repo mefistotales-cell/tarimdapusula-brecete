@@ -13,6 +13,9 @@
 | `index.html`, `arsiv.html` | Manşet, son yazılar, köşe yazıları ve arşiv listesi ham HTML'de; ana sayfada `NewsMediaOrganization` + `WebSite` JSON-LD. Betikler yine çalışır ve listeyi tazeler |
 | `borsa/<urun>.html` | Mısır, pamuk, buğday ve arpa için ayrı fiyat sayfası ("mısır fiyatı" gibi aramalar). İlk cümle aralığı söyler; tabloda borsa, sınıf, en düşük, en yüksek, ortalama ve kaynak. Fiyatı olmayan ürüne sayfa açılmaz |
 | `konu/<id>.html` | Konu sayfaları (borç yapılandırma, narenciye, hayvancılık, destek ödemeleri): başlığa göre eşleşen bütün yazılar, en üstte son gelişme. Yazıların altında konu ve ürün sayfalarına bağlantı kutusu durur. Konular `uret.js` içindeki `KONULAR` listesinde |
+| `borsa/{limon,mandalina,portakal,greyfurt}.html` | Narenciye hal fiyatları: Mersin Büyükşehir Belediyesi'nin resmî günlük bülteninden (Merkez, Tarsus, Aydıncık halleri), cins ve tür bazında. Veriyi `haber-seo/hal-cek.mjs` çeker ve `haber/hal.json`'a yazar |
+| `haber/borsa-gecmis.json` | Borsa ve hal fiyat geçmişi; ürün sayfalarında son 30 gün tablosu |
+| `araclar/*.html` | Hesaplayıcılar: müstahsil makbuzu kesintisi, 2026 temel destek |
 | `404.html` | Olmayan adres için sayfa (dizine girmez). Cloudflare Pages'te 404 koduyla gösterilir |
 | `sitemap.xml`, `robots.txt` | Gerçek XML site haritası (son değişiklik tarihleriyle) ve robots dosyası. Wix bunları yok sayar; Cloudflare Pages'e geçişte (`yayin/README.md`) kullanılır |
 | `haber/statik.js` | Sabit sayfası olan yazı ve kategorilerin listesi |

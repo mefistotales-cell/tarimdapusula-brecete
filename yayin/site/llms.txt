@@ -79,6 +79,10 @@ Son güncelleme: 2026-11-30. Toplam 110 yazı. Yazıların tamamı https://www.c
 - [Pamuk fiyatı](https://www.cukurovadefteri.com/borsa/pamuk.html): Pamuk için ticaret borsalarının son fiyatları, TL/kg, kaynağıyla; her gün güncellenir.
 - [Buğday fiyatı](https://www.cukurovadefteri.com/borsa/bugday.html): Buğday için ticaret borsalarının son fiyatları, TL/kg, kaynağıyla; her gün güncellenir.
 - [Arpa fiyatı](https://www.cukurovadefteri.com/borsa/arpa.html): Arpa için ticaret borsalarının son fiyatları, TL/kg, kaynağıyla; her gün güncellenir.
+- [Limon fiyatı](https://www.cukurovadefteri.com/borsa/limon.html): Mersin ve Tarsus hallerinde limon toptan fiyatları, cins cins, Mersin Büyükşehir Belediyesi bülteninden; her gün güncellenir.
+- [Mandalina fiyatı](https://www.cukurovadefteri.com/borsa/mandalina.html): Mersin ve Tarsus hallerinde mandalina toptan fiyatları, cins cins, Mersin Büyükşehir Belediyesi bülteninden; her gün güncellenir.
+- [Portakal fiyatı](https://www.cukurovadefteri.com/borsa/portakal.html): Mersin ve Tarsus hallerinde portakal toptan fiyatları, cins cins, Mersin Büyükşehir Belediyesi bülteninden; her gün güncellenir.
+- [Greyfurt fiyatı](https://www.cukurovadefteri.com/borsa/greyfurt.html): Mersin ve Tarsus hallerinde greyfurt toptan fiyatları, cins cins, Mersin Büyükşehir Belediyesi bülteninden; her gün güncellenir.
 
 ## Diğer
 

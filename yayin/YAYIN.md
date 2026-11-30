@@ -15,6 +15,7 @@ Yazı bağlantısı biçimi: `https://www.cukurovadefteri.com/yazi/<id>.html` (e
 2. **İçerik:** `yayin/site/haber/icerik.json` dosyasını oku. Aynı `id` yoksa yeni yazıları `yazilar` dizisinin **başına** ekle; video için `videolar` / `videoListeleri`, borsa için yalnızca `borsa` alanı. `guncelleme` = bugünün İstanbul tarihi. Mevcut kayıtları silme, değiştirme. `JSON.stringify(d, null, 2) + "\n"` ile yaz ve `node -e "require('./yayin/site/haber/icerik.json')"` ile geçerliliğini kontrol et.
 3. **Üret ve dene:**
    ```bash
+   node haber-seo/hal-cek.mjs yayin/site            # Mersin/Tarsus hal narenciye fiyatları (resmî bülten); veri yoksa dosyaya dokunmaz
    node haber-seo/cli.mjs yayin/site yayin/site "$(TZ=Europe/Istanbul date +%F)"
    node --test test/haber-seo.test.js
    ```

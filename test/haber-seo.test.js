@@ -256,3 +256,21 @@ test('borsa fiyat geçmişi birikir, aynı gün yeniden yazılır, ürün sayfas
   assert.strictEqual(g3.kayitlar.length, 2, 'aynı gün iki kez eklenmez');
   assert.strictEqual(g3.kayitlar[1].urunler.misir.en, 14.6);
 });
+
+test('narenciye hal fiyatları: ürün sayfası, bant, geçmiş ve narenciye yazısına bağlantı', () => {
+  const hal = { guncelleme: '2026-11-30', ad: 'Mersin Büyükşehir Belediyesi hal fiyatları', kaynak: 'https://www.mersin.bel.tr/hal-fiyatlari', satirlar: [
+    { sube: 'MERKEZ', urun: 'LİMON', cins: 'ENTER', tur: 'GELENEKSEL(KONVANSİYONEL)', enAz: 4, enCok: 10, ort: 5.73 },
+    { sube: 'TARSUS', urun: 'LİMON', cins: 'DİĞER', tur: 'GELENEKSEL(KONVANSİYONEL)', enAz: 3, enCok: 7, ort: 4.49 },
+    { sube: 'MERKEZ', urun: 'MANDALİNA', cins: 'RİZE', tur: 'İYİ TARIM', enAz: 3, enCok: 15, ort: 7.18 }] };
+  const ek = [{ id: '2026-11-27-narenciye-dalda', tur: 'haber', tarih: '2026-11-27', kategori: 'sorunlar', baslik: 'Narenciye dalda kaldı', ozet: 'Üretici zor durumda.', govde: ['Metin.'] }];
+  const c = uret({ icerik: Object.assign({}, icerik, { yazilar: icerik.yazilar.concat(ek) }), dosyalar: Object.assign({}, dosyalar, { 'haber/hal.json': JSON.stringify(hal) }), bugun: '2026-11-30' }).dosyalar;
+  const l = c['borsa/limon.html'];
+  assert.match(l, /<title>Limon fiyatı bugün: Mersin ve Tarsus hali \(30 Kasım 2026\) \| Çukurova Defteri<\/title>/);
+  assert.match(l, /limonun kilosu ortalama Merkez halinde 5,73 lira, Tarsus halinde 4,49 lira işlem gördü/);
+  assert.match(l, /<td>Tarsus<\/td><td>Diğer<\/td><td>Geleneksel<\/td>/);
+  assert.match(c['borsa/mandalina.html'], /<td>İyi tarım<\/td>/);
+  assert.ok(!('borsa/portakal.html' in c), 'satırı olmayan ürüne sayfa açılmaz');
+  assert.match(c['yazi/2026-11-27-narenciye-dalda.html'], /href="\/borsa\/limon\.html">Güncel narenciye hal fiyatları/);
+  assert.match(c['haber/yazilar-sitemap.txt'], /\/borsa\/limon\.html\n/);
+  assert.strictEqual(JSON.parse(c['haber/borsa-gecmis.json']).kayitlar[0].urunler.limon.en, 4.49);
+});
