@@ -43,7 +43,11 @@ function yonlendir(url, yol) { return Response.redirect(new URL(yol, url.origin)
 
 async function isle(istek, env) {
   const url = new URL(istek.url);
-  if (url.hostname === 'cukurovadefteri.com') { url.hostname = ASIL; return Response.redirect(url.toString(), 301); }
+  /* GEÇİCİ (30.11.2026): www, Wix'in eski Cloudflare kaydı silinene kadar Wix'e gidiyor. O süre www'suz adres siteyi
+     doğrudan sunar (sayfalardaki canonical www'yu gösterdiği için Google'da çift sayfa olmaz). www düzelince
+     WWW_YONLENDIR true yapılır. */
+  const WWW_YONLENDIR = false;
+  if (WWW_YONLENDIR && url.hostname === 'cukurovadefteri.com') { url.hostname = ASIL; return Response.redirect(url.toString(), 301); }
 
   if (url.pathname === '/api/sorun') {
     if (istek.method !== 'POST') return new Response('Yalnızca POST', { status: 405 });
