@@ -1,5 +1,8 @@
 # BKÜ ürün kataloğu (Wix `tp-bku-urunler`) — aktarım özeti
 
+
+> Haber sitesi artık Cloudflare'dedir. Bu belge 16 Kasım 2026'daki Wix CMS aktarımının özetidir; `wix/bku_wix_import.js` o aktarımda kullanıldı. Yeni haber yazısı bu yolla yüklenmez.
+
 Bu belge, Claude tarafından yapılan BKÜ katalog aktarımını özetler.
 
 ## Şu ana kadar yapılanlar

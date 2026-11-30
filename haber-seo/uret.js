@@ -6,7 +6,7 @@
  * ana sayfa ile arşivin ham HTML'ine yazı listesini koyar, site haritasını ve llms.txt'yi
  * yeniler, sayfa betiklerini sabit adreslere yönlendirir.
  *
- * Bağımlılığı yoktur: Node'da (cli.mjs) ve Wix'in betik ortamında aynen çalışır.
+ * Bağımlılığı yoktur: Node'da (cli.mjs) çalışır. Çıktı yayin/site altına yazılır, Cloudflare Worker yayımlar.
  * Girdi: uret({ icerik, dosyalar, bugun }) — dosyalar: sitedeki şablon dosyalarının metni.
  * Çıktı: { dosyalar: { 'yol': 'içerik' }, ozet } — yalnızca değişen ya da yeni dosyalar. */
 (function (kok) {
@@ -863,9 +863,9 @@
     return m;
   }
   /* HTML'de statik.js'i sayfa betiklerinden önce yükler ve güncellenen betiklerin önbelleğini tazeler. */
-  /* yazi.html ve kategori.html, ?id= ile açılan eski şablon sayfalarıdır. Wix'in kendi site haritası bunları
-   * parametresiz gönderiyor ve parametresiz hâlleri "Yazı bulunamadı" diyor. Bu ikisi dizine alınmaz;
-   * sabit sayfalar bu şablonlardan üretildiği için işaret şablon okunurken her seferinde önce sökülür. */
+  /* yazi.html ve kategori.html, ?id= ile açılan eski şablon sayfalarıdır. Cloudflare Worker bu adresleri
+   * /yazi/<id>.html ve /kategori/<id>.html sayfalarına kalıcı yönlendirir. Şablonların kendisi dizine alınmaz;
+   * sabit sayfalar bu şablonlardan üretildiği için noindex işareti şablon okunurken her seferinde önce sökülür. */
   var ISARET_NOINDEX = 'sorgu-sablonu-noindex';
   function noindexSok(html) { return html.replace(new RegExp('<!-- ' + ISARET_NOINDEX + ' -->[\\s\\S]*?<!-- /' + ISARET_NOINDEX + ' -->\\n?', 'g'), ''); }
   function noindexEkle(html) { return tekDegistir(noindexSok(html), '</head>', '<!-- ' + ISARET_NOINDEX + ' -->\n<meta name="robots" content="noindex, follow">\n<!-- /' + ISARET_NOINDEX + ' -->\n</head>', '</head>'); }

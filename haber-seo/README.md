@@ -16,15 +16,15 @@
 | `borsa/{limon,mandalina,portakal,greyfurt}.html` | Narenciye hal fiyatları: Mersin Büyükşehir Belediyesi'nin resmî günlük bülteninden (Merkez, Tarsus, Aydıncık halleri), cins ve tür bazında. Veriyi `haber-seo/hal-cek.mjs` çeker ve `haber/hal.json`'a yazar |
 | `haber/borsa-gecmis.json` | Borsa ve hal fiyat geçmişi; ürün sayfalarında son 30 gün tablosu |
 | `araclar/*.html` | Hesaplayıcılar: müstahsil makbuzu kesintisi, 2026 temel destek |
-| `404.html` | Olmayan adres için sayfa (dizine girmez). Cloudflare Pages'te 404 koduyla gösterilir |
-| `sitemap.xml`, `robots.txt` | Gerçek XML site haritası (son değişiklik tarihleriyle) ve robots dosyası. Wix bunları yok sayar; Cloudflare Pages'e geçişte (`yayin/README.md`) kullanılır |
+| `404.html` | Olmayan adres için sayfa (dizine girmez). Cloudflare Worker 404 koduyla gösterir |
+| `sitemap.xml`, `robots.txt` | Gerçek XML site haritası (son değişiklik tarihleriyle) ve robots dosyası. Canlı sitede Cloudflare Worker bunları sunar (`yayin/README.md`, `yayin/YAYIN.md`) |
 | `haber/statik.js` | Sabit sayfası olan yazı ve kategorilerin listesi |
 | `haber/{anasayfa,arsiv,kategori,yazi}.js` | Bağlantıları sabit adrese çevirir. `yazi.html?id=…` ve `kategori.html?id=…` adresleri sabit sayfaya yönlenir. Sabit sayfası henüz üretilmemiş yazı eski adresinde açılmaya devam eder |
-| `haber/yazilar-sitemap.txt` | Site haritası (robots.txt bu dosyayı gösterir). Wix, yüklenen `.xml` site haritalarını sunmuyor; `.txt` sunuluyor |
+| `haber/yazilar-sitemap.txt` | Eski Wix dönemi site haritası. Canlı sitede asıl harita `sitemap.xml` dosyasıdır |
 | `haber/rss.xml` | Son 50 yazının RSS akışı; her sayfanın başında `rel=alternate` ile duyurulur. Search Console'a da gönderilir |
-| `haber/haber-haritasi.xml` | Google Haberler site haritası: son iki günün yazıları. Wix, adında `sitemap` geçen `.xml` dosyalarını sunmuyor; bu ad sunuluyor |
+| `haber/haber-haritasi.xml` | Google Haberler site haritası: son iki günün yazıları |
 | `304ac7f3048b8f8f89041ce19ff2ebf9.txt` | IndexNow anahtarı (gizli değil). Yeni adresler `api.indexnow.org` ve `yandex.com/indexnow` üzerinden Bing ve Yandex'e bildirilir |
-| `llms.txt` | Yapay zekâ ajanları için site özeti. Wix kendi `llms.txt` dosyasını sunar; yüklenen dosyanın içeriği Wix'in Llms Txt API'siyle (`PUT /promote-seo-robots-server/v2/llms`, `manuallyEdited: true`) Wix'e yazılır |
+| `llms.txt` | Yapay zekâ ajanları için site özeti. Cloudflare Worker bu dosyayı doğrudan sunar; Wix Llms API'sine yazılmaz |
 
 Kaynak dosyalara dokunmaz. İkinci kez çalıştırıldığında aynı sonucu verir (önceki eklemeleri tanır, iki kez eklemez).
 
@@ -41,9 +41,9 @@ node haber-seo/cli.mjs <site-klasoru> <cikti-klasoru>
 # Çıktı klasöründeki dosyaları siteye yükle (diğer dosyalar korunarak).
 ```
 
-Claude ile: "haber-seo üretecini Wix'te yeniden çalıştır" demek yeterli. Üreteç Wix'in betik ortamında da aynen çalışır: dosyaları siteden okur, üretir, yalnızca değişenleri yazar. Wix ortamı dosyadan okunan kodu (`new Function`) çalıştırmadığı için üretecin metni çalıştırma koduna gömülür.
+Yeni veya güncellenen yazıdan sonra üreteç `yayin/YAYIN.md` adımlarıyla çalıştırılır (`node haber-seo/cli.mjs yayin/site yayin/site`). Çıktı `yayin/site` altına yazılır; ardından depo `main` dalına gönderilir ve Worker yayımlanır. Wix'te çalıştırılmaz, Wix'e yüklenmez.
 
-Her akşam 22:13'te (İstanbul) zamanlanmış bir görev bunu kendiliğinden yapar: yeni yazı varsa sayfaları üretip yükler, llms.txt'yi yazar, haritaları Search Console'a gönderir, yeni adresleri IndexNow ile bildirir; cumartesi günleri Search Console ve ziyaret raporu çıkarır.
+Arama motoru bildirimi (IndexNow ve Yandex) `yayin/YAYIN.md` dosyasındadır; yalnız yeni veya güncellenen adresler gönderilir.
 
 Test: `node --test test/haber-seo.test.js`
 
@@ -52,10 +52,10 @@ Test: `node --test test/haber-seo.test.js`
 Siteye yükleme doğrudan Claude tarafından yapılır (site sahibinin 29 Kasım 2026 kararı); bu iş için çekme isteği açılmaz.
 
 
-1. **llms.txt:** 29 Kasım 2026'da API ile Wix'e yazıldı; Wix artık kendiliğinden güncellemiyor. Üreteç her çalıştığında yeni içerik aynı API ile yeniden yazılmalı (Claude ile çalıştırınca bu adım dahildir). Wix'in varsayılanına dönmek için aynı çağrıda `default: true` gönderilir.
-2. **Search Console:** Wix üzerinden bağlanır (sahibin Google hesabıyla onay). Sonra site doğrulanır, mülk eklenir, `https://www.cukurovadefteri.com/haber/yazilar-sitemap.txt` gönderilir.
+1. **llms.txt:** Üreteç her çalıştığında `yayin/site/llms.txt` dosyasını yeniler; Worker bu dosyayı sunar. Wix API'sine yazılmaz.
+2. **Search Console:** Alan adı Cloudflare'e geçtiği için mülk ve `https://www.cukurovadefteri.com/sitemap.xml` gönderiminin sahibin Google hesabından kontrol edilmesi gerekir. Eski `haber/yazilar-sitemap.txt` adresi Wix dönemi kalıntısıdır.
 3. **Yazar adları:** 103 yazının 6'sında `yazar` alanı dolu. Boş olanlarda sayfada ve JSON-LD'de "Çukurova Defteri" yazar. Gerçek bir yazar adı E-E-A-T ve yapay zekâ alıntısı için daha güçlü bir işarettir; `icerik.json`'a eklenirse üreteç kullanır.
 
 ## Yedek
 
-`yedek/2026-11-29/` ilk yayından önce değiştirilen dosyaların hâlini tutar (Wix'in eklediği `wix-site-script` etiketi olmadan). Geri almak için bu dosyaları yeniden yükleyip `yazi/`, `kategori/`, `haber/statik.js` dosyalarını silmek yeterli.
+`yedek/2026-11-29/` Wix dönemindeki ilk üretimden önce değiştirilen dosyaların hâlini tutar (tarihî yedek). Canlı yayın `yayin/` klasöründen yapılır.

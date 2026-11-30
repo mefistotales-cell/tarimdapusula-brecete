@@ -1,5 +1,7 @@
 # Wix CMS koleksiyonu: `tp-bku-urunler`
 
+Bu koleksiyon haber sitesinin parçası değildir. cukurovadefteri.com 30 Kasım 2026'dan beri Cloudflare'dedir; haber yayını `yayin/YAYIN.md` dosyasındadır. Aşağıdaki şema, Wix CMS'te duran BKÜ katalog aktarımının kaydıdır.
+
 TarımPusula Wix sitesindeki BKÜ ürün kataloğu. Kaynak: T.C. Tarım ve Orman Bakanlığı
 Bitki Koruma Ürünleri Veri Tabanı — https://bku.tarimorman.gov.tr/BKURuhsat/Index
 

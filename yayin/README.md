@@ -1,6 +1,6 @@
 # cukurovadefteri.com: Cloudflare Worker ile yayın
 
-Site 30 Kasım 2026'da Wix'ten indirildi ve Cloudflare'de bir Worker olarak çalışıyor. Önizleme adresi: https://cukurovadefteri.mefistotales.workers.dev (arama motorlarına kapalı). Alan adı Cloudflare'e geçene kadar asıl site Wix'te kalır.
+Site 30 Kasım 2026'da Wix'ten Cloudflare Worker'a taşındı. Asıl adres `https://www.cukurovadefteri.com` artık bu Worker'dan sunulur. Önizleme: https://cukurovadefteri.mefistotales.workers.dev (arama motorlarına kapalı). Yazı ekleme ve yayım adımları `YAYIN.md` dosyasındadır. Wix'e yükleme yapılmaz.
 
 ## Neden Pages değil, Worker
 
@@ -27,16 +27,13 @@ Bulut oturumlarında Cloudflare anahtarı ortamın ağ sırrıdır; `proxy-injec
 
 ## Kalan adımlar
 
-1. **Brevo anahtarı (site sahibi):** Cloudflare → Workers ve Pages → `cukurovadefteri` → Ayarlar → Değişkenler ve Gizli Anahtarlar → Ekle: ad `BREVO_API_KEY`, tür Gizli (Secret), değer Brevo → SMTP & API anahtarı. Bu olmadan form "gönderilemedi" der.
-2. **Alan adı:** Cloudflare'e eklendi (beklemede, 15 kayıt tarandı). Geçiş günü:
-   - DNS'te Wix'e ait üç `A` kaydı ve `www` `CNAME` kaydı silinir. E-posta kayıtlarına (MX, TXT, `_dmarc`, `brevo1._domainkey`, `brevo2._domainkey`) dokunulmaz.
-   - Worker → Ayarlar → Alan adları ve Rotalar → Özel alan adı: `www.cukurovadefteri.com` ve `cukurovadefteri.com`.
-   - Wix → Alan Adları → cukurovadefteri.com → Ad sunucuları → Cloudflare'in verdiği iki ad sunucusu.
-3. **Zamanlanmış görevler:** Wix'teki `haber/icerik.json` dosyasına yazı ekleyen görevler depodaki `yayin/site/haber/icerik.json` dosyasına yazar, üreteci çalıştırır, `wrangler deploy` ile yayımlar ve `main` dalına push eder. Yalnızca okuyan görevler `https://www.cukurovadefteri.com/haber/icerik.json` adresini okur.
+1. **Brevo anahtarı (site sahibi):** Cloudflare → Workers ve Pages → `cukurovadefteri` → Ayarlar → Değişkenler ve Gizli Anahtarlar içinde `BREVO_API_KEY` gizli anahtarı durmalıdır. Bu olmadan "Sorununu anlat" formu "gönderilemedi" der. Varsa dokunma.
+2. **Alan adı:** `cukurovadefteri.com` ve `www` Cloudflare'dedir, Worker bu adresleri sunar. E-posta kayıtlarına (MX, TXT, `_dmarc`, `brevo1._domainkey`, `brevo2._domainkey`) dokunulmaz.
+3. **Zamanlanmış görevler:** Yeni yazı `yayin/site/haber/icerik.json` dosyasına eklenir; üreteç çalıştırılır, `main` dalına gönderilir ve `YAYIN.md`deki yolla yayımlanır. Yalnızca okuyan görevler `https://www.cukurovadefteri.com/haber/icerik.json` adresini okur.
 4. **Kontrol:** site, e-posta (bilgi@ gelen ve giden), form, Search Console (`sitemap.xml` gönderilir), `ads.txt`.
-5. **İki hafta sorunsuz geçerse** Wix paketi iptal edilir. Alan adı kaydı ayrı yenilenir; 60 gün sonra istenirse Cloudflare Registrar'a taşınır.
+5. Eski Wix sitesi (TarımPusula) ve Premium paket, CMS/üyelik yedeği alındıktan ve onaylandıktan sonra kapatılır. Alan adı kaydı ayrı yenilenir.
 
-Bu taşınacak e-posta kayıtları (Cloudflare taramasında geldi, değiştirilmeyecek):
+Bu e-posta kayıtları (Cloudflare taramasında geldi, değiştirilmeyecek):
 
 | Ad | Tür | Değer |
 |---|---|---|
