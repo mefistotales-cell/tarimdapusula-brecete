@@ -1,0 +1,17 @@
+# Cloudflare Pages başlıkları (yayin/site/_headers)
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+
+/assets/*
+  Cache-Control: public, max-age=2592000
+
+/haber/*.css
+  Cache-Control: public, max-age=86400
+
+/haber/icerik.json
+  Cache-Control: public, max-age=300
+
+/sw.js
+  Cache-Control: no-cache

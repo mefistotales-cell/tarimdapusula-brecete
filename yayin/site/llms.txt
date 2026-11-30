@@ -1,0 +1,85 @@
+# Çukurova Defteri
+
+> Tarımdaki sorunları ve hayata geçmesi gereken konuları kaynağıyla yazan bağımsız tarım yayını. Tarsus, Mersin merkezli; Çukurova ve Türkiye çiftçisinin destek, mevzuat, maliyet, vergi, B-Reçete, iklim ve teknoloji gündemini izler. Her haberin sonunda kaynak listesi vardır.
+
+Son güncelleme: 2026-11-29. Toplam 109 yazı. Yazıların tamamı https://www.cukurovadefteri.com/yazi/<kimlik>.html adreslerinde, düz HTML olarak durur.
+
+## Bölümler
+
+- [Sorunlar](https://www.cukurovadefteri.com/kategori/sorunlar.html): Tarlada, piyasada ve kurum kapısında yaşanan somut sorunlar.
+- [Yapılması Gerekenler](https://www.cukurovadefteri.com/kategori/yapilmasi-gerekenler.html): Mevzuatta yazan, sahada tutulmayan veya tutulması gereken işler.
+- [Destekler ve Mevzuat](https://www.cukurovadefteri.com/kategori/destekler-ve-mevzuat.html): Resmî kararlar, destek tutarları ve kayıt şartları.
+- [Muhasebe ve Vergi](https://www.cukurovadefteri.com/kategori/muhasebe-ve-vergi.html): Makbuz, kesinti, Katma Değer Vergisi ve defter işleri. Eğitim yazısıdır; mali müşavirlik değildir.
+- [B-Reçete](https://www.cukurovadefteri.com/kategori/b-recete.html): Bitki koruma ürünü satışı, reçete ve üretici kaydı.
+- [Hava ve iklim](https://www.cukurovadefteri.com/kategori/hava-ve-iklim.html): Meteoroloji uyarıları, yağış ve tarımı etkileyen iklim haberleri.
+- [Dünyadan](https://www.cukurovadefteri.com/kategori/dunyadan.html): Amerika, Güney Amerika, Avrupa ve Çin'de tarım ve hayvancılıktaki yeni teknolojiler, planlar ve araştırmalar. Yedi günden eski haberler Arşiv'e geçer ama burada listelenmeye devam eder.
+- [Araştırma](https://www.cukurovadefteri.com/kategori/arastirma.html): Bir konuyu bölüm bölüm, kaynağıyla birlikte inceleyen dosyalar. Şu an yayımlanan dizi: Pestisit Dosyası. Dünyadaki programlar ve destekler, Türkiye'deki çalışmalar ve Çukurova'daki üreticinin uygulayabileceği örnekler.
+- [Akıllı Tarla](https://www.cukurovadefteri.com/kategori/teknoloji.html): Tarım ve hayvancılıkta iş gücünden tasarruf sağlayan, Türkiye'ye katma değer katan teknolojiler. Dron, sürü izleme ve sulama: dünyada ne işe yarıyor, Türkiye'de kural ne, Çukurova'da nerede tutulur.
+
+## Çiftçinin sık sorduğu
+
+- [Mazot ve gübre desteği ne zaman yatacak, ne kadar?](https://www.cukurovadefteri.com/yazi/2026-11-26-mazot-gubre-temel-destek-odeme.html): Çiftçinin mazot ve gübre desteği diye aradığı ödeme, 2025-2027 modelinde temel destek adıyla yatıyor. 8 Eylül 2026 tarihli kararla 2026 üretim yılı katsayı değeri 367 lira oldu.
+- [2026 temel destek dekar başına ne kadar?](https://www.cukurovadefteri.com/yazi/2026-11-24-temel-destek-367-lira.html): 8 Eylül 2026 tarihli Cumhurbaşkanı Kararı, 2026 üretim yılı destek katsayı değerini 310 liradan 367 liraya çıkardı. Ödenecek tutar, bu değerin ürün katsayısıyla çarpılmasıyla bulunur.
+- [ÇKS kaydı nasıl yapılır, son gün ne zaman?](https://www.cukurovadefteri.com/yazi/2026-11-26-cks-kaydi-2027-son-basvuru.html): 2027 üretim yılı Çiftçi Kayıt Sistemi başvuruları 1 Eylül 2026'da başladı, son gün 31 Aralık 2026 mesai bitimi.
+- [Müstahsil makbuzunda kesinti (stopaj) oranı kaç?](https://www.cukurovadefteri.com/yazi/2026-11-24-mustahsil-makbuzu-tescil.html): Çiftçiden ürün alan tüccar müstahsil makbuzu düzenlemek zorundadır. Bu belgedeki gelir vergisi kesintisi, ticaret borsasında tescil edilip edilmediğine göre değişir.
+- [B-Reçete nedir, hangi ilaçlar reçeteye bağlı?](https://www.cukurovadefteri.com/yazi/2026-11-24-b-recete-kayit-sart.html): Tarım ve Orman Bakanlığı, bitki koruma ürünü satışını elektronik kayda bağladı.
+- [TMO ürün bedeli ne zaman yatar?](https://www.cukurovadefteri.com/yazi/2026-11-26-tmo-urun-bedeli-ne-zaman-odenir.html): 2026 hububat duyurusuna göre ürün bedeli teslimden sonra 45 gün içinde hesaba yatırılır. TMO Genel Müdürü Ahmet Güldal ağustosta fiilen 21. günden itibaren ödeme yaptıklarını söyledi.
+
+## Araştırma dizileri
+
+- [Narenciyede ilacı azaltmak: meyve sineği, unlu bit ve kırmızı örümcekle Çukurova bahçesinde ne yapılabilir?](https://www.cukurovadefteri.com/yazi/2026-11-29-arastirma-pestisit-narenciye-entegre-mucadele.html): Türkiye 2025'te 1,47 milyar dolarlık narenciye sattı, bunun yarıya yakını Mersin'den çıktı.
+- [Boş ilaç kutusu nereye gidiyor? Çukurova'da ambalaj, kanal ve suda pestisit izleme](https://www.cukurovadefteri.com/yazi/2026-11-25-arastirma-pestisit-ambalaj-ve-su.html): Adana'nın Karataş ilçesinde 420 tarım işçisiyle yapılan ankette boş ilaç ambalajını toplama noktasına götürenlerin oranı yüzde 4,3 çıktı, en yaygın yol yakmaktı.
+- [Kalıntı analizi kimin işi? Bir numunenin fiyatı, laboratuvar sayısı ve kooperatifle ortak numune](https://www.cukurovadefteri.com/yazi/2026-11-24-arastirma-pestisit-kalinti-analizi-kooperatif.html): Avrupa Birliği sınırında Türk limonunun, domatesinin ve biberinin yüzde 20'si, narın yüzde 30'u, asma yaprağının yüzde 50'si kalıntı için kontrol ediliyor.
+- [Dünya pestisiti nasıl azaltıyor, Türkiye bu yolun neresinde?](https://www.cukurovadefteri.com/yazi/2026-11-24-arastirma-pestisit-dunya-azaltma-turkiye.html): Danimarka zararlı ilacı vergiyle pahalılaştırdı ve vergiyi çiftçiye geri verdi.
+- [Pestisit kalıntısı: Türk ürünü Avrupa Birliği sınırında neden takılıyor, dünya standardına nasıl ulaşılır?](https://www.cukurovadefteri.com/yazi/2026-11-24-pestisit-kalinti-dunya-standardi.html): Greenpeace Türkiye'nin RASFF derlemesine göre Türkiye 2025'in tamamında pestisit kalıntısı yüzünden 105 bildirimle Avrupa Birliğine gıda gönderen ülkeler arasında ikinci sıradaydı; 51 parti sınırdan…
+
+## Son yazılar
+
+- [Çiftçi Üretiyor, Tüketici Pahalıya Alıyor: Türkiye'nin Hal Sistemi Neden Yeniden Yapılandırılmalı?](https://www.cukurovadefteri.com/yazi/2026-11-29-hal-sistemi-food-hub.html): Dünyada Food Hub modeliyle yüzlerce üretici ortak satış ve dağıtım ağları kurarken Türkiye'de çiftçi neden hâlâ ürününe pazar bulmakta zorlanıyor?
+- [Bir traktör, on çiftçi: Fransa’nın CUMA modeli Türkiye’de makine borcunu azaltabilir mi?](https://www.cukurovadefteri.com/yazi/2026-11-29-arastirma-cuma-ortak-makine.html): Ortak makine yatırımı, profesyonel işletme ve dijital planlama: Fransa örneğinden Türkiye için bir çözüm modeli.
+- [Tarsus’ta narı güneş yanığından korumak: 50 meyveye torba takmak masrafını çıkarır mı?](https://www.cukurovadefteri.com/yazi/2026-11-29-tarsusta-nar-torbalama-denemesi.html): Çin’de meyve torbaları narda güneş yanığını azalttı. Tarsus için asıl soru, birinci sınıfa çıkan meyvenin işçiliği karşılayıp karşılamadığı. Bunu bir bahçede nasıl ölçebiliriz?
+- [Growtech Antalya 2026’da üç örnek: Sera robotları ve gübre çiftçiye ne kazandırabilir?](https://www.cukurovadefteri.com/yazi/2026-11-29-growtech-antalya-sera-teknolojileri-mersin-agropark.html): Tarsus’ta kasa taşıma, Silifke’de çilek hasadı, Mersin’de narenciye beslemesi. Fuardaki üç örneği çiftçinin mevcut yöntemiyle ve sahada tutulacak kayıtlarla karşılaştırdık.
+- [Rusya geçiş belgesi kotası doldu: Mersin, narenciye tırları için 5 bin ek belge istiyor](https://www.cukurovadefteri.com/yazi/2026-11-29-rusya-gecis-belgesi-kotasi-narenciye-sinirda.html): Türkiye ile Rusya arasındaki 2026 karayolu geçiş belgesi kotası yıl bitmeden tükendi.
+- [TZOB çiftçi borçlarının yapılandırılmasını istedi; bakanlık sübvansiyonlu krediyi öne çıkarıyor](https://www.cukurovadefteri.com/yazi/2026-11-29-tzob-ciftci-borclari-yapilandirma-talebi.html): Türkiye Ziraat Odaları Birliği Genel Başkanı Şemsi Bayraktar, iki yıl üst üste gelen don ve kuraklık, bu yıl da sel ve pazarlama sorunları nedeniyle çiftçi borçlarının yapılandırılması gerektiğini…
+- [Dronla faydalı böcek salımı: ilacın yerine mi, elin yerine mi?](https://www.cukurovadefteri.com/yazi/2026-11-29-akilli-tarla-dronla-biyolojik-mucadele.html): Dron, zararlıyı yiyen ya da yumurtasını parazitleyen faydalı böcekleri tarlaya dağıtabiliyor. Kanada'daki hakemli denemede etkisi elle asılan kartlardan farklı çıkmadı.
+- [AB bütçe zirvesi anlaşmasız bitti: çiftçi destekleri için taban önerildi, karar 17 Aralık'a kaldı](https://www.cukurovadefteri.com/yazi/2026-11-29-dunyadan-ab-butce-zirvesi-ortak-tarim-politikasi.html): Avrupa Birliği liderleri 26 Kasım'daki olağanüstü zirvede 2028-2034 bütçesinde uzlaşamadı; masadaki taslak, gelir desteği için en az 261 milyar avroluk bir taban, hektar başına ödeme aralığı ve…
+- [FAO ve Dünya Gıda Programı: El Niño yüzünden açlık riski taşıyan bölge sayısı 16'ya çıktı](https://www.cukurovadefteri.com/yazi/2026-11-29-dunyadan-fao-wfp-aclik-sicak-noktalari.html): FAO ile Dünya Gıda Programı'nın 27 Kasım'da yayımladığı ortak rapor, aralık 2026 ile mayıs 2027 arasında açlığın derinleşebileceği 16 bölge sayıyor; yeni eklenen dört bölgeden üçünde neden El Niño…
+- [İlaçlamadan önce: dronla haritalama ve bitki örtüsü ölçümü](https://www.cukurovadefteri.com/yazi/2026-11-29-akilli-tarla-dronla-haritalama.html): Dronla çekilen bitki örtüsü haritası, tarlanın hangi bölümünün zayıf kaldığını gösterir.
+- [Akıllı serada ilk adım: sensörden güvenilir iklim kararına](https://www.cukurovadefteri.com/yazi/2026-11-29-akilli-tarla-sera-iklim-denetimi.html): Sera otomasyonu yalnız sensör takmakla tamamlanmıyor. Hollanda'daki yapay zekâ yarışmasında algoritmaların çoğu yetiştiriciyi geçemedi.
+- [Kızgınlık tasması: alarmın doğruluğu ahırda nasıl ölçülür?](https://www.cukurovadefteri.com/yazi/2026-11-29-akilli-tarla-kizginlik-tasmasi.html): Kızgınlık tasmasında çok bildirim almak, çok doğru sonuç almak demek değil. Bağımsız çalışmalarda uyarıların yaklaşık üçte biri yanlış çıkabiliyor.
+- [Telefon fotoğrafı bitki hastalığını ne kadar güvenilir tanır?](https://www.cukurovadefteri.com/yazi/2026-11-29-akilli-tarla-goruntuden-bitki-hastaligi.html): Görüntü tanıma, bitki sağlığında ilk değerlendirmeye yardımcı olabilir. Ancak laboratuvar fotoğrafında yüzde 99'u aşan doğruluk, tarlada çekilen fotoğrafta yüzde 15-32'ye kadar düşebiliyor.
+- [Tarım bütçesi komisyondan geçti, TİGEM’in çiğ süt ihalesi 2 Aralık’ta](https://www.cukurovadefteri.com/yazi/2026-11-28-turkiye-tarim-ve-hayvancilik-gundemi.html): 28 Kasım tarım gündeminde 2027 bütçesi, mandalina hasadı ve çiğ süt satışı var. Tokat’ta süt desteği kayıtları, Ordu’da kırkım makinesi başvuruları için süre işliyor.
+- [Karadeniz’de tahıl stokları birikiyor, hayvancılıkta küspe maliyeti öne çıkıyor](https://www.cukurovadefteri.com/yazi/2026-11-28-dunyadan-tahil-yem-ve-sut.html): FAO’nun kasım raporu tahıl stoklarındaki artışla sevkiyat güçlüklerini birlikte ele alıyor. ABD süt sektöründe ise peynir altı suyu proteinine talep, peynir üreticilerinin gelirini etkiliyor.
+- [TİGEM Dalaman 1 Aralık'ta 2.730 ton narenciyeyi tofur olarak satışa çıkarıyor](https://www.cukurovadefteri.com/yazi/2026-11-27-tigem-dalaman-narenciye-satisi.html): Adana Ticaret Borsası 27 Kasım 2026'da duyurdu: TİGEM Dalaman Tarım İşletmesi, 2026 yılı üretimi tahmini 1.970 ton portakal, 40 ton mandarin ve 720 ton greyfurtu 1 Aralık Salı günü saat 14.00'te…
+- [Çukurova'da narenciye dalında kaldı, üretici yalnız bırakıldı: bu sistem sürdürülebilir değil](https://www.cukurovadefteri.com/yazi/2026-11-27-narenciye-dalda-kaldi.html): Çukurova'da erkenci narenciye dalında kalıyor, çözüm üretilmiyor, üretici yalnız bırakılıyor. TÜİK'e göre ekimde turunçgil üretici fiyatı bir yılda yüzde 57,83 düştü.
+- [ÇKS kaydı nasıl yapılır? 2027 başvurusu 31 Aralık'ta bitiyor](https://www.cukurovadefteri.com/yazi/2026-11-26-cks-kaydi-2027-son-basvuru.html): 2027 üretim yılı Çiftçi Kayıt Sistemi başvuruları 1 Eylül 2026'da başladı, son gün 31 Aralık 2026 mesai bitimi.
+- [Mazot ve gübre desteği nasıl alınır, ödeme ne zaman yatar?](https://www.cukurovadefteri.com/yazi/2026-11-26-mazot-gubre-temel-destek-odeme.html): Çiftçinin mazot ve gübre desteği diye aradığı ödeme, 2025-2027 modelinde temel destek adıyla yatıyor. 8 Eylül 2026 tarihli kararla 2026 üretim yılı katsayı değeri 367 lira oldu.
+- [TARSİM sigortası nasıl yaptırılır, prim desteği ne kadar?](https://www.cukurovadefteri.com/yazi/2026-11-26-tarsim-sigortasi-basvurusu-nasil-yapilir.html): Devlet destekli tarım sigortası için önce Bakanlık kaydı güncel olacak, poliçe TARSİM'e üye sigorta şirketinin yetkili acentesinden düzenlenir.
+- [TMO ürün bedeli ne zaman yatar, teslim nasıl yapılır?](https://www.cukurovadefteri.com/yazi/2026-11-26-tmo-urun-bedeli-ne-zaman-odenir.html): 2026 hububat duyurusuna göre ürün bedeli teslimden sonra 45 gün içinde hesaba yatırılır. TMO Genel Müdürü Ahmet Güldal ağustosta fiilen 21. günden itibaren ödeme yaptıklarını söyledi.
+- [Adana'da Kırsal Kalkınma 17. etap: yedekten asile geçenlerin sözleşme süresi 30 Kasım'da bitiyor](https://www.cukurovadefteri.com/yazi/2026-11-26-adana-kkyp-17-etap-sozlesme-30-kasim.html): Adana İl Tarım ve Orman Müdürlüğü, 2026 başvuru döneminde yedek listeden asil hak sahibi yapılan yatırımcıların hibe sözleşmesini 30 Kasım 2026'dan önce imzalaması gerektiğini duyurdu.
+- [Bakan Yumaklı: TMO ürün bedelini 2027'de 21. günde ödeyecek, 13 üründe 15 ilde kalıntı planı yürüyor](https://www.cukurovadefteri.com/yazi/2026-11-26-yumakli-komisyon-tmo-odeme-kalinti-plani.html): Tarım ve Orman Bakanı İbrahim Yumaklı, 25 Kasım akşamı Plan ve Bütçe Komisyonundaki soru-cevapta TMO'nun bu yıl 12,6 milyon ton ürün alıp 231,5 milyar lira ödediğini, gelecek yıl ödemelerin 21.…
+- [Eskişehir'de şap nedeniyle hayvan pazarı kapatıldı, Aydın'da 102 mahallede karantina sürüyor](https://www.cukurovadefteri.com/yazi/2026-11-26-sap-eskisehir-hayvan-pazari-aydin-karantina.html): Eskişehir İl Tarım ve Orman Müdürlüğü, Tepebaşı'na bağlı Hasanbey Mahallesi'nde saptanan şap vakası üzerine Büyükşehir Hayvan Pazarı'nı 24 Kasım'da ikinci duyuruya kadar kapattı.
+- [Bakanlık ekim bülteni: ülke genelinde yaygın tarımsal kuraklık görülmedi, bazı havzalarda izleme sürecek](https://www.cukurovadefteri.com/yazi/2026-11-26-ekim-bulteni-yaygin-kuraklik-yok.html): Tarım Reformu Genel Müdürlüğünün 24 Kasım'da yayımladığı ekim bültenine göre 2026-2027 sezonu yağışlı açıldı, ülke genelinde yaygın tarımsal kuraklık ve ciddi bir hastalık-zararlı baskısı tespit…
+
+## Konu sayfaları
+
+- [Çiftçi borç yapılandırması: son durum](https://www.cukurovadefteri.com/konu/ciftci-borc-yapilandirma.html): Çiftçinin Ziraat Bankası ve Tarım Kredi borçlarının yapılandırılması, ertelenmesi ve faiz yükü: Meclis'teki teklifler, TZOB'un ve ziraat odalarının talepleri, Bakanlığın cevabı. Yeni gelişme oldukça bu sayfaya eklenir.
+- [Narenciye: fiyat, ihracat ve üreticinin son durumu](https://www.cukurovadefteri.com/konu/narenciye.html): Çukurova ve Akdeniz narenciyesinde son durum: dalda kalan ürün, tarla ile market arasındaki fiyat farkı, Rusya ve Karadeniz ihracatı, ihracat desteği, meyve sineği ve diğer zararlılarla mücadele.
+- [Hayvancılık: destekler, çiğ süt, hastalıklar ve maliyetler](https://www.cukurovadefteri.com/konu/hayvancilik.html): Hayvancılık destekleri ve şartları, çiğ süt fiyatı, yem ve küspe maliyeti, şap, kuş gribi ve koyun-keçi çiçeği gibi salgınlar, karantina ve pazar kararları; Türkiye'den ve dünyadan.
+- [Tarımsal destek ödemeleri 2026: temel destek, mazot, gübre, ÇKS](https://www.cukurovadefteri.com/konu/tarimsal-destek-odemeleri.html): Temel destek, mazot ve gübre ödemeleri ne zaman yatar, dekar başına ne kadar; ÇKS kaydı, hibe ve ihracat destekleri, başvuru şartları ve son günler. Her yazının sonunda resmî kaynak bağlantısı vardır.
+
+## Ürün fiyatları
+
+- [Mısır fiyatı](https://www.cukurovadefteri.com/borsa/misir.html): Mısır için ticaret borsalarının son fiyatları, TL/kg, kaynağıyla; her gün güncellenir.
+- [Pamuk fiyatı](https://www.cukurovadefteri.com/borsa/pamuk.html): Pamuk için ticaret borsalarının son fiyatları, TL/kg, kaynağıyla; her gün güncellenir.
+- [Buğday fiyatı](https://www.cukurovadefteri.com/borsa/bugday.html): Buğday için ticaret borsalarının son fiyatları, TL/kg, kaynağıyla; her gün güncellenir.
+- [Arpa fiyatı](https://www.cukurovadefteri.com/borsa/arpa.html): Arpa için ticaret borsalarının son fiyatları, TL/kg, kaynağıyla; her gün güncellenir.
+
+## Diğer
+
+- [Borsa fiyatları](https://www.cukurovadefteri.com/borsa.html): Adana, Konya, Polatlı ve Mersin ticaret borsalarında mısır, pamuk, buğday ve arpa fiyatları, kaynağıyla; her gün güncellenir.
+- [Hakkımızda](https://www.cukurovadefteri.com/hakkimizda.html): Kurucu ve yazar Mustafa Saygı; köşe yazıları, YouTube serileri, iletişim.
+- [Yazı arşivi](https://www.cukurovadefteri.com/arsiv.html): Yedi günden eski bütün yazılar, ay ay.
+- [Tarımda Pusula](https://www.cukurovadefteri.com/tarimda-pusula.html): Girdi maliyetleri, TMO ve borsa fiyatları, destekler.
+- [Site haritası](https://www.cukurovadefteri.com/haber/yazilar-sitemap.txt)
+- [YouTube kanalı](https://www.youtube.com/@CukurovaDefteri)

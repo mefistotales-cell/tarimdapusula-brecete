@@ -591,6 +591,26 @@
     return bag.length ? '<p class="konu-bag" style="margin:1.5em 0;padding:.8em 1em;border-left:3px solid currentColor">' + bag.join('<br>') + '</p>' : '';
   }
 
+  /* Olmayan adres için sayfa (Cloudflare Pages 404 koduyla gösterir). Dizine girmez. */
+  function bulunamadiSayfasi(sablon, hepsi) {
+    var ic = '<div class="yazi" style="grid-column:1/-1"><p>Aradığınız sayfa taşınmış ya da silinmiş olabilir. Ana sayfadan, konulardan veya son yazılardan devam edebilirsiniz.</p>' +
+      '<p><a href="/">Ana sayfa</a> · <a href="' + BORSA_YOLU + '">Borsa fiyatları</a> · <a href="/arsiv.html">Arşiv</a></p>' +
+      '<p>Konular: ' + KONULAR.map(function (k) { return '<a href="' + konuYolu(k.id) + '">' + esc(k.ad) + '</a>'; }).join(' · ') + '</p></div>' +
+      '<div style="grid-column:1/-1"><h2>Son yazılar</h2><div class="haber-izgara diger">' + yaziListesi(hepsi.slice(0, 6)) + '</div></div>';
+    var html = sablon;
+    html = basligiDegistir(html, 'Sayfa bulunamadı | ' + SITE_ADI);
+    html = metaDegistir(html, 'description', 'Aradığınız sayfa bulunamadı.');
+    html = betikKaldir(html, 'kategori');
+    html = noindexEkle(html);
+    html = kabiDoldur(html, 'kat-yol', '<a href="/">Ana sayfa</a>');
+    html = kabiDoldur(html, 'kat-baslik', 'Sayfa bulunamadı');
+    html = kabiDoldur(html, 'kat-ozet', 'Bu adreste bir sayfa yok.');
+    html = html.replace(/<div class="haber-izgara"( id="kat-liste")/, '<div class="borsa-izgara"$1');
+    html = kabiDoldur(html, 'kat-liste', ic);
+    html = kabiDoldur(html, 'guncel', '');
+    return html;
+  }
+
   function arsivSayfasi(sablon, hepsi, bugun, guncelleme) {
     var liste = arsivYazilari(hepsi, bugun);
     var parca = '';
@@ -678,6 +698,20 @@
     return adresler.join('\n') + '\n';
   }
 
+  /* Gerçek XML site haritası: yazılarda son değişiklik tarihi yazının tarihi, diğer sayfalarda içerik güncellemesi. */
+  function siteHaritasiXml(hepsi, bo, guncelleme) {
+    var tarihler = {};
+    hepsi.forEach(function (y) { tarihler[SITE + yaziYolu(y)] = y.tarih; });
+    return '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
+      siteHaritasi(hepsi, bo).trim().split('\n').map(function (u) {
+        var t = tarihler[u] || guncelleme;
+        return '<url><loc>' + xmlEsc(u) + '</loc>' + (t ? '<lastmod>' + t + '</lastmod>' : '') + '</url>';
+      }).join('\n') + '\n</urlset>\n';
+  }
+  function robotsTxt() {
+    return ['User-agent: *', 'Allow: /', '', 'Sitemap: ' + SITE + '/sitemap.xml', 'Sitemap: ' + SITE + RSS_YOLU, 'Sitemap: ' + SITE + '/haber/haber-haritasi.xml', ''].join('\n');
+  }
+
   function xmlEsc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&apos;' }[c]; }); }
   var GUN_AD = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
   var AY_AD = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
@@ -759,6 +793,7 @@
     if (icerik.borsa && (icerik.borsa.borsalar || []).length) cikti['borsa.html'] = borsaSayfasi(katSablon, icerik.borsa);
     urunListesi(icerik.borsa).forEach(function (u) { cikti['borsa/' + u.id + '.html'] = urunSayfasi(katSablon, u, icerik.borsa, hepsi); });
     KONULAR.forEach(function (k) { cikti['konu/' + k.id + '.html'] = konuSayfasi(katSablon, k, hepsi, icerik.guncelleme); });
+    cikti['404.html'] = bulunamadiSayfasi(katSablon, hepsi);
     cikti['hakkimizda.html'] = hakkimizdaSayfasi(katSablon, hepsi, icerik.videoListeleri);
     cikti['arsiv.html'] = arsivSayfasi(htmlBetikleri(d['arsiv.html'], surum), hepsi, bugun, icerik.guncelleme);
     cikti['yazi.html'] = noindexEkle(yaziSablon);
@@ -769,6 +804,8 @@
     Object.keys(KATAD).forEach(function (id) { statik.kategori[id] = 1; });
     cikti['haber/statik.js'] = '/* Otomatik üretilir (haber-seo/uret.js). Sabit sayfası olan yazı ve kategoriler. */\nwindow.CDStatik = ' + JSON.stringify(statik) + ';\n';
     cikti['haber/yazilar-sitemap.txt'] = siteHaritasi(hepsi, icerik.borsa);
+    cikti['sitemap.xml'] = siteHaritasiXml(hepsi, icerik.borsa, icerik.guncelleme);
+    cikti['robots.txt'] = robotsTxt();
     cikti['llms.txt'] = llmsTxt(hepsi, icerik.guncelleme, icerik.borsa);
     cikti['haber/rss.xml'] = rss(hepsi, icerik.guncelleme);
     cikti['haber/haber-haritasi.xml'] = haberHaritasi(hepsi, bugun);
