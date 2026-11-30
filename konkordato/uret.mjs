@@ -1,0 +1,326 @@
+#!/usr/bin/env node
+/* konkordatotakip.org sitesini üretir: node uret.mjs
+ * Girdi: icerik/yazilar.json (Wix blogundan araclar/wix-blog-cek.py ile alındı), tokens.css, base.css, sayfa.css.
+ * Çıktı: site/ (index.html, yazilar/*.html, 404.html, sitemap.xml, robots.txt, llms.txt, css). */
+import { readFileSync, writeFileSync, mkdirSync, copyFileSync } from 'node:fs';
+import { join, dirname } from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const KOK = dirname(fileURLToPath(import.meta.url));
+const CIKTI = join(KOK, 'site');
+const SITE = 'https://www.konkordatotakip.org';
+const AD = 'Mehmet Salih Şahbaz';
+const UNVAN = 'Konkordato Danışmanlığı';
+const TEL = '0534 716 32 03';
+const TEL_URL = 'tel:+905347163203';
+const WA_URL = 'https://wa.me/905347163203';
+const EPOSTA = 'bilgi@konkordatotakip.org';
+const EPOSTA_2 = 'smmm.sahbaz33@hotmail.com';
+const ADRES = 'Anıt Mah., Necip Fazıl Kısakürek Cad., Tarsus / Mersin';
+const SURUM = 'k1';
+
+const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const AYLAR = ['Ocak', 'Şubat', 'Mart', 'Nisan', 'Mayıs', 'Haziran', 'Temmuz', 'Ağustos', 'Eylül', 'Ekim', 'Kasım', 'Aralık'];
+const tarih = (t) => { const [y, a, g] = String(t).split('-'); return y && a && g ? `${+g} ${AYLAR[+a - 1]} ${y}` : ''; };
+const TR = { ç: 'c', ğ: 'g', ı: 'i', i: 'i', ö: 'o', ş: 's', ü: 'u', Ç: 'c', Ğ: 'g', İ: 'i', I: 'i', Ö: 'o', Ş: 's', Ü: 'u' };
+const slugla = (s) => s.replace(/[çğıiöşüÇĞİIÖŞÜ]/g, (c) => TR[c]).toLowerCase().replace(/['’]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').replace(/-+/g, '-').slice(0, 80).replace(/-$/, '');
+const kisaBaslik = (b) => b.replace(/\s*\|\s*Mehmet Salih Şahbaz\s*$/, '').replace(/^Mehmet Salih Şahbaz \| SMMM ve Bilirkişi - Mersin, Tarsus, Adana$/, 'Mehmet Salih Şahbaz kimdir?');
+const okuma = (h) => Math.max(1, Math.round(h.replace(/<[^>]+>/g, ' ').split(/\s+/).filter(Boolean).length / 200));
+const kisalt = (t, n = 158) => { t = t.replace(/\s+/g, ' ').trim(); if (t.length <= n) return t; const k = t.slice(0, n - 1); return k.slice(0, k.lastIndexOf(' ')).replace(/[,;:]$/, '') + '…'; };
+
+/* Yazılar: Wix sırası yeni-eski; dizinde rehber niteliğindekiler önde. */
+const ham = JSON.parse(readFileSync(join(KOK, 'icerik/yazilar.json'), 'utf8'));
+const SIRA = ['konkordato-belirtileri', 'konkordato-basvurusu-icin-hangi-belgeler', 'konkordatoda-gecici-muhlet', 'konkordato-oncesi-ve-surecinde', 'konkordato-rehberi-2026', 'tarsus-mersin-ve-adanadaki', 'konkordato-basvurusu-nasil', 'konkordato-sureci-ve-avantajlari', 'konkordato-ile-borc-yonetimi', 'mehmet-salih-sahbaz-kimdir'];
+const yazilar = ham.map((y) => ({ ...y, slug: slugla(y.wixSlug), kisa: kisaBaslik(y.baslik) }))
+  .sort((a, b) => SIRA.findIndex((s) => a.slug.startsWith(s)) - SIRA.findIndex((s) => b.slug.startsWith(s)));
+const yaziYolu = (y) => `/yazilar/${y.slug}.html`;
+const hakkinda = yazilar.find((y) => y.slug.startsWith('mehmet-salih-sahbaz-kimdir'));
+const rehberler = yazilar.filter((y) => y !== hakkinda);
+
+/* Wix'teki iç bağlantıları yeni adreslere çevir. */
+const wixHarita = new Map(yazilar.map((y) => [y.wixSlug, yaziYolu(y)]));
+function baglantilariCevir(h) {
+  return h.replace(/href="([^"]+)"/g, (tam, u) => {
+    let d = u.replace(/&amp;/g, '&');
+    if (/#SCROLL_TO_BOTTOM$/.test(d)) return 'href="/#iletisim"';
+    const m = d.match(/(?:konkordatotakip\.org|mefistotales\.wixsite\.com\/konkordato)\/g-nderi\/([^?#"]+)/);
+    if (m) { const s = decodeURIComponent(m[1]); const hedef = wixHarita.get(s) || [...wixHarita].find(([k]) => k.startsWith(s.slice(0, 40)))?.[1]; if (hedef) return `href="${hedef}"`; }
+    if (/^https?:\/\//.test(d) && !/konkordatotakip\.org/.test(d)) return `href="${esc(d)}" target="_blank" rel="noopener"`;
+    return tam;
+  });
+}
+
+const kurum = {
+  '@type': ['AccountingService', 'ProfessionalService'], '@id': SITE + '/#isletme', name: `${AD} | ${UNVAN}`, url: SITE + '/',
+  telephone: '+905347163203', email: EPOSTA, areaServed: ['Tarsus', 'Mersin', 'Adana', 'Türkiye'],
+  address: { '@type': 'PostalAddress', streetAddress: 'Anıt Mah., Necip Fazıl Kısakürek Cad.', addressLocality: 'Tarsus', addressRegion: 'Mersin', addressCountry: 'TR' },
+  founder: { '@id': SITE + '/#kisi' }
+};
+const kisi = { '@type': 'Person', '@id': SITE + '/#kisi', name: AD, jobTitle: 'Serbest Muhasebeci Mali Müşavir, Konkordato Komiseri, Bilirkişi', worksFor: { '@id': SITE + '/#isletme' }, url: SITE + (hakkinda ? yaziYolu(hakkinda) : '/') };
+const jsonLd = (o) => `<script type="application/ld+json">${JSON.stringify(o).replace(/</g, '\\u003c')}</script>`;
+
+function bas({ baslik, aciklama, yol, ld, tur = 'website' }) {
+  return `<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${esc(baslik)}</title>
+<meta name="description" content="${esc(aciklama)}">
+<link rel="canonical" href="${SITE}${yol}">
+<meta property="og:type" content="${tur}">
+<meta property="og:title" content="${esc(baslik)}">
+<meta property="og:description" content="${esc(aciklama)}">
+<meta property="og:url" content="${SITE}${yol}">
+<meta property="og:locale" content="tr_TR">
+<meta name="theme-color" content="#efe9df">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://api.fontshare.com" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://api.fontshare.com/v2/css?f[]=sentient@300,400&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/site.css?v=${SURUM}">
+${jsonLd(ld)}
+</head>
+<body>
+<a class="atla" href="#icerik">İçeriğe geç</a>
+<header class="ust">
+  <div class="container ust-ic">
+    <a class="imza" href="/"><span class="imza-ad">${AD}</span><span class="imza-is">${UNVAN}</span></a>
+    <nav class="ust-nav" aria-label="Ana menü">
+      <a href="/#rehberler">Rehberler</a>
+      ${hakkinda ? `<a href="${yaziYolu(hakkinda)}">Hakkında</a>` : ''}
+      <a class="ust-tel" href="${TEL_URL}">${TEL}</a>
+      <a class="dugme dugme-kucuk" href="/#iletisim">Görüşme talep et</a>
+    </nav>
+  </div>
+</header>
+<main id="icerik">
+`;
+}
+
+function son() {
+  return `</main>
+<footer class="alt">
+  <div class="container">
+    <p class="alt-ad">${AD}</p>
+    <div class="alt-satir">
+      <p>${UNVAN}<br>Serbest muhasebeci mali müşavir, konkordato komiseri, bilirkişi</p>
+      <p><a href="${TEL_URL}">${TEL}</a><br><a href="mailto:${EPOSTA}">${EPOSTA}</a><br><a href="mailto:${EPOSTA_2}">${EPOSTA_2}</a></p>
+      <p>${ADRES}</p>
+      <nav aria-label="Alt menü"><a href="/#rehberler">Rehberler</a><br>${hakkinda ? `<a href="${yaziYolu(hakkinda)}">Hakkında</a><br>` : ''}<a href="/#iletisim">İletişim</a></nav>
+    </div>
+    <p class="alt-not">Bu sitedeki yazılar genel bilgilendirme amaçlıdır; hukuki görüş ya da sonuç garantisi değildir. Somut bir dosyanın sonucu yürürlükteki mevzuata ve ilgili mahkemeye bağlıdır. Hukuki başvuru ve temsil avukat tarafından yürütülür.</p>
+  </div>
+</footer>
+<script src="/js/form.js?v=${SURUM}" defer></script>
+</body>
+</html>
+`;
+}
+
+const formKart = (baslik) => `
+<form class="kart form" id="gorusme-formu" action="/api/gorusme" method="post" novalidate>
+  <h3>${baslik}</h3>
+  <div class="tuzak" aria-hidden="true"><label>Bu alanı boş bırakın <input name="web" tabindex="-1" autocomplete="off"></label></div>
+  <label class="alan"><span>Adınız soyadınız</span><input name="ad" autocomplete="name" required></label>
+  <label class="alan"><span>Telefon</span><input name="telefon" type="tel" autocomplete="tel" inputmode="tel" required></label>
+  <label class="alan"><span>E-posta (isteğe bağlı)</span><input name="eposta" type="email" autocomplete="email"></label>
+  <label class="alan"><span>Kısaca durumunuz</span><textarea name="mesaj" rows="3" required placeholder="İşletmenin faaliyeti, borçların yaklaşık durumu, ne zaman görüşmek istediğiniz"></textarea></label>
+  <p class="form-not">Belge ya da gizli ticari kayıt göndermeyin; ilk görüşmede kısaca özetlemeniz yeterli.</p>
+  <button class="dugme" type="submit">Görüşme talebini gönder</button>
+  <p class="form-durum" role="status" aria-live="polite"></p>
+</form>`;
+
+/* ---------- Ana sayfa ---------- */
+const dizin = rehberler.map((y, i) => `
+      <li><a class="dizin-satir" href="${yaziYolu(y)}"><span class="dizin-no">${String(i + 1).padStart(2, '0')}</span><span class="dizin-ad">${esc(y.kisa)}</span><span class="dizin-sure">${okuma(y.html)} dk</span></a></li>`).join('');
+
+const ONERILER = [
+  ['Önünüzdeki 13 haftayı görün', 'Her hafta eldeki bakiyeyi, kesin tahsilatları ve vadesi gelen ödemeleri aynı tabloda gösterin.'],
+  ['Nakit açığını rakamla ölçün', 'Sonraki hafta beklenen bir ödemeyi bu haftanın parası olarak saymayın.'],
+  ['Borçları ve teminatları tek listede toplayın', 'Her alacaklı için tutar, vade, teminat ve güncelleme tarihi.'],
+  ['Mali belgeleri güncelleyin', 'Mizan, banka ekstreleri, vadesi geçen alacak ve borçlar, stok ve teminat listesi.'],
+  ['Seçeneklerinizi erken değerlendirin', 'Vade değişikliği, gider, tahsilat ve konkordato seçeneklerinin etkisini karşılaştırın.']
+];
+
+const anasayfa = bas({
+  baslik: `Konkordato Danışmanlığı | ${AD}, Tarsus, Mersin, Adana`,
+  aciklama: 'SMMM ve konkordato komiseri Mehmet Salih Şahbaz: konkordato öncesi mali hazırlık, nakit akışı, ön proje ve belge desteği. Tarsus, Mersin, Adana ve Türkiye geneli.',
+  yol: '/',
+  ld: { '@context': 'https://schema.org', '@graph': [kurum, kisi, { '@type': 'WebSite', '@id': SITE + '/#site', url: SITE + '/', name: `${AD} | ${UNVAN}`, inLanguage: 'tr-TR', publisher: { '@id': SITE + '/#isletme' } }] }
+}) + `
+<section class="giris" aria-labelledby="giris-baslik">
+  <div class="container giris-izgara">
+    <div class="giris-metin">
+      <h1 id="giris-baslik">Nakit sıkışınca önce rakamları görün.</h1>
+      <p class="lead">Konkordato öncesi mali hazırlık, komiserlik ve bilirkişilik; Tarsus, Mersin, Adana.</p>
+      <div class="eylemler">
+        <a class="dugme" href="${TEL_URL}">Hemen ara: ${TEL}</a>
+        <a class="cizgili" href="${WA_URL}" target="_blank" rel="noopener">WhatsApp'tan yazın</a>
+      </div>
+    </div>
+    <figure class="kart hesap" aria-labelledby="hesap-baslik">
+      <p class="hesap-ust" id="hesap-baslik">Bu haftanın hesabı</p>
+      <table>
+        <tbody>
+          <tr><th scope="row">Kesin ödemeler</th><td class="num">600.000 TL</td></tr>
+          <tr><th scope="row">Kesin tahsilat</th><td class="num">400.000 TL</td></tr>
+          <tr class="hesap-fark"><th scope="row">Fark</th><td class="num">200.000 TL</td></tr>
+        </tbody>
+      </table>
+      <figcaption>Sonraki haftanın tahsilatı bu haftanın parası sayılmaz. Açık birkaç hafta sürüyorsa seçenekleri erken konuşmak gerekir.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="bolum" id="rehberler" aria-labelledby="rehber-baslik">
+  <div class="container">
+    <div class="bolum-bas">
+      <h2 id="rehber-baslik">Konkordato rehberleri</h2>
+      <p class="lead">Başvurudan mühlete, belgelerden nakit planına: işletme sahibi için sade anlatım.</p>
+    </div>
+    <ol class="dizin">${dizin}
+    </ol>
+  </div>
+</section>
+
+<section class="bolum bolum-kagit" aria-labelledby="nedir-baslik">
+  <div class="container nedir">
+    <h2 id="nedir-baslik" class="visually-hidden">Konkordato nedir?</h2>
+    <p class="aciklama">Konkordato, vadesi gelen borçlarını ödeyemeyen ya da ödeyememe tehlikesi yaşayan borçlunun, borçlarını bir ödeme planıyla karşılamak için mahkemeden istediği yoldur.</p>
+    <p class="ilk-harf">2004 sayılı İcra ve İflas Kanunu'nun 285. maddesi bu imkânı tanır; mühlet ve tasdik hakkında mahkeme karar verir. Mühletin takip ve işlemlere etkisi kanundaki koşullara ve istisnalara bağlıdır. Amaç yalnızca mühlet almak değil, işletmeyi ayakta tutacak gerçekçi bir plan kurmaktır.</p>
+  </div>
+</section>
+
+<section class="bolum" aria-labelledby="hizmet-baslik">
+  <div class="container hizmet">
+    <div class="bolum-bas">
+      <h2 id="hizmet-baslik">Ne yapıyoruz?</h2>
+      <p class="lead">Adalet Bakanlığı konkordato komiserleri listesinde yer alan bir mali müşavir olarak süreci borçlu ve mahkeme tarafından görmüş deneyimle yürütüyoruz.</p>
+    </div>
+    <ul class="hizmet-liste">
+      <li><h3>Konkordato danışmanlığı</h3><p>Nakit akışı, borç vadeleri ve alacakların incelenmesi; ön proje, mali tablolar, alacaklı listesi ve ödeme senaryolarının hazırlanması.</p></li>
+      <li><h3>Konkordato komiserliği</h3><p>Mahkemece atanan komiser olarak süreç denetimi ve raporlama.</p></li>
+      <li><h3>Bilirkişilik ve mali müşavirlik</h3><p>Mali analiz, raporlama ve muhasebe danışmanlığı.</p></li>
+    </ul>
+    <p class="hizmet-not">Hukuki başvuru ve temsil avukat tarafından yürütülür; kararlar mahkemeye aittir.</p>
+  </div>
+</section>
+
+<section class="bolum bolum-kagit" aria-labelledby="oneri-baslik">
+  <div class="container">
+    <div class="bolum-bas">
+      <h2 id="oneri-baslik">Nakit sıkışınca ilk beş adım</h2>
+    </div>
+    <ol class="adimlar">
+${ONERILER.map(([b, a], i) => `      <li><span class="adim-no">${i + 1}</span><h3>${b}</h3><p>${a}</p></li>`).join('\n')}
+    </ol>
+  </div>
+</section>
+
+<section class="bolum" aria-labelledby="basin-baslik">
+  <div class="container basin">
+    <h2 id="basin-baslik">Basında</h2>
+    <ul class="basin-liste">
+      <li><a href="https://www.5ocakgazetesi.com/mehmet-salih-sahbazdan-konkordatonun-tanimi-dokunulmazlik" target="_blank" rel="noopener"><span class="basin-ad">Mehmet Salih Şahbaz'dan konkordatonun tanımı: "Dokunulmazlık"</span><span class="basin-kaynak">5 Ocak Gazetesi, 29 Mayıs 2024</span></a></li>
+      <li><a href="https://www.5ocakgazetesi.com/koronavirus-etkisi-sizi-muhtemel-iflasa-mi" target="_blank" rel="noopener"><span class="basin-ad">Koronavirüs etkisi sizi muhtemel iflasa mı?</span><span class="basin-kaynak">5 Ocak Gazetesi, 3 Haziran 2020</span></a></li>
+    </ul>
+  </div>
+</section>
+
+<section class="bolum iletisim" id="iletisim" aria-labelledby="iletisim-baslik">
+  <div class="container iletisim-izgara">
+    <div>
+      <h2 id="iletisim-baslik">Ödeme takviminizi birlikte değerlendirelim</h2>
+      <ul class="kanal">
+        <li><span>Telefon</span><a href="${TEL_URL}">${TEL}</a></li>
+        <li><span>WhatsApp</span><a href="${WA_URL}" target="_blank" rel="noopener">${TEL}</a></li>
+        <li><span>E-posta</span><a href="mailto:${EPOSTA}">${EPOSTA}</a></li>
+        <li><span>Adres</span>${ADRES}</li>
+      </ul>
+    </div>
+    ${formKart('Görüşme talebi')}
+  </div>
+</section>
+` + son();
+
+/* ---------- Yazı sayfaları ---------- */
+const yaziSayfasi = (y) => {
+  const yol = yaziYolu(y);
+  const digerleri = rehberler.filter((x) => x !== y).slice(0, 3);
+  const aciklama = kisalt(y.aciklama || y.html.replace(/<[^>]+>/g, ' '));
+  return bas({
+    baslik: `${y.kisa} | ${AD}`,
+    aciklama, yol, tur: 'article',
+    ld: { '@context': 'https://schema.org', '@graph': [
+      { '@type': 'BlogPosting', '@id': SITE + yol + '#yazi', headline: y.kisa, description: aciklama, datePublished: y.tarih, dateModified: y.tarih, inLanguage: 'tr-TR', mainEntityOfPage: SITE + yol, author: { '@id': SITE + '/#kisi' }, publisher: { '@id': SITE + '/#isletme' } },
+      { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Ana sayfa', item: SITE + '/' }, { '@type': 'ListItem', position: 2, name: 'Rehberler', item: SITE + '/#rehberler' }, { '@type': 'ListItem', position: 3, name: y.kisa }] },
+      kurum, kisi] }
+  }) + `
+<article class="yazi">
+  <div class="container yazi-ic">
+    <nav class="yol" aria-label="Sayfa yolu"><a href="/">Ana sayfa</a> <span aria-hidden="true">/</span> <a href="/#rehberler">Rehberler</a></nav>
+    <h1>${esc(y.kisa)}</h1>
+    <p class="yazi-bilgi"><time datetime="${y.tarih}">${tarih(y.tarih)}</time>, ${okuma(y.html)} dakikalık okuma, ${AD}</p>
+    <div class="govde">
+${baglantilariCevir(y.html)}
+    </div>
+    <p class="yazi-not">Bu yazı genel bilgilendirme amaçlıdır. Tek başına hukuki görüş, konkordato başvurusuna uygunluk değerlendirmesi veya sonuç garantisi değildir.</p>
+  </div>
+</article>
+<section class="bolum bolum-kagit" aria-labelledby="diger-baslik">
+  <div class="container">
+    <div class="bolum-bas"><h2 id="diger-baslik">Diğer rehberler</h2></div>
+    <ol class="dizin">${digerleri.map((x) => `
+      <li><a class="dizin-satir" href="${yaziYolu(x)}"><span class="dizin-ad">${esc(x.kisa)}</span><span class="dizin-sure">${okuma(x.html)} dk</span></a></li>`).join('')}
+    </ol>
+  </div>
+</section>
+<section class="bolum iletisim" id="iletisim" aria-labelledby="iletisim-baslik">
+  <div class="container iletisim-izgara">
+    <div>
+      <h2 id="iletisim-baslik">Durumunuzu birlikte değerlendirelim</h2>
+      <ul class="kanal">
+        <li><span>Telefon</span><a href="${TEL_URL}">${TEL}</a></li>
+        <li><span>WhatsApp</span><a href="${WA_URL}" target="_blank" rel="noopener">${TEL}</a></li>
+        <li><span>E-posta</span><a href="mailto:${EPOSTA}">${EPOSTA}</a></li>
+      </ul>
+    </div>
+    ${formKart('Görüşme talebi')}
+  </div>
+</section>
+` + son();
+};
+
+const bulunamadi = bas({ baslik: `Sayfa bulunamadı | ${AD}`, aciklama: 'Aradığınız sayfa bulunamadı.', yol: '/404.html', ld: { '@context': 'https://schema.org', '@graph': [kurum] } })
+  .replace('<meta name="description"', '<meta name="robots" content="noindex">\n<meta name="description"') + `
+<section class="bolum">
+  <div class="container">
+    <h1>Bu adreste bir sayfa yok.</h1>
+    <p class="lead">Rehberlerden ya da iletişim bilgilerinden devam edebilirsiniz.</p>
+    <div class="eylemler"><a class="dugme" href="/">Ana sayfa</a><a class="cizgili" href="/#rehberler">Rehberler</a></div>
+  </div>
+</section>
+` + son();
+
+/* ---------- Yaz ---------- */
+const yaz = (yol, metin) => { const h = join(CIKTI, yol); mkdirSync(dirname(h), { recursive: true }); writeFileSync(h, metin); };
+yaz('index.html', anasayfa);
+yazilar.forEach((y) => yaz(yaziYolu(y).slice(1), yaziSayfasi(y)));
+yaz('404.html', bulunamadi);
+for (const f of ['tokens.css', 'base.css']) { mkdirSync(join(CIKTI, 'css'), { recursive: true }); copyFileSync(join(KOK, f), join(CIKTI, 'css', f)); }
+copyFileSync(join(KOK, 'sayfa.css'), join(CIKTI, 'css', 'site.css'));
+mkdirSync(join(CIKTI, 'js'), { recursive: true });
+copyFileSync(join(KOK, 'form.js'), join(CIKTI, 'js', 'form.js'));
+yaz('favicon.svg', '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" fill="#efe9df"/><text x="16" y="22" text-anchor="middle" font-family="Georgia,serif" font-size="17" fill="#2b2118">MŞ</text></svg>\n');
+const bugun = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Istanbul' }).format(new Date());
+const adresler = [['/', bugun], ...yazilar.map((y) => [yaziYolu(y), y.tarih])];
+yaz('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${adresler.map(([u, t]) => `<url><loc>${SITE}${u}</loc><lastmod>${t}</lastmod></url>`).join('\n')}\n</urlset>\n`);
+yaz('robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${SITE}/sitemap.xml\n`);
+yaz('llms.txt', [`# ${AD} | ${UNVAN}`, '', '> Serbest muhasebeci mali müşavir, konkordato komiseri ve bilirkişi. Tarsus, Mersin, Adana ve Türkiye genelinde işletmelere konkordato öncesi mali hazırlık, nakit akışı planlaması, ön proje ve belge desteği.', '',
+  `İletişim: ${TEL}, ${EPOSTA}, ${ADRES}.`, '', '## Rehberler', '', ...rehberler.map((y) => `- [${y.kisa}](${SITE}${yaziYolu(y)}): ${kisalt(y.aciklama || '', 180)}`), '',
+  '## Diğer', '', hakkinda ? `- [Hakkında](${SITE}${yaziYolu(hakkinda)})` : '', `- [İletişim](${SITE}/#iletisim)`, ''].join('\n'));
+writeFileSync(join(KOK, 'yonlendirmeler.json'), JSON.stringify(Object.fromEntries(yazilar.map((y) => ['/g-nderi/' + y.wixSlug, yaziYolu(y)])), null, 1) + '\n');
+console.log(JSON.stringify({ sayfa: yazilar.length + 2, yazilar: yazilar.map((y) => y.slug) }, null, 1));
