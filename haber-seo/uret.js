@@ -557,7 +557,7 @@
     var url = SITE + konuYolu(k.id);
     var liste = konuYazilari(k, hepsi);
     var son = liste[0];
-    var sonGelisme = son ? '<div class="yazi" style="grid-column:1/-1"><h2>Son gelişme (' + esc(tarih(son.tarih)) + ')</h2><p><a href="' + yaziYolu(son) + '"><b>' + esc(son.baslik) + '</b></a></p><p>' + esc(son.ozet) + '</p></div>' : '';
+    var sonGelisme = son ? '<div class="son-gelisme"><h2>Son gelişme (' + esc(tarih(son.tarih)) + ')</h2><p><a href="' + yaziYolu(son) + '"><b>' + esc(son.baslik) + '</b></a></p><p>' + esc(son.ozet) + '</p></div>' : '';
     var digerKonular = KONULAR.filter(function (x) { return x.id !== k.id; }).map(function (x) { return '<a href="' + konuYolu(x.id) + '">' + esc(x.ad) + '</a>'; }).join(' · ');
     var ic = sonGelisme +
       '<div style="grid-column:1/-1"><h2>Bu konudaki bütün yazılar (' + liste.length + ')</h2><div class="haber-izgara diger">' + (yaziListesi(liste) || '<p class="yer-tutucu">Bu konuda henüz yazı yok.</p>') + '</div></div>' +
@@ -588,7 +588,7 @@
     var bag = [];
     KONULAR.forEach(function (k) { if (konuYazilari(k, [y]).length) bag.push('<a href="' + konuYolu(k.id) + '">' + esc(k.ad) + ': bu konudaki bütün yazılar</a>'); });
     urunListesi(bo).forEach(function (u) { if (u.yazi.test(y.baslik)) bag.push('<a href="' + urunYolu(u.id) + '">Güncel ' + esc(u.ad.toLocaleLowerCase('tr')) + ' fiyatı</a>'); });
-    return bag.length ? '<p class="konu-bag" style="margin:1.5em 0;padding:.8em 1em;border-left:3px solid currentColor">' + bag.join('<br>') + '</p>' : '';
+    return bag.length ? '<p class="konu-bag">' + bag.join('<br>') + '</p>' : '';
   }
 
   /* Olmayan adres için sayfa (Cloudflare Pages 404 koduyla gösterir). Dizine girmez. */
@@ -609,6 +609,21 @@
     html = kabiDoldur(html, 'kat-liste', ic);
     html = kabiDoldur(html, 'guncel', '');
     return html;
+  }
+
+  /* Sayfa başındaki piyasa bandı: her ürünün (pamukta kütlü) bütün borsalardaki en düşük-en yüksek fiyatı. */
+  function piyasaBandi(bo) {
+    var ogeler = urunListesi(bo).map(function (u) {
+      var re = (u.gruplar && u.gruplar[0].re) || /./;
+      var d = [];
+      urunSatirlari(u, bo).forEach(function (r) { if (re.test(r.s.urun)) [r.s.enAz, r.s.enCok].forEach(function (v) { var n = sayi(v); if (n != null && n > 0) d.push(n); }); });
+      if (!d.length) return '';
+      var en = Math.min.apply(null, d), ust = Math.max.apply(null, d);
+      var ad = u.gruplar ? u.gruplar[0].ad.charAt(0).toLocaleUpperCase('tr') + u.gruplar[0].ad.slice(1) : u.ad;
+      return '<li><a href="' + urunYolu(u.id) + '">' + esc(ad) + ' <b>' + tlYaz(en) + (ust > en ? '–' + tlYaz(ust) : '') + '</b></a></li>';
+    }).filter(Boolean);
+    if (!ogeler.length) return '';
+    return ogeler.join('') + '<li class="not">TL/kg · ' + esc(tarih(bo.guncelleme)) + '</li>';
   }
 
   function arsivSayfasi(sablon, hepsi, bugun, guncelleme) {
@@ -810,6 +825,16 @@
     cikti['haber/rss.xml'] = rss(hepsi, icerik.guncelleme);
     cikti['haber/haber-haritasi.xml'] = haberHaritasi(hepsi, bugun);
     cikti[INDEXNOW_ANAHTAR + '.txt'] = INDEXNOW_ANAHTAR;
+    var bant = icerik.borsa ? piyasaBandi(icerik.borsa) : '';
+    Object.keys(cikti).forEach(function (yol) {
+      if (/\.html$/.test(yol) && cikti[yol].indexOf('id="piyasa-bant"') >= 0) cikti[yol] = kabiDoldur(cikti[yol], 'piyasa-bant', bant);
+      /* Menüde bulunulan bölümü işaretle (yalnızca üstteki Bölümler menüsünde). */
+      var m = /<nav class="menu" aria-label="Bölümler">[\s\S]*?<\/nav>/.exec(cikti[yol] || '');
+      if (m && /\.html$/.test(yol)) {
+        var menu = m[0].replace(/ aria-current="page"/g, '').split('<a href="/' + yol + '">').join('<a href="/' + yol + '" aria-current="page">');
+        cikti[yol] = cikti[yol].slice(0, m.index) + menu + cikti[yol].slice(m.index + m[0].length);
+      }
+    });
     return { dosyalar: cikti, indexNow: { anahtar: INDEXNOW_ANAHTAR, adresler: siteHaritasi(hepsi, icerik.borsa).trim().split('\n') }, ozet: { yazi: hepsi.length, kategori: Object.keys(KATAD).length, dosya: Object.keys(cikti).length, surum: surum } };
   }
 
