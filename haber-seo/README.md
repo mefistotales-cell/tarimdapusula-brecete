@@ -13,11 +13,8 @@
 | `index.html`, `arsiv.html` | Manşet, son yazılar, köşe yazıları ve arşiv listesi ham HTML'de; ana sayfada `NewsMediaOrganization` + `WebSite` JSON-LD. Betikler yine çalışır ve listeyi tazeler |
 | `borsa/<urun>.html` | Mısır, pamuk, buğday ve arpa için ayrı fiyat sayfası ("mısır fiyatı" gibi aramalar). İlk cümle aralığı söyler; tabloda borsa, sınıf, en düşük, en yüksek, ortalama ve kaynak. Fiyatı olmayan ürüne sayfa açılmaz |
 | `konu/<id>.html` | Konu sayfaları (borç yapılandırma, narenciye, hayvancılık, destek ödemeleri): başlığa göre eşleşen bütün yazılar, en üstte son gelişme. Yazıların altında konu ve ürün sayfalarına bağlantı kutusu durur. Konular `uret.js` içindeki `KONULAR` listesinde |
-<<<<<<< HEAD
 | `404.html` | Olmayan adres için sayfa (dizine girmez). Cloudflare Pages'te 404 koduyla gösterilir |
 | `sitemap.xml`, `robots.txt` | Gerçek XML site haritası (son değişiklik tarihleriyle) ve robots dosyası. Wix bunları yok sayar; Cloudflare Pages'e geçişte (`yayin/README.md`) kullanılır |
-=======
->>>>>>> 35f319024c35b9f6798b99c1e878e4e41840f21e
 | `haber/statik.js` | Sabit sayfası olan yazı ve kategorilerin listesi |
 | `haber/{anasayfa,arsiv,kategori,yazi}.js` | Bağlantıları sabit adrese çevirir. `yazi.html?id=…` ve `kategori.html?id=…` adresleri sabit sayfaya yönlenir. Sabit sayfası henüz üretilmemiş yazı eski adresinde açılmaya devam eder |
 | `haber/yazilar-sitemap.txt` | Site haritası (robots.txt bu dosyayı gösterir). Wix, yüklenen `.xml` site haritalarını sunmuyor; `.txt` sunuluyor |
