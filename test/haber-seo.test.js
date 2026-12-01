@@ -309,3 +309,23 @@ test('destek konusu sayfasında yattı mı / ne kadar kutusu resmi kaynaklıdır
   assert.match(s, /367 lira/);
   assert.doesNotMatch(s, /Mustafa/);
 });
+
+test('ana sayfa hatırlatması yalnız son gününde çıkar, ertesi gün kalkar, yeniden üretim tek kutu bırakır', () => {
+  const sablon = dosyalar['index.html'].replace('</body>', '<main></main></body>');
+  const girdi = { icerik, dosyalar: Object.assign({}, dosyalar, { 'index.html': sablon }) };
+  const bugun = uret(Object.assign({}, girdi, { bugun: '2026-12-01' })).dosyalar['index.html'];
+  assert.match(bugun, /id="hayvancilik-destek-2026-1"/);
+  assert.match(bugun, /data-son-gun="2026-12-01"/);
+  assert.match(bugun, /href="\/yazi\/2026-11-30-rehber-hayvancilik-destekleri-2026\.html"/);
+  assert.match(bugun, /1 Aralık 2026 mesai bitiminde kapanıyor/);
+  assert.match(bugun, /<!-- ana-sayfa-hatirlatma -->/);
+  assert.ok(bugun.indexOf('id="hayvancilik-destek-2026-1"') < bugun.indexOf('<main>'), 'kutu main\'den önce');
+  const yeniden = uret(Object.assign({}, girdi, { dosyalar: Object.assign({}, girdi.dosyalar, { 'index.html': bugun }), bugun: '2026-12-01' })).dosyalar['index.html'];
+  assert.strictEqual((yeniden.match(/id="hayvancilik-destek-2026-1"/g) || []).length, 1);
+  assert.strictEqual(yeniden, bugun);
+  const ertesi = uret(Object.assign({}, girdi, { dosyalar: Object.assign({}, girdi.dosyalar, { 'index.html': bugun }), bugun: '2026-12-02' })).dosyalar['index.html'];
+  assert.doesNotMatch(ertesi, /id="hayvancilik-destek-2026-1"/);
+  assert.doesNotMatch(ertesi, /ana-sayfa-hatirlatma/);
+  const once = uret(Object.assign({}, girdi, { bugun: '2026-11-29' })).dosyalar['index.html'];
+  assert.doesNotMatch(once, /id="hayvancilik-destek-2026-1"/);
+});

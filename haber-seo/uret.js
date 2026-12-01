@@ -58,6 +58,21 @@
     { id: '2026-11-26-tmo-urun-bedeli-ne-zaman-odenir', soru: 'TMO ürün bedeli ne zaman yatar?' }
   ];
   var ISARET_SSS = 'sik-sorulanlar';
+  var ISARET_HATIRLATMA = 'ana-sayfa-hatirlatma';
+  /* Ana sayfadaki süreli kutular. sonGun, üretimin İstanbul tarihiyle karşılaştırılır (o gün dahil).
+   * Süresi biteni bu listeden silmek yeter; bir sonraki üretimde kutu kalkar.
+   * 2 Aralık'tan itibaren üreteç kutuyu koymaz. Yayımlanmış kutu, data-son-gun dolunca
+   * tarayıcıda da gizlenir (yeniden yayımlama beklenmeden). */
+  var ANA_SAYFA_HATIRLATMALAR = [
+    {
+      sonGun: '2026-12-01',
+      id: 'hayvancilik-destek-2026-1',
+      yaziId: '2026-11-30-rehber-hayvancilik-destekleri-2026',
+      etiket: 'Son gün',
+      metin: "2026 yılı birinci dönem buzağı, malak, kuzu ve oğlak (büyükbaş ve küçükbaş) destek başvuruları bugün, 1 Aralık 2026 mesai bitiminde kapanıyor. Birlik üyeleri birliğe, birliği olmayanlar il veya ilçe tarım müdürlüğüne başvurur; küçükbaşta başvuru yetiştirici birliğine yapılır.",
+      bag: 'Şartlar ve başvuru yeri'
+    }
+  ];
   /* YouTube videosu konusu aynı olan yazıya gömülür (yazının kendi video alanı boşsa).
    * Eşleşmeler başlık ve yazı içeriği karşılaştırılarak, yalnızca konusu açıkça örtüşen çiftler için yapıldı.
    * dikey: YouTube Shorts (kapak görseli 1080x1920). */
@@ -471,8 +486,37 @@
         'description': 'Tarımdaki sorunları ve hayata geçmesi gereken konuları kaynağıyla yazan bağımsız tarım yayını. Tarsus, Mersin.' }
     ] };
     html = basaEkle(html, sosyalMeta({ url: SITE + '/' }) + '\n' + jsonLd(ld));
+    html = anaSayfaHatirlatma(html, bugun);
     return html;
   }
+
+  /* Ana sayfada, künyenin hemen altında süreli hatırlatma. Önceki çalıştırmanın
+   * işaretli bloğu silinir; bugün listede ve son günü geçmemişse yeniden yazılır. */
+  function anaSayfaHatirlatma(html, bugun) {
+    html = html.replace(new RegExp('<!-- ' + ISARET_HATIRLATMA + ' -->[\\s\\S]*?<!-- /' + ISARET_HATIRLATMA + ' -->\\n?', 'g'), '');
+    var liste = ANA_SAYFA_HATIRLATMALAR.filter(function (h) { return h.sonGun && bugun === h.sonGun; });
+    if (!liste.length) return html;
+    var kutular = liste.map(function (h) {
+      var href = yaziYolu({ id: h.yaziId });
+      return '<aside class="hatirlatma" id="' + esc(h.id) + '" data-son-gun="' + esc(h.sonGun) + '" role="region" aria-label="' + esc(h.etiket) + '">' +
+        '<div class="kap">' +
+        '<style>' +
+        '.hatirlatma{background:var(--kagit-2);border-top:1px solid var(--cizgi);border-bottom:3px solid var(--kiremit);padding-block:var(--b4) var(--b5)}' +
+        '.hatirlatma p{font:500 1rem/1.5 var(--f-arayuz);max-width:54rem}' +
+        '.hatirlatma strong{color:var(--kiremit);font:700 0.875rem/1.3 var(--f-arayuz);margin-right:0.35rem}' +
+        '.hatirlatma a{color:var(--yesil);font-weight:700}' +
+        '</style>' +
+        '<p><strong>' + esc(h.etiket) + '.</strong> ' + esc(h.metin) + ' <a href="' + href + '">' + esc(h.bag) + '</a></p>' +
+        '</div></aside>';
+    }).join('');
+    var betik = '<script>(function(){var k=document.querySelectorAll(".hatirlatma[data-son-gun]");if(!k.length)return;var b=new Intl.DateTimeFormat("en-CA",{timeZone:"Europe/Istanbul",year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date());for(var i=0;i<k.length;i++){if(b>k[i].getAttribute("data-son-gun"))k[i].setAttribute("hidden","");}})();</script>';
+    var bolum = '<!-- ' + ISARET_HATIRLATMA + ' -->\n' + kutular + betik + '\n<!-- /' + ISARET_HATIRLATMA + ' -->\n';
+    var hedef = html.search(/<main\b/);
+    if (hedef < 0) hedef = html.search(/<section class="giris/);
+    if (hedef < 0) return html;
+    return html.slice(0, hedef) + bolum + html.slice(hedef);
+  }
+
 
   /* Ana sayfada borsa bölümünden önce "Çiftçinin sık sorduğu" kutusu. Betikler bu bölüme dokunmaz.
    * Önceki çalıştırmanın eklediği kutu işaretlerinden bulunup yenisiyle değiştirilir. */
