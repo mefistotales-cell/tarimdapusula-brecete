@@ -4,7 +4,7 @@
     {
       "kod": "kir-dugunu",
       "ad": "Yörük Çeyizi",
-      "kisa": "Karakılçık başağı, pamuk dalı ve lagurus.",
+      "kisa": "Karakılçık başağı, pamuk dalı, lagurus ve kuru papatya; yün püsküllü kilim kurdeleyle.",
       "birim": "buket",
       "foto": "kir-dugunu.jpg",
       "alt": "Yörük Çeyizi için örnek görsel",
@@ -30,7 +30,7 @@
     {
       "kod": "pampas-gelin",
       "ad": "Gelin Atı",
-      "kisa": "Pampas tüyü, pamuk dalı ve lagurus; büyük, kabarık, krem tonlar.",
+      "kisa": "Pampas, pamuk, lagurus ve mersin dalı; beyaz kurdele ve püskül.",
       "birim": "buket",
       "foto": "pampas-gelin.jpg",
       "alt": "Gelin Atı için örnek görsel",
@@ -57,7 +57,7 @@
       "kod": "narlikuyu",
       "ad": "Söz Şerbeti",
       "odak": "Söz ve nişan masası.",
-      "kisa": "Kurutulmuş küçük narlar, başak ve pamuk.",
+      "kisa": "Kurutulmuş nar, başak, pamuk ve mersin yaprağı.",
       "birim": "buket",
       "ornek": true,
       "alt": "Söz Şerbeti için örnek görsel",
@@ -74,7 +74,7 @@
     {
       "kod": "nikah-hatirasi",
       "ad": "Halay Sonu",
-      "kisa": "Küçük cam şişelerde başak ve lagurus; davetliye hediye, masa süsü.",
+      "kisa": "Küçük cam şişelerde başak, lagurus ve susam sapı.",
       "birim": "şişe",
       "hikaye": "Düğünden dönerken cebinde kalan şeker bir hafta sonra unutulur; ama bir avuç başak unutulmaz. Halay Sonu, avuç içine sığan küçük cam şişelerde birkaç başak ve bir lagurustur, ağzı keten iple bağlanır. Davetli masadan alır, evine götürür, bir rafa koyar. Yıllar sonra tozunu alırken kimin düğünü olduğunu, o gece hangi türkünün çaldığını hatırlar. Adı, davul zurna susup halay dağıldıktan sonra cebinde bir hatırayla eve dönmekten gelir.",
       "secenekler": [
@@ -98,7 +98,7 @@
     {
       "kod": "pamuk-bulutu",
       "ad": "Hıdrellez",
-      "kisa": "Sofranın üstüne asılan pamuk ve pampas bulutu; düğün ve davet süslemesi.",
+      "kisa": "Pamuk, pampas, lagurus ve kuru gül goncası; dilek kurdeleleriyle asma süsleme.",
       "birim": "süsleme",
       "hikaye": "Köy düğünlerinde sofra en gölgeli ağacın altına kurulur; ceviz yaprakları hışırdar, uzun masaya herkes sığar. Hıdrellez o ağacın dallarına pamuk ve pampastan hafif bir bulut asar. Akşam ışıkları yanınca bulut ısınır, sofradakilerin başı üstünde Çukurova'nın beyazı durur. Davet uzar, sohbet uzar; kimse kalkmak istemez. Adını, baharda dileklerin bir ağacın dallarına bağlandığı Hıdrellez gecesinden alır.",
       "secenekler": [
@@ -117,7 +117,7 @@
     {
       "kod": "kina-tepsisi",
       "ad": "Kınalı Kuzu",
-      "kisa": "Kına gecesi tepsisi için başak, pamuk ve kırmızı kurdeleli süsleme.",
+      "kisa": "Kına dalı, başak, pamuk, kuru nar ve kırmızı kurdele.",
       "birim": "süsleme",
       "hikaye": "Kına gecesinde ışıklar kısılır, tepsi ortaya gelir, mumlar yanar ve o türkü başlar; kimse gözyaşını tutamaz. Kınalı Kuzu tepsinin kenarını başak, pamuk ve kırmızı kurdeleyle sarar. Başak bereket, pamuk temiz bir başlangıç, kırmızı da gelinin yanağıdır. Gece bitince başaklar ayrılır, gelinin yeni evine götürülür; o akşamdan geriye bir şey kalsın diye. Adı, kına gecelerinde gelin için söylenen türkülerdeki o sevgi sözünden gelir.",
       "secenekler": [
@@ -136,7 +136,7 @@
     {
       "kod": "hasat",
       "ad": "Irgat Sabahı",
-      "kisa": "Karakılçık başağı ve yulaf, yalnızca başaklar.",
+      "kisa": "Karakılçık başağı, arpa ve yulaf; yalnızca başaklar.",
       "birim": "buket",
       "foto": "hasat.jpg",
       "alt": "Irgat Sabahı için örnek görsel",
@@ -156,7 +156,7 @@
     {
       "kod": "beyaz-altin",
       "ad": "Cumba",
-      "kisa": "Pamuk dalı ve lagurus, beyaz ve krem tonlar.",
+      "kisa": "Pamuk dalı, lagurus ve kuru papatya; eski bir sürahide.",
       "birim": "buket",
       "foto": "beyaz-altin.jpg",
       "alt": "Cumba için örnek görsel",
@@ -176,7 +176,7 @@
     {
       "kod": "ova",
       "ad": "Gülek Boğazı",
-      "kisa": "Karakılçık başağı ve pamuk dalı, Çukurova'nın iki ürünü.",
+      "kisa": "Toros sediri dalı, çam kozalağı, başak ve pamuk; dağdan ovaya.",
       "birim": "buket",
       "foto": "ova.jpg",
       "alt": "Gülek Boğazı için örnek görsel",
@@ -196,7 +196,7 @@
     {
       "kod": "toros-esintisi",
       "ad": "Namrun",
-      "kisa": "Okaliptüs dalı, kuru keten ve lagurus; gri-yeşil, ferah.",
+      "kisa": "Sedir ve ardıç dalı, okaliptüs ve keten.",
       "birim": "buket",
       "foto": "toros-esintisi.jpg",
       "alt": "Namrun için örnek görsel",
@@ -216,7 +216,7 @@
     {
       "kod": "gece-tarlasi",
       "ad": "Lüks Lambası",
-      "kisa": "Karakılçık başağı ve süpürge darısı; koyu, modern, grafik.",
+      "kisa": "Koyu karakılçık, süpürge darısı ve kuru deve dikeni.",
       "birim": "buket",
       "foto": "gece-tarlasi.jpg",
       "alt": "Lüks Lambası için örnek görsel",
@@ -236,7 +236,7 @@
     {
       "kod": "keten-sabahi",
       "ad": "Seyhan Sabahı",
-      "kisa": "Kuru keten, yulaf başağı ve lagurus; ince, minimal, pastel.",
+      "kisa": "Seyhan kıyısından kamış püskülü, lagurus ve keten.",
       "birim": "buket",
       "foto": "keten-sabahi.jpg",
       "alt": "Seyhan Sabahı için örnek görsel",
@@ -256,7 +256,7 @@
     {
       "kod": "kundak",
       "ad": "Yörük Beşiği",
-      "kisa": "Pamuk ve lagurustan küçük sepet; yeni doğan bebek odası ve ziyaret hediyesi.",
+      "kisa": "Pamuk, lagurus ve kuru papatya; küçük hasır sepette.",
       "birim": "sepet",
       "hikaye": "Bebek ziyaretine eli boş gidilmez; biri patik örer, biri altın takar, biri de beşiğin başına bir şey bırakır. Yörük Beşiği o şeydir. Küçük bir hasır sepetin içine pamuk kozaları ve lagurusun yumuşak başları yerleştirilir. Çiçek gibi solmaz, polen dökmez. Bebek büyür, sepet rafta kalır; bir gün ona 'sen doğduğunda bu geldi' diye gösterilir. Adını, Yörüklerin çadırda iki direk arasına kurduğu salıncak beşikten alır.",
       "secenekler": [
@@ -275,7 +275,7 @@
     {
       "kod": "mektup",
       "ad": "Gurbet Mektubu",
-      "kisa": "Kraft zarfa sığan ince başak ve lagurus buketi; kargoyla gönderilen hediye.",
+      "kisa": "Başak, lagurus ve kuru zahter dalı; kraft zarfta.",
       "birim": "zarf",
       "hikaye": "Bir zamanlar postacı kapıyı çalıp 'mektubun var' derdi; zarfı açmadan önce kimden geldiğini tahmin etmeye çalışırdın. Gurbet Mektubu o heyecanı geri getirir. İnce bir başak ve lagurus demeti kraft bir zarfa yerleştirilir, yanına el yazısıyla bir not eklenir. Kapıya bir buket değil bir mektup gelir; açan kişi önce yazıyı okur, sonra tarlanın kokusunu duyar. Adı, Çukurova'dan uzaklara gidenlere yazılan, satır aralarına memleket sıkıştırılan mektuplardan gelir.",
       "secenekler": [
@@ -294,7 +294,7 @@
     {
       "kod": "uc-kardes",
       "ad": "Üçkapılı",
-      "kisa": "Üç küçük şişede tek dal başak, pamuk ve lagurus; pencere önü takımı.",
+      "kisa": "Üç şişede birer dal: başak, pamuk, kamış püskülü.",
       "birim": "takım",
       "hikaye": "Aynı evde büyüyen kardeşler birbirine hiç benzemez: biri sert, biri yumuşak, biri sessizdir; ama yan yana durunca bir bütün olurlar. Üçkapılı üç küçük şişede birer dal taşır: bir başak, bir pamuk, bir lagurus. Pencere önüne yan yana dizilir. Kardeşine, uzaktaki ablana, ilk evine çıkan kardeşine; 'hep yan yanayız' demek için. Adını Adana'nın eski mahallelerinden Üçkapılı'dan alır; üç kapı, üç dal, tek ev.",
       "secenekler": [
@@ -314,7 +314,7 @@
       "kod": "narenc",
       "ad": "Turunç Reçeli",
       "odak": "Kış ve yılbaşı; mutfak penceresi.",
-      "kisa": "Kurutulmuş portakal ve turunç dilimleri, okaliptüs ve pamuk.",
+      "kisa": "Turunç, portakal ve mandalina dilimleri, defne ve pamuk.",
       "birim": "buket",
       "ornek": true,
       "alt": "Turunç Reçeli için örnek görsel",
@@ -332,7 +332,7 @@
       "kod": "kizkalesi",
       "ad": "Kızkalesi",
       "odak": "Sahil evi ve misafir odası.",
-      "kisa": "Kuru defne ve zeytin dalları, lagurus.",
+      "kisa": "Defne, zeytin, mersin dalı ve lagurus.",
       "birim": "buket",
       "ornek": true,
       "alt": "Kızkalesi için örnek görsel",
@@ -350,7 +350,7 @@
       "kod": "hamam",
       "ad": "Peştemal",
       "odak": "Banyo, otel ve spa.",
-      "kisa": "Kurutulmuş lif kabağı, okaliptüs ve keten.",
+      "kisa": "Lif kabağı, okaliptüs ve defne.",
       "birim": "buket",
       "ornek": true,
       "alt": "Peştemal için örnek görsel",
@@ -368,7 +368,7 @@
       "kod": "seyhan",
       "ad": "Taşköprü",
       "odak": "Büyük salon, lobi ve mağaza girişi.",
-      "kisa": "Pampas, okaliptüs ve süpürge darısından boylu yer vazosu.",
+      "kisa": "Kamış püskülü, pampas, okaliptüs ve süpürge darısı; boylu yer vazosu.",
       "birim": "buket",
       "ornek": true,
       "alt": "Taşköprü için örnek görsel",
@@ -385,7 +385,7 @@
     {
       "kod": "bereket",
       "ad": "Nazarlık",
-      "kisa": "Yeni ev için başak demeti, kapı ya da duvar süsü.",
+      "kisa": "Başak, pamuk, kırmızı ip ve nazar boncuğu; kapı süsü.",
       "birim": "buket",
       "foto": "bereket.jpg",
       "alt": "Nazarlık için örnek görsel",
@@ -405,7 +405,7 @@
     {
       "kod": "sonbahar-kapisi",
       "ad": "Kozan Saçağı",
-      "kisa": "Renkli süs mısırı, karakılçık başağı ve süpürge darısı; kapı ve duvar demeti.",
+      "kisa": "Renkli süs mısırı, kırmızı biber dizisi ve başak.",
       "birim": "buket",
       "foto": "sonbahar-kapisi.jpg",
       "alt": "Kozan Saçağı için örnek görsel",
@@ -425,7 +425,7 @@
     {
       "kod": "kalebas",
       "ad": "Kalebaş",
-      "kisa": "Kurutulmuş su kabağı vazoda başak, pamuk ve pampas; tek parça masa düzeni.",
+      "kisa": "Su kabağı vazoda pamuk, başak ve keçiboynuzu.",
       "birim": "düzen",
       "hikaye": "Eski evlerde yer sofrası kurulur, herkes bağdaş kurup otururdu; ortada kurutulmuş bir su kabağı, içinde ne varsa durur. Kalebaş o kabağı yeniden ortaya getirir. Tarlada kuruyan bir su kabağının ağzı açılır, içine başak, pamuk ve pampas yerleştirilir. Her kabak farklı büyüdüğü için hiçbir Kalebaş ötekine benzemez; tıpkı her sofranın kendi hikâyesi olması gibi. Adı, tarlada yetişip kurutulan ve köy evlerinde kap olarak kullanılan su kabağından gelir.",
       "secenekler": [
@@ -444,7 +444,7 @@
     {
       "kod": "hasat-celengi",
       "ad": "Döven",
-      "kisa": "Başak, pamuk ve okaliptüsten yuvarlak kapı çelengi.",
+      "kisa": "Başak, arpa, pamuk, çam kozalağı ve keçiboynuzundan çelenk.",
       "birim": "çelenk",
       "hikaye": "Bir eve ilk girerken insan kapıya bakar: kapı ne söylüyorsa ev de onu söyler. Döven çelengi kapıya asılır ve gelen herkese aynı şeyi söyler. Başaklar bir halka boyunca dizilir, aralarına pamuk ve okaliptüs girer. Bayram sabahı gelen misafire, yılbaşı akşamı gelen komşuya, yıllar sonra eve dönen çocuğa. Adını, eskiden harmanda başakları ayıklamak için kullanılan dövenden alır.",
       "secenekler": [
@@ -464,7 +464,7 @@
       "kod": "tandir-basi",
       "ad": "Tandır Başı",
       "odak": "Mutfak duvarı, köy kahvaltısı yapan mekân.",
-      "kisa": "Kurutulmuş kırmızı biber dizisi, süs mısırı ve süpürge darısı.",
+      "kisa": "Kırmızı biber dizisi, süs mısırı ve susam sapları.",
       "birim": "buket",
       "ornek": true,
       "alt": "Tandır Başı için örnek görsel",
@@ -481,7 +481,7 @@
     {
       "kod": "pamuk",
       "ad": "Kuru pamuk dalı",
-      "kisa": "Kozası açılmış pamuk dalları, Çukurova tarlasından.",
+      "kisa": "Kozası açılmış pamuk dalları.",
       "birim": "paket",
       "secenekler": [
         {
@@ -507,7 +507,7 @@
     {
       "kod": "lagurus",
       "ad": "Lagurus (tavşan kuyruğu)",
-      "kisa": "Kabarık, yumuşak tüylü başaklar; düğün ve bebek odası süsü.",
+      "kisa": "Kabarık, yumuşak tüylü lagurus başakları.",
       "birim": "demet",
       "foto": "lagurus.jpg",
       "alt": "Tüylü lagurus başakları",
