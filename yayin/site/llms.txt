@@ -2,7 +2,7 @@
 
 > Tarımdaki sorunları ve hayata geçmesi gereken konuları kaynağıyla yazan bağımsız tarım yayını. Tarsus, Mersin merkezli; Çukurova ve Türkiye çiftçisinin destek, mevzuat, maliyet, vergi, B-Reçete, iklim ve teknoloji gündemini izler. Her haberin sonunda kaynak listesi vardır.
 
-Son güncelleme: 2026-12-01. Toplam 134 yazı. Yazıların tamamı https://www.cukurovadefteri.com/yazi/<kimlik>.html adreslerinde, düz HTML olarak durur.
+Son güncelleme: 2026-12-01. Toplam 135 yazı. Yazıların tamamı https://www.cukurovadefteri.com/yazi/<kimlik>.html adreslerinde, düz HTML olarak durur.
 
 ## Bölümler
 
@@ -41,6 +41,7 @@ Son güncelleme: 2026-12-01. Toplam 134 yazı. Yazıların tamamı https://www.c
 
 ## Son yazılar
 
+- [Narenciye bahçesinde aralık işleri: tuzaklar toplansın, dökülen meyve imha edilsin, fidan soğuktan korunsun](https://www.cukurovadefteri.com/yazi/2026-12-01-adana-aralik-turuncgil-takvimi.html): Adana İl Tarım ve Orman Müdürlüğü, Biyolojik Mücadele Araştırma Enstitüsü önerilerine dayanan aralık ayı turunçgil takvimini 1 Aralık 2026'da yayımladı.
 - [Paylı mülkiyete geçişte izin kalktı: Anayasa Mahkemesi, miras kalan tarım arazisinde aranan Bakanlık iznini iptal etti](https://www.cukurovadefteri.com/yazi/2026-12-01-aym-tarim-arazisi-payli-mulkiyet-izin-iptal.html): Resmî Gazete'nin 1 Aralık 2026 tarihli sayısında yayımlanan kararla, Toprak Koruma ve Arazi Kullanımı Kanunu'nda tarım arazisinde elbirliği mülkiyetinin paylı mülkiyete dönüştürülmesini Tarım ve…
 - [ABD'de çiftçiye mazot desteği: oranlar açıklandı, çeltikte akre başına 52,56 dolar, buğdayda 5,31 dolar](https://www.cukurovadefteri.com/yazi/2026-12-01-dunyadan-abd-mazot-destegi-urun-bazli-oran.html): ABD Tarım Bakanlığı, yakıt fiyatları yükselen çiftçiler için 8 milyar dolara kadar ayrılan desteğin ürün bazlı oranlarını açıkladı; ödemeler 2027 ocak ayında başlayacak.
 - [Tarım temmuz-eylülde yüzde 19 büyüdü: bir yıl önce aynı dönemde yüzde 12,7 küçülmüştü](https://www.cukurovadefteri.com/yazi/2026-12-01-tarim-ucuncu-ceyrek-yuzde-19-buyudu.html): TÜİK'in 1 Aralık 2026'da açıkladığı verilere göre tarım, ormancılık ve balıkçılık sektörünün katma değeri 2026'nın üçüncü çeyreğinde yüzde 19,0 arttı.
@@ -65,7 +66,6 @@ Son güncelleme: 2026-12-01. Toplam 134 yazı. Yazıların tamamı https://www.c
 - [Yumurta üretimi yüzde 20 arttı, 14 Kasım'a kadar ihracat 469 milyon dolara ulaştı](https://www.cukurovadefteri.com/yazi/2026-11-29-yumurta-uretimi-artti-ihracat-469-milyon-dolar.html): Tarım ve Orman Bakan Yardımcısı Ahmet Gümen, Antalya'daki 7. Yumurta Zirvesi'nde yumurta üretiminin geçen yıla göre yüzde 20 arttığını, Türkiye'nin dünyada 9'uncu, Avrupa'da 2'nci sırada olduğunu…
 - [Yem sanayicileri: Türkiye'nin yem üretimi 30 milyon tona yaklaştı, ihracat 1 milyon tonu geçti](https://www.cukurovadefteri.com/yazi/2026-11-29-yem-uretimi-30-milyon-tona-yaklasti.html): Türkiye Yem Sanayicileri Birliği Başkanı Murat Ülkü Karakuş, 7. Yumurta Zirvesi'nde Türkiye'nin yıllık yem üretiminin 30 milyon tona yaklaştığını, üretimde Avrupa'da birinci, dünyada ikinci sırada…
 - [FAO ve Belçika, Suriye'de 150 bin sığırı şapa karşı aşıladı](https://www.cukurovadefteri.com/yazi/2026-11-29-dunyadan-fao-suriye-sap-asisi.html): Birleşmiş Milletler Gıda ve Tarım Örgütü (FAO), Belçika finansmanıyla Suriye'de 150 bin sığırı şap hastalığına karşı aşıladığını duyurdu.
-- [Çiftçi Üretiyor, Tüketici Pahalıya Alıyor: Türkiye'nin Hal Sistemi Neden Yeniden Yapılandırılmalı?](https://www.cukurovadefteri.com/yazi/2026-11-29-hal-sistemi-food-hub.html): Dünyada Food Hub modeliyle yüzlerce üretici ortak satış ve dağıtım ağları kurarken Türkiye'de çiftçi neden hâlâ ürününe pazar bulmakta zorlanıyor?
 
 ## Konu sayfaları
 
