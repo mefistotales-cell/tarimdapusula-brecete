@@ -194,6 +194,53 @@
       ]
     },
     {
+      "kod": "kalebas",
+      "ad": "Kalebaş",
+      "kisa": "Kurutulmuş su kabağı vazoda başak, pamuk ve pampas; tek parça masa düzeni.",
+      "birim": "düzen",
+      "hikaye": "Eski evlerde su kabağı kurutulur, içi oyulur, suyu, tuzu, unu saklayan bir kap olurdu. Kalebaş o kabı yeniden masaya getirir. Tarlada yetişip güneşte kuruyan bir su kabağının ağzı açılır, içine başak, pamuk ve birkaç pampas tüyü yerleştirilir. Vazo da buket de aynı topraktan çıkar; ikisi birlikte tek bir parça olur. Her kabak farklı boyda ve biçimde büyüdüğü için hiçbir Kalebaş ötekine benzemez.",
+      "secenekler": [
+        {
+          "ad": "Tek düzen",
+          "kime": "Salon, giriş ve vitrin",
+          "fiyat": null
+        }
+      ]
+    },
+    {
+      "kod": "nikah-hatirasi",
+      "ad": "Nikâh Hatırası",
+      "kisa": "Küçük cam şişelerde başak ve lagurus; davetliye hediye, masa süsü.",
+      "birim": "şişe",
+      "hikaye": "Düğünden eve dönen davetlinin cebinde çoğu zaman bir avuç şeker kalır, o da bir hafta sonra unutulur. Nikâh Hatırası unutulmasın diye yapıldı. Avuç içine sığan cam şişelerin içine birkaç başak ve bir lagurus konur, ağzı keten iple bağlanır. Davetli onu masadan alır, evinde bir rafa koyar; yıllar sonra kimin düğününden kaldığını hatırlar. Masa numarası ya da isim kartı olarak da kullanılabilir.",
+      "secenekler": [
+        {
+          "ad": "25 şişe",
+          "kime": "Küçük davet",
+          "fiyat": null
+        },
+        {
+          "ad": "100 şişe",
+          "kime": "Düğün ve nişan",
+          "fiyat": null
+        }
+      ]
+    },
+    {
+      "kod": "hasat-celengi",
+      "ad": "Hasat Çelengi",
+      "kisa": "Başak, pamuk ve okaliptüsten yuvarlak kapı çelengi.",
+      "birim": "çelenk",
+      "hikaye": "Avrupa'da kapıya çelenk asılır, Anadolu'da saçağa başak. Hasat Çelengi ikisini birleştirir. Başaklar bir halka boyunca tek tek dizilir, aralarına pamuk kozaları ve okaliptüs dalları yerleştirilir. Ortası boş kalır; kapının ahşabı görünsün diye. Yeni yıla, yeni eve, bir dükkânın açılışına asılır. Kuru olduğu için mevsim değişse de dökülmez, bir yıl kapıda kalabilir.",
+      "secenekler": [
+        {
+          "ad": "Tek çelenk",
+          "kime": "Kapı ve duvar",
+          "fiyat": null
+        }
+      ]
+    },
+    {
       "kod": "basak",
       "ad": "Karakılçık başak demeti",
       "kisa": "Siyah kılçıklı başaklar, doğal rengiyle kurutulmuş.",
@@ -306,5 +353,6 @@
       "kredi": "timlewisnm, CC BY-SA 2.0",
       "kaynak": "https://commons.wikimedia.org/wiki/File:Multicolored_glass_gem_corn.jpg"
     }
-  ]
+  ],
+  "marka": "MZA Kuru Buket Atölyesi"
 }

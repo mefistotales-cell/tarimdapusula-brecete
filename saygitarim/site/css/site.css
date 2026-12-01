@@ -172,3 +172,4 @@ h2 { font-size: var(--text-section); max-width: 22ch; }
 .urun-foto .secenek-ad { font-size: var(--text-2xl); white-space: nowrap; }
 .urun-foto .secenek-liste li { grid-template-columns: minmax(0, 4fr) minmax(0, 5fr) minmax(0, 3fr); }
 .koleksiyon-not { margin: calc(-1 * var(--space-md)) 0 var(--space-2xl); }
+.alt-kol { display: block; margin-top: var(--space-2xs); font: 400 var(--text-sm)/1.4 var(--font-body); color: var(--color-muted); }

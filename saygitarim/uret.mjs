@@ -18,7 +18,7 @@ const waLink = A.whatsapp ? 'https://wa.me/' + waNo(A.whatsapp) : '';
 const SECENEK = A.urunler.flatMap((u) => u.secenekler.map((o) => ({ ...o, urun: u })));
 const fiyatli = SECENEK.filter((o) => o.fiyat != null);
 
-const BASLIK = 'Çukurova tarlasından kuru buketler: karakılçık başağı, pamuk dalı, lagurus | Saygı Tarım';
+const BASLIK = 'Çukurova tarlasından buketler | MZA Kuru Buket Atölyesi';
 const ACIKLAMA = 'Çukurova tarlasından elde bağlanmış kuru buketler: Sarı Gelin, Ak Duvak, Gurbet gibi hikâyeli buketler, karakılçık başak demeti, pamuk dalı ve lagurus. Vazo, kapı süsü, düğün ve mağaza dekoru için; WhatsApp, telefon ya da formla sipariş.';
 
 function bas(baslik, aciklama, yol, ek = '') {
@@ -46,7 +46,7 @@ ${ek}</head>
 <a class="atla" href="#icerik">İçeriğe geç</a>
 <header class="ust">
   <nav class="hap" aria-label="Ana menü">
-    <a class="imza" href="/">Saygı Tarım</a>
+    <a class="imza" href="/">${h(A.marka)}</a>
     <a href="/#urunler">Ürünler</a>
     <a href="/#sss">Karakılçık</a>
     <a class="dugme dugme-kucuk" href="/#siparis">Sipariş ver</a>
@@ -67,7 +67,7 @@ function alt() {
   <div class="container">
     <p class="alt-soz">Tarlanın son hâli, evinizin bir köşesinde.</p>
     <div class="alt-izgara">
-      <p class="alt-ad">${h(A.satici)}</p>
+      <p class="alt-ad">${h(A.marka)}<span class="alt-kol">Bir ${h(A.satici)} markasıdır</span></p>
       <ul class="alt-liste">${satir.join('')}</ul>
     </div>
     <p class="alt-not">© ${new Date().getFullYear()} ${h(A.satici)}. Örnek fotoğraflar Wikimedia Commons: ${[...A.urunler.filter((u) => u.foto && !u.kolaj), ...A.ekKrediler].map((u) => `<a href="${u.kaynak}">${h(u.kredi)}</a>`).join(', ')}. Buket görselleri bu fotoğraflardan kolajdır.</p>
@@ -115,7 +115,7 @@ function anasayfa() {
     '@context': 'https://schema.org',
     '@graph': [
       { '@type': 'FAQPage', mainEntity: SSS.map(([q, c]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: c } })) },
-      { '@type': 'Organization', '@id': SITE + '/#org', name: A.satici, url: SITE + '/', ...(A.telefon ? { telephone: A.telefon } : {}), ...(A.eposta ? { email: A.eposta } : {}), ...(A.adres ? { address: { '@type': 'PostalAddress', streetAddress: 'Ergenekon Mah., Cohar Dudayev Bulvarı No: 31', addressLocality: 'Tarsus', addressRegion: 'Mersin', addressCountry: 'TR' } } : {}) },
+      { '@type': 'Organization', '@id': SITE + '/#org', name: A.marka, legalName: A.satici, url: SITE + '/', ...(A.telefon ? { telephone: A.telefon } : {}), ...(A.eposta ? { email: A.eposta } : {}), ...(A.adres ? { address: { '@type': 'PostalAddress', streetAddress: 'Ergenekon Mah., Cohar Dudayev Bulvarı No: 31', addressLocality: 'Tarsus', addressRegion: 'Mersin', addressCountry: 'TR' } } : {}) },
       ...A.urunler.map((u) => ({
         '@type': 'Product', name: u.ad, description: u.kisa, brand: { '@id': SITE + '/#org' },
         ...(u.secenekler.some((o) => o.fiyat != null) ? { offers: u.secenekler.filter((o) => o.fiyat != null).map((o) => ({ '@type': 'Offer', name: o.ad, price: String(o.fiyat), priceCurrency: 'TRY', availability: 'https://schema.org/InStock', url: SITE + '/#siparis' })) } : {})
@@ -200,7 +200,7 @@ function anasayfa() {
 }
 
 function bulunamadi() {
-  return bas('Sayfa bulunamadı | Saygı Tarım', 'Aradığınız sayfa yok.', '/404.html') + `
+  return bas('Sayfa bulunamadı | MZA Kuru Buket Atölyesi', 'Aradığınız sayfa yok.', '/404.html') + `
 <section class="bolum"><div class="container"><h1>Bu sayfa yok.</h1><p class="lead">Ürünlere ve siparişe ana sayfadan ulaşabilirsiniz.</p><p><a class="dugme" href="/">Ana sayfa</a></p></div></section>
 ` + alt();
 }
@@ -213,7 +213,7 @@ yaz('d2025f16bdcdd6f289625997472b0b55.txt', 'd2025f16bdcdd6f289625997472b0b55');
 yaz('googleb5dda50f119fbc0d.html', 'google-site-verification: googleb5dda50f119fbc0d.html');
 yaz('robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${SITE}/sitemap.xml\n`);
 yaz('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n<url><loc>${SITE}/</loc></url>\n</urlset>\n`);
-yaz('llms.txt', `# Saygı Tarım
+yaz('llms.txt', `# MZA Kuru Buket Atölyesi (Saygı Tarım)
 
 > ${ACIKLAMA}
 
