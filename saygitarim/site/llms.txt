@@ -23,6 +23,12 @@
 - Zarf, Tek zarf
 - Üç Mevsim, Üçlü takım
 - Yakı Gecesi, Tepsi süslemesi
+- Narenç, Tek buket
+- Kızkalesi, Tek buket
+- Narlıkuyu, Tek buket
+- Tandır Başı, Tek düzen
+- Hamam, Tek düzen
+- Seyhan, Tek düzen
 - Kuru pamuk dalı, 5 dal
 - Kuru pamuk dalı, 10 dal
 - Lagurus (tavşan kuyruğu), 1 demet

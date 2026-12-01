@@ -348,6 +348,108 @@
       "odak": "Kına gecesinin tepsisi."
     },
     {
+      "kod": "narenc",
+      "ad": "Narenç",
+      "odak": "Kış ve yılbaşı; mutfak ve sofra.",
+      "kisa": "Kurutulmuş portakal ve turunç dilimleri, okaliptüs ve pamuk.",
+      "birim": "buket",
+      "ornek": true,
+      "alt": "Narenç için örnek görsel",
+      "hikaye": "Turunca eskiden narenç de denirdi; avlularda gölgesi için dikilir, kabuğundan reçel kaynatılırdı. Kışın Kozan bahçeleri portakalla, Adana'nın sokakları turunç kokar. Narenç buketi o kokuyu kuruyup saklanacak hâle getirir. İnce kesilip kurutulan portakal ve turunç dilimleri ışığa tutunca vitray gibi parlar; aralarına okaliptüs dalları ve birkaç pamuk kozası girer. Yılbaşı sofrasına, mutfak penceresine, kış misafirine götürülecek bir hediye.",
+      "secenekler": [
+        {
+          "ad": "Tek buket",
+          "kime": "Kış ve yılbaşı",
+          "fiyat": null
+        }
+      ]
+    },
+    {
+      "kod": "kizkalesi",
+      "ad": "Kızkalesi",
+      "odak": "Misafir odası ve sahil evi; Akdeniz havası.",
+      "kisa": "Kuru defne ve zeytin dalları, lagurus.",
+      "birim": "buket",
+      "ornek": true,
+      "alt": "Kızkalesi için örnek görsel",
+      "hikaye": "Mersin kıyısında, denizin içindeki kaleye bakan bahçelerde defne de zeytin de kendiliğinden büyür. Defne yaprağı kuruyunca kokusunu kolay kolay bırakmaz; zeytin dalının gümüşi yaprakları güneşte matlaşır ama dökülmez. Kızkalesi buketi bu iki Akdeniz ağacını lagurusun krem başlarıyla buluşturur. Renkleri yeşilin en yumuşak tonları ve kumdur. Sahil evine, misafir odasına, denizi özleyen birinin masasına; açık bir pencerenin yanında en güzel hâlini alır.",
+      "secenekler": [
+        {
+          "ad": "Tek buket",
+          "kime": "Misafir odası ve sahil evi",
+          "fiyat": null
+        }
+      ]
+    },
+    {
+      "kod": "narlikuyu",
+      "ad": "Narlıkuyu",
+      "odak": "Nişan ve söz; bereket ve uğur.",
+      "kisa": "Kurutulmuş küçük narlar, başak ve pamuk.",
+      "birim": "buket",
+      "ornek": true,
+      "alt": "Narlıkuyu için örnek görsel",
+      "hikaye": "Anadolu'da nar bereketin, başak bolluğun, pamuk temiz bir başlangıcın işaretidir; söz kesilen evde üçü de bulunur. Narlıkuyu, adını Mersin kıyısındaki aynı adlı koydan alır. Güneşte kurutulan küçük narların koyu kırmızısı, başağın altın rengi ve pamuğun beyazıyla yan yana gelir. Nişan masası, söz tepsisi ve bir evin ilk sofrası için bağlanır. Narlar kurudukça rengi koyulaşır, kabuğu sertleşir.",
+      "secenekler": [
+        {
+          "ad": "Tek buket",
+          "kime": "Nişan ve söz",
+          "fiyat": null
+        }
+      ]
+    },
+    {
+      "kod": "tandir-basi",
+      "ad": "Tandır Başı",
+      "odak": "Köy mutfağı, restoran ve kafe duvarı.",
+      "kisa": "Kurutulmuş kırmızı biber dizisi, süs mısırı ve süpürge darısı.",
+      "birim": "buket",
+      "ornek": true,
+      "alt": "Tandır Başı için örnek görsel",
+      "hikaye": "Yazın sonunda köylerde kırmızı biberler ipe dizilir, damın saçağına, tandırın yanındaki duvara asılır. Kış boyunca oradan koparılıp yemeğe atılır, duvar da boşaldıkça kışın ne kadarının geçtiği anlaşılır. Tandır Başı o duvarı bir dekora çevirir. Kırmızı biber dizisi, renkli süs mısırı koçanları ve süpürge darısı bir arada bağlanır. Köy kahvaltısı yapan bir mekâna, bir ev mutfağına ya da Çukurova yemeği yapılan bir lokantanın duvarına asılır.",
+      "secenekler": [
+        {
+          "ad": "Tek düzen",
+          "kime": "Köy mutfağı, restoran ve kafe duvarı.",
+          "fiyat": null
+        }
+      ]
+    },
+    {
+      "kod": "hamam",
+      "ad": "Hamam",
+      "odak": "Banyo, otel ve spa.",
+      "kisa": "Kurutulmuş lif kabağı, okaliptüs ve keten.",
+      "birim": "buket",
+      "ornek": true,
+      "alt": "Hamam için örnek görsel",
+      "hikaye": "Hamama giren önce buharı ve okaliptüs kokusunu, sonra lifin kesesini hatırlar; Tarsus'un eski çarşısındaki tarihî hamamlar da bu hatıranın parçasıdır. Hamam düzeni bu iki şeyi bir araya getirir. Tarlada yetişip kuruyan lif kabağı bütün hâliyle ya da kesilerek, okaliptüs dalları ve ince keten saplarıyla birlikte bir taş kâseye ya da sepete yerleştirilir. Banyo rafına, otel odasına, bir spanın girişine; temizlik ve buhar hissi veren sade bir düzen.",
+      "secenekler": [
+        {
+          "ad": "Tek düzen",
+          "kime": "Banyo, otel ve spa.",
+          "fiyat": null
+        }
+      ]
+    },
+    {
+      "kod": "seyhan",
+      "ad": "Seyhan",
+      "odak": "Otel lobisi, büyük salon ve mağaza girişi.",
+      "kisa": "Pampas, okaliptüs ve süpürge darısından boylu yer vazosu.",
+      "birim": "buket",
+      "ornek": true,
+      "alt": "Seyhan için örnek görsel",
+      "hikaye": "Seyhan, Torosların karından doğup Adana'nın ortasından geçerek denize akar; kıyısı boyunca kamışlar ve otlar rüzgârla aynı yöne eğilir. Seyhan düzeni o akışı bir yer vazosuna taşır. Boyu insan boyuna yaklaşan pampas tüyleri, uzun okaliptüs dalları ve süpürge darısının koyu salkımları aynı yöne doğru savrulur. Büyük bir salona, bir otel lobisine, bir mağazanın girişine konduğunda odanın en dikkat çeken yeri olur. Ölçüye göre hazırlanır.",
+      "secenekler": [
+        {
+          "ad": "Tek düzen",
+          "kime": "Otel lobisi, büyük salon ve mağaza girişi.",
+          "fiyat": null
+        }
+      ]
+    },
+    {
       "kod": "pamuk",
       "ad": "Kuru pamuk dalı",
       "kisa": "Kozası açılmış pamuk dalları, Çukurova tarlasından.",
