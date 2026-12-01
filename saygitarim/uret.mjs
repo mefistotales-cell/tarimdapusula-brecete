@@ -207,6 +207,7 @@ rmSync(CIKTI, { recursive: true, force: true });
 const yaz = (yol, metin) => { const y = join(CIKTI, yol); mkdirSync(dirname(y), { recursive: true }); writeFileSync(y, metin); };
 yaz('index.html', anasayfa());
 yaz('404.html', bulunamadi());
+yaz('d2025f16bdcdd6f289625997472b0b55.txt', 'd2025f16bdcdd6f289625997472b0b55');
 yaz('robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${SITE}/sitemap.xml\n`);
 yaz('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n<url><loc>${SITE}/</loc></url>\n</urlset>\n`);
 yaz('llms.txt', `# Saygı Tarım
