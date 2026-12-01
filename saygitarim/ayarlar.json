@@ -1,11 +1,15 @@
 {
-  "_not": "Fiyatlar TL, KDV dahil. 1 Aralık 2026'da piyasaya bakılarak önerildi (doğal buğday başağı demeti 90-420 TL, pamuk dalı 5'li ~120 TL, 10'lu ~245 TL). fiyat null ise sitede 'fiyat yakında' görünür. Telefon/WhatsApp/e-posta boşsa o kanal gösterilmez. Lagurus 1 demet 160, 3 demet 420; kır düğünü buketi 450, 5'li 2.000 TL olarak önerildi.",
+  "_not": "Fiyatlar TL, KDV dahil. 1 Aralık 2026'da piyasaya bakılarak önerildi (doğal buğday başağı demeti 90-420 TL, pamuk dalı 5'li ~120 TL, 10'lu ~245 TL). fiyat null ise sitede 'fiyat yakında' görünür. Telefon/WhatsApp/e-posta boşsa o kanal gösterilmez. Lagurus 1 demet 160, 3 demet 420; kır düğünü buketi 450, 5'li 2.000 TL olarak önerildi. Buketler: Hasat 380, Beyaz Altın 400, Ova 420, Bereket demeti 320 TL olarak önerildi.",
   "urunler": [
     {
-      "kod": "set",
-      "ad": "Kır düğünü buketi",
-      "kisa": "Karakılçık başağı, pamuk dalı ve lagurus bir arada, kurutulmuş.",
+      "kod": "kir-dugunu",
+      "ad": "Kır Düğünü buketi",
+      "kisa": "Karakılçık başağı, pamuk dalı ve lagurus.",
       "birim": "buket",
+      "foto": "kir-dugunu.jpg",
+      "kolaj": true,
+      "alt": "Kır Düğünü buketi için örnek kolaj",
+      "hikaye": "Bu buket bir köy düğününün sabahı gibidir: tarladan yeni gelmiş başaklar, avludaki pamuk balyalarından kopmuş beyazlık ve gelinin eteğine benzeyen yumuşak lagurus. Çukurova'nın üç mevsimi tek bir demette buluşur; ilkbaharın sonunda biçilen başak, aynı günlerde toplanan lagurus ve sonbaharda açılan pamuk. Kuru çiçek solmadığı için gelin buketi düğünden yıllar sonra da evin bir rafında aynı rengiyle durur.",
       "secenekler": [
         {
           "ad": "Tek buket",
@@ -17,12 +21,75 @@
           "kime": "Masa süsleri ve organizasyon",
           "fiyat": 2000
         }
-      ],
-      "hikaye": "Kır düğünü buketi, Çukurova'nın üç mevsimini tek bir demette buluşturur: ilkbaharın sonunda biçilen karakılçık başağı, aynı günlerde toplanan lagurus ve sonbaharda açılan pamuk. Kuru çiçek solmaz; gelin buketi düğünden yıllar sonra da aynı rengiyle evin bir rafında durur. Her buketi elde bağlar, sapını keten kurdeleyle sararız. Kına, nişan ve düğün masaları için aynı buketten çoğaltabiliriz.",
-      "foto": "set.jpg",
-      "kredi": "üç fotoğraftan kolaj",
-      "kaynak": "#urunler",
-      "alt": "Karakılçık başağı, pamuk ve lagurus fotoğraflarından kolaj"
+      ]
+    },
+    {
+      "kod": "hasat",
+      "ad": "Hasat buketi",
+      "kisa": "Karakılçık başağı ve yulaf, yalnızca başaklar.",
+      "birim": "buket",
+      "foto": "hasat.jpg",
+      "kolaj": true,
+      "alt": "Hasat buketi için örnek kolaj",
+      "hikaye": "Haziranın sıcağında biçerdöver tarlaya girmeden önce yaşlı çiftçiler bir avuç başağı elle keser, eve götürürdü. Hasat buketi o ilk avucun hatırasıdır. Siyah kılçıklı karakılçık ile ince, sarkık yulaf başakları yan yana durur; biri dik ve keskin, öteki yumuşak ve eğik. Mutfak rafına, çalışma masasına, sade bir eve sıcaklık katar. İçinde çiçek yoktur, yalnızca tarla vardır.",
+      "secenekler": [
+        {
+          "ad": "Tek buket",
+          "kime": "Ev ve ofis",
+          "fiyat": 380
+        }
+      ]
+    },
+    {
+      "kod": "beyaz-altin",
+      "ad": "Beyaz Altın buketi",
+      "kisa": "Pamuk dalı ve lagurus, beyaz ve krem tonlar.",
+      "birim": "buket",
+      "foto": "beyaz-altin.jpg",
+      "kolaj": true,
+      "alt": "Beyaz Altın buketi için örnek kolaj",
+      "hikaye": "Çukurova'da pamuğa beyaz altın derler; bir zamanlar ovanın bütün geçimi ondandı. Eylülde tarlalar kar yağmış gibi bembeyaz olur, toplayıcıların türküleri sabahtan akşama sürer. Beyaz Altın buketi o beyazlığı lagurusun krem rengi yumuşaklığıyla birleştirir. Rengi sakin olduğu için bebek odasına, yatak odasına ve kış aylarında eve aydınlık istenen her köşeye yakışır.",
+      "secenekler": [
+        {
+          "ad": "Tek buket",
+          "kime": "Bebek odası ve ev",
+          "fiyat": 400
+        }
+      ]
+    },
+    {
+      "kod": "ova",
+      "ad": "Ova buketi",
+      "kisa": "Karakılçık başağı ve pamuk dalı, Çukurova'nın iki ürünü.",
+      "birim": "buket",
+      "foto": "ova.jpg",
+      "kolaj": true,
+      "alt": "Ova buketi için örnek kolaj",
+      "hikaye": "Adana'dan Tarsus'a giden yolda pencereden bakan herkes aynı manzarayı görür: bir yanda sararmış buğday, öbür yanda beyaza kesmiş pamuk. Ova buketi bu iki tarlayı bir araya getirir. Siyah kılçıkların keskin çizgisiyle pamuğun yumuşak beyazı birbirini tamamlar. Memleketten uzakta yaşayan birine Çukurova'dan bir parça göndermek isteyenler için hazırlandı.",
+      "secenekler": [
+        {
+          "ad": "Tek buket",
+          "kime": "Hediye ve memleket özlemi",
+          "fiyat": 420
+        }
+      ]
+    },
+    {
+      "kod": "bereket",
+      "ad": "Bereket demeti",
+      "kisa": "Yeni ev için başak demeti, kapı ya da duvar süsü.",
+      "birim": "buket",
+      "foto": "bereket.jpg",
+      "kolaj": true,
+      "alt": "Bereket demeti için örnek kolaj",
+      "hikaye": "Anadolu'da başak bereketin simgesidir; yeni bir eve taşınana bir demet buğday götürülür, kapının üstüne asılır. Bereket demeti bu eski âdetin bugünkü hâlidir. Karakılçık ve yulaf başakları keten iple bağlanır; kapıya, mutfak duvarına ya da dükkânın girişine asılır. Ev hediyesi, dükkân açılışı ve yeni başlangıçlar için.",
+      "secenekler": [
+        {
+          "ad": "Tek demet",
+          "kime": "Ev ve dükkân hediyesi",
+          "fiyat": 320
+        }
+      ]
     },
     {
       "kod": "basak",
@@ -103,6 +170,10 @@
   "whatsapp": "0531 305 00 91",
   "eposta": "",
   "satici": "Saygı Tarım",
-  "adres": "",
-  "kargo": "Kargo ücreti ve teslim süresi sipariş onayında bildirilir."
+  "adres": "Ergenekon Mah., Cohar Dudayev Bulvarı No: 31, Tarsus / Mersin",
+  "kargo": "Kargo ücreti ve teslim süresi sipariş onayında bildirilir.",
+  "yulafKredi": {
+    "kredi": "Andreas Trepte, CC BY-SA 2.5",
+    "kaynak": "https://commons.wikimedia.org/wiki/File:Avena_sativa_II.jpg"
+  }
 }
