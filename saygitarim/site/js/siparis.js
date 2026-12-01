@@ -4,7 +4,7 @@
   var sayac = document.getElementById('sayac');
   if (sayac) {
     var adet = sayac.querySelector('#adet');
-    var toplam = sayac.querySelector('#toplam');
+    var toplam = sayac.querySelector('#toplam') || document.createElement('output');
     var wa = document.getElementById('wa-siparis');
     var guncelle = function () {
       var n = Math.min(99, Math.max(1, parseInt(adet.value, 10) || 1));

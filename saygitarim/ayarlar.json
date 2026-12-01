@@ -7,8 +7,7 @@
       "kisa": "Karakılçık başağı, pamuk dalı ve lagurus.",
       "birim": "buket",
       "foto": "kir-dugunu.jpg",
-      "kolaj": true,
-      "alt": "Sarı Gelin için örnek kolaj",
+      "alt": "Sarı Gelin buketi için örnek görsel",
       "hikaye": "Çukurova'da düğünler hasattan sonra kurulurdu; ambar dolmuş, pamuk balyaları avluya yığılmış, davulun sesi ovanın öbür ucundan duyulurdu. Sarı Gelin o düğünlerin buketidir. Başakların altın rengi gelinin yüzüne vuran ikindi güneşi, pamuğun beyazı çeyiz sandığından çıkan ilk örtü, lagurusun yumuşak başları ise elini tutan annenin dokunuşu gibidir. Düğün biter, çiçekler solar; Sarı Gelin solmaz. Yıllar sonra bir rafta görüp o günü hatırlayasınız diye bağlanır.",
       "secenekler": [
         {
@@ -23,7 +22,8 @@
           "fiyat": null,
           "onerilenFiyat": 2000
         }
-      ]
+      ],
+      "ornek": true
     },
     {
       "kod": "pampas-gelin",
@@ -31,8 +31,7 @@
       "kisa": "Pampas tüyü, pamuk dalı ve lagurus; büyük, kabarık, krem tonlar.",
       "birim": "buket",
       "foto": "pampas-gelin.jpg",
-      "kolaj": true,
-      "alt": "Ak Duvak için örnek kolaj",
+      "alt": "Ak Duvak buketi için örnek görsel",
       "hikaye": "Eskiden gelinin yüzünü örten duvak, evden çıkarken kapıda bir an rüzgârla kalkardı; herkes o anı beklerdi. Ak Duvak o hafif, uçuşan anın buketidir. Pampas tüyleri bir tül gibi buketin üstüne yayılır, aralarından pamuğun bembeyaz kozaları ve lagurusun krem başları görünür. Renklerin hiçbiri bağırmaz; gelinliğin beyazına eşlik eder, onunla yarışmaz. Nikâh masasında, fotoğraf çekiminde ve sonra salonun bir köşesinde, aynı zarafetle durur.",
       "secenekler": [
         {
@@ -47,7 +46,8 @@
           "fiyat": null,
           "onerilenFiyat": 850
         }
-      ]
+      ],
+      "ornek": true
     },
     {
       "kod": "hasat",
@@ -55,8 +55,7 @@
       "kisa": "Karakılçık başağı ve yulaf, yalnızca başaklar.",
       "birim": "buket",
       "foto": "hasat.jpg",
-      "kolaj": true,
-      "alt": "Orak Vakti için örnek kolaj",
+      "alt": "Orak Vakti buketi için örnek görsel",
       "hikaye": "Haziranın ilk sıcak sabahında, biçerdöver gelmeden önce tarlanın kenarından bir avuç başak elle kesilirdi. Kimse söylemezdi ama herkes bilirdi: o ilk avuç eve, ocağın üstüne konur, yılın bereketi ondan sorulurdu. Orak Vakti o ilk avucun buketidir. Karakılçığın dik, siyah kılçıkları ile yulafın ince, boynu bükük başakları yan yana durur; biri tarlanın gururu, öbürü sabrıdır. İçinde tek bir çiçek yoktur. Yalnızca toprak, güneş ve bir yılın emeği vardır.",
       "secenekler": [
         {
@@ -65,7 +64,8 @@
           "fiyat": null,
           "onerilenFiyat": 380
         }
-      ]
+      ],
+      "ornek": true
     },
     {
       "kod": "beyaz-altin",
@@ -73,8 +73,7 @@
       "kisa": "Pamuk dalı ve lagurus, beyaz ve krem tonlar.",
       "birim": "buket",
       "foto": "beyaz-altin.jpg",
-      "kolaj": true,
-      "alt": "Beyaz Altın için örnek kolaj",
+      "alt": "Beyaz Altın buketi için örnek görsel",
       "hikaye": "Eylül gelince Çukurova bir gecede beyaza keser; sabah tarlaya çıkan, kar yağdığını sanır. Toplayıcıların türküsü güneş doğarken başlar, akşam ezanına kadar sürer. Ovanın geçimi yıllarca bu beyaz liften çıktı; o yüzden ona beyaz altın dendi. Bu buket o sabahın sessizliğini taşır: pamuğun dolgun kozaları, lagurusun ipek gibi başları ve hiç bağırmayan bir beyaz. Bebek odasında, yatak başucunda, kışın gri günlerinde eve ışık olsun diye.",
       "secenekler": [
         {
@@ -83,7 +82,8 @@
           "fiyat": null,
           "onerilenFiyat": 400
         }
-      ]
+      ],
+      "ornek": true
     },
     {
       "kod": "ova",
@@ -91,8 +91,7 @@
       "kisa": "Karakılçık başağı ve pamuk dalı, Çukurova'nın iki ürünü.",
       "birim": "buket",
       "foto": "ova.jpg",
-      "kolaj": true,
-      "alt": "Gurbet için örnek kolaj",
+      "alt": "Gurbet buketi için örnek görsel",
       "hikaye": "Adana'dan Tarsus'a giden yolda otobüs camına başını yaslayan herkes aynı manzarayı görür: bir yanda sararmış buğday, öbür yanda beyaza kesmiş pamuk. Memleketten ayrılanların aklında kalan da çoğu zaman budur. Gurbet buketi o yol kenarını İstanbul'daki bir apartman dairesine, Almanya'daki bir mutfağa taşır. Başakla pamuk yan yana bağlanır, kargoya verilir. Kutuyu açan, kokusunu bilmediği halde tanır; çünkü bu ova onun çocukluğudur.",
       "secenekler": [
         {
@@ -101,7 +100,8 @@
           "fiyat": null,
           "onerilenFiyat": 420
         }
-      ]
+      ],
+      "ornek": true
     },
     {
       "kod": "bereket",
@@ -109,8 +109,7 @@
       "kisa": "Yeni ev için başak demeti, kapı ya da duvar süsü.",
       "birim": "buket",
       "foto": "bereket.jpg",
-      "kolaj": true,
-      "alt": "Eşik için örnek kolaj",
+      "alt": "Eşik buketi için örnek görsel",
       "hikaye": "Anadolu'da yeni bir eve ilk girerken eli boş gidilmez; birinin elinde ekmek, birinin elinde tuz, birinin elinde bir demet başak olur. Başak eşiğin üstüne asılır ki ev hiç aç kalmasın. Eşik demeti bu eski duanın bugünkü hâlidir. Karakılçık ve yulaf başakları keten iple sıkıca bağlanır; kapının üstüne, mutfak duvarına, yeni açılan bir dükkânın girişine asılır. Taşınanlara, evlenenlere, kepenk açanlara: bereket sizinle olsun.",
       "secenekler": [
         {
@@ -119,7 +118,8 @@
           "fiyat": null,
           "onerilenFiyat": 320
         }
-      ]
+      ],
+      "ornek": true
     },
     {
       "kod": "toros-esintisi",
@@ -127,8 +127,7 @@
       "kisa": "Okaliptüs dalı, kuru keten ve lagurus; gri-yeşil, ferah.",
       "birim": "buket",
       "foto": "toros-esintisi.jpg",
-      "kolaj": true,
-      "alt": "Yayla Yolu için örnek kolaj",
+      "alt": "Yayla Yolu buketi için örnek görsel",
       "hikaye": "Temmuzda ova kavrulurken Çukurovalılar Toroslara, yaylaya çıkar. Yol kıvrıldıkça hava serinler, camdan giren rüzgâr bambaşka kokar. Yayla Yolu o ilk serinliğin buketidir. Okaliptüsün gümüşe çalan yuvarlak yaprakları, ketenin küçük altın kozaları ve lagurusun krem tüyleri bir araya gelir. Okaliptüs kuruduktan sonra da bir süre hafif kokusunu korur. Sıcak bir şehirde, giriş holünde ya da banyoda insanı bir an yaylaya götürsün diye.",
       "secenekler": [
         {
@@ -137,7 +136,8 @@
           "fiyat": null,
           "onerilenFiyat": 520
         }
-      ]
+      ],
+      "ornek": true
     },
     {
       "kod": "gece-tarlasi",
@@ -145,8 +145,7 @@
       "kisa": "Karakılçık başağı ve süpürge darısı; koyu, modern, grafik.",
       "birim": "buket",
       "foto": "gece-tarlasi.jpg",
-      "kolaj": true,
-      "alt": "Harman Gecesi için örnek kolaj",
+      "alt": "Harman Gecesi buketi için örnek görsel",
       "hikaye": "Harman zamanı işler gece de sürerdi; ay ışığında tarlaya bakan, başakları gümüş, gölgelerini kapkara görürdü. Harman Gecesi o gecenin buketidir. Karakılçığın siyah kılçıkları ile süpürge darısının bordoya çalan koyu salkımları keskin, grafik çizgiler çizer. Pastel değildir, romantik olmaya da çalışmaz. Siyah bir vazoda, beton bir masada, kitaplarla dolu bir rafta en güzel hâlini alır. Sade ama iddialı; kuru buketi sevmediğini sananlar için.",
       "secenekler": [
         {
@@ -155,7 +154,8 @@
           "fiyat": null,
           "onerilenFiyat": 480
         }
-      ]
+      ],
+      "ornek": true
     },
     {
       "kod": "keten-sabahi",
@@ -163,8 +163,7 @@
       "kisa": "Kuru keten, yulaf başağı ve lagurus; ince, minimal, pastel.",
       "birim": "buket",
       "foto": "keten-sabahi.jpg",
-      "kolaj": true,
-      "alt": "Seher için örnek kolaj",
+      "alt": "Seher buketi için örnek görsel",
       "hikaye": "Seher, güneş doğmadan önceki o kısa, sessiz saattir; köyde ilk kalkan ateşi yakar, ilk çayı demler. Seher buketi o saatin hafifliğini taşır. İnce keten dalları, boynu bükük yulaf başakları ve birkaç lagurus; hepsi sabahın solgun altın rengindedir. Gösterişten uzak, neredeyse ağırlıksızdır. Küçük bir şişede, pencere önünde ya da kahvaltı masasında tek başına durur. Yeni anneye, öğretmene, uzaktaki bir dosta 'aklımdasın' demek için.",
       "secenekler": [
         {
@@ -173,7 +172,8 @@
           "fiyat": null,
           "onerilenFiyat": 360
         }
-      ]
+      ],
+      "ornek": true
     },
     {
       "kod": "sonbahar-kapisi",
@@ -181,8 +181,7 @@
       "kisa": "Renkli süs mısırı, karakılçık başağı ve süpürge darısı; kapı ve duvar demeti.",
       "birim": "buket",
       "foto": "sonbahar-kapisi.jpg",
-      "kolaj": true,
-      "alt": "Saçak için örnek kolaj",
+      "alt": "Saçak buketi için örnek görsel",
       "hikaye": "Köy evlerinde hasattan sonra mısır koçanları ve başaklar saçağın altına dizilir, kışa öyle girilirdi. Yoldan geçen, kimin ambarının dolu olduğunu saçağına bakıp anlardı. Saçak demeti o renkli saçakları bugünün kapısına taşır. Boncuk gibi parlayan süs mısırı koçanları, karakılçık başakları ve süpürge darısı keten iple bağlanır. Kapıya, mutfak duvarına, kafe girişine asılır. Ekimden yılbaşına kadar, mevsiminde hazırlanır.",
       "secenekler": [
         {
@@ -191,9 +190,147 @@
           "fiyat": null,
           "onerilenFiyat": 550
         }
-      ]
+      ],
+      "ornek": true
     },
     {
+<<<<<<< Updated upstream
+=======
+      "kod": "kalebas",
+      "ad": "Kalebaş",
+      "kisa": "Kurutulmuş su kabağı vazoda başak, pamuk ve pampas; tek parça masa düzeni.",
+      "birim": "düzen",
+      "hikaye": "Eski evlerde su kabağı kurutulur, içi oyulur, suyu, tuzu, unu saklayan bir kap olurdu. Kalebaş o kabı yeniden masaya getirir. Tarlada yetişip güneşte kuruyan bir su kabağının ağzı açılır, içine başak, pamuk ve birkaç pampas tüyü yerleştirilir. Vazo da buket de aynı topraktan çıkar; ikisi birlikte tek bir parça olur. Her kabak farklı boyda ve biçimde büyüdüğü için hiçbir Kalebaş ötekine benzemez.",
+      "secenekler": [
+        {
+          "ad": "Tek düzen",
+          "kime": "Salon, giriş ve vitrin",
+          "fiyat": null
+        }
+      ],
+      "ornek": true,
+      "alt": "Kalebaş buketi için örnek görsel"
+    },
+    {
+      "kod": "nikah-hatirasi",
+      "ad": "Nikâh Hatırası",
+      "kisa": "Küçük cam şişelerde başak ve lagurus; davetliye hediye, masa süsü.",
+      "birim": "şişe",
+      "hikaye": "Düğünden eve dönen davetlinin cebinde çoğu zaman bir avuç şeker kalır, o da bir hafta sonra unutulur. Nikâh Hatırası unutulmasın diye yapıldı. Avuç içine sığan cam şişelerin içine birkaç başak ve bir lagurus konur, ağzı keten iple bağlanır. Davetli onu masadan alır, evinde bir rafa koyar; yıllar sonra kimin düğününden kaldığını hatırlar. Masa numarası ya da isim kartı olarak da kullanılabilir.",
+      "secenekler": [
+        {
+          "ad": "25 şişe",
+          "kime": "Küçük davet",
+          "fiyat": null
+        },
+        {
+          "ad": "100 şişe",
+          "kime": "Düğün ve nişan",
+          "fiyat": null
+        }
+      ],
+      "ornek": true,
+      "foto": "nikah-hatirasi.jpg",
+      "alt": "Nikâh Hatırası buketi için örnek görsel"
+    },
+    {
+      "kod": "hasat-celengi",
+      "ad": "Hasat Çelengi",
+      "kisa": "Başak, pamuk ve okaliptüsten yuvarlak kapı çelengi.",
+      "birim": "çelenk",
+      "hikaye": "Avrupa'da kapıya çelenk asılır, Anadolu'da saçağa başak. Hasat Çelengi ikisini birleştirir. Başaklar bir halka boyunca tek tek dizilir, aralarına pamuk kozaları ve okaliptüs dalları yerleştirilir. Ortası boş kalır; kapının ahşabı görünsün diye. Yeni yıla, yeni eve, bir dükkânın açılışına asılır. Kuru olduğu için mevsim değişse de solmaz; kapalı bir kapıda uzun süre durur.",
+      "secenekler": [
+        {
+          "ad": "Tek çelenk",
+          "kime": "Kapı ve duvar",
+          "fiyat": null
+        }
+      ],
+      "ornek": true,
+      "alt": "Hasat Çelengi buketi için örnek görsel"
+    },
+    {
+      "kod": "pamuk-bulutu",
+      "ad": "Pamuk Bulutu",
+      "kisa": "Sofranın üstüne asılan pamuk ve pampas bulutu; düğün ve davet süslemesi.",
+      "birim": "süsleme",
+      "hikaye": "Eylülde pamuk tarlasının üstünde durup bakan, yerde bir bulut gezdiğini sanır. Pamuk Bulutu o bulutu yerden kaldırıp sofranın üstüne asar. Pamuk dalları, pampas tüyleri ve lagurus, tavana ya da bir ahşap çıtaya ters asılarak uzun masanın boyunca yumuşak bir tavan oluşturur. Davetliler oturunca başlarının üstünde Çukurova'nın beyazı durur. Kır düğünleri, nişan sofraları ve uzun yaz akşamı davetleri için ölçüye göre kurulur.",
+      "secenekler": [
+        {
+          "ad": "Masa başına",
+          "kime": "Düğün ve davet sofrası",
+          "fiyat": null
+        }
+      ],
+      "ornek": true,
+      "alt": "Pamuk Bulutu için örnek görsel"
+    },
+    {
+      "kod": "kundak",
+      "ad": "Kundak",
+      "kisa": "Pamuk ve lagurustan küçük sepet; yeni doğan bebek odası ve ziyaret hediyesi.",
+      "birim": "sepet",
+      "hikaye": "Eskiden yeni doğan bebek pamuklu bezlere sarılır, kundaklanırdı; ninelerin elinde o bez hep yumuşak ve beyazdı. Kundak, bebek ziyaretine eli boş gitmeyenler için hazırlandı. Küçük bir hasır sepetin içine pamuk kozaları ve lagurusun yumuşak başları yerleştirilir, kenarı ince keten kurdeleyle bağlanır. Çiçek gibi solmaz, polen dökmez; bebek odasının rafında uzun süre bir hatıra olarak durur.",
+      "secenekler": [
+        {
+          "ad": "Küçük sepet",
+          "kime": "Bebek ziyareti ve doğum hediyesi",
+          "fiyat": null
+        }
+      ],
+      "ornek": true,
+      "alt": "Kundak için örnek görsel"
+    },
+    {
+      "kod": "mektup",
+      "ad": "Mektup",
+      "kisa": "Kraft zarfa sığan ince başak ve lagurus buketi; kargoyla gönderilen hediye.",
+      "birim": "zarf",
+      "hikaye": "Eskiden gurbetteki askere mektup yazılır, zarfın içine bazen bir tutam kurutulmuş çiçek konurdu. Mektup buketi o geleneği bugüne taşır. Birkaç başak, lagurus ve ince keten dalı yassı bir demet hâlinde bağlanır, kraft kâğıttan bir zarfın içine yerleştirilir. İsterseniz yanına el yazısıyla kısa bir not eklenir. Kapıya bir buket değil, bir mektup gelir; açan kişi önce yazıyı, sonra tarlayı görür.",
+      "secenekler": [
+        {
+          "ad": "Tek zarf",
+          "kime": "Uzaktaki birine hediye",
+          "fiyat": null
+        }
+      ],
+      "ornek": true,
+      "alt": "Mektup için örnek görsel"
+    },
+    {
+      "kod": "uc-kardes",
+      "ad": "Üç Kardeş",
+      "kisa": "Üç küçük şişede tek dal başak, pamuk ve lagurus; pencere önü takımı.",
+      "birim": "takım",
+      "hikaye": "Çukurova'da aynı tarlada üç ayrı mevsim yaşanır; başak ilkbaharın, lagurus baharın, pamuk güzün ürünüdür. Üç Kardeş bu üç ürünü ayrı ayrı ama yan yana koyar. Üç küçük cam şişeye birer dal yerleştirilir: biri altın sarısı, biri krem, biri bembeyaz. Pencere önünde, banyo rafında ya da dar bir masada az yer kaplar, çok şey anlatır. Taşınan bir arkadaşa, ilk evine çıkan bir gence verilebilecek sade bir takım.",
+      "secenekler": [
+        {
+          "ad": "Üçlü takım",
+          "kime": "Pencere önü ve küçük hediye",
+          "fiyat": null
+        }
+      ],
+      "ornek": true,
+      "alt": "Üç Kardeş için örnek görsel"
+    },
+    {
+      "kod": "kina-tepsisi",
+      "ad": "Kına Tepsisi",
+      "kisa": "Kına gecesi tepsisi için başak, pamuk ve kırmızı kurdeleli süsleme.",
+      "birim": "süsleme",
+      "hikaye": "Kına gecesinde tepsi ortaya getirilir, mumlar yanar, türkü başlar; o tepsi gecenin kalbidir. Kına Tepsisi süslemesi o kalbin etrafını tarlanın ürünleriyle sarar. Başaklar bereket için, pamuk temiz bir başlangıç için tepsinin kenarına dizilir, aralarına kırmızı kadife kurdele geçirilir. Mumlar ve kına kâsesi ortada kalır. Gece bittiğinde başaklar ve pamuk ayrılıp gelinin yeni evine götürülür.",
+      "secenekler": [
+        {
+          "ad": "Tepsi süslemesi",
+          "kime": "Kına gecesi",
+          "fiyat": null
+        }
+      ],
+      "ornek": true,
+      "alt": "Kına Tepsisi için örnek görsel"
+    },
+    {
+>>>>>>> Stashed changes
       "kod": "basak",
       "ad": "Karakılçık başak demeti",
       "kisa": "Siyah kılçıklı başaklar, doğal rengiyle kurutulmuş.",

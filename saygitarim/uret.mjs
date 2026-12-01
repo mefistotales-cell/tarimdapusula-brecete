@@ -8,7 +8,7 @@ const KOK = dirname(fileURLToPath(import.meta.url));
 const CIKTI = join(KOK, 'site');
 const A = JSON.parse(readFileSync(join(KOK, 'ayarlar.json'), 'utf8'));
 const SITE = 'https://www.saygitarim.com';
-const S = 'v=13';
+const S = 'v=15';
 
 const h = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const tl = (n) => n.toLocaleString('tr-TR', { maximumFractionDigits: 2 }) + ' TL';
@@ -36,7 +36,8 @@ function bas(baslik, aciklama, yol, ek = '') {
 <meta property="og:url" content="${SITE}${yol}">
 <meta property="og:locale" content="tr_TR">
 <meta name="theme-color" content="#0f2a1e">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/img/isaret.svg" type="image/svg+xml">
+<meta property="og:image" content="${SITE}/img/kir-dugunu.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700&amp;family=Prata&amp;display=swap" rel="stylesheet">
@@ -46,7 +47,11 @@ ${ek}</head>
 <a class="atla" href="#icerik">İçeriğe geç</a>
 <header class="ust">
   <nav class="hap" aria-label="Ana menü">
+<<<<<<< Updated upstream
     <a class="imza" href="/">Saygı Tarım</a>
+=======
+    <a class="imza" href="/"><img src="/img/isaret.svg" alt="" width="28" height="28"><span class="imza-tam">${h(A.marka)}</span><span class="imza-kisa" aria-hidden="true">MZA</span></a>
+>>>>>>> Stashed changes
     <a href="/#urunler">Ürünler</a>
     <a href="/#sss">Karakılçık</a>
     <a class="dugme dugme-kucuk" href="/#siparis">Sipariş ver</a>
@@ -70,7 +75,7 @@ function alt() {
       <p class="alt-ad">${h(A.satici)}</p>
       <ul class="alt-liste">${satir.join('')}</ul>
     </div>
-    <p class="alt-not">© ${new Date().getFullYear()} ${h(A.satici)}. Örnek fotoğraflar Wikimedia Commons: ${[...A.urunler.filter((u) => u.foto && !u.kolaj), ...A.ekKrediler].map((u) => `<a href="${u.kaynak}">${h(u.kredi)}</a>`).join(', ')}. Buket görselleri bu fotoğraflardan kolajdır.</p>
+    <p class="alt-not">© ${new Date().getFullYear()} ${h(A.satici)}. Örnek fotoğraflar Wikimedia Commons: ${[...A.urunler.filter((u) => u.foto && !u.ornek), ...A.ekKrediler].map((u) => `<a href="${u.kaynak}">${h(u.kredi)}</a>`).join(', ')}. Buket görselleri örnek amaçlıdır.</p>
   </div>
 </footer>
 <script src="/js/siparis.js?${S}" defer></script>
@@ -93,7 +98,7 @@ function sayac() {
       <button type="button" class="adet-dugme" data-adim="1" aria-label="Bir artır">+</button>
     </div>
   </div>
-  <p class="toplam"><span>Toplam</span><output id="toplam" aria-live="polite">${fiyatli.length ? '' : 'Fiyat için WhatsApp’tan yazın'}</output></p>
+  ${fiyatli.length ? '' : '<!--'}<p class="toplam"><span>Toplam</span><output id="toplam" aria-live="polite">${fiyatli.length ? '' : 'Fiyat için WhatsApp’tan yazın'}</output></p>
   <div class="eylemler">
     ${waLink ? `<a class="dugme" id="wa-siparis" href="${waLink}" data-wa="${waLink}">WhatsApp’tan sipariş ver</a>` : `<a class="dugme" href="#siparis">Sipariş formu</a>`}
     ${A.telefon ? `<a class="dugme dugme-ikinci" href="${telHref(A.telefon)}">Ara</a>` : ''}
@@ -124,9 +129,9 @@ function anasayfa() {
   };
   const ek = `<script type="application/ld+json">${JSON.stringify(ld)}</script>\n`;
   const urunBolum = A.urunler.map((u) => `<div class="urun${u.foto ? ' urun-foto' : ''}" id="${u.kod}">
-      ${u.foto ? `<figure class="urun-resim"><img src="/img/${u.foto}" alt="${h(u.alt || u.ad)}" loading="lazy" width="900" height="900"><figcaption>${u.kolaj ? 'İçindeki bitkiler, örnek fotoğraflar' : 'Örnek fotoğraf'}</figcaption></figure>` : ''}
+      ${u.foto ? `<figure class="urun-resim"><img src="/img/${u.foto}" alt="${h(u.alt || u.ad)}" loading="lazy" width="900" height="900"><figcaption>${u.ornek ? 'Örnek görsel; her buket elde bağlanır, birebir aynı olmaz' : 'Örnek fotoğraf'}</figcaption></figure>` : ''}
       <div class="urun-bas"><h3>${h(u.ad)}</h3><p>${h(u.kisa)}</p>${u.hikaye ? `<p class="hikaye">${h(u.hikaye)}</p>` : ''}</div>
-      <ul class="secenek-liste">${u.secenekler.map((o) => `<li><span class="secenek-ad">${h(o.ad)}</span><span class="secenek-ne">${h(o.kime)}</span><span class="secenek-fiyat">${o.fiyat != null ? tl(o.fiyat) : 'Fiyat için yazın'}</span></li>`).join('')}</ul>
+      <ul class="secenek-liste">${u.secenekler.map((o) => `<li><span class="secenek-ad">${h(o.ad)}</span><span class="secenek-ne">${h(o.kime)}</span><span class="secenek-fiyat${o.fiyat != null ? '' : ' fiyatsiz'}">${o.fiyat != null ? tl(o.fiyat) : 'Fiyat için yazın'}</span></li>`).join('')}</ul>
     </div>`).join('');
   const kanal = [];
   if (A.telefon) kanal.push(`<a href="${telHref(A.telefon)}">${h(A.telefon)}</a>`);
@@ -224,6 +229,7 @@ yaz('favicon.svg', `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
 for (const f of ['tokens.css', 'base.css']) { mkdirSync(join(CIKTI, 'css'), { recursive: true }); copyFileSync(join(KOK, f), join(CIKTI, 'css', f)); }
 copyFileSync(join(KOK, 'sayfa.css'), join(CIKTI, 'css', 'site.css'));
 mkdirSync(join(CIKTI, 'img'), { recursive: true });
+copyFileSync(join(KOK, 'logo', 'isaret.svg'), join(CIKTI, 'img', 'isaret.svg'));
 for (const u of A.urunler) if (u.foto) copyFileSync(join(KOK, 'img', u.foto), join(CIKTI, 'img', u.foto));
 mkdirSync(join(CIKTI, 'js'), { recursive: true });
 copyFileSync(join(KOK, 'siparis.js'), join(CIKTI, 'js', 'siparis.js'));
