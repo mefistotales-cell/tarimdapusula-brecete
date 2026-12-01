@@ -1,9 +1,18 @@
 {
-  "_not": "Fiyatlar TL, KDV dahil. null olan fiyat sitede 'fiyat yakında' görünür. Telefon/WhatsApp/e-posta boşsa o kanal gösterilmez.",
+  "_not": "Fiyatlar TL, KDV dahil. 1 Aralık 2026'da piyasa fiyatlarına bakılarak önerildi (5 kg karakılçık unu satışta 575-810 TL). null olan fiyat sitede 'fiyat yakında' görünür. Telefon/WhatsApp/e-posta boşsa o kanal gösterilmez.",
   "paketler": [
-    { "kg": 1, "fiyat": null },
-    { "kg": 5, "fiyat": null },
-    { "kg": 25, "fiyat": null }
+    {
+      "kg": 1,
+      "fiyat": 150
+    },
+    {
+      "kg": 5,
+      "fiyat": 650
+    },
+    {
+      "kg": 25,
+      "fiyat": 2750
+    }
   ],
   "telefon": "",
   "whatsapp": "",

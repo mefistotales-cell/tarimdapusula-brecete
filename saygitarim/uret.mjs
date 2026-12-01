@@ -8,7 +8,7 @@ const KOK = dirname(fileURLToPath(import.meta.url));
 const CIKTI = join(KOK, 'site');
 const A = JSON.parse(readFileSync(join(KOK, 'ayarlar.json'), 'utf8'));
 const SITE = 'https://www.saygitarim.com';
-const S = 'v=1';
+const S = 'v=4';
 
 const h = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const tl = (n) => n.toLocaleString('tr-TR', { maximumFractionDigits: 2 }) + ' TL';
@@ -47,7 +47,7 @@ ${ek}</head>
   <nav class="hap" aria-label="Ana menü">
     <a class="imza" href="/">Saygı Tarım</a>
     <a href="/#un">Un</a>
-    <a href="/#teslimat">Teslimat</a>
+    <a href="/#sss">Karakılçık</a>
     <a class="dugme dugme-kucuk" href="/#siparis">Sipariş ver</a>
   </nav>
 </header>
@@ -100,14 +100,24 @@ function sayac() {
 </form>`;
 }
 
+const SSS = [
+  ['Karakılçık buğdayı nedir?', 'Başağındaki siyah kılçıklardan adını alan, ıslah edilmemiş yerel bir buğdaydır. Çiftçiler tohumunu kuşaktan kuşağa kendisi saklayıp eker; bu yüzden ata tohumu olarak da anılır.'],
+  ['Nerede yetişir?', 'Çukurova (Adana), Hatay, Osmaniye, Kahramanmaraş ve Gaziantep yörelerinde ekilir. Bu bölgede en çok bulgur ve ev ekmeği olarak tüketilir.'],
+  ['Tam buğday unu neden koyu renklidir?', 'Öğütmede tanenin kepeği ve özü ayrılmaz. Un bu yüzden beyaz undan koyu, kokusu daha belirgin olur ve hamuru daha çok su çeker.'],
+  ['Ne yapılır?', 'Ekşi mayalı ya da mayalı ekmek, bazlama, yufka, erişte ve kurabiye. Beyaz unla karıştırarak başlamak isteyenler yarı yarıya deneyebilir.'],
+  ['Gluten içerir mi?', 'Evet. Karakılçık bir buğdaydır ve gluten içerir; çölyak hastaları için uygun değildir.'],
+  ['Nasıl saklanır?', 'Serin, kuru ve kapalı bir kapta. Kepeği içinde olduğu için beyaz undan daha kısa sürede tüketilmesi önerilir.']
+];
+
 function anasayfa() {
   const ld = {
     '@context': 'https://schema.org',
     '@graph': [
+      { '@type': 'FAQPage', mainEntity: SSS.map(([q, c]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: c } })) },
       { '@type': 'Organization', '@id': SITE + '/#org', name: A.satici, url: SITE + '/', ...(A.telefon ? { telephone: A.telefon } : {}), ...(A.eposta ? { email: A.eposta } : {}) },
       {
         '@type': 'Product', name: 'Kara kılçık tam buğday unu', brand: { '@id': SITE + '/#org' },
-        description: 'Kara kılçık buğdaydan, kepeğiyle öğütülmüş tam buğday unu.',
+        description: 'Çukurova yöresinin yerel ata tohumu karakılçık buğdayından, kepeğiyle öğütülmüş tam buğday unu.',
         ...(fiyatli.length ? { offers: fiyatli.map((p) => ({ '@type': 'Offer', name: p.kg + ' kg', price: String(p.fiyat), priceCurrency: 'TRY', availability: 'https://schema.org/InStock', url: SITE + '/#siparis' })) } : {})
       }
     ]
@@ -137,17 +147,27 @@ function anasayfa() {
 
 <section class="bolum bant" aria-labelledby="bugday-baslik">
   <div class="container bugday">
-    <h2 id="bugday-baslik" class="bugday-soz">Başağındaki siyah kılçıklardan adını alan, Anadolu’nun yerel bir buğdayı.</h2>
-    <p>Kara kılçık, makarnalık (durum) buğday grubundan eski bir yerel çeşittir. Tam buğday ununda tanenin kabuğu ve özü ayrılmaz; un bu yüzden daha koyu renkli ve kokuludur. Ekmek, bazlama ve erişte için kullanılır.</p>
+    <h2 id="bugday-baslik" class="bugday-soz">Başağındaki siyah kılçıklardan adını alan yerel bir buğday.</h2>
+    <div class="bugday-metin">
+      <p>Karakılçık, Çukurova'dan Hatay'a, Gaziantep'e ve Kahramanmaraş'a uzanan bölgede kuşaktan kuşağa ekilen, ıslah edilmemiş bir ata tohumudur. Bu yörelerde en çok bulgur ve ev ekmeği olarak sofraya gelir.</p>
+      <p>Tam buğday ununda tanenin kepeği ve özü ayrılmaz; un bu yüzden daha koyu renkli, kokusu daha belirgindir. Gluten içerir, çölyak hastaları için uygun değildir.</p>
+    </div>
+  </div>
+</section>
+
+<section class="bolum" id="sss" aria-labelledby="sss-baslik">
+  <div class="container sss">
+    <h2 id="sss-baslik">Karakılçık hakkında</h2>
+    <div class="sss-liste">${SSS.map(([q, c]) => `<details><summary>${h(q)}</summary><p>${h(c)}</p></details>`).join('')}</div>
   </div>
 </section>
 
 <section class="bolum" id="teslimat" aria-labelledby="teslimat-baslik">
   <div class="container teslimat">
-    <h2 id="teslimat-baslik">Teslimat ve saklama</h2>
+    <h2 id="teslimat-baslik">Teslimat ve ödeme</h2>
     <dl class="gercekler">
       <div><dt>Gönderim</dt><dd>${h(A.kargo)}</dd></div>
-      <div><dt>Saklama</dt><dd>Serin, kuru ve kapalı bir kapta saklayın. Tam buğday unu, kepeği içinde olduğu için beyaz undan daha kısa sürede tüketilmelidir.</dd></div>
+      <div><dt>Paketleme</dt><dd>1 kg ve 5 kg paket, 25 kg çuval.</dd></div>
       <div><dt>Ödeme</dt><dd>Ödeme şekli sipariş onayında bildirilir.</dd></div>
     </dl>
   </div>
