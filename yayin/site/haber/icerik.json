@@ -2,6 +2,38 @@
   "guncelleme": "2026-12-01",
   "yazilar": [
     {
+      "id": "2026-12-01-dunyadan-abd-mazot-destegi-urun-bazli-oran",
+      "tur": "haber",
+      "tarih": "2026-12-01",
+      "yer": "Washington, ABD",
+      "etiket": "Dünyadan",
+      "kategori": "dunyadan",
+      "baslik": "ABD'de çiftçiye mazot desteği: oranlar açıklandı, çeltikte akre başına 52,56 dolar, buğdayda 5,31 dolar",
+      "ozet": "ABD Tarım Bakanlığı, yakıt fiyatları yükselen çiftçiler için 8 milyar dolara kadar ayrılan desteğin ürün bazlı oranlarını açıkladı; ödemeler 2027 ocak ayında başlayacak.",
+      "govde": [
+        "ABD Tarım Bakanlığına (USDA) bağlı Çiftçi Hizmetleri Ajansı (FSA), 30 Kasım 2026'da Hasat Yakıt Desteği (Harvest Fuel Relief) programının ödeme oranlarını yayımladı. Program için 8 milyar dolara kadar kaynak ayrıldı. İlk turda yalnızca ABD tarım yasasının fiyat ve gelir desteği verdiği ana tarla ürünleri, yani \"Title I\" ürünleri ödeme alacak. Destek, ürüne göre değişen tek bir ulusal oranla ve akre başına veriliyor. Bir akre yaklaşık 4 dekar.",
+        "FSA'nın açıklamasına göre oranlar üç veriden hesaplandı: çiftçilerin 16 Ekim 2026'ya kadar FSA'ya bildirdiği 2026 ekim alanları, Bakanlığın ekonomi araştırma biriminin ürün bazında mazot maliyeti verileri ve ABD Enerji Bilgi İdaresinin mazot fiyat verileri. AgWeb'e konuşan Tarım Bakan Yardımcısı Richard Fordyce, hesabın İran çatışmasından ve Hürmüz Boğazı'nın fiilen kapanmasından önceki ve sonraki yakıt maliyeti farkına dayandığını anlattı. Fordyce'a göre ödeme yakıtı satın alan kişiye gidecek; yarı yarıya ortakçılıkta bu genellikle desteğin tamamının işletmeciye gitmesi anlamına geliyor.",
+        "Akre başına oranlar şöyle: çeltik 52,56 dolar, yer fıstığı 31,35 dolar, pamuk 19,54 dolar, mısır 11,70 dolar, yulaf 9,48 dolar, arpa 8,95 dolar. Soya, kanola, ayçiçeği, nohut, mercimek, bezelye, susam ve aspir gibi yağlı tohum ve baklagillerde oran 7,47 dolar. Sorgum 5,71 dolar, buğday 5,31 dolar alacak.",
+        "Başvurular 2027 ocak ayında açılacak. FSA, uygun üreticiler için başvuru formlarının bilgileri önceden doldurulmuş olarak internette hazır olacağını bildirdi. Reuters, ekimde bir yetkilinin desteğin yıl sonuna doğru gelmesini beklediğini, yeni takvimle paranın 2027'ye kaldığını yazdı. Bu turun dışında kalan sebze ve meyve gibi ürünlerin üreticileri ile balıkçılardan, tarlada ya da teknede yaktıkları yakıta ilişkin verileri 10 Aralık'a kadar Bakanlığa göndermeleri istendi. Fordyce, hayvancılık ve su ürünlerinin kapsama alınıp alınmayacağına henüz karar verilmediğini söyledi.",
+        "Oranlar eleştiri de aldı. Tarım politikası analisti Jim Wiesemeyer, AgWeb'de yayımlanan değerlendirmesinde ödemeleri \"gerçek para, ama mütevazı\" diye niteledi. Wiesemeyer'e göre oranlar mısır ve soyada geçen kış verilen ara desteğin yaklaşık dörtte biri, buğdayda daha da az; ilk tur 8 milyar doların yalnızca yüzde 30 kadarını kullanacak ve ödeme üst sınırları henüz belli değil. Reuters'ın aktardığı Illinois Üniversitesi analizine göre ekimde yakıt ve yağ masrafı 2025'e göre mısırda akre başına yaklaşık 6 dolar, soyada yaklaşık 5 dolar artmıştı.",
+        "Türkiye için ne anlama geliyor? Türkiye'de de mazot ve gübre desteği Çiftçi Kayıt Sistemindeki alana göre dekar başına ödeniyor. ABD örneğinde iki nokta dikkat çekiyor. Birincisi, oran ürünün gerçekten ne kadar mazot yaktığına göre ayrı ayrı hesaplanıyor; çeltik gibi çok yakıt isteyen ürün, buğdaydan çok daha yüksek oran alıyor. İkincisi, ödeme yakıtı alan işletmeciye gidiyor. Kiracı ve ortakçının çok olduğu Çukurova'da desteğin kayıt sahibine mi, toprağı işleyene mi gittiği sorusu bu yüzden önemli."
+      ],
+      "kaynaklar": [
+        {
+          "ad": "USDA FSA: USDA Announces Payment Rates for Harvest Fuel Relief Program (30 Kasım 2026)",
+          "url": "https://www.fsa.usda.gov/news-events/news/11-30-2026/usda-announces-payment-rates-harvest-fuel-relief-program-0"
+        },
+        {
+          "ad": "Reuters (Daily Maverick): US farmers won't receive fuel aid until 2027, says farm agency (30 Kasım 2026)",
+          "url": "https://www.dailymaverick.co.za/article/2026-11-30-us-farmers-wont-receive-fuel-aid-until-2027-says-farm-agency/"
+        },
+        {
+          "ad": "AgWeb: USDA Sets Per-Acre Fuel Relief Rates: Here's What Farmers Will Receive (30 Kasım 2026)",
+          "url": "https://www.agweb.com/news/crops/usda-sets-acre-fuel-relief-rates-heres-what-farmers-will-receive"
+        }
+      ]
+    },
+    {
       "id": "2026-12-01-tarim-ucuncu-ceyrek-yuzde-19-buyudu",
       "tur": "haber",
       "tarih": "2026-12-01",

@@ -2,7 +2,7 @@
 
 > Tarımdaki sorunları ve hayata geçmesi gereken konuları kaynağıyla yazan bağımsız tarım yayını. Tarsus, Mersin merkezli; Çukurova ve Türkiye çiftçisinin destek, mevzuat, maliyet, vergi, B-Reçete, iklim ve teknoloji gündemini izler. Her haberin sonunda kaynak listesi vardır.
 
-Son güncelleme: 2026-12-01. Toplam 132 yazı. Yazıların tamamı https://www.cukurovadefteri.com/yazi/<kimlik>.html adreslerinde, düz HTML olarak durur.
+Son güncelleme: 2026-12-01. Toplam 133 yazı. Yazıların tamamı https://www.cukurovadefteri.com/yazi/<kimlik>.html adreslerinde, düz HTML olarak durur.
 
 ## Bölümler
 
@@ -41,6 +41,7 @@ Son güncelleme: 2026-12-01. Toplam 132 yazı. Yazıların tamamı https://www.c
 
 ## Son yazılar
 
+- [ABD'de çiftçiye mazot desteği: oranlar açıklandı, çeltikte akre başına 52,56 dolar, buğdayda 5,31 dolar](https://www.cukurovadefteri.com/yazi/2026-12-01-dunyadan-abd-mazot-destegi-urun-bazli-oran.html): ABD Tarım Bakanlığı, yakıt fiyatları yükselen çiftçiler için 8 milyar dolara kadar ayrılan desteğin ürün bazlı oranlarını açıkladı; ödemeler 2027 ocak ayında başlayacak.
 - [Tarım temmuz-eylülde yüzde 19 büyüdü: bir yıl önce aynı dönemde yüzde 12,7 küçülmüştü](https://www.cukurovadefteri.com/yazi/2026-12-01-tarim-ucuncu-ceyrek-yuzde-19-buyudu.html): TÜİK'in 1 Aralık 2026'da açıkladığı verilere göre tarım, ormancılık ve balıkçılık sektörünün katma değeri 2026'nın üçüncü çeyreğinde yüzde 19,0 arttı.
 - [Hatay'da zeytinde verim ikiye katlandı, zeytinyağının litresi 200 liraya indi](https://www.cukurovadefteri.com/yazi/2026-12-01-hatay-zeytinyagi-200-lira-verim-iki-kat.html): Hassa'da bir zeytinyağı fabrikası işletmecisi, geçen yıl litresi 300 liradan satılan zeytinyağını bu yıl 200 liradan sattığını söyledi.
 - [Shamonda virüsü için Avrupa risk raporu: sığır, koyun ve keçide yeni bölgelere yayılması kuvvetle muhtemel](https://www.cukurovadefteri.com/yazi/2026-12-01-dunyadan-avrupa-shamonda-virusu-risk-degerlendirmesi.html): Avrupa Gıda Güvenliği Otoritesi ile Avrupa Hastalık Önleme ve Kontrol Merkezi, 2026'da Avrupa'da ilk kez görülen Shamonda virüsünün önümüzdeki 12 ayda yeni bölgelere yayılmasını kuvvetle muhtemel…
@@ -65,7 +66,6 @@ Son güncelleme: 2026-12-01. Toplam 132 yazı. Yazıların tamamı https://www.c
 - [FAO ve Belçika, Suriye'de 150 bin sığırı şapa karşı aşıladı](https://www.cukurovadefteri.com/yazi/2026-11-29-dunyadan-fao-suriye-sap-asisi.html): Birleşmiş Milletler Gıda ve Tarım Örgütü (FAO), Belçika finansmanıyla Suriye'de 150 bin sığırı şap hastalığına karşı aşıladığını duyurdu.
 - [Çiftçi Üretiyor, Tüketici Pahalıya Alıyor: Türkiye'nin Hal Sistemi Neden Yeniden Yapılandırılmalı?](https://www.cukurovadefteri.com/yazi/2026-11-29-hal-sistemi-food-hub.html): Dünyada Food Hub modeliyle yüzlerce üretici ortak satış ve dağıtım ağları kurarken Türkiye'de çiftçi neden hâlâ ürününe pazar bulmakta zorlanıyor?
 - [Bir traktör, on çiftçi: Fransa’nın CUMA modeli Türkiye’de makine borcunu azaltabilir mi?](https://www.cukurovadefteri.com/yazi/2026-11-29-arastirma-cuma-ortak-makine.html): Ortak makine yatırımı, profesyonel işletme ve dijital planlama: Fransa örneğinden Türkiye için bir çözüm modeli.
-- [Tarsus’ta narı güneş yanığından korumak: 50 meyveye torba takmak masrafını çıkarır mı?](https://www.cukurovadefteri.com/yazi/2026-11-29-tarsusta-nar-torbalama-denemesi.html): Çin’de meyve torbaları narda güneş yanığını azalttı. Tarsus için asıl soru, birinci sınıfa çıkan meyvenin işçiliği karşılayıp karşılamadığı. Bunu bir bahçede nasıl ölçebiliriz?
 
 ## Konu sayfaları
 
