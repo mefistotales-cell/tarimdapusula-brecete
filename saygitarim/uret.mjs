@@ -8,7 +8,7 @@ const KOK = dirname(fileURLToPath(import.meta.url));
 const CIKTI = join(KOK, 'site');
 const A = JSON.parse(readFileSync(join(KOK, 'ayarlar.json'), 'utf8'));
 const SITE = 'https://www.saygitarim.com';
-const S = 'v=12';
+const S = 'v=13';
 
 const h = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const tl = (n) => n.toLocaleString('tr-TR', { maximumFractionDigits: 2 }) + ' TL';
@@ -70,7 +70,7 @@ function alt() {
       <p class="alt-ad">${h(A.satici)}</p>
       <ul class="alt-liste">${satir.join('')}</ul>
     </div>
-    <p class="alt-not">© ${new Date().getFullYear()} ${h(A.satici)}. Fiyatlara KDV dahildir. Örnek fotoğraflar Wikimedia Commons: ${[...A.urunler.filter((u) => u.foto && !u.kolaj), ...A.ekKrediler].map((u) => `<a href="${u.kaynak}">${h(u.kredi)}</a>`).join(', ')}. Buket görselleri bu fotoğraflardan kolajdır.</p>
+    <p class="alt-not">© ${new Date().getFullYear()} ${h(A.satici)}. Örnek fotoğraflar Wikimedia Commons: ${[...A.urunler.filter((u) => u.foto && !u.kolaj), ...A.ekKrediler].map((u) => `<a href="${u.kaynak}">${h(u.kredi)}</a>`).join(', ')}. Buket görselleri bu fotoğraflardan kolajdır.</p>
   </div>
 </footer>
 <script src="/js/siparis.js?${S}" defer></script>
@@ -93,7 +93,7 @@ function sayac() {
       <button type="button" class="adet-dugme" data-adim="1" aria-label="Bir artır">+</button>
     </div>
   </div>
-  <p class="toplam"><span>Toplam</span><output id="toplam" aria-live="polite">${fiyatli.length ? '' : 'Fiyat yakında'}</output></p>
+  <p class="toplam"><span>Toplam</span><output id="toplam" aria-live="polite">${fiyatli.length ? '' : 'Fiyat için WhatsApp’tan yazın'}</output></p>
   <div class="eylemler">
     ${waLink ? `<a class="dugme" id="wa-siparis" href="${waLink}" data-wa="${waLink}">WhatsApp’tan sipariş ver</a>` : `<a class="dugme" href="#siparis">Sipariş formu</a>`}
     ${A.telefon ? `<a class="dugme dugme-ikinci" href="${telHref(A.telefon)}">Ara</a>` : ''}
@@ -126,7 +126,7 @@ function anasayfa() {
   const urunBolum = A.urunler.map((u) => `<div class="urun${u.foto ? ' urun-foto' : ''}" id="${u.kod}">
       ${u.foto ? `<figure class="urun-resim"><img src="/img/${u.foto}" alt="${h(u.alt || u.ad)}" loading="lazy" width="900" height="900"><figcaption>${u.kolaj ? 'İçindeki bitkiler, örnek fotoğraflar' : 'Örnek fotoğraf'}</figcaption></figure>` : ''}
       <div class="urun-bas"><h3>${h(u.ad)}</h3><p>${h(u.kisa)}</p>${u.hikaye ? `<p class="hikaye">${h(u.hikaye)}</p>` : ''}</div>
-      <ul class="secenek-liste">${u.secenekler.map((o) => `<li><span class="secenek-ad">${h(o.ad)}</span><span class="secenek-ne">${h(o.kime)}</span><span class="secenek-fiyat">${o.fiyat != null ? tl(o.fiyat) : 'fiyat yakında'}</span></li>`).join('')}</ul>
+      <ul class="secenek-liste">${u.secenekler.map((o) => `<li><span class="secenek-ad">${h(o.ad)}</span><span class="secenek-ne">${h(o.kime)}</span><span class="secenek-fiyat">${o.fiyat != null ? tl(o.fiyat) : 'Fiyat için yazın'}</span></li>`).join('')}</ul>
     </div>`).join('');
   const kanal = [];
   if (A.telefon) kanal.push(`<a href="${telHref(A.telefon)}">${h(A.telefon)}</a>`);
