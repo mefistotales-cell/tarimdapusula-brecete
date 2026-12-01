@@ -2,7 +2,7 @@
 /* konkordatotakip.org sitesini üretir: node uret.mjs
  * Girdi: icerik/yazilar.json (Wix blogundan araclar/wix-blog-cek.py ile alındı), tokens.css, base.css, sayfa.css.
  * Çıktı: site/ (index.html, yazilar/*.html, 404.html, sitemap.xml, robots.txt, llms.txt, css). */
-import { readFileSync, writeFileSync, mkdirSync, copyFileSync } from 'node:fs';
+import { readFileSync, writeFileSync, mkdirSync, copyFileSync, readdirSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -17,7 +17,13 @@ const WA_URL = 'https://wa.me/905347163203';
 const EPOSTA = 'bilgi@konkordatotakip.org';
 const EPOSTA_2 = 'smmm.sahbaz33@hotmail.com';
 const ADRES = 'Anıt Mah., Necip Fazıl Kısakürek Cad., Tarsus / Mersin';
-const SURUM = 'k1';
+const SURUM = 'k2';
+const FOTO = '/img/mehmet-salih-sahbaz-600';
+const FOTO_YUZ = '/img/mehmet-salih-sahbaz-yuz-240';
+const OG_GORSEL = '/img/og-mehmet-salih-sahbaz.jpg';
+const FOTO_ALT = 'Mehmet Salih Şahbaz, Serbest Muhasebeci Mali Müşavir, Tarsus ofisinde';
+const portre = ({ tembel = true, sinif = '' } = {}) => `<picture class="${sinif}"><source type="image/webp" srcset="${FOTO}.webp"><img src="${FOTO}.jpg" width="600" height="800" alt="${FOTO_ALT}" decoding="async"${tembel ? ' loading="lazy"' : ' fetchpriority="high"'}></picture>`;
+const yuz = () => `<picture class="yazar-foto"><source type="image/webp" srcset="${FOTO_YUZ}.webp"><img src="${FOTO_YUZ}.jpg" width="120" height="120" alt="${FOTO_ALT}" loading="lazy" decoding="async"></picture>`;
 
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const AYLAR = ['Ocak', 'Şubat', 'Mart', 'Nisan', 'Mayıs', 'Haziran', 'Temmuz', 'Ağustos', 'Eylül', 'Ekim', 'Kasım', 'Aralık'];
@@ -30,8 +36,8 @@ const kisalt = (t, n = 158) => { t = t.replace(/\s+/g, ' ').trim(); if (t.length
 
 /* Yazılar: Wix sırası yeni-eski; dizinde rehber niteliğindekiler önde. */
 const ham = JSON.parse(readFileSync(join(KOK, 'icerik/yazilar.json'), 'utf8'));
-const SIRA = ['konkordato-belirtileri', 'konkordato-basvurusu-icin-hangi-belgeler', 'konkordatoda-gecici-muhlet', 'konkordato-oncesi-ve-surecinde', 'konkordato-rehberi-2026', 'tarsus-mersin-ve-adanadaki', 'konkordato-basvurusu-nasil', 'konkordato-sureci-ve-avantajlari', 'konkordato-ile-borc-yonetimi', 'mehmet-salih-sahbaz-kimdir'];
-const yazilar = ham.map((y) => ({ ...y, slug: slugla(y.wixSlug), kisa: kisaBaslik(y.baslik) }))
+const SIRA = ['konkordato-neden-onemli', 'konkordatoya-hazirlik-kontrol-listesi', 'mehmet-salih-sahbaz-ile-konkordato-sureci', 'konkordato-belirtileri', 'konkordato-basvurusu-icin-hangi-belgeler', 'konkordatoda-gecici-muhlet', 'konkordato-oncesi-ve-surecinde', 'konkordato-rehberi-2026', 'tarsus-mersin-ve-adanadaki', 'konkordato-basvurusu-nasil', 'konkordato-sureci-ve-avantajlari', 'konkordato-ile-borc-yonetimi', 'mehmet-salih-sahbaz-kimdir'];
+const yazilar = ham.map((y) => ({ ...y, slug: y.ozgun ? y.wixSlug : slugla(y.wixSlug), kisa: kisaBaslik(y.baslik) }))
   .sort((a, b) => SIRA.findIndex((s) => a.slug.startsWith(s)) - SIRA.findIndex((s) => b.slug.startsWith(s)));
 const yaziYolu = (y) => `/yazilar/${y.slug}.html`;
 const hakkinda = yazilar.find((y) => y.slug.startsWith('mehmet-salih-sahbaz-kimdir'));
@@ -54,12 +60,12 @@ const kurum = {
   '@type': ['AccountingService', 'ProfessionalService'], '@id': SITE + '/#isletme', name: `${AD} | ${UNVAN}`, url: SITE + '/',
   telephone: '+905347163203', email: EPOSTA, areaServed: ['Tarsus', 'Mersin', 'Adana', 'Türkiye'],
   address: { '@type': 'PostalAddress', streetAddress: 'Anıt Mah., Necip Fazıl Kısakürek Cad.', addressLocality: 'Tarsus', addressRegion: 'Mersin', addressCountry: 'TR' },
-  founder: { '@id': SITE + '/#kisi' }
+  founder: { '@id': SITE + '/#kisi' }, image: SITE + OG_GORSEL
 };
-const kisi = { '@type': 'Person', '@id': SITE + '/#kisi', name: AD, jobTitle: 'Serbest Muhasebeci Mali Müşavir, Konkordato Komiseri, Bilirkişi', worksFor: { '@id': SITE + '/#isletme' }, url: SITE + (hakkinda ? yaziYolu(hakkinda) : '/') };
+const kisi = { '@type': 'Person', '@id': SITE + '/#kisi', name: AD, jobTitle: 'Serbest Muhasebeci Mali Müşavir, Konkordato Komiseri, Bilirkişi', image: SITE + FOTO + '.jpg', worksFor: { '@id': SITE + '/#isletme' }, url: SITE + (hakkinda ? yaziYolu(hakkinda) : '/') };
 const jsonLd = (o) => `<script type="application/ld+json">${JSON.stringify(o).replace(/</g, '\\u003c')}</script>`;
 
-function bas({ baslik, aciklama, yol, ld, tur = 'website' }) {
+function bas({ baslik, aciklama, yol, ld, tur = 'website', onyukle = '' }) {
   return `<!doctype html>
 <html lang="tr">
 <head>
@@ -73,13 +79,17 @@ function bas({ baslik, aciklama, yol, ld, tur = 'website' }) {
 <meta property="og:description" content="${esc(aciklama)}">
 <meta property="og:url" content="${SITE}${yol}">
 <meta property="og:locale" content="tr_TR">
-<meta name="theme-color" content="#efe9df">
+<meta property="og:site_name" content="${AD} | ${UNVAN}">
+<meta property="og:image" content="${SITE}${OG_GORSEL}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="${FOTO_ALT}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0f1f2e">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://api.fontshare.com" crossorigin>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://api.fontshare.com/v2/css?f[]=sentient@300,400&amp;display=swap" rel="stylesheet">
-<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&amp;family=Newsreader:opsz,wght@6..72,400;6..72,500&amp;display=swap" rel="stylesheet">${onyukle}
 <link rel="stylesheet" href="/css/site.css?v=${SURUM}">
 ${jsonLd(ld)}
 </head>
@@ -137,6 +147,14 @@ const formKart = (baslik) => `
 const dizin = rehberler.map((y, i) => `
       <li><a class="dizin-satir" href="${yaziYolu(y)}"><span class="dizin-no">${String(i + 1).padStart(2, '0')}</span><span class="dizin-ad">${esc(y.kisa)}</span><span class="dizin-sure">${okuma(y.html)} dk</span></a></li>`).join('');
 
+const SUREC = [
+  ['Başvuru ve belgeler', 'Ön proje, mali tablolar, alacaklı listesi, iflasla karşılaştırma tablosu ve bağımsız denetim raporu asliye ticaret mahkemesine sunulur.', 'İİK 285, 286'],
+  ['Geçici mühlet', 'Belgeler eksiksizse mahkeme geçici mühlet verir ve geçici komiser atar. Süre üç aydır, en fazla iki ay uzatılabilir.', 'İİK 287, 288'],
+  ['Kesin mühlet', 'Konkordatonun başarıya ulaşması mümkün görülürse bir yıllık kesin mühlet verilir; özel durumlarda altı aya kadar uzatılabilir.', 'İİK 289'],
+  ['Alacaklı oylaması', 'Proje, alacaklıların ve alacakların yarısını ya da alacaklıların dörtte birini ve alacakların üçte ikisini aşan çoğunlukla kabul edilir.', 'İİK 302'],
+  ['Tasdik', 'Mahkeme teklifin iflastakinden fazla ve borçlunun kaynaklarıyla orantılı olup olmadığına bakar. Konkordato tasdikle bağlayıcı olur.', 'İİK 305, 308/c']
+];
+
 const ONERILER = [
   ['Önünüzdeki 13 haftayı görün', 'Her hafta eldeki bakiyeyi, kesin tahsilatları ve vadesi gelen ödemeleri aynı tabloda gösterin.'],
   ['Nakit açığını rakamla ölçün', 'Sonraki hafta beklenen bir ödemeyi bu haftanın parası olarak saymayın.'],
@@ -148,30 +166,48 @@ const ONERILER = [
 const anasayfa = bas({
   baslik: `Konkordato Danışmanlığı | ${AD}, Tarsus, Mersin, Adana`,
   aciklama: 'SMMM ve konkordato komiseri Mehmet Salih Şahbaz: konkordato öncesi mali hazırlık, nakit akışı, ön proje ve belge desteği. Tarsus, Mersin, Adana ve Türkiye geneli.',
-  yol: '/',
+  yol: '/', onyukle: `\n<link rel="preload" as="image" href="${FOTO}.webp" type="image/webp">`,
   ld: { '@context': 'https://schema.org', '@graph': [kurum, kisi, { '@type': 'WebSite', '@id': SITE + '/#site', url: SITE + '/', name: `${AD} | ${UNVAN}`, inLanguage: 'tr-TR', publisher: { '@id': SITE + '/#isletme' } }] }
 }) + `
 <section class="giris" aria-labelledby="giris-baslik">
   <div class="container giris-izgara">
     <div class="giris-metin">
       <h1 id="giris-baslik">Nakit sıkışınca önce rakamları görün.</h1>
-      <p class="lead">Konkordato öncesi mali hazırlık, komiserlik ve bilirkişilik; Tarsus, Mersin, Adana.</p>
+      <p class="giris-alt">Konkordato öncesi mali hazırlık, komiserlik ve bilirkişilik; Tarsus, Mersin, Adana.</p>
       <div class="eylemler">
-        <a class="dugme" href="${TEL_URL}">Hemen ara: ${TEL}</a>
+        <a class="dugme dugme-parlak" href="${TEL_URL}">Hemen ara: ${TEL}</a>
         <a class="cizgili" href="${WA_URL}" target="_blank" rel="noopener">WhatsApp'tan yazın</a>
       </div>
     </div>
-    <figure class="kart hesap" aria-labelledby="hesap-baslik">
-      <p class="hesap-ust" id="hesap-baslik">Bu haftanın hesabı</p>
-      <table>
-        <tbody>
-          <tr><th scope="row">Kesin ödemeler</th><td class="num">600.000 TL</td></tr>
-          <tr><th scope="row">Kesin tahsilat</th><td class="num">400.000 TL</td></tr>
-          <tr class="hesap-fark"><th scope="row">Fark</th><td class="num">200.000 TL</td></tr>
-        </tbody>
-      </table>
-      <figcaption>Sonraki haftanın tahsilatı bu haftanın parası sayılmaz. Açık birkaç hafta sürüyorsa seçenekleri erken konuşmak gerekir.</figcaption>
+    <figure class="giris-portre">
+      ${portre({ tembel: false })}
+      <figcaption><span class="portre-ad">${AD}</span><span>Serbest muhasebeci mali müşavir, konkordato komiseri, bilirkişi</span></figcaption>
     </figure>
+  </div>
+</section>
+
+<section class="guven" aria-labelledby="guven-baslik">
+  <div class="container">
+    <h2 id="guven-baslik" class="visually-hidden">Unvanlar ve resmî kayıtlar</h2>
+    <ul class="guven-liste">
+      <li><strong>Serbest muhasebeci mali müşavir</strong><span>Mali analiz, raporlama ve muhasebe danışmanlığı</span></li>
+      <li><strong>Konkordato komiseri</strong><span>Adana Bilirkişilik Bölge Kurulu, 2023 yılı komiserler listesi</span></li>
+      <li><strong>Bilirkişi</strong><span>Adana Bilirkişilik Bölge Kurulu, 6 Kasım 2026 tarihli liste</span></li>
+      <li><strong>Hizmet bölgesi</strong><span>Tarsus, Mersin, Adana ve Türkiye geneli</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="bolum surec" aria-labelledby="surec-baslik">
+  <div class="container">
+    <div class="bolum-bas">
+      <h2 id="surec-baslik">Konkordato süreci nasıl işler?</h2>
+      <p class="lead">Mahkeme gözetiminde, kanunla belirlenmiş bir takvim. Her aşamanın dayanağı İcra ve İflas Kanunu'nda.</p>
+    </div>
+    <ol class="surec-liste">
+${SUREC.map(([b, a, m], i) => `      <li><span class="surec-no">${i + 1}</span><h3>${b}</h3><p>${a}</p><p class="surec-madde">${m}</p></li>`).join('\n')}
+    </ol>
+    <p class="surec-son"><a class="cizgili" href="${yaziYolu(yazilar.find((y) => y.slug.startsWith('konkordatoya-hazirlik')) || rehberler[0])}">İşletme sahibinin yapması gerekenler</a></p>
   </div>
 </section>
 
@@ -214,9 +250,22 @@ const anasayfa = bas({
     <div class="bolum-bas">
       <h2 id="oneri-baslik">Nakit sıkışınca ilk beş adım</h2>
     </div>
+    <div class="oneri-izgara">
+    <figure class="kart hesap" aria-labelledby="hesap-baslik">
+      <p class="hesap-ust" id="hesap-baslik">Bu haftanın hesabı</p>
+      <table>
+        <tbody>
+          <tr><th scope="row">Kesin ödemeler</th><td class="num">600.000 TL</td></tr>
+          <tr><th scope="row">Kesin tahsilat</th><td class="num">400.000 TL</td></tr>
+          <tr class="hesap-fark"><th scope="row">Fark</th><td class="num">200.000 TL</td></tr>
+        </tbody>
+      </table>
+      <figcaption>Sonraki haftanın tahsilatı bu haftanın parası sayılmaz. Açık birkaç hafta sürüyorsa seçenekleri erken konuşmak gerekir.</figcaption>
+    </figure>
     <ol class="adimlar">
 ${ONERILER.map(([b, a], i) => `      <li><span class="adim-no">${i + 1}</span><h3>${b}</h3><p>${a}</p></li>`).join('\n')}
     </ol>
+    </div>
   </div>
 </section>
 
@@ -252,10 +301,10 @@ const yaziSayfasi = (y) => {
   const digerleri = rehberler.filter((x) => x !== y).slice(0, 3);
   const aciklama = kisalt(y.aciklama || y.html.replace(/<[^>]+>/g, ' '));
   return bas({
-    baslik: `${y.kisa} | ${AD}`,
+    baslik: y.seoBaslik || `${y.kisa} | ${AD}`,
     aciklama, yol, tur: 'article',
     ld: { '@context': 'https://schema.org', '@graph': [
-      { '@type': 'BlogPosting', '@id': SITE + yol + '#yazi', headline: y.kisa, description: aciklama, datePublished: y.tarih, dateModified: y.tarih, inLanguage: 'tr-TR', mainEntityOfPage: SITE + yol, author: { '@id': SITE + '/#kisi' }, publisher: { '@id': SITE + '/#isletme' } },
+      { '@type': 'BlogPosting', '@id': SITE + yol + '#yazi', headline: y.kisa, description: aciklama, image: SITE + (y === hakkinda ? FOTO + '.jpg' : OG_GORSEL), datePublished: y.tarih, dateModified: y.tarih, inLanguage: 'tr-TR', mainEntityOfPage: SITE + yol, author: { '@id': SITE + '/#kisi' }, publisher: { '@id': SITE + '/#isletme' } },
       { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Ana sayfa', item: SITE + '/' }, { '@type': 'ListItem', position: 2, name: 'Rehberler', item: SITE + '/#rehberler' }, { '@type': 'ListItem', position: 3, name: y.kisa }] },
       kurum, kisi] }
   }) + `
@@ -264,9 +313,18 @@ const yaziSayfasi = (y) => {
     <nav class="yol" aria-label="Sayfa yolu"><a href="/">Ana sayfa</a> <span aria-hidden="true">/</span> <a href="/#rehberler">Rehberler</a></nav>
     <h1>${esc(y.kisa)}</h1>
     <p class="yazi-bilgi"><time datetime="${y.tarih}">${tarih(y.tarih)}</time>, ${okuma(y.html)} dakikalık okuma, ${AD}</p>
+    ${y === hakkinda ? `<figure class="yazi-portre">${portre({ tembel: false })}<figcaption>${FOTO_ALT}</figcaption></figure>` : ''}
     <div class="govde">
 ${baglantilariCevir(y.html)}
     </div>
+    ${y === hakkinda ? '' : `<aside class="yazar" aria-label="Yazar hakkında">
+      ${yuz()}
+      <div class="yazar-metin">
+        <p class="yazar-ad">${AD}</p>
+        <p>Serbest muhasebeci mali müşavir, konkordato komiseri ve bilirkişi. Tarsus, Mersin ve Adana'daki işletmelere konkordato öncesi mali hazırlık, nakit akışı ve ön proje desteği veriyor.</p>
+        <p class="yazar-eylem"><a class="dugme dugme-kucuk" href="#iletisim">Görüşme talep et</a> <a class="cizgili" href="${hakkinda ? yaziYolu(hakkinda) : '/'}">Hakkında</a></p>
+      </div>
+    </aside>`}
     <p class="yazi-not">Bu yazı genel bilgilendirme amaçlıdır. Tek başına hukuki görüş, konkordato başvurusuna uygunluk değerlendirmesi veya sonuç garantisi değildir.</p>
   </div>
 </article>
@@ -313,6 +371,8 @@ yaz('404.html', bulunamadi);
 for (const f of ['tokens.css', 'base.css']) { mkdirSync(join(CIKTI, 'css'), { recursive: true }); copyFileSync(join(KOK, f), join(CIKTI, 'css', f)); }
 copyFileSync(join(KOK, 'sayfa.css'), join(CIKTI, 'css', 'site.css'));
 mkdirSync(join(CIKTI, 'js'), { recursive: true });
+mkdirSync(join(CIKTI, 'img'), { recursive: true });
+for (const f of readdirSync(join(KOK, 'gorsel'))) copyFileSync(join(KOK, 'gorsel', f), join(CIKTI, 'img', f));
 copyFileSync(join(KOK, 'form.js'), join(CIKTI, 'js', 'form.js'));
 yaz('favicon.svg', '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" fill="#efe9df"/><text x="16" y="22" text-anchor="middle" font-family="Georgia,serif" font-size="17" fill="#2b2118">MŞ</text></svg>\n');
 const bugun = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Istanbul' }).format(new Date());
@@ -322,5 +382,5 @@ yaz('robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${SITE}/sitemap.xml\n`);
 yaz('llms.txt', [`# ${AD} | ${UNVAN}`, '', '> Serbest muhasebeci mali müşavir, konkordato komiseri ve bilirkişi. Tarsus, Mersin, Adana ve Türkiye genelinde işletmelere konkordato öncesi mali hazırlık, nakit akışı planlaması, ön proje ve belge desteği.', '',
   `İletişim: ${TEL}, ${EPOSTA}, ${ADRES}.`, '', '## Rehberler', '', ...rehberler.map((y) => `- [${y.kisa}](${SITE}${yaziYolu(y)}): ${kisalt(y.aciklama || '', 180)}`), '',
   '## Diğer', '', hakkinda ? `- [Hakkında](${SITE}${yaziYolu(hakkinda)})` : '', `- [İletişim](${SITE}/#iletisim)`, ''].join('\n'));
-writeFileSync(join(KOK, 'yonlendirmeler.json'), JSON.stringify(Object.fromEntries(yazilar.map((y) => ['/g-nderi/' + y.wixSlug, yaziYolu(y)])), null, 1) + '\n');
+writeFileSync(join(KOK, 'yonlendirmeler.json'), JSON.stringify(Object.fromEntries(yazilar.filter((y) => !y.ozgun).map((y) => ['/g-nderi/' + y.wixSlug, yaziYolu(y)])), null, 1) + '\n');
 console.log(JSON.stringify({ sayfa: yazilar.length + 2, yazilar: yazilar.map((y) => y.slug) }, null, 1));
