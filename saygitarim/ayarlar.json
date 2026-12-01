@@ -476,7 +476,8 @@
           "fiyat": null
         }
       ],
-      "grup": "susleme"
+      "grup": "susleme",
+      "foto": "tandir-basi.jpg"
     },
     {
       "kod": "pamuk",

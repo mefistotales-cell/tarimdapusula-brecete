@@ -8,7 +8,7 @@ const KOK = dirname(fileURLToPath(import.meta.url));
 const CIKTI = join(KOK, 'site');
 const A = JSON.parse(readFileSync(join(KOK, 'ayarlar.json'), 'utf8'));
 const SITE = 'https://www.saygitarim.com';
-const S = 'v=19';
+const S = 'v=20';
 
 const h = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const tl = (n) => n.toLocaleString('tr-TR', { maximumFractionDigits: 2 }) + ' TL';
