@@ -9,7 +9,7 @@
     var guncelle = function () {
       var n = Math.min(99, Math.max(1, parseInt(adet.value, 10) || 1));
       adet.value = n;
-      var p = sayac.querySelector('input[name="paket"]:checked');
+      var sel = sayac.querySelector('#paket'); var p = sel.options[sel.selectedIndex];
       var f = parseFloat(p.dataset.fiyat);
       toplam.textContent = isNaN(f) ? 'Fiyat yakında' : tl(f * n);
       toplam.toggleAttribute('data-yok', isNaN(f));

@@ -8,7 +8,7 @@ const KOK = dirname(fileURLToPath(import.meta.url));
 const CIKTI = join(KOK, 'site');
 const A = JSON.parse(readFileSync(join(KOK, 'ayarlar.json'), 'utf8'));
 const SITE = 'https://www.saygitarim.com';
-const S = 'v=5';
+const S = 'v=6';
 
 const h = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const tl = (n) => n.toLocaleString('tr-TR', { maximumFractionDigits: 2 }) + ' TL';
@@ -19,7 +19,7 @@ const SECENEK = A.urunler.flatMap((u) => u.secenekler.map((o) => ({ ...o, urun: 
 const fiyatli = SECENEK.filter((o) => o.fiyat != null);
 
 const BASLIK = 'Karakılçık başak demeti ve kuru pamuk dalı | Saygı Tarım';
-const ACIKLAMA = 'Çukurova tarlasından kurutulmuş karakılçık başak demetleri ve pamuk dalları. Vazo, kapı süsü, düğün ve mağaza dekoru için; WhatsApp, telefon ya da formla sipariş.';
+const ACIKLAMA = 'Çukurova tarlasından kurutulmuş karakılçık başak demetleri, pamuk dalları, lagurus ve kır düğünü buketleri. Vazo, kapı süsü, düğün ve mağaza dekoru için; WhatsApp, telefon ya da formla sipariş.';
 
 function bas(baslik, aciklama, yol, ek = '') {
   return `<!doctype html>
@@ -70,7 +70,7 @@ function alt() {
       <p class="alt-ad">${h(A.satici)}</p>
       <ul class="alt-liste">${satir.join('')}</ul>
     </div>
-    <p class="alt-not">© ${new Date().getFullYear()} ${h(A.satici)}. Fiyatlara KDV dahildir.</p>
+    <p class="alt-not">© ${new Date().getFullYear()} ${h(A.satici)}. Fiyatlara KDV dahildir. Örnek fotoğraflar Wikimedia Commons: ${A.urunler.filter((u) => u.foto).map((u) => `<a href="${u.kaynak}">${h(u.kredi)}</a>`).join(', ')}.</p>
   </div>
 </footer>
 <script src="/js/siparis.js?${S}" defer></script>
@@ -81,7 +81,7 @@ function alt() {
 
 /* Sipariş sayacı: ürün seçeneği, adet ve tutar; WhatsApp bağlantısı yazılır. */
 function sayac() {
-  const gruplar = A.urunler.map((u, ui) => `<fieldset class="paketler"><legend>${h(u.ad)}</legend>${u.secenekler.map((o, i) => `<label class="paket"><input type="radio" name="paket" value="${h(u.ad + ', ' + o.ad)}" data-fiyat="${o.fiyat ?? ''}"${ui === 0 && i === 0 ? ' checked' : ''}><span class="paket-kg">${h(o.ad)}</span><span class="paket-fiyat">${o.fiyat != null ? tl(o.fiyat) : 'fiyat yakında'}</span></label>`).join('')}</fieldset>`).join('');
+  const gruplar = `<div class="secim"><label for="paket">Ürün</label><select id="paket" name="paket">${A.urunler.map((u, ui) => `<optgroup label="${h(u.ad)}">${u.secenekler.map((o, i) => `<option value="${h(u.ad + ', ' + o.ad)}" data-fiyat="${o.fiyat ?? ''}"${ui === 0 && i === 0 ? ' selected' : ''}>${h(u.ad + ', ' + o.ad)}${o.fiyat != null ? ' (' + tl(o.fiyat) + ')' : ''}</option>`).join('')}</optgroup>`).join('')}</select></div>`;
   return `<form class="sayac" id="sayac" aria-labelledby="sayac-baslik">
   <h2 id="sayac-baslik" class="sayac-baslik">Sipariş</h2>
   ${gruplar}
@@ -123,7 +123,8 @@ function anasayfa() {
     ]
   };
   const ek = `<script type="application/ld+json">${JSON.stringify(ld)}</script>\n`;
-  const urunBolum = A.urunler.map((u) => `<div class="urun" id="${u.kod}">
+  const urunBolum = A.urunler.map((u) => `<div class="urun${u.foto ? ' urun-foto' : ''}" id="${u.kod}">
+      ${u.foto ? `<figure class="urun-resim"><img src="/img/${u.foto}" alt="${h(u.alt || u.ad)}" loading="lazy" width="900" height="900"><figcaption>Örnek fotoğraf</figcaption></figure>` : ''}
       <div class="urun-bas"><h3>${h(u.ad)}</h3><p>${h(u.kisa)}</p></div>
       <ul class="secenek-liste">${u.secenekler.map((o) => `<li><span class="secenek-ad">${h(o.ad)}</span><span class="secenek-ne">${h(o.kime)}</span><span class="secenek-fiyat">${o.fiyat != null ? tl(o.fiyat) : 'fiyat yakında'}</span></li>`).join('')}</ul>
     </div>`).join('');
@@ -143,7 +144,7 @@ function anasayfa() {
 
 <section class="bolum" id="urunler" aria-labelledby="urun-baslik">
   <div class="container">
-    <h2 id="urun-baslik">İki ürün, tarladan</h2>
+    <h2 id="urun-baslik">Tarladan, kurutulmuş</h2>
     ${urunBolum}
   </div>
 </section>
@@ -221,6 +222,8 @@ ${SECENEK.map((o) => '- ' + o.urun.ad + ', ' + o.ad + (o.fiyat != null ? ': ' + 
 yaz('favicon.svg', `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" fill="#0f2a1e"/><path d="M16 27V9M16 13l-5-5M16 13l5-5M16 18l-5-5M16 18l5-5M16 23l-5-5M16 23l5-5" stroke="#d6f06a" stroke-width="2" fill="none" stroke-linecap="round"/></svg>`);
 for (const f of ['tokens.css', 'base.css']) { mkdirSync(join(CIKTI, 'css'), { recursive: true }); copyFileSync(join(KOK, f), join(CIKTI, 'css', f)); }
 copyFileSync(join(KOK, 'sayfa.css'), join(CIKTI, 'css', 'site.css'));
+mkdirSync(join(CIKTI, 'img'), { recursive: true });
+for (const u of A.urunler) if (u.foto) copyFileSync(join(KOK, 'img', u.foto), join(CIKTI, 'img', u.foto));
 mkdirSync(join(CIKTI, 'js'), { recursive: true });
 copyFileSync(join(KOK, 'siparis.js'), join(CIKTI, 'js', 'siparis.js'));
 console.log('üretildi: site/ (fiyatlı seçenek ' + fiyatli.length + '/' + SECENEK.length + ')');

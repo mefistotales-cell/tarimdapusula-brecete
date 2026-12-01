@@ -150,3 +150,20 @@ h2 { font-size: var(--text-section); max-width: 22ch; }
 .sayac .paketler + .paketler { margin-top: calc(-1 * var(--space-sm)); }
 .paketler:has(.paket:nth-child(3)) { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .paketler:not(:has(.paket:nth-child(4))):not(:has(.paket:nth-child(3))) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+
+/* Product photographs */
+.urun-foto { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: var(--space-md) var(--gap-columns); align-items: start; }
+.urun-foto .urun-resim { grid-row: span 2; margin: 0; }
+.urun-foto .urun-bas { grid-template-columns: minmax(0, 1fr); gap: var(--space-xs); }
+.urun-resim img { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border: 1px solid var(--color-rule); filter: saturate(0.9) contrast(1.08) brightness(0.92); }
+.urun-resim figcaption { font-size: var(--text-xs); color: var(--color-muted); margin-top: var(--space-2xs); }
+.alt-not a { color: var(--color-ink-2); text-decoration-color: var(--color-accent); }
+.alt-not a:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+@media (max-width: 40rem) { .urun-foto { grid-template-columns: minmax(0, 1fr); } .urun-foto .urun-resim { grid-row: auto; } }
+
+.secim { display: grid; gap: var(--space-xs); }
+.secim label { font: 500 var(--text-sm)/1.4 var(--font-body); color: var(--color-muted); }
+.secim select { width: 100%; min-height: 52px; border: 1px solid var(--color-muted); border-radius: 0; background: var(--color-paper); color: var(--color-ink); padding: 0 var(--space-md); font: 500 var(--text-md)/1.2 var(--font-body); cursor: pointer; transition: border-color var(--dur-short) var(--ease-out); }
+.secim select:hover { border-color: var(--color-ink-2); }
+.secim select:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 1px; border-color: var(--color-accent); }
+.secim select:disabled { color: var(--color-muted); cursor: not-allowed; }

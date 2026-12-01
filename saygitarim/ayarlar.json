@@ -1,5 +1,5 @@
 {
-  "_not": "Fiyatlar TL, KDV dahil. 1 Aralık 2026'da piyasaya bakılarak önerildi (doğal buğday başağı demeti 90-420 TL, pamuk dalı 5'li ~120 TL, 10'lu ~245 TL). fiyat null ise sitede 'fiyat yakında' görünür. Telefon/WhatsApp/e-posta boşsa o kanal gösterilmez.",
+  "_not": "Fiyatlar TL, KDV dahil. 1 Aralık 2026'da piyasaya bakılarak önerildi (doğal buğday başağı demeti 90-420 TL, pamuk dalı 5'li ~120 TL, 10'lu ~245 TL). fiyat null ise sitede 'fiyat yakında' görünür. Telefon/WhatsApp/e-posta boşsa o kanal gösterilmez. Lagurus 1 demet 160, 3 demet 420; kır düğünü buketi 450, 5'li 2.000 TL olarak önerildi.",
   "urunler": [
     {
       "kod": "basak",
@@ -7,10 +7,26 @@
       "kisa": "Siyah kılçıklı başaklar, doğal rengiyle kurutulmuş.",
       "birim": "demet",
       "secenekler": [
-        { "ad": "1 demet", "kime": "Vazo ve raf için", "fiyat": 180 },
-        { "ad": "3 demet", "kime": "Masa ve kapı süsü", "fiyat": 480 },
-        { "ad": "10 demet", "kime": "Düğün, kafe ve mağaza dekoru", "fiyat": 1400 }
-      ]
+        {
+          "ad": "1 demet",
+          "kime": "Vazo ve raf için",
+          "fiyat": 180
+        },
+        {
+          "ad": "3 demet",
+          "kime": "Masa ve kapı süsü",
+          "fiyat": 480
+        },
+        {
+          "ad": "10 demet",
+          "kime": "Düğün, kafe ve mağaza dekoru",
+          "fiyat": 1400
+        }
+      ],
+      "foto": "basak.jpg",
+      "kredi": "Behailu Mulugeta (SLU), CC BY-SA 4.0",
+      "kaynak": "https://commons.wikimedia.org/wiki/File:Ethiopian_Durum_wheat_.jpg",
+      "alt": "Olgunlaşmış, uzun kılçıklı durum buğdayı tarlası"
     },
     {
       "kod": "pamuk",
@@ -18,13 +34,65 @@
       "kisa": "Kozası açılmış pamuk dalları, Çukurova tarlasından.",
       "birim": "paket",
       "secenekler": [
-        { "ad": "5 dal", "kime": "Tek vazo için", "fiyat": 150 },
-        { "ad": "10 dal", "kime": "Büyük vazo ve çelenk", "fiyat": 280 }
+        {
+          "ad": "5 dal",
+          "kime": "Tek vazo için",
+          "fiyat": 150
+        },
+        {
+          "ad": "10 dal",
+          "kime": "Büyük vazo ve çelenk",
+          "fiyat": 280
+        }
+      ],
+      "foto": "pamuk.jpg",
+      "kredi": "Alabama Extension, CC0",
+      "kaynak": "https://commons.wikimedia.org/wiki/File:COTTON_open_boll_bloom_(48948371196).jpg",
+      "alt": "Dalında açılmış pamuk kozası"
+    },
+    {
+      "kod": "lagurus",
+      "ad": "Lagurus (tavşan kuyruğu)",
+      "kisa": "Kabarık, yumuşak tüylü başaklar; düğün ve bebek odası süsü.",
+      "birim": "demet",
+      "foto": "lagurus.jpg",
+      "kredi": "Tigerente, CC BY-SA 3.0",
+      "kaynak": "https://commons.wikimedia.org/wiki/File:Lagurus_ovatus.jpg",
+      "alt": "Tüylü lagurus başakları",
+      "secenekler": [
+        {
+          "ad": "1 demet",
+          "kime": "Küçük vazo için",
+          "fiyat": 160
+        },
+        {
+          "ad": "3 demet",
+          "kime": "Masa ve raf süsü",
+          "fiyat": 420
+        }
+      ]
+    },
+    {
+      "kod": "set",
+      "ad": "Kır düğünü buketi",
+      "kisa": "Karakılçık başağı, pamuk dalı ve lagurus bir arada, kurutulmuş.",
+      "birim": "buket",
+      "secenekler": [
+        {
+          "ad": "Tek buket",
+          "kime": "Gelin, kına ve nişan",
+          "fiyat": 450
+        },
+        {
+          "ad": "5 buket",
+          "kime": "Masa süsleri ve organizasyon",
+          "fiyat": 2000
+        }
       ]
     }
   ],
-  "telefon": "",
-  "whatsapp": "",
+  "telefon": "0531 305 00 91",
+  "whatsapp": "0531 305 00 91",
   "eposta": "",
   "satici": "Saygı Tarım",
   "adres": "",
