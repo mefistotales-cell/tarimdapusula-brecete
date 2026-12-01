@@ -14,7 +14,7 @@
       toplam.textContent = isNaN(f) ? 'Fiyat yakında' : tl(f * n);
       toplam.toggleAttribute('data-yok', isNaN(f));
       sayac.querySelector('[data-adim="-1"]').disabled = n <= 1;
-      if (wa) wa.href = wa.dataset.wa + '?text=' + encodeURIComponent('Merhaba, ' + n + ' adet ' + p.value + ' kg kara kılçık tam buğday unu sipariş etmek istiyorum.');
+      if (wa) wa.href = wa.dataset.wa + '?text=' + encodeURIComponent('Merhaba, ' + n + ' adet ' + p.value + ' sipariş etmek istiyorum.');
     };
     sayac.addEventListener('change', guncelle);
     adet.addEventListener('input', function () { if (adet.value !== '') guncelle(); });

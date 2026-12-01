@@ -1,17 +1,26 @@
 {
-  "_not": "Fiyatlar TL, KDV dahil. 1 Aralık 2026'da piyasa fiyatlarına bakılarak önerildi (5 kg karakılçık unu satışta 575-810 TL). null olan fiyat sitede 'fiyat yakında' görünür. Telefon/WhatsApp/e-posta boşsa o kanal gösterilmez.",
-  "paketler": [
+  "_not": "Fiyatlar TL, KDV dahil. 1 Aralık 2026'da piyasaya bakılarak önerildi (doğal buğday başağı demeti 90-420 TL, pamuk dalı 5'li ~120 TL, 10'lu ~245 TL). fiyat null ise sitede 'fiyat yakında' görünür. Telefon/WhatsApp/e-posta boşsa o kanal gösterilmez.",
+  "urunler": [
     {
-      "kg": 1,
-      "fiyat": 150
+      "kod": "basak",
+      "ad": "Karakılçık başak demeti",
+      "kisa": "Siyah kılçıklı başaklar, doğal rengiyle kurutulmuş.",
+      "birim": "demet",
+      "secenekler": [
+        { "ad": "1 demet", "kime": "Vazo ve raf için", "fiyat": 180 },
+        { "ad": "3 demet", "kime": "Masa ve kapı süsü", "fiyat": 480 },
+        { "ad": "10 demet", "kime": "Düğün, kafe ve mağaza dekoru", "fiyat": 1400 }
+      ]
     },
     {
-      "kg": 5,
-      "fiyat": 650
-    },
-    {
-      "kg": 25,
-      "fiyat": 2750
+      "kod": "pamuk",
+      "ad": "Kuru pamuk dalı",
+      "kisa": "Kozası açılmış pamuk dalları, Çukurova tarlasından.",
+      "birim": "paket",
+      "secenekler": [
+        { "ad": "5 dal", "kime": "Tek vazo için", "fiyat": 150 },
+        { "ad": "10 dal", "kime": "Büyük vazo ve çelenk", "fiyat": 280 }
+      ]
     }
   ],
   "telefon": "",
