@@ -2,6 +2,29 @@
   "_not": "Fiyatlar TL, KDV dahil. 1 Aralık 2026'da piyasaya bakılarak önerildi (doğal buğday başağı demeti 90-420 TL, pamuk dalı 5'li ~120 TL, 10'lu ~245 TL). fiyat null ise sitede 'fiyat yakında' görünür. Telefon/WhatsApp/e-posta boşsa o kanal gösterilmez. Lagurus 1 demet 160, 3 demet 420; kır düğünü buketi 450, 5'li 2.000 TL olarak önerildi.",
   "urunler": [
     {
+      "kod": "set",
+      "ad": "Kır düğünü buketi",
+      "kisa": "Karakılçık başağı, pamuk dalı ve lagurus bir arada, kurutulmuş.",
+      "birim": "buket",
+      "secenekler": [
+        {
+          "ad": "Tek buket",
+          "kime": "Gelin, kına ve nişan",
+          "fiyat": 450
+        },
+        {
+          "ad": "5 buket",
+          "kime": "Masa süsleri ve organizasyon",
+          "fiyat": 2000
+        }
+      ],
+      "hikaye": "Kır düğünü buketi, Çukurova'nın üç mevsimini tek bir demette buluşturur: ilkbaharın sonunda biçilen karakılçık başağı, aynı günlerde toplanan lagurus ve sonbaharda açılan pamuk. Kuru çiçek solmaz; gelin buketi düğünden yıllar sonra da aynı rengiyle evin bir rafında durur. Her buketi elde bağlar, sapını keten kurdeleyle sararız. Kına, nişan ve düğün masaları için aynı buketten çoğaltabiliriz.",
+      "foto": "set.jpg",
+      "kredi": "üç fotoğraftan kolaj",
+      "kaynak": "#urunler",
+      "alt": "Karakılçık başağı, pamuk ve lagurus fotoğraflarından kolaj"
+    },
+    {
       "kod": "basak",
       "ad": "Karakılçık başak demeti",
       "kisa": "Siyah kılçıklı başaklar, doğal rengiyle kurutulmuş.",
@@ -26,7 +49,8 @@
       "foto": "basak.jpg",
       "kredi": "Behailu Mulugeta (SLU), CC BY-SA 4.0",
       "kaynak": "https://commons.wikimedia.org/wiki/File:Ethiopian_Durum_wheat_.jpg",
-      "alt": "Olgunlaşmış, uzun kılçıklı durum buğdayı tarlası"
+      "alt": "Olgunlaşmış, uzun kılçıklı durum buğdayı tarlası",
+      "hikaye": "Karakılçığın tohumu bir dükkândan değil, bir önceki hasattan gelir. Çukurova'dan Hatay'a, Antep'e uzanan köylerde çiftçi en iyi başakları ayırır, ambarın köşesinde saklar ve sonbaharda yeniden toprağa verir. Başağını ötekilerden ayıran şey uzun, koyu kılçıklarıdır; tarlada rüzgâr estikçe sarı bir denizin üstünde siyah çizgiler gibi dalgalanırlar. Biz o başakları tane dökülmeden, sarardıkları gün keser, gölgede baş aşağı asarak kuruturuz. Vazonuzda duran demet, o tarlanın bir avucudur."
     },
     {
       "kod": "pamuk",
@@ -48,7 +72,8 @@
       "foto": "pamuk.jpg",
       "kredi": "Alabama Extension, CC0",
       "kaynak": "https://commons.wikimedia.org/wiki/File:COTTON_open_boll_bloom_(48948371196).jpg",
-      "alt": "Dalında açılmış pamuk kozası"
+      "alt": "Dalında açılmış pamuk kozası",
+      "hikaye": "Çukurova'nın beyaz altını pamuktur. Eylül gelince tarlalar bir gecede karla kaplanmış gibi olur; kozalar çatlar, içinden yumuşacık lif taşar. Pamuk dalını biz o kozalar tam açıldığında, yağmur yemeden makasla keser, yapraklarını tek tek elle ayıklarız. Kuruyan kahverengi çanak beyaz pamuğu bir çerçeve gibi sarar. Bir vazoya konduğunda şehrin ortasında bir parça Adana ovası olur; mevsim değişse de solmaz."
     },
     {
       "kod": "lagurus",
@@ -70,25 +95,8 @@
           "kime": "Masa ve raf süsü",
           "fiyat": 420
         }
-      ]
-    },
-    {
-      "kod": "set",
-      "ad": "Kır düğünü buketi",
-      "kisa": "Karakılçık başağı, pamuk dalı ve lagurus bir arada, kurutulmuş.",
-      "birim": "buket",
-      "secenekler": [
-        {
-          "ad": "Tek buket",
-          "kime": "Gelin, kına ve nişan",
-          "fiyat": 450
-        },
-        {
-          "ad": "5 buket",
-          "kime": "Masa süsleri ve organizasyon",
-          "fiyat": 2000
-        }
-      ]
+      ],
+      "hikaye": "Lagurusa halk arasında tavşan kuyruğu denir; dokununca neden öyle dendiğini anlarsınız. Akdeniz kıyılarında, kumlu ve güneşli topraklarda kendiliğinden yetişen bu ot, ilkbaharda buğdayla aynı günlerde başak verir. Kabarık, krem rengi başakları ışığı içine çeker; pencere önüne konduğunda sabah güneşiyle parlar. Bebek odalarından düğün masalarına kadar yumuşaklık istenen her köşeye yakışır."
     }
   ],
   "telefon": "0531 305 00 91",
