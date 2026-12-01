@@ -2,7 +2,7 @@
 
 > Tarımdaki sorunları ve hayata geçmesi gereken konuları kaynağıyla yazan bağımsız tarım yayını. Tarsus, Mersin merkezli; Çukurova ve Türkiye çiftçisinin destek, mevzuat, maliyet, vergi, B-Reçete, iklim ve teknoloji gündemini izler. Her haberin sonunda kaynak listesi vardır.
 
-Son güncelleme: 2026-12-01. Toplam 130 yazı. Yazıların tamamı https://www.cukurovadefteri.com/yazi/<kimlik>.html adreslerinde, düz HTML olarak durur.
+Son güncelleme: 2026-12-01. Toplam 131 yazı. Yazıların tamamı https://www.cukurovadefteri.com/yazi/<kimlik>.html adreslerinde, düz HTML olarak durur.
 
 ## Bölümler
 
@@ -41,6 +41,7 @@ Son güncelleme: 2026-12-01. Toplam 130 yazı. Yazıların tamamı https://www.c
 
 ## Son yazılar
 
+- [Hatay'da zeytinde verim ikiye katlandı, zeytinyağının litresi 200 liraya indi](https://www.cukurovadefteri.com/yazi/2026-12-01-hatay-zeytinyagi-200-lira-verim-iki-kat.html): Hassa'da bir zeytinyağı fabrikası işletmecisi, geçen yıl litresi 300 liradan satılan zeytinyağını bu yıl 200 liradan sattığını söyledi.
 - [Shamonda virüsü için Avrupa risk raporu: sığır, koyun ve keçide yeni bölgelere yayılması kuvvetle muhtemel](https://www.cukurovadefteri.com/yazi/2026-12-01-dunyadan-avrupa-shamonda-virusu-risk-degerlendirmesi.html): Avrupa Gıda Güvenliği Otoritesi ile Avrupa Hastalık Önleme ve Kontrol Merkezi, 2026'da Avrupa'da ilk kez görülen Shamonda virüsünün önümüzdeki 12 ayda yeni bölgelere yayılmasını kuvvetle muhtemel…
 - [Hayvan küpesi nasıl alınır? TÜRKVET kaydı ve küpe sorgulama nasıl yapılır](https://www.cukurovadefteri.com/yazi/2026-12-01-rehber-hayvan-kupesi-turkvet-kayit-sorgulama.html): Hayvan küpesi, Tarım ve Orman Bakanlığının verdiği resmi kulak küpesidir. Hayvanı tek tek tanımlar ve merkezi kayıt sistemine işler. Bu kayıt sahada çoğu yerde TÜRKVET adıyla anılır.
 - [Tarımsal destek ödemeleri e-Devlet'ten nasıl sorgulanır?](https://www.cukurovadefteri.com/yazi/2026-12-01-rehber-tarimsal-destek-odemeleri-e-devlet-sorgulama.html): Tarımsal destek ödemelerinin hepsine bakan tek bir e-Devlet düğmesi yoktur. Ödeme türüne göre ayrı resmi hizmetler durur. ÇKS belgesi ayrı sorulur.
@@ -65,7 +66,6 @@ Son güncelleme: 2026-12-01. Toplam 130 yazı. Yazıların tamamı https://www.c
 - [Bir traktör, on çiftçi: Fransa’nın CUMA modeli Türkiye’de makine borcunu azaltabilir mi?](https://www.cukurovadefteri.com/yazi/2026-11-29-arastirma-cuma-ortak-makine.html): Ortak makine yatırımı, profesyonel işletme ve dijital planlama: Fransa örneğinden Türkiye için bir çözüm modeli.
 - [Tarsus’ta narı güneş yanığından korumak: 50 meyveye torba takmak masrafını çıkarır mı?](https://www.cukurovadefteri.com/yazi/2026-11-29-tarsusta-nar-torbalama-denemesi.html): Çin’de meyve torbaları narda güneş yanığını azalttı. Tarsus için asıl soru, birinci sınıfa çıkan meyvenin işçiliği karşılayıp karşılamadığı. Bunu bir bahçede nasıl ölçebiliriz?
 - [Growtech Antalya 2026’da üç örnek: Sera robotları ve gübre çiftçiye ne kazandırabilir?](https://www.cukurovadefteri.com/yazi/2026-11-29-growtech-antalya-sera-teknolojileri-mersin-agropark.html): Tarsus’ta kasa taşıma, Silifke’de çilek hasadı, Mersin’de narenciye beslemesi. Fuardaki üç örneği çiftçinin mevcut yöntemiyle ve sahada tutulacak kayıtlarla karşılaştırdık.
-- [Rusya geçiş belgesi kotası doldu: Mersin, narenciye tırları için 5 bin ek belge istiyor](https://www.cukurovadefteri.com/yazi/2026-11-29-rusya-gecis-belgesi-kotasi-narenciye-sinirda.html): Türkiye ile Rusya arasındaki 2026 karayolu geçiş belgesi kotası yıl bitmeden tükendi.
 
 ## Konu sayfaları
 

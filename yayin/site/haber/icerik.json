@@ -2,6 +2,36 @@
   "guncelleme": "2026-12-01",
   "yazilar": [
     {
+      "id": "2026-12-01-hatay-zeytinyagi-200-lira-verim-iki-kat",
+      "tur": "haber",
+      "tarih": "2026-12-01",
+      "yer": "Hatay",
+      "etiket": "Sorunlar",
+      "kategori": "sorunlar",
+      "baslik": "Hatay'da zeytinde verim ikiye katlandı, zeytinyağının litresi 200 liraya indi",
+      "ozet": "Hassa'da bir zeytinyağı fabrikası işletmecisi, geçen yıl litresi 300 liradan satılan zeytinyağını bu yıl 200 liradan sattığını söyledi. Arsuz'da üreticiler de fiyatın 300-350 liradan 200 liraya kadar düştüğünü, mandalinanın dalda kaldığını anlatıyor.",
+      "govde": [
+        "Hatay'da zeytin hasadı bereketli geçiyor, ancak fiyat düşüyor. İhlas Haber Ajansının 28 Kasım 2026'da yayımladığı habere göre, kurak geçen 2025'in ardından kış ve ilkbahardaki yağışlar zeytinde verimi geçen yıla göre yaklaşık iki katına çıkardı. Hassa ilçesinin Küreci Mahallesi'nde zeytinyağı fabrikası işleten Hidayet Solak, geçen yıl litresi 300 lira olan zeytinyağını bu yıl 200 liradan sattıklarını söyledi. Solak'a göre salamuralık zeytine talep düşük olduğu için üretici ürününü yağa yönlendiriyor; ağaçlardaki yoğunluk nedeniyle yağ oranı yüzde 10 ile 15 arasında değişiyor.",
+        "Aydınlık gazetesinin 1 Aralık 2026'da yayımladığı saha haberinde Arsuz'daki üreticiler de benzer bir tablo anlattı. Bir zeytin ve mandalina üreticisi, geçen sezon zeytinyağının litresini 300-350 liradan sattıklarını, bu yıl fiyatın 200 liraya kadar indiğini söyledi. Aynı haberde üreticiler, mandalinaya tarlada kilosu 1 liradan bile alıcı bulamadıklarını, mazot, elektrik ve su giderlerinin arttığını, savaşlar yüzünden ihracat pazarlarının daraldığını belirtti. Üreticiler devletten ihracat için girişim, üretim planlaması, kooperatif ve soğuk hava deposu istiyor.",
+        "Fiyat baskısı yalnızca Hatay'da değil. Ulusal Zeytin ve Zeytinyağı Konseyi (UZZK) Yönetim Kurulu Başkanı 15 Kasım'da, 2026/27 sezonunda zeytin rekoltesinin 4 milyon 30 bin tonla tüm zamanların en yüksek düzeyine ulaşmasının, yağlık zeytinden 588 bin ton zeytinyağı elde edilmesinin beklendiğini açıklamıştı. Aynı açıklamaya göre zeytinyağının ortalama üretim maliyeti 240-280 lira bandındayken piyasadaki alım fiyatı 170-200 lira düzeyinde kalıyor. UZZK, dip zeytinlerin ve seyrek ağaçların toplanamaması hâlinde rekoltenin yüzde 30 ile 50 daha düşük gerçekleşebileceği uyarısında bulundu; zeytinyağına kilogram başına yaklaşık 1 avro fark ödemesi, ihracat iadesi ve kooperatifler aracılığıyla stoklama yardımı önerdi.",
+        "Bu yazının kaynaklarında zeytinyağı fiyatına yönelik yeni bir kamu desteği ya da alım kararı yer almıyor."
+      ],
+      "kaynaklar": [
+        {
+          "ad": "Dünya Gazetesi (İhlas Haber Ajansı), Zeytinde bereket fiyatlara yansıdı: Zeytinyağının litresi 200 TL'ye düştü (28 Kasım 2026)",
+          "url": "https://www.dunya.com/ekonomi/zeytinde-bereket-fiyatlara-yansidi-zeytinyaginin-litresi-200-tlye-dustu-haberi-849163"
+        },
+        {
+          "ad": "Aydınlık, Arsuzlu çiftçinin feryadı: Mandalina çürüdü (1 Aralık 2026)",
+          "url": "https://www.aydinlik.com.tr/haber/arsuzlu-ciftcinin-feryadi-mandalina-curudu-601472"
+        },
+        {
+          "ad": "Haberler.com (İhlas Haber Ajansı), UZZK Başkanı Tan, 588 bin ton zeytinyağı hedefine ulaşılamama riski olduğunu söyledi (15 Kasım 2026)",
+          "url": "https://www.haberler.com/ekonomi/uzzk-baskani-tan-588-bin-ton-zeytinyagi-hedefine-20428651-haberi/"
+        }
+      ]
+    },
+    {
       "id": "2026-12-01-dunyadan-avrupa-shamonda-virusu-risk-degerlendirmesi",
       "tur": "haber",
       "tarih": "2026-12-01",
