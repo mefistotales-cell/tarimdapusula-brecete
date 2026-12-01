@@ -171,3 +171,4 @@ h2 { font-size: var(--text-section); max-width: 22ch; }
 .hikaye { margin-top: var(--space-sm); padding-left: var(--space-md); border-left: 1.5px solid var(--color-accent); color: var(--color-ink-2); max-width: 62ch; font-size: var(--text-md); line-height: 1.7; }
 .urun-foto .secenek-ad { font-size: var(--text-2xl); white-space: nowrap; }
 .urun-foto .secenek-liste li { grid-template-columns: minmax(0, 4fr) minmax(0, 5fr) minmax(0, 3fr); }
+.koleksiyon-not { margin: calc(-1 * var(--space-md)) 0 var(--space-2xl); }

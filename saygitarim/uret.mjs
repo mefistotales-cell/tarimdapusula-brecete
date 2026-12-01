@@ -8,7 +8,7 @@ const KOK = dirname(fileURLToPath(import.meta.url));
 const CIKTI = join(KOK, 'site');
 const A = JSON.parse(readFileSync(join(KOK, 'ayarlar.json'), 'utf8'));
 const SITE = 'https://www.saygitarim.com';
-const S = 'v=10';
+const S = 'v=12';
 
 const h = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const tl = (n) => n.toLocaleString('tr-TR', { maximumFractionDigits: 2 }) + ' TL';
@@ -19,7 +19,7 @@ const SECENEK = A.urunler.flatMap((u) => u.secenekler.map((o) => ({ ...o, urun: 
 const fiyatli = SECENEK.filter((o) => o.fiyat != null);
 
 const BASLIK = 'Çukurova tarlasından kuru buketler: karakılçık başağı, pamuk dalı, lagurus | Saygı Tarım';
-const ACIKLAMA = 'Çukurova tarlasından elde bağlanmış kuru buketler: kır düğünü buketi, karakılçık başak demeti, pamuk dalı ve lagurus. Vazo, kapı süsü, düğün ve mağaza dekoru için; WhatsApp, telefon ya da formla sipariş.';
+const ACIKLAMA = 'Çukurova tarlasından elde bağlanmış kuru buketler: Sarı Gelin, Ak Duvak, Gurbet gibi hikâyeli buketler, karakılçık başak demeti, pamuk dalı ve lagurus. Vazo, kapı süsü, düğün ve mağaza dekoru için; WhatsApp, telefon ya da formla sipariş.';
 
 function bas(baslik, aciklama, yol, ek = '') {
   return `<!doctype html>
@@ -70,7 +70,7 @@ function alt() {
       <p class="alt-ad">${h(A.satici)}</p>
       <ul class="alt-liste">${satir.join('')}</ul>
     </div>
-    <p class="alt-not">© ${new Date().getFullYear()} ${h(A.satici)}. Fiyatlara KDV dahildir. Örnek fotoğraflar Wikimedia Commons: ${[...A.urunler.filter((u) => u.foto && !u.kolaj), A.yulafKredi].map((u) => `<a href="${u.kaynak}">${h(u.kredi)}</a>`).join(', ')}. Buket görselleri bu fotoğraflardan kolajdır.</p>
+    <p class="alt-not">© ${new Date().getFullYear()} ${h(A.satici)}. Fiyatlara KDV dahildir. Örnek fotoğraflar Wikimedia Commons: ${[...A.urunler.filter((u) => u.foto && !u.kolaj), ...A.ekKrediler].map((u) => `<a href="${u.kaynak}">${h(u.kredi)}</a>`).join(', ')}. Buket görselleri bu fotoğraflardan kolajdır.</p>
   </div>
 </footer>
 <script src="/js/siparis.js?${S}" defer></script>
@@ -145,6 +145,7 @@ function anasayfa() {
 <section class="bolum" id="urunler" aria-labelledby="urun-baslik">
   <div class="container">
     <h2 id="urun-baslik">Her buketin bir hikâyesi var</h2>
+    <p class="lead koleksiyon-not">Buketler elde, siparişe göre bağlanır. Bazı bitkiler mevsimliktir; hazır olup olmadığını WhatsApp’tan sorun.</p>
     ${urunBolum}
   </div>
 </section>
