@@ -19,7 +19,7 @@ const SECENEK = A.urunler.flatMap((u) => u.secenekler.map((o) => ({ ...o, urun: 
 const fiyatli = SECENEK.filter((o) => o.fiyat != null);
 
 const BASLIK = 'Çukurova tarlasından buketler | MZA Kuru Buket Atölyesi';
-const ACIKLAMA = 'Çukurova tarlasından elde bağlanmış kuru buketler: Anavarza, Çırçır, Namrun gibi hikâyeli buketler, pamuk dalı ve lagurus demetleri. Vazo, kapı süsü, düğün ve mağaza dekoru için; WhatsApp, telefon ya da formla sipariş.';
+const ACIKLAMA = 'Çukurova tarlasından elde bağlanmış kuru buketler: Yörük Çeyizi, Gülek Boğazı, Taşköprü gibi hikâyeli buketler, pamuk dalı ve lagurus demetleri. Vazo, kapı süsü, düğün ve mağaza dekoru için; WhatsApp, telefon ya da formla sipariş.';
 
 function bas(baslik, aciklama, yol, ek = '') {
   return `<!doctype html>
