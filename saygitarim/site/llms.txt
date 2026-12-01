@@ -2,33 +2,33 @@
 
 > Çukurova tarlasından elde bağlanmış kuru buketler: Anavarza, Çırçır, Namrun gibi hikâyeli buketler, pamuk dalı ve lagurus demetleri. Vazo, kapı süsü, düğün ve mağaza dekoru için; WhatsApp, telefon ya da formla sipariş.
 
-- Anavarza, Tek buket
-- Anavarza, 5 buket
-- Duvak Yeli, Gelin buketi
-- Duvak Yeli, Masa vazosu
-- Irgat, Tek buket
-- Çırçır, Tek buket
-- Gülek, Tek buket
-- Hayat, Tek demet
-- Namrun, Tek buket
-- Ay Harmanı, Tek buket
-- Alaca, Tek buket
-- Kozan Saçağı, Tek demet
-- Kalebaş, Tek düzen
-- Yüklük, 25 şişe
-- Yüklük, 100 şişe
-- Döven, Tek çelenk
-- Akyatan, Masa başına
-- Ninni, Küçük sepet
-- Zarf, Tek zarf
-- Üç Mevsim, Üçlü takım
-- Yakı Gecesi, Tepsi süslemesi
-- Narenç, Tek buket
-- Kızkalesi, Tek buket
-- Narlıkuyu, Tek buket
-- Tandır Başı, Tek düzen
-- Hamam, Tek düzen
-- Seyhan, Tek düzen
+- Çeyiz Sandığı, Tek buket
+- Çeyiz Sandığı, 5 buket
+- Kapı Eşiği, Gelin buketi
+- Kapı Eşiği, Masa vazosu
+- Söz Kesildi, Tek buket
+- Babamın Tarlası, Tek buket
+- Ninemin Penceresi, Tek buket
+- Dönüş Bileti, Tek buket
+- Yayla Yolu, Tek buket
+- Lamba Işığı, Tek buket
+- Çay Demlenirken, Tek buket
+- Beşik Başı, Küçük sepet
+- Mektubun Var, Tek zarf
+- Üç Kardeş, Üçlü takım
+- Kış Mutfağı, Tek buket
+- Balkon, Tek buket
+- Hamam Günü, Tek düzen
+- Nehir Kenarı, Tek düzen
+- Bir Avuç Hatıra, 25 şişe
+- Bir Avuç Hatıra, 100 şişe
+- Ceviz Altı Sofrası, Masa başına
+- Kına Akşamı, Tepsi süslemesi
+- İlk Evimiz, Tek demet
+- Saçak Altı, Tek demet
+- Sofra Başı, Tek düzen
+- Hoş Geldin, Tek çelenk
+- Köy Kahvaltısı, Tek düzen
 - Kuru pamuk dalı, 5 dal
 - Kuru pamuk dalı, 10 dal
 - Lagurus (tavşan kuyruğu), 1 demet

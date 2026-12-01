@@ -8,7 +8,7 @@ const KOK = dirname(fileURLToPath(import.meta.url));
 const CIKTI = join(KOK, 'site');
 const A = JSON.parse(readFileSync(join(KOK, 'ayarlar.json'), 'utf8'));
 const SITE = 'https://www.saygitarim.com';
-const S = 'v=18';
+const S = 'v=19';
 
 const h = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const tl = (n) => n.toLocaleString('tr-TR', { maximumFractionDigits: 2 }) + ' TL';
@@ -48,7 +48,9 @@ ${ek}</head>
 <header class="ust">
   <nav class="hap" aria-label="Ana menü">
     <a class="imza" href="/"><img src="/img/isaret.svg" alt="" width="28" height="28"><span class="imza-tam">${h(A.marka)}</span><span class="imza-kisa" aria-hidden="true">MZA</span></a>
-    <a href="/#urunler">Ürünler</a>
+    <a href="/#dugun">Düğün</a>
+    <a href="/#ev">Ev</a>
+    <a href="/#susleme">Süsleme</a>
     <a href="/#sss">Sorular</a>
     <a class="dugme dugme-kucuk" href="/#siparis">Sipariş ver</a>
   </nav>
@@ -124,11 +126,12 @@ function anasayfa() {
     ]
   };
   const ek = `<script type="application/ld+json">${JSON.stringify(ld)}</script>\n`;
-  const urunBolum = A.urunler.map((u) => `<div class="urun${u.foto ? ' urun-foto' : ''}" id="${u.kod}">
+  const urunKart = (u) => `<div class="urun${u.foto ? ' urun-foto' : ''}" id="${u.kod}">
       ${u.foto ? `<figure class="urun-resim"><img src="/img/${u.foto}" alt="${h(u.alt || u.ad)}" loading="lazy" width="900" height="900"><figcaption>${u.ornek ? 'Örnek görsel; her buket elde bağlanır, birebir aynı olmaz' : 'Örnek fotoğraf'}</figcaption></figure>` : ''}
-      <div class="urun-bas"><h3>${h(u.ad)}</h3>${u.odak ? `<p class="odak">${h(u.odak)}</p>` : ''}<p>${h(u.kisa)}</p>${u.hikaye ? `<p class="hikaye">${h(u.hikaye)}</p>` : ''}</div>
+      <div class="urun-bas"><h4>${h(u.ad)}</h4>${u.odak ? `<p class="odak">${h(u.odak)}</p>` : ''}<p>${h(u.kisa)}</p>${u.hikaye ? `<p class="hikaye">${h(u.hikaye)}</p>` : ''}</div>
       <ul class="secenek-liste">${u.secenekler.map((o) => `<li><span class="secenek-ad">${h(o.ad)}</span><span class="secenek-ne">${h(o.kime)}</span><span class="secenek-fiyat${o.fiyat != null ? '' : ' fiyatsiz'}">${o.fiyat != null ? tl(o.fiyat) : 'Fiyat için yazın'}</span></li>`).join('')}</ul>
-    </div>`).join('');
+    </div>`;
+  const urunBolum = A.gruplar.map((g) => `<div class="grup" id="${g.kod}"><div class="grup-bas"><h3 class="grup-ad">${h(g.ad)}</h3><p>${h(g.not)}</p></div>${A.urunler.filter((u) => u.grup === g.kod).map(urunKart).join('')}</div>`).join('');
   const kanal = [];
   if (A.telefon) kanal.push(`<a href="${telHref(A.telefon)}">${h(A.telefon)}</a>`);
   if (waLink) kanal.push(`<a href="${waLink}">WhatsApp</a>`);
