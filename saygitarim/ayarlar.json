@@ -277,7 +277,8 @@
       ],
       "ornek": true,
       "alt": "Akyatan için örnek görsel",
-      "odak": "Düğün sofrasının tavanı."
+      "odak": "Düğün sofrasının tavanı.",
+      "foto": "pamuk-bulutu.jpg"
     },
     {
       "kod": "kundak",
@@ -294,7 +295,8 @@
       ],
       "ornek": true,
       "alt": "Ninni için örnek görsel",
-      "odak": "Bebek ziyareti ve doğum hediyesi."
+      "odak": "Bebek ziyareti ve doğum hediyesi.",
+      "foto": "kundak.jpg"
     },
     {
       "kod": "mektup",
@@ -311,7 +313,8 @@
       ],
       "ornek": true,
       "alt": "Zarf için örnek görsel",
-      "odak": "Kargoyla gelen, zarfta bir tarla."
+      "odak": "Kargoyla gelen, zarfta bir tarla.",
+      "foto": "mektup.jpg"
     },
     {
       "kod": "uc-kardes",
@@ -328,7 +331,8 @@
       ],
       "ornek": true,
       "alt": "Üç Mevsim için örnek görsel",
-      "odak": "Pencere önü, dar raf, ilk ev."
+      "odak": "Pencere önü, dar raf, ilk ev.",
+      "foto": "uc-kardes.jpg"
     },
     {
       "kod": "kina-tepsisi",
@@ -345,7 +349,8 @@
       ],
       "ornek": true,
       "alt": "Yakı Gecesi için örnek görsel",
-      "odak": "Kına gecesinin tepsisi."
+      "odak": "Kına gecesinin tepsisi.",
+      "foto": "kina-tepsisi.jpg"
     },
     {
       "kod": "narenc",
@@ -469,11 +474,10 @@
         }
       ],
       "foto": "pamuk.jpg",
-      "kredi": "Alabama Extension, CC0",
-      "kaynak": "https://commons.wikimedia.org/wiki/File:COTTON_open_boll_bloom_(48948371196).jpg",
       "alt": "Dalında açılmış pamuk kozası",
       "hikaye": "Çukurova'nın beyaz altını pamuktur. Eylül gelince tarlalar bir gecede karla kaplanmış gibi olur; kozalar çatlar, içinden yumuşacık lif taşar. Pamuk dalını biz o kozalar tam açıldığında, yağmur yemeden makasla keser, yapraklarını tek tek elle ayıklarız. Kuruyan kahverengi çanak beyaz pamuğu bir çerçeve gibi sarar. Bir vazoya konduğunda şehrin ortasında bir parça Adana ovası olur; mevsim değişse de solmaz.",
-      "odak": "Tek başına vazoda ya da kendi buketinizde."
+      "odak": "Tek başına vazoda ya da kendi buketinizde.",
+      "ornek": true
     },
     {
       "kod": "lagurus",
@@ -481,8 +485,6 @@
       "kisa": "Kabarık, yumuşak tüylü başaklar; düğün ve bebek odası süsü.",
       "birim": "demet",
       "foto": "lagurus.jpg",
-      "kredi": "Tigerente, CC BY-SA 3.0",
-      "kaynak": "https://commons.wikimedia.org/wiki/File:Lagurus_ovatus.jpg",
       "alt": "Tüylü lagurus başakları",
       "secenekler": [
         {
@@ -499,7 +501,8 @@
         }
       ],
       "hikaye": "Lagurusa halk arasında tavşan kuyruğu denir; dokununca neden öyle dendiğini anlarsınız. Akdeniz kıyılarında, kumlu ve güneşli topraklarda kendiliğinden yetişen bu ot, ilkbaharda buğdayla aynı günlerde başak verir. Kabarık, krem rengi başakları ışığı içine çeker; pencere önüne konduğunda sabah güneşiyle parlar. Bebek odalarından düğün masalarına kadar yumuşaklık istenen her köşeye yakışır.",
-      "odak": "Tek başına vazoda ya da kendi buketinizde."
+      "odak": "Tek başına vazoda ya da kendi buketinizde.",
+      "ornek": true
     }
   ],
   "telefon": "0531 305 00 91",

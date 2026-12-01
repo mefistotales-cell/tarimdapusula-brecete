@@ -8,7 +8,7 @@ const KOK = dirname(fileURLToPath(import.meta.url));
 const CIKTI = join(KOK, 'site');
 const A = JSON.parse(readFileSync(join(KOK, 'ayarlar.json'), 'utf8'));
 const SITE = 'https://www.saygitarim.com';
-const S = 'v=17';
+const S = 'v=18';
 
 const h = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const tl = (n) => n.toLocaleString('tr-TR', { maximumFractionDigits: 2 }) + ' TL';
@@ -71,7 +71,7 @@ function alt() {
       <p class="alt-ad">${h(A.marka)}<span class="alt-kol">Bir ${h(A.satici)} markasıdır</span></p>
       <ul class="alt-liste">${satir.join('')}</ul>
     </div>
-    <p class="alt-not">© ${new Date().getFullYear()} ${h(A.satici)}. Örnek fotoğraflar Wikimedia Commons: ${[...A.urunler.filter((u) => u.foto && !u.ornek), ...A.ekKrediler].map((u) => `<a href="${u.kaynak}">${h(u.kredi)}</a>`).join(', ')}. Buket görselleri örnek amaçlıdır.</p>
+    <p class="alt-not">© ${new Date().getFullYear()} ${h(A.satici)}. Görseller örnek amaçlıdır; her buket elde bağlanır.</p>
   </div>
 </footer>
 <script src="/js/siparis.js?${S}" defer></script>
