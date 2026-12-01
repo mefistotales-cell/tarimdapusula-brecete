@@ -344,7 +344,8 @@
           "fiyat": null
         }
       ],
-      "grup": "ev"
+      "grup": "ev",
+      "foto": "kizkalesi.jpg"
     },
     {
       "kod": "hamam",
@@ -362,7 +363,8 @@
           "fiyat": null
         }
       ],
-      "grup": "ev"
+      "grup": "ev",
+      "foto": "hamam.jpg"
     },
     {
       "kod": "seyhan",
