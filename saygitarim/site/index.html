@@ -16,8 +16,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700&amp;family=Prata&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/css/site.css?v=1">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.saygitarim.com/#org","name":"Saygı Tarım","url":"https://www.saygitarim.com/"},{"@type":"Product","name":"Kara kılçık tam buğday unu","brand":{"@id":"https://www.saygitarim.com/#org"},"description":"Kara kılçık buğdaydan, kepeğiyle öğütülmüş tam buğday unu."}]}</script>
+<link rel="stylesheet" href="/css/site.css?v=4">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Karakılçık buğdayı nedir?","acceptedAnswer":{"@type":"Answer","text":"Başağındaki siyah kılçıklardan adını alan, ıslah edilmemiş yerel bir buğdaydır. Çiftçiler tohumunu kuşaktan kuşağa kendisi saklayıp eker; bu yüzden ata tohumu olarak da anılır."}},{"@type":"Question","name":"Nerede yetişir?","acceptedAnswer":{"@type":"Answer","text":"Çukurova (Adana), Hatay, Osmaniye, Kahramanmaraş ve Gaziantep yörelerinde ekilir. Bu bölgede en çok bulgur ve ev ekmeği olarak tüketilir."}},{"@type":"Question","name":"Tam buğday unu neden koyu renklidir?","acceptedAnswer":{"@type":"Answer","text":"Öğütmede tanenin kepeği ve özü ayrılmaz. Un bu yüzden beyaz undan koyu, kokusu daha belirgin olur ve hamuru daha çok su çeker."}},{"@type":"Question","name":"Ne yapılır?","acceptedAnswer":{"@type":"Answer","text":"Ekşi mayalı ya da mayalı ekmek, bazlama, yufka, erişte ve kurabiye. Beyaz unla karıştırarak başlamak isteyenler yarı yarıya deneyebilir."}},{"@type":"Question","name":"Gluten içerir mi?","acceptedAnswer":{"@type":"Answer","text":"Evet. Karakılçık bir buğdaydır ve gluten içerir; çölyak hastaları için uygun değildir."}},{"@type":"Question","name":"Nasıl saklanır?","acceptedAnswer":{"@type":"Answer","text":"Serin, kuru ve kapalı bir kapta. Kepeği içinde olduğu için beyaz undan daha kısa sürede tüketilmesi önerilir."}}]},{"@type":"Organization","@id":"https://www.saygitarim.com/#org","name":"Saygı Tarım","url":"https://www.saygitarim.com/"},{"@type":"Product","name":"Kara kılçık tam buğday unu","brand":{"@id":"https://www.saygitarim.com/#org"},"description":"Çukurova yöresinin yerel ata tohumu karakılçık buğdayından, kepeğiyle öğütülmüş tam buğday unu.","offers":[{"@type":"Offer","name":"1 kg","price":"150","priceCurrency":"TRY","availability":"https://schema.org/InStock","url":"https://www.saygitarim.com/#siparis"},{"@type":"Offer","name":"5 kg","price":"650","priceCurrency":"TRY","availability":"https://schema.org/InStock","url":"https://www.saygitarim.com/#siparis"},{"@type":"Offer","name":"25 kg","price":"2750","priceCurrency":"TRY","availability":"https://schema.org/InStock","url":"https://www.saygitarim.com/#siparis"}]}]}</script>
 </head>
 <body>
 <a class="atla" href="#icerik">İçeriğe geç</a>
@@ -25,7 +25,7 @@
   <nav class="hap" aria-label="Ana menü">
     <a class="imza" href="/">Saygı Tarım</a>
     <a href="/#un">Un</a>
-    <a href="/#teslimat">Teslimat</a>
+    <a href="/#sss">Karakılçık</a>
     <a class="dugme dugme-kucuk" href="/#siparis">Sipariş ver</a>
   </nav>
 </header>
@@ -39,7 +39,7 @@
     </div>
     <form class="sayac" id="sayac" aria-labelledby="sayac-baslik">
   <h2 id="sayac-baslik" class="sayac-baslik">Kara kılçık tam buğday unu</h2>
-  <fieldset class="paketler"><legend>Paket</legend><label class="paket"><input type="radio" name="paket" value="1" data-fiyat=""><span class="paket-kg">1 kg</span><span class="paket-fiyat">fiyat yakında</span></label><label class="paket"><input type="radio" name="paket" value="5" data-fiyat="" checked><span class="paket-kg">5 kg</span><span class="paket-fiyat">fiyat yakında</span></label><label class="paket"><input type="radio" name="paket" value="25" data-fiyat=""><span class="paket-kg">25 kg</span><span class="paket-fiyat">fiyat yakında</span></label></fieldset>
+  <fieldset class="paketler"><legend>Paket</legend><label class="paket"><input type="radio" name="paket" value="1" data-fiyat="150"><span class="paket-kg">1 kg</span><span class="paket-fiyat">150 TL</span></label><label class="paket"><input type="radio" name="paket" value="5" data-fiyat="650" checked><span class="paket-kg">5 kg</span><span class="paket-fiyat">650 TL</span></label><label class="paket"><input type="radio" name="paket" value="25" data-fiyat="2750"><span class="paket-kg">25 kg</span><span class="paket-fiyat">2.750 TL</span></label></fieldset>
   <div class="adet">
     <label for="adet">Adet</label>
     <div class="adet-kutu">
@@ -48,7 +48,7 @@
       <button type="button" class="adet-dugme" data-adim="1" aria-label="Bir artır">+</button>
     </div>
   </div>
-  <p class="toplam"><span>Toplam</span><output id="toplam" aria-live="polite">Fiyat yakında</output></p>
+  <p class="toplam"><span>Toplam</span><output id="toplam" aria-live="polite"></output></p>
   <div class="eylemler">
     <a class="dugme" href="#siparis">Sipariş formu</a>
     
@@ -60,23 +60,33 @@
 <section class="bolum" id="un" aria-labelledby="un-baslik">
   <div class="container">
     <h2 id="un-baslik">Üç paket, aynı un</h2>
-    <ul class="un-liste"><li><span class="un-kg">1 kg</span><span class="un-ne">Ev mutfağı için, ilk deneme</span><span class="un-fiyat">fiyat yakında</span></li><li><span class="un-kg">5 kg</span><span class="un-ne">Düzenli ekmek yapanlara</span><span class="un-fiyat">fiyat yakında</span></li><li><span class="un-kg">25 kg</span><span class="un-ne">Fırın, lokanta ve toplu alım</span><span class="un-fiyat">fiyat yakında</span></li></ul>
+    <ul class="un-liste"><li><span class="un-kg">1 kg</span><span class="un-ne">Ev mutfağı için, ilk deneme</span><span class="un-fiyat">150 TL</span></li><li><span class="un-kg">5 kg</span><span class="un-ne">Düzenli ekmek yapanlara</span><span class="un-fiyat">650 TL</span></li><li><span class="un-kg">25 kg</span><span class="un-ne">Fırın, lokanta ve toplu alım</span><span class="un-fiyat">2.750 TL</span></li></ul>
   </div>
 </section>
 
 <section class="bolum bant" aria-labelledby="bugday-baslik">
   <div class="container bugday">
-    <h2 id="bugday-baslik" class="bugday-soz">Başağındaki siyah kılçıklardan adını alan, Anadolu’nun yerel bir buğdayı.</h2>
-    <p>Kara kılçık, makarnalık (durum) buğday grubundan eski bir yerel çeşittir. Tam buğday ununda tanenin kabuğu ve özü ayrılmaz; un bu yüzden daha koyu renkli ve kokuludur. Ekmek, bazlama ve erişte için kullanılır.</p>
+    <h2 id="bugday-baslik" class="bugday-soz">Başağındaki siyah kılçıklardan adını alan yerel bir buğday.</h2>
+    <div class="bugday-metin">
+      <p>Karakılçık, Çukurova'dan Hatay'a, Gaziantep'e ve Kahramanmaraş'a uzanan bölgede kuşaktan kuşağa ekilen, ıslah edilmemiş bir ata tohumudur. Bu yörelerde en çok bulgur ve ev ekmeği olarak sofraya gelir.</p>
+      <p>Tam buğday ununda tanenin kepeği ve özü ayrılmaz; un bu yüzden daha koyu renkli, kokusu daha belirgindir. Gluten içerir, çölyak hastaları için uygun değildir.</p>
+    </div>
+  </div>
+</section>
+
+<section class="bolum" id="sss" aria-labelledby="sss-baslik">
+  <div class="container sss">
+    <h2 id="sss-baslik">Karakılçık hakkında</h2>
+    <div class="sss-liste"><details><summary>Karakılçık buğdayı nedir?</summary><p>Başağındaki siyah kılçıklardan adını alan, ıslah edilmemiş yerel bir buğdaydır. Çiftçiler tohumunu kuşaktan kuşağa kendisi saklayıp eker; bu yüzden ata tohumu olarak da anılır.</p></details><details><summary>Nerede yetişir?</summary><p>Çukurova (Adana), Hatay, Osmaniye, Kahramanmaraş ve Gaziantep yörelerinde ekilir. Bu bölgede en çok bulgur ve ev ekmeği olarak tüketilir.</p></details><details><summary>Tam buğday unu neden koyu renklidir?</summary><p>Öğütmede tanenin kepeği ve özü ayrılmaz. Un bu yüzden beyaz undan koyu, kokusu daha belirgin olur ve hamuru daha çok su çeker.</p></details><details><summary>Ne yapılır?</summary><p>Ekşi mayalı ya da mayalı ekmek, bazlama, yufka, erişte ve kurabiye. Beyaz unla karıştırarak başlamak isteyenler yarı yarıya deneyebilir.</p></details><details><summary>Gluten içerir mi?</summary><p>Evet. Karakılçık bir buğdaydır ve gluten içerir; çölyak hastaları için uygun değildir.</p></details><details><summary>Nasıl saklanır?</summary><p>Serin, kuru ve kapalı bir kapta. Kepeği içinde olduğu için beyaz undan daha kısa sürede tüketilmesi önerilir.</p></details></div>
   </div>
 </section>
 
 <section class="bolum" id="teslimat" aria-labelledby="teslimat-baslik">
   <div class="container teslimat">
-    <h2 id="teslimat-baslik">Teslimat ve saklama</h2>
+    <h2 id="teslimat-baslik">Teslimat ve ödeme</h2>
     <dl class="gercekler">
       <div><dt>Gönderim</dt><dd>Kargo ücreti ve teslim süresi sipariş onayında bildirilir.</dd></div>
-      <div><dt>Saklama</dt><dd>Serin, kuru ve kapalı bir kapta saklayın. Tam buğday unu, kepeği içinde olduğu için beyaz undan daha kısa sürede tüketilmelidir.</dd></div>
+      <div><dt>Paketleme</dt><dd>1 kg ve 5 kg paket, 25 kg çuval.</dd></div>
       <div><dt>Ödeme</dt><dd>Ödeme şekli sipariş onayında bildirilir.</dd></div>
     </dl>
   </div>
@@ -111,6 +121,6 @@
     <p class="alt-not">© 2026 Saygı Tarım. Fiyatlara KDV dahildir.</p>
   </div>
 </footer>
-<script src="/js/siparis.js?v=1" defer></script>
+<script src="/js/siparis.js?v=4" defer></script>
 </body>
 </html>
