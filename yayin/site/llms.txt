@@ -2,7 +2,7 @@
 
 > Tarımdaki sorunları ve hayata geçmesi gereken konuları kaynağıyla yazan bağımsız tarım yayını. Tarsus, Mersin merkezli; Çukurova ve Türkiye çiftçisinin destek, mevzuat, maliyet, vergi, B-Reçete, iklim ve teknoloji gündemini izler. Her haberin sonunda kaynak listesi vardır.
 
-Son güncelleme: 2026-12-01. Toplam 126 yazı. Yazıların tamamı https://www.cukurovadefteri.com/yazi/<kimlik>.html adreslerinde, düz HTML olarak durur.
+Son güncelleme: 2026-12-01. Toplam 129 yazı. Yazıların tamamı https://www.cukurovadefteri.com/yazi/<kimlik>.html adreslerinde, düz HTML olarak durur.
 
 ## Bölümler
 
@@ -18,6 +18,9 @@ Son güncelleme: 2026-12-01. Toplam 126 yazı. Yazıların tamamı https://www.c
 
 ## Çiftçinin sık sorduğu
 
+- [Hayvan küpesi nasıl alınır, TÜRKVET kaydı ve sorgulama nasıl yapılır?](https://www.cukurovadefteri.com/yazi/2026-12-01-rehber-hayvan-kupesi-turkvet-kayit-sorgulama.html): Hayvan küpesi, Tarım ve Orman Bakanlığının verdiği resmi kulak küpesidir. Hayvanı tek tek tanımlar ve merkezi kayıt sistemine işler. Bu kayıt sahada çoğu yerde TÜRKVET adıyla anılır.
+- [Tarımsal destek ödemeleri e-Devlet’ten nasıl sorgulanır?](https://www.cukurovadefteri.com/yazi/2026-12-01-rehber-tarimsal-destek-odemeleri-e-devlet-sorgulama.html): Tarımsal destek ödemelerinin hepsine bakan tek bir e-Devlet düğmesi yoktur. Ödeme türüne göre ayrı resmi hizmetler durur. ÇKS belgesi ayrı sorulur.
+- [Tarım Kredi Kooperatifi tarımsal kredi nasıl alınır, faiz nasıl işler?](https://www.cukurovadefteri.com/yazi/2026-12-01-rehber-tarim-kredi-kooperatifi-tarimsal-kredi.html): Tarım Kredi deyince iki ayrı şey karışıyor. Birincisi, Tarım Kredi Kooperatiflerinin market rafları ve güncel ürün fiyatlarıdır. İnsanlar yağ, gübre veya indirim diye bunu arar.
 - [Mazot ve gübre desteği ne zaman yatacak, ne kadar?](https://www.cukurovadefteri.com/yazi/2026-11-26-mazot-gubre-temel-destek-odeme.html): Çiftçinin mazot ve gübre desteği diye aradığı ödeme, 2025-2027 modelinde temel destek adıyla yatıyor. 8 Eylül 2026 tarihli kararla 2026 üretim yılı katsayı değeri 367 lira oldu.
 - [2026 temel destek dekar başına ne kadar?](https://www.cukurovadefteri.com/yazi/2026-11-24-temel-destek-367-lira.html): 8 Eylül 2026 tarihli Cumhurbaşkanı Kararı, 2026 üretim yılı destek katsayı değerini 310 liradan 367 liraya çıkardı. Ödenecek tutar, bu değerin ürün katsayısıyla çarpılmasıyla bulunur.
 - [ÇKS kaydı nasıl yapılır, son gün ne zaman?](https://www.cukurovadefteri.com/yazi/2026-11-26-cks-kaydi-2027-son-basvuru.html): 2027 üretim yılı Çiftçi Kayıt Sistemi başvuruları 1 Eylül 2026'da başladı, son gün 31 Aralık 2026 mesai bitimi.
@@ -38,6 +41,9 @@ Son güncelleme: 2026-12-01. Toplam 126 yazı. Yazıların tamamı https://www.c
 
 ## Son yazılar
 
+- [Hayvan küpesi nasıl alınır? TÜRKVET kaydı ve küpe sorgulama nasıl yapılır](https://www.cukurovadefteri.com/yazi/2026-12-01-rehber-hayvan-kupesi-turkvet-kayit-sorgulama.html): Hayvan küpesi, Tarım ve Orman Bakanlığının verdiği resmi kulak küpesidir. Hayvanı tek tek tanımlar ve merkezi kayıt sistemine işler. Bu kayıt sahada çoğu yerde TÜRKVET adıyla anılır.
+- [Tarımsal destek ödemeleri e-Devlet'ten nasıl sorgulanır?](https://www.cukurovadefteri.com/yazi/2026-12-01-rehber-tarimsal-destek-odemeleri-e-devlet-sorgulama.html): Tarımsal destek ödemelerinin hepsine bakan tek bir e-Devlet düğmesi yoktur. Ödeme türüne göre ayrı resmi hizmetler durur. ÇKS belgesi ayrı sorulur.
+- [Tarım Kredi Kooperatifi tarımsal kredi nasıl alınır, faiz nasıl işler?](https://www.cukurovadefteri.com/yazi/2026-12-01-rehber-tarim-kredi-kooperatifi-tarimsal-kredi.html): Tarım Kredi deyince iki ayrı şey karışıyor. Birincisi, Tarım Kredi Kooperatiflerinin market rafları ve güncel ürün fiyatlarıdır. İnsanlar yağ, gübre veya indirim diye bunu arar.
 - [Çin ile ASEAN'ın yenilenen serbest ticaret anlaşması yürürlükte: bozulabilir ürüne altı saatte gümrük hedefi](https://www.cukurovadefteri.com/yazi/2026-12-01-dunyadan-cin-asean-serbest-ticaret-3-yururlukte.html): Çin ile Güneydoğu Asya Ulusları Birliği (ASEAN) arasındaki serbest ticaret alanının 3.0 sürümü 1 Aralık 2026'da yürürlüğe girdi.
 - [Çin'de yokuşlu portakal bahçesinde hasadı dron indiriyor: taşıma maliyeti yaklaşık yüzde 30 düştü](https://www.cukurovadefteri.com/yazi/2026-12-01-dunyadan-cin-portakal-dron-akilli-ayiklama.html): Çin'in Jiangxi eyaletindeki Xunwu ilçesinde bu sezon 200'den fazla dron, toplanan portakalı yamaçtan ayıklama noktasına indiriyor.
 - [ABD, Meksika'dan sığır ithalatını Nogales kapısından yeniden başlattı: ilk günde 308 baş geçti](https://www.cukurovadefteri.com/yazi/2026-11-30-dunyadan-abd-nogales-meksika-sigir-ithalat.html): ABD Tarım Bakanlığına bağlı APHIS, 30 Kasım 2026'da Arizona'daki Nogales sınır kapısını Meksika'dan sığır ithalatına yeniden açtı.
@@ -60,9 +66,6 @@ Son güncelleme: 2026-12-01. Toplam 126 yazı. Yazıların tamamı https://www.c
 - [Growtech Antalya 2026’da üç örnek: Sera robotları ve gübre çiftçiye ne kazandırabilir?](https://www.cukurovadefteri.com/yazi/2026-11-29-growtech-antalya-sera-teknolojileri-mersin-agropark.html): Tarsus’ta kasa taşıma, Silifke’de çilek hasadı, Mersin’de narenciye beslemesi. Fuardaki üç örneği çiftçinin mevcut yöntemiyle ve sahada tutulacak kayıtlarla karşılaştırdık.
 - [Rusya geçiş belgesi kotası doldu: Mersin, narenciye tırları için 5 bin ek belge istiyor](https://www.cukurovadefteri.com/yazi/2026-11-29-rusya-gecis-belgesi-kotasi-narenciye-sinirda.html): Türkiye ile Rusya arasındaki 2026 karayolu geçiş belgesi kotası yıl bitmeden tükendi.
 - [TZOB çiftçi borçlarının yapılandırılmasını istedi; bakanlık sübvansiyonlu krediyi öne çıkarıyor](https://www.cukurovadefteri.com/yazi/2026-11-29-tzob-ciftci-borclari-yapilandirma-talebi.html): Türkiye Ziraat Odaları Birliği Genel Başkanı Şemsi Bayraktar, iki yıl üst üste gelen don ve kuraklık, bu yıl da sel ve pazarlama sorunları nedeniyle çiftçi borçlarının yapılandırılması gerektiğini…
-- [Dronla faydalı böcek salımı: ilacın yerine mi, elin yerine mi?](https://www.cukurovadefteri.com/yazi/2026-11-29-akilli-tarla-dronla-biyolojik-mucadele.html): Dron, zararlıyı yiyen ya da yumurtasını parazitleyen faydalı böcekleri tarlaya dağıtabiliyor. Kanada'daki hakemli denemede etkisi elle asılan kartlardan farklı çıkmadı.
-- [AB bütçe zirvesi anlaşmasız bitti: çiftçi destekleri için taban önerildi, karar 17 Aralık'a kaldı](https://www.cukurovadefteri.com/yazi/2026-11-29-dunyadan-ab-butce-zirvesi-ortak-tarim-politikasi.html): Avrupa Birliği liderleri 26 Kasım'daki olağanüstü zirvede 2028-2034 bütçesinde uzlaşamadı; masadaki taslak, gelir desteği için en az 261 milyar avroluk bir taban, hektar başına ödeme aralığı ve…
-- [FAO ve Dünya Gıda Programı: El Niño yüzünden açlık riski taşıyan bölge sayısı 16'ya çıktı](https://www.cukurovadefteri.com/yazi/2026-11-29-dunyadan-fao-wfp-aclik-sicak-noktalari.html): FAO ile Dünya Gıda Programı'nın 27 Kasım'da yayımladığı ortak rapor, aralık 2026 ile mayıs 2027 arasında açlığın derinleşebileceği 16 bölge sayıyor; yeni eklenen dört bölgeden üçünde neden El Niño…
 
 ## Konu sayfaları
 

@@ -45,6 +45,9 @@
    * seoBaslik yalnızca <title> içindir; sayfadaki H1 ve yapısal verideki başlık yazının kendi başlığıdır.
    * seoBaslik'taki her rakam yazının gövdesinde geçer. Yazı silinirse satırı kendiliğinden atlanır. */
   var REHBERLER = [
+    { id: '2026-12-01-rehber-hayvan-kupesi-turkvet-kayit-sorgulama', soru: 'Hayvan küpesi nasıl alınır, TÜRKVET kaydı ve sorgulama nasıl yapılır?', seoBaslik: 'Hayvan küpesi nasıl alınır, sorgulanır?' },
+    { id: '2026-12-01-rehber-tarimsal-destek-odemeleri-e-devlet-sorgulama', soru: 'Tarımsal destek ödemeleri e-Devlet’ten nasıl sorgulanır?', seoBaslik: 'Tarımsal destek e-Devlet sorgulama' },
+    { id: '2026-12-01-rehber-tarim-kredi-kooperatifi-tarimsal-kredi', soru: 'Tarım Kredi Kooperatifi tarımsal kredi nasıl alınır, faiz nasıl işler?', seoBaslik: 'Tarım Kredi kooperatifi kredisi' },
     { id: '2026-11-26-mazot-gubre-temel-destek-odeme', soru: 'Mazot ve gübre desteği ne zaman yatacak, ne kadar?', seoBaslik: 'Mazot ve gübre desteği 2026 ne zaman yatacak? Temel destek dekara 367 TL' },
     { id: '2026-11-24-temel-destek-367-lira', soru: '2026 temel destek dekar başına ne kadar?', seoBaslik: 'Temel destek 2026: dekara 367 TL, buğday ve mısırda 477,10 TL, pamukta 825,75 TL' },
     { id: '2026-11-26-cks-kaydi-2027-son-basvuru', soru: 'ÇKS kaydı nasıl yapılır, son gün ne zaman?', seoBaslik: 'ÇKS kaydı nasıl yapılır, hangi belgeler gerekir? 2027 için son gün 31 Aralık' },
@@ -288,6 +291,25 @@
       '<p class="ozet">' + esc(y.ozet) + '</p>' + ara(y, varsayilan) + '</article>';
   }
 
+  function sssMaddeleri(govde) {
+    var list = govde || [];
+    var i = -1;
+    for (var k = 0; k < list.length; k++) {
+      if (String(list[k]).trim() === 'Sık sorulanlar') { i = k; break; }
+    }
+    if (i < 0) return [];
+    var out = [];
+    for (var j = i + 1; j < list.length; j++) {
+      var par = String(list[j] || '').trim();
+      var q = par.indexOf('?');
+      if (q < 0) continue;
+      var soru = par.slice(0, q + 1).trim();
+      var cevap = par.slice(q + 1).trim();
+      if (soru.length > 8 && cevap.length > 8) out.push({ soru: soru, cevap: cevap });
+    }
+    return out;
+  }
+
   function yaziSayfasi(sablon, y, hepsi, bo) {
     var kose = y.tur === 'kose';
     var url = SITE + yaziYolu(y);
@@ -347,6 +369,17 @@
         { '@type': 'ListItem', 'position': 3, 'name': y.baslik } ] },
       kurulus()
     ] };
+    var sss = sssMaddeleri(y.govde);
+    if (sss.length) {
+      ld['@graph'].push({
+        '@type': 'FAQPage',
+        '@id': url + '#sss',
+        'inLanguage': 'tr-TR',
+        'mainEntity': sss.map(function (m) {
+          return { '@type': 'Question', 'name': m.soru, 'acceptedAnswer': { '@type': 'Answer', 'text': m.cevap } };
+        })
+      });
+    }
 
     var rehber = REHBERLER.filter(function (r) { return r.id === y.id && r.seoBaslik; })[0];
     var html = sablon;
