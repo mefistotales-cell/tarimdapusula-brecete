@@ -1,0 +1,14 @@
+{
+  "_not": "Fiyatlar TL, KDV dahil. null olan fiyat sitede 'fiyat yakında' görünür. Telefon/WhatsApp/e-posta boşsa o kanal gösterilmez.",
+  "paketler": [
+    { "kg": 1, "fiyat": null },
+    { "kg": 5, "fiyat": null },
+    { "kg": 25, "fiyat": null }
+  ],
+  "telefon": "",
+  "whatsapp": "",
+  "eposta": "",
+  "satici": "Saygı Tarım",
+  "adres": "",
+  "kargo": "Kargo ücreti ve teslim süresi sipariş onayında bildirilir."
+}
