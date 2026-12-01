@@ -2,6 +2,33 @@
   "guncelleme": "2026-12-01",
   "yazilar": [
     {
+      "id": "2026-12-01-aym-tarim-arazisi-payli-mulkiyet-izin-iptal",
+      "tur": "haber",
+      "tarih": "2026-12-01",
+      "yer": "Ankara",
+      "etiket": "Destekler ve Mevzuat",
+      "kategori": "destekler-ve-mevzuat",
+      "baslik": "Paylı mülkiyete geçişte izin kalktı: Anayasa Mahkemesi, miras kalan tarım arazisinde aranan Bakanlık iznini iptal etti",
+      "ozet": "Resmî Gazete'nin 1 Aralık 2026 tarihli sayısında yayımlanan kararla, Toprak Koruma ve Arazi Kullanımı Kanunu'nda tarım arazisinde elbirliği mülkiyetinin paylı mülkiyete dönüştürülmesini Tarım ve Orman Bakanlığı iznine bağlayan ibare iptal edildi. İfraz, hisselendirme, pay devri ve taksim gibi diğer işlemlerde izin şartı yerinde duruyor.",
+      "govde": [
+        "Anayasa Mahkemesi, 5403 sayılı Toprak Koruma ve Arazi Kullanımı Kanunu'nun 8/B maddesindeki bir ibareyi Anayasa'ya aykırı bularak iptal etti. 28 Temmuz 2026'da oy birliğiyle verilen karar (Esas 2025/254, Karar 2026/178), 1 Aralık 2026 tarihli ve 33447 sayılı Resmî Gazete'de yayımlandı.",
+        "Önce iki terimi açalım. Elbirliği mülkiyetinde, örneğin miras kalan bir tarlada, mirasçılar arazinin tamamında birlikte hak sahibidir; kimse kendi payı üzerinde tek başına işlem yapamaz. Paylı mülkiyette ise her ortağın payı bellidir. Kanuna 2020'de eklenen fıkra, tarım arazilerinde ifraz (parseli bölme), hisselendirme, pay devri, elbirliği mülkiyetinin paylı mülkiyete dönüştürülmesi, elbirliği mülkiyetinin devri, taksim ve vasıf değişikliği işlemlerini Bakanlığın iznine bağlıyordu.",
+        "Konu, elbirliği mülkiyetinin paylı mülkiyete çevrilmesi için açılan bir davada Şanlıurfa 1. Sulh Hukuk Mahkemesinin başvurusuyla Anayasa Mahkemesine geldi. Mahkeme, kuralda Bakanlığın izin taleplerini hangi ölçütlere göre değerlendireceğinin belirlenmediğini, bunun mülk sahipleri için belirlilik ve öngörülebilirliği ortadan kaldırdığını tespit etti. Kararda, paylı mülkiyete geçişin yalnızca ortakların payını belirlediği, araziyi fiziki olarak bölmediği ve taşınmaza yeni bir ortak eklemediği vurgulandı. Mahkeme, arazinin verimliliğini korumak için daha hafif bir yol olarak paylı mülkiyette payın devrinin zaten izne bağlı olduğunu hatırlattı ve sınırlamayı ölçüsüz buldu.",
+        "İptal yalnızca \"elbirliği mülkiyetinin paylı mülkiyete dönüştürülmesi\" ibaresini kapsıyor. Aynı fıkrada sayılan ifraz, hisselendirme, pay devri, elbirliği mülkiyetinin devri, taksim ve vasıf değişikliği işlemleri için Bakanlık izni şartı sürüyor. Kararın hüküm bölümünde iptal için ayrı bir yürürlük tarihi belirtilmedi.",
+        "Miras kalan tarlası olan çiftçiler için pratik sonuç şu: Mirasçılar arasında payları belirlemek üzere paylı mülkiyete geçiş, artık bu işlem için ayrıca Bakanlık izni beklenmeden yürütülebilecek. Payın satışı ya da arazinin bölünmesi gibi sonraki adımlar ise yine izne tabi. Tapu işlemine başlamadan önce il veya ilçe tarım ve orman müdürlüğüne ve tapu müdürlüğüne güncel uygulamayı sormak yerinde olur."
+      ],
+      "kaynaklar": [
+        {
+          "ad": "Resmî Gazete (Anayasa Mahkemesi), Anayasa Mahkemesinin 28/7/2026 Tarihli ve E: 2025/254, K: 2026/178 Sayılı Kararı, Sayı 33447 (1 Aralık 2026)",
+          "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261201-3.pdf"
+        },
+        {
+          "ad": "CNBC-e, Tarım arazisi sahiplerini ilgilendiren karar: AYM izin şartını iptal etti (1 Aralık 2026)",
+          "url": "https://www.cnbce.com/tarim/tarim-arazisi-sahiplerini-ilgilendiren-karar-aym-izin-sartini-iptal-etti-h43010"
+        }
+      ]
+    },
+    {
       "id": "2026-12-01-dunyadan-abd-mazot-destegi-urun-bazli-oran",
       "tur": "haber",
       "tarih": "2026-12-01",
