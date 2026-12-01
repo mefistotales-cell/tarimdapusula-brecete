@@ -2,6 +2,41 @@
   "guncelleme": "2026-12-01",
   "yazilar": [
     {
+      "id": "2026-12-01-dunyadan-avrupa-shamonda-virusu-risk-degerlendirmesi",
+      "tur": "haber",
+      "tarih": "2026-12-01",
+      "yer": "Parma, İtalya",
+      "etiket": "Dünyadan",
+      "kategori": "dunyadan",
+      "baslik": "Shamonda virüsü için Avrupa risk raporu: sığır, koyun ve keçide yeni bölgelere yayılması kuvvetle muhtemel",
+      "ozet": "Avrupa Gıda Güvenliği Otoritesi ile Avrupa Hastalık Önleme ve Kontrol Merkezi, 2026'da Avrupa'da ilk kez görülen Shamonda virüsünün önümüzdeki 12 ayda yeni bölgelere yayılmasını kuvvetle muhtemel buldu. Sığırda ölüm düşük, süt kaybı geçici; koyun ve keçide asıl etki doğum mevsiminde görülebilir.",
+      "govde": [
+        "Avrupa Gıda Güvenliği Otoritesi ile Avrupa Hastalık Önleme ve Kontrol Merkezi, Avrupa Komisyonunun isteğiyle hazırladıkları Shamonda virüsü ortak risk değerlendirmesini 30 Kasım 2026'da yayımladı. Virüs, akrabası Schmallenberg virüsü gibi küçük kan emici sineklerle taşınan ve esas olarak hayvanlarda görülen bir virüs. Rapora göre Avrupa'da ilk kez 2026'da kayda geçti: temmuz ve ağustosta Almanya, İsviçre, Fransa, Hollanda ve Belçika'da sığırlarda ortaya çıktı, 11 Kasım'a kadar İspanya'dan da bildirildi. Genetik olarak birbirinden ayrı iki kol belirlendi; uzmanlar bunların Avrupa'ya ayrı ayrı girdiğini düşünüyor.",
+        "Değerlendirmeye göre virüsün önümüzdeki 12 ay içinde Avrupa Birliği'nin henüz görülmediği bölgelerine yayılması kuvvetle muhtemel. Başlıca yollar, enfekte hayvanların taşınması ve Culicoides cinsi ısırıcı sinekler. Kurumlar, kışın bu sineklerin azalmasının bulaşmayı geçici olarak sınırlayabileceğini belirtiyor. Esas konakçılar sığır, koyun ve keçi.",
+        "Sığırda hastalık çoğunlukla kısa süren ve belirgin olmayan belirtilerle geçiyor. Virüsün doğrulandığı işletmelerde hayvanların yüzde 10'undan fazlasında belirti, süt ineklerinin yüzde 10'undan fazlasında geçici süt kaybı görüldüğü değerlendirildi. Ölüm düşük: incelenen işletmelerdeki 43 bin 359 sığırda hastalıkla ilişkili olabilecek altı ölüm bildirildi. Yavru atma ve doğuştan sakatlıklar da görüldü, ancak üremeye etkisi henüz tam bilinmiyor. Rapor, koyun ve keçide doğumların yaklaşık yüzde 80'inin ocak ile mayıs arasında olduğunu, bu yüzden etkinin doğumlarda ortaya çıkabileceğini vurguluyor. Az sayıda atta sinir sistemi belirtileri de bildirildi. Shamonda, Avrupa Birliği hayvan sağlığı mevzuatında ve Dünya Hayvan Sağlığı Örgütünün listesinde bildirimi zorunlu hastalıklar arasında yer almıyor.",
+        "İnsanda bugüne kadar tek vaka bildirildi. Sağlık Bakanlığının Seyahat Sağlığı sayfasında 2 Kasım 2026'da yayımlanan duyuruya göre vaka, Fransa'da bağışıklığı baskılanmış yaşlı bir erkekte görüldü ve hasta 8 Ekim'de hayatını kaybetti. Rapora göre Fransa anakarasındaki 96 yönetim bölgesinin 53'ünde 15 Ekim'e kadar sığırda doğrulanmış odak vardı ve başka insan vakası bulunmadı. Risk, genel nüfus için düşük, bağışıklığı ağır baskılanmış kişiler için orta düzeyde değerlendirildi. Kurumlara göre gıda yoluyla bulaşma, virüsün yayılmasında önemli bir yol değil.",
+        "Tarım ve Orman Bakanlığının Shamonda virüsüne ilişkin yayımlanmış bir açıklaması bulunamadı."
+      ],
+      "kaynaklar": [
+        {
+          "ad": "Avrupa Gıda Güvenliği Otoritesi (EFSA), Shamonda: EFSA and ECDC assess animal and public-health risks (30 Kasım 2026)",
+          "url": "https://www.efsa.europa.eu/en/news/shamonda-efsa-and-ecdc-assess-animal-and-public-health-risks"
+        },
+        {
+          "ad": "Avrupa Gıda Güvenliği Otoritesi ve Avrupa Hastalık Önleme ve Kontrol Merkezi, Joint animal and public health risk assessment of Shamonda virus in the European Union, EFSA Journal (onay 27 Kasım 2026, yayım 30 Kasım 2026)",
+          "url": "https://www.efsa.europa.eu/en/efsajournal/pub/12476"
+        },
+        {
+          "ad": "Avrupa Hastalık Önleme ve Kontrol Merkezi (ECDC), ortak risk değerlendirmesinin tam metni, PDF (30 Kasım 2026)",
+          "url": "https://www.ecdc.europa.eu/sites/default/files/documents/rra-shamonda-virus-joint.pdf"
+        },
+        {
+          "ad": "T.C. Sağlık Bakanlığı Seyahat Sağlığı, Fransa'da insanlarda görülen Shamonda virüsü (2 Kasım 2026)",
+          "url": "https://seyahatsagligi.saglik.gov.tr/Site/HaberDetayi/4151"
+        }
+      ]
+    },
+    {
       "id": "2026-12-01-rehber-hayvan-kupesi-turkvet-kayit-sorgulama",
       "tur": "haber",
       "tarih": "2026-12-01",

@@ -58,6 +58,27 @@
           "ust": 15.04
         }
       }
+    },
+    {
+      "tarih": "2026-12-01",
+      "urunler": {
+        "limon": {
+          "en": 3,
+          "ust": 8
+        },
+        "mandalina": {
+          "en": 3,
+          "ust": 15.13
+        },
+        "portakal": {
+          "en": 3.33,
+          "ust": 14
+        },
+        "greyfurt": {
+          "en": 9.23,
+          "ust": 9.23
+        }
+      }
     }
   ]
 }
