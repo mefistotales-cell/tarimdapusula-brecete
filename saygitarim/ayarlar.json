@@ -218,7 +218,8 @@
       ],
       "ornek": true,
       "alt": "Kalebaş için örnek görsel",
-      "odak": "Salonun ortasında tek parça bir düzen."
+      "odak": "Salonun ortasında tek parça bir düzen.",
+      "foto": "kalebas.jpg"
     },
     {
       "kod": "nikah-hatirasi",
@@ -258,7 +259,8 @@
       ],
       "ornek": true,
       "alt": "Döven için örnek görsel",
-      "odak": "Kapıda karşılayan çelenk."
+      "odak": "Kapıda karşılayan çelenk.",
+      "foto": "hasat-celengi.jpg"
     },
     {
       "kod": "pamuk-bulutu",
