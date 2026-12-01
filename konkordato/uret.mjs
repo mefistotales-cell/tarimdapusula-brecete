@@ -36,7 +36,7 @@ const kisalt = (t, n = 158) => { t = t.replace(/\s+/g, ' ').trim(); if (t.length
 
 /* Yazılar: Wix sırası yeni-eski; dizinde rehber niteliğindekiler önde. */
 const ham = JSON.parse(readFileSync(join(KOK, 'icerik/yazilar.json'), 'utf8'));
-const SIRA = ['konkordato-neden-onemli', 'konkordatoya-hazirlik-kontrol-listesi', 'mehmet-salih-sahbaz-ile-konkordato-sureci', 'konkordato-belirtileri', 'konkordato-basvurusu-icin-hangi-belgeler', 'konkordatoda-gecici-muhlet', 'konkordato-oncesi-ve-surecinde', 'konkordato-rehberi-2026', 'tarsus-mersin-ve-adanadaki', 'konkordato-basvurusu-nasil', 'konkordato-sureci-ve-avantajlari', 'konkordato-ile-borc-yonetimi', 'mehmet-salih-sahbaz-kimdir'];
+const SIRA = ['ticari-hayatta-gercekleri-kabullenmek', 'konkordato-neden-onemli', 'konkordatoya-hazirlik-kontrol-listesi', 'mehmet-salih-sahbaz-ile-konkordato-sureci', 'konkordato-belirtileri', 'konkordato-basvurusu-icin-hangi-belgeler', 'konkordatoda-gecici-muhlet', 'konkordato-oncesi-ve-surecinde', 'konkordato-rehberi-2026', 'tarsus-mersin-ve-adanadaki', 'konkordato-basvurusu-nasil', 'konkordato-sureci-ve-avantajlari', 'konkordato-ile-borc-yonetimi', 'mehmet-salih-sahbaz-kimdir'];
 const yazilar = ham.map((y) => ({ ...y, slug: y.ozgun ? y.wixSlug : slugla(y.wixSlug), kisa: kisaBaslik(y.baslik) }))
   .sort((a, b) => SIRA.findIndex((s) => a.slug.startsWith(s)) - SIRA.findIndex((s) => b.slug.startsWith(s)));
 const yaziYolu = (y) => `/yazilar/${y.slug}.html`;
