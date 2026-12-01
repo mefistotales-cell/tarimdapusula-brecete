@@ -8,7 +8,7 @@ const KOK = dirname(fileURLToPath(import.meta.url));
 const CIKTI = join(KOK, 'site');
 const A = JSON.parse(readFileSync(join(KOK, 'ayarlar.json'), 'utf8'));
 const SITE = 'https://www.saygitarim.com';
-const S = 'v=15';
+const S = 'v=17';
 
 const h = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const tl = (n) => n.toLocaleString('tr-TR', { maximumFractionDigits: 2 }) + ' TL';
@@ -19,7 +19,7 @@ const SECENEK = A.urunler.flatMap((u) => u.secenekler.map((o) => ({ ...o, urun: 
 const fiyatli = SECENEK.filter((o) => o.fiyat != null);
 
 const BASLIK = 'Çukurova tarlasından buketler | MZA Kuru Buket Atölyesi';
-const ACIKLAMA = 'Çukurova tarlasından elde bağlanmış kuru buketler: Sarı Gelin, Ak Duvak, Gurbet gibi hikâyeli buketler, karakılçık başak demeti, pamuk dalı ve lagurus. Vazo, kapı süsü, düğün ve mağaza dekoru için; WhatsApp, telefon ya da formla sipariş.';
+const ACIKLAMA = 'Çukurova tarlasından elde bağlanmış kuru buketler: Anavarza, Çırçır, Namrun gibi hikâyeli buketler, pamuk dalı ve lagurus demetleri. Vazo, kapı süsü, düğün ve mağaza dekoru için; WhatsApp, telefon ya da formla sipariş.';
 
 function bas(baslik, aciklama, yol, ek = '') {
   return `<!doctype html>
@@ -49,7 +49,7 @@ ${ek}</head>
   <nav class="hap" aria-label="Ana menü">
     <a class="imza" href="/"><img src="/img/isaret.svg" alt="" width="28" height="28"><span class="imza-tam">${h(A.marka)}</span><span class="imza-kisa" aria-hidden="true">MZA</span></a>
     <a href="/#urunler">Ürünler</a>
-    <a href="/#sss">Karakılçık</a>
+    <a href="/#sss">Sorular</a>
     <a class="dugme dugme-kucuk" href="/#siparis">Sipariş ver</a>
   </nav>
 </header>
@@ -103,12 +103,12 @@ function sayac() {
 }
 
 const SSS = [
-  ['Karakılçık nedir?', 'Başağındaki siyah kılçıklardan adını alan, ıslah edilmemiş yerel bir buğday. Çukurova, Hatay, Osmaniye, Kahramanmaraş ve Gaziantep yörelerinde kuşaktan kuşağa ekilir; tohumu çiftçinin kendi elinden gelir.'],
-  ['Başaklar boyalı mı?', 'Hayır. Siyah renk kılçıkların kendi rengidir; başaklar tarlada olgunlaşınca kesilir ve doğal hâliyle kurutulur.'],
-  ['Ne kadar dayanır?', 'Kuru, serin ve doğrudan güneş almayan bir yerde uzun süre bozulmadan durur. Nem ve güneş rengini soldurur, dalları kırılganlaştırır.'],
-  ['Kılçıklar dökülür mü?', 'Kuru başak doğası gereği kırılgandır; taşırken ve vazoya yerleştirirken yavaş tutun. Az miktarda dökülme olağandır.'],
-  ['Pamuk dalının tozu nasıl alınır?', 'Saç kurutma makinesinin soğuk ayarıyla uzaktan üfleyin. Islak bezle silmeyin; pamuk nemi çeker.'],
-  ['Toplu sipariş alıyor musunuz?', 'Evet. Düğün, nişan, kafe ve mağaza dekoru için 10 demet ve üzeri siparişlerde miktarı formda yazın, birlikte planlayalım.']
+  ['Kuru buket ne kadar dayanır?', 'Kuru, serin ve doğrudan güneş almayan bir yerde uzun süre bozulmadan durur. Nem ve güneş rengini soldurur, dalları kırılganlaştırır.'],
+  ['Buketler boyalı mı?', 'Hayır. Başak, pamuk, lagurus ve dallar tarladan geldiği renkte kurutulur; boya ve parlatıcı kullanılmaz.'],
+  ['Buketteki bitkiler nereden geliyor?', 'Çoğu Çukurova tarlalarından: başak ve pamuk ovadan, okaliptüs Tarsus ve Karataş çevresinden. Mevsimi geçmiş bitki varsa sipariş sırasında söylenir.'],
+  ['Her buket görseldeki gibi mi olur?', 'Görseller örnektir. Her buket elde bağlanır; bitkilerin boyu ve sayısı mevsime göre değişir, iki buket birebir aynı olmaz.'],
+  ['Tozu nasıl alınır?', 'Saç kurutma makinesinin soğuk ayarıyla uzaktan üfleyin. Islak bezle silmeyin; pamuk ve lagurus nemi çeker.'],
+  ['Düğün ve toplu sipariş alıyor musunuz?', 'Evet. Gelin buketi, nikâh hatırası, sofra ve kına süslemesi için tarihinizi ve davetli sayısını yazın, birlikte planlayalım.']
 ];
 
 function anasayfa() {
@@ -126,7 +126,7 @@ function anasayfa() {
   const ek = `<script type="application/ld+json">${JSON.stringify(ld)}</script>\n`;
   const urunBolum = A.urunler.map((u) => `<div class="urun${u.foto ? ' urun-foto' : ''}" id="${u.kod}">
       ${u.foto ? `<figure class="urun-resim"><img src="/img/${u.foto}" alt="${h(u.alt || u.ad)}" loading="lazy" width="900" height="900"><figcaption>${u.ornek ? 'Örnek görsel; her buket elde bağlanır, birebir aynı olmaz' : 'Örnek fotoğraf'}</figcaption></figure>` : ''}
-      <div class="urun-bas"><h3>${h(u.ad)}</h3><p>${h(u.kisa)}</p>${u.hikaye ? `<p class="hikaye">${h(u.hikaye)}</p>` : ''}</div>
+      <div class="urun-bas"><h3>${h(u.ad)}</h3>${u.odak ? `<p class="odak">${h(u.odak)}</p>` : ''}<p>${h(u.kisa)}</p>${u.hikaye ? `<p class="hikaye">${h(u.hikaye)}</p>` : ''}</div>
       <ul class="secenek-liste">${u.secenekler.map((o) => `<li><span class="secenek-ad">${h(o.ad)}</span><span class="secenek-ne">${h(o.kime)}</span><span class="secenek-fiyat${o.fiyat != null ? '' : ' fiyatsiz'}">${o.fiyat != null ? tl(o.fiyat) : 'Fiyat için yazın'}</span></li>`).join('')}</ul>
     </div>`).join('');
   const kanal = [];
@@ -137,7 +137,7 @@ function anasayfa() {
   <div class="container giris-izgara">
     <div class="giris-metin">
       <h1 id="giris-baslik">Çukurova tarlasından buketler.</h1>
-      <p class="lead">Karakılçık başağı, pamuk ve lagurus elde bağlanır; kuru buket solmaz.</p>
+      <p class="lead">Ovanın başağı, pamuğu ve otlarıyla elde bağlanan, solmayan buketler.</p>
     </div>
     ${sayac()}
   </div>
@@ -153,17 +153,17 @@ function anasayfa() {
 
 <section class="bolum bant" aria-labelledby="bugday-baslik">
   <div class="container bugday">
-    <h2 id="bugday-baslik" class="bugday-soz">Başağındaki siyah kılçıklardan adını alan yerel bir buğday.</h2>
+    <h2 id="bugday-baslik" class="bugday-soz">Çukurova'nın dört mevsimi, bir vazoda.</h2>
     <div class="bugday-metin">
-      <p>Karakılçık, Çukurova'dan Hatay'a, Gaziantep'e ve Kahramanmaraş'a uzanan bölgede kuşaktan kuşağa ekilen, ıslah edilmemiş bir ata tohumudur. Başağını diğer buğdaylardan ayıran, uçlarındaki uzun ve koyu kılçıklardır.</p>
-      <p>Bu kılçıklar kuruyunca da rengini korur. Bir vazoda tek başına durur; pamuk dalıyla birlikte Çukurova'nın iki ürününü yan yana getirir.</p>
+      <p>İlkbaharın sonunda başak sararır, lagurus tüylenir; yazın Toroslardan okaliptüs iner; güzün ova pamukla beyaza keser. Atölyede bu mevsimleri kurutup aynı buketin içinde buluşturuyoruz.</p>
+      <p>Her buketin bir adı ve bir hikâyesi var: bir düğün sabahı, bir yayla yolu, bir kına gecesi. Çiçekçide bulunmayan, bu toprağa özgü buketler.</p>
     </div>
   </div>
 </section>
 
 <section class="bolum" id="sss" aria-labelledby="sss-baslik">
   <div class="container sss">
-    <h2 id="sss-baslik">Karakılçık hakkında</h2>
+    <h2 id="sss-baslik">Kuru buket hakkında</h2>
     <div class="sss-liste">${SSS.map(([q, c]) => `<details><summary>${h(q)}</summary><p>${h(c)}</p></details>`).join('')}</div>
   </div>
 </section>
