@@ -1,0 +1,74 @@
+{
+ "basak": {
+  "dosya": "foto/x_bs1.jpg",
+  "sayfa": "https://commons.wikimedia.org/wiki/File:Ethiopian_Durum_wheat_.jpg",
+  "yazar": "Behailu Mulugeta (SLU)",
+  "lisans": "CC BY-SA 4.0"
+ },
+ "pamuk": {
+  "dosya": "foto/pamuk.jpg",
+  "sayfa": "https://commons.wikimedia.org/wiki/File:COTTON_open_boll_bloom_(48948371196).jpg",
+  "yazar": "Alabama Extension",
+  "lisans": "CC0"
+ },
+ "lagurus": {
+  "dosya": "foto/x_lg3.jpg",
+  "sayfa": "https://commons.wikimedia.org/wiki/File:Lagurus_ovatus.jpg",
+  "yazar": "User:Tigerente",
+  "lisans": "CC BY-SA 3.0"
+ },
+ "pampas": {
+  "dosya": "foto/pampas.jpg",
+  "sayfa": "https://commons.wikimedia.org/wiki/File:Cortaderia_selloana,_white_selection_(pampas_grass),_flower_plumes_(SaatPilot).jpg",
+  "yazar": "Steffen Bauer (www.saatpilot.de)",
+  "lisans": "CC BY 4.0"
+ },
+ "keten": {
+  "dosya": "foto/keten.jpg",
+  "sayfa": "https://commons.wikimedia.org/wiki/File:Linum_usitatissimum_seed_capsules,_vlaszaaddozen.jpg",
+  "yazar": "Rasbak",
+  "lisans": "CC BY-SA 3.0"
+ },
+ "yulaf": {
+  "dosya": "foto/yulaf.jpg",
+  "sayfa": "https://commons.wikimedia.org/wiki/File:Avena_sativa_II.jpg",
+  "yazar": "Andreas Trepte",
+  "lisans": "CC BY-SA 2.5"
+ },
+ "okaliptus": {
+  "dosya": "foto/okaliptus.jpg",
+  "sayfa": "https://commons.wikimedia.org/wiki/File:Eucalyptus_cinerea_leaves.jpg",
+  "yazar": "Geoff Derrin",
+  "lisans": "CC BY-SA 4.0"
+ },
+ "sukabagi": {
+  "dosya": "foto/x_sk4.jpg",
+  "sayfa": "https://commons.wikimedia.org/wiki/File:Starr-100623-7795-Lagenaria_siceraria-dried_fruits-Pukalani_Plant_Company_Pulehu-Maui_(24924297092).jpg",
+  "yazar": "Forest and Kim Starr",
+  "lisans": "CC BY 3.0 us"
+ },
+ "lif": {
+  "dosya": "foto/lif.jpg",
+  "sayfa": "https://commons.wikimedia.org/wiki/File:Luffa_sponges_spelled_loofah.jpg",
+  "yazar": "SarKaLay စာကလေး",
+  "lisans": "CC BY-SA 4.0"
+ },
+ "supurge": {
+  "dosya": "foto/supurge.jpg",
+  "sayfa": "https://commons.wikimedia.org/wiki/File:Broomcorn_field_in_Ain.jpg",
+  "yazar": "Tangopaso",
+  "lisans": "Public domain"
+ },
+ "misir": {
+  "dosya": "foto/misir.jpg",
+  "sayfa": "https://commons.wikimedia.org/wiki/File:Multicolored_glass_gem_corn.jpg",
+  "yazar": "timlewisnm",
+  "lisans": "CC BY-SA 2.0"
+ },
+ "buket": {
+  "dosya": "foto/x_bk0.jpg",
+  "sayfa": "https://commons.wikimedia.org/wiki/File:Dried_flowers.JPG",
+  "yazar": "Nguyenthibeut",
+  "lisans": "CC BY-SA 3.0"
+ }
+}
