@@ -8,7 +8,7 @@ const KOK = dirname(fileURLToPath(import.meta.url));
 const CIKTI = join(KOK, 'site');
 const A = JSON.parse(readFileSync(join(KOK, 'ayarlar.json'), 'utf8'));
 const SITE = 'https://www.saygitarim.com';
-const S = 'v=6';
+const S = 'v=9';
 
 const h = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const tl = (n) => n.toLocaleString('tr-TR', { maximumFractionDigits: 2 }) + ' TL';
@@ -18,8 +18,8 @@ const waLink = A.whatsapp ? 'https://wa.me/' + waNo(A.whatsapp) : '';
 const SECENEK = A.urunler.flatMap((u) => u.secenekler.map((o) => ({ ...o, urun: u })));
 const fiyatli = SECENEK.filter((o) => o.fiyat != null);
 
-const BASLIK = 'Karakılçık başak demeti ve kuru pamuk dalı | Saygı Tarım';
-const ACIKLAMA = 'Çukurova tarlasından kurutulmuş karakılçık başak demetleri, pamuk dalları, lagurus ve kır düğünü buketleri. Vazo, kapı süsü, düğün ve mağaza dekoru için; WhatsApp, telefon ya da formla sipariş.';
+const BASLIK = 'Çukurova tarlasından kuru buketler: karakılçık başağı, pamuk dalı, lagurus | Saygı Tarım';
+const ACIKLAMA = 'Çukurova tarlasından elde bağlanmış kuru buketler: kır düğünü buketi, karakılçık başak demeti, pamuk dalı ve lagurus. Vazo, kapı süsü, düğün ve mağaza dekoru için; WhatsApp, telefon ya da formla sipariş.';
 
 function bas(baslik, aciklama, yol, ek = '') {
   return `<!doctype html>
@@ -70,7 +70,7 @@ function alt() {
       <p class="alt-ad">${h(A.satici)}</p>
       <ul class="alt-liste">${satir.join('')}</ul>
     </div>
-    <p class="alt-not">© ${new Date().getFullYear()} ${h(A.satici)}. Fiyatlara KDV dahildir. Örnek fotoğraflar Wikimedia Commons: ${A.urunler.filter((u) => u.foto).map((u) => `<a href="${u.kaynak}">${h(u.kredi)}</a>`).join(', ')}.</p>
+    <p class="alt-not">© ${new Date().getFullYear()} ${h(A.satici)}. Fiyatlara KDV dahildir. Örnek fotoğraflar Wikimedia Commons: ${A.urunler.filter((u) => u.foto && u.kod !== 'set').map((u) => `<a href="${u.kaynak}">${h(u.kredi)}</a>`).join(', ')}.</p>
   </div>
 </footer>
 <script src="/js/siparis.js?${S}" defer></script>
@@ -125,7 +125,7 @@ function anasayfa() {
   const ek = `<script type="application/ld+json">${JSON.stringify(ld)}</script>\n`;
   const urunBolum = A.urunler.map((u) => `<div class="urun${u.foto ? ' urun-foto' : ''}" id="${u.kod}">
       ${u.foto ? `<figure class="urun-resim"><img src="/img/${u.foto}" alt="${h(u.alt || u.ad)}" loading="lazy" width="900" height="900"><figcaption>Örnek fotoğraf</figcaption></figure>` : ''}
-      <div class="urun-bas"><h3>${h(u.ad)}</h3><p>${h(u.kisa)}</p></div>
+      <div class="urun-bas"><h3>${h(u.ad)}</h3><p>${h(u.kisa)}</p>${u.hikaye ? `<p class="hikaye">${h(u.hikaye)}</p>` : ''}</div>
       <ul class="secenek-liste">${u.secenekler.map((o) => `<li><span class="secenek-ad">${h(o.ad)}</span><span class="secenek-ne">${h(o.kime)}</span><span class="secenek-fiyat">${o.fiyat != null ? tl(o.fiyat) : 'fiyat yakında'}</span></li>`).join('')}</ul>
     </div>`).join('');
   const kanal = [];
@@ -135,8 +135,8 @@ function anasayfa() {
 <section class="giris" aria-labelledby="giris-baslik">
   <div class="container giris-izgara">
     <div class="giris-metin">
-      <h1 id="giris-baslik">Çukurova tarlasından kuru başak ve pamuk.</h1>
-      <p class="lead">Siyah kılçıklı karakılçık başakları ve pamuk dalları, doğal hâliyle kurutulur.</p>
+      <h1 id="giris-baslik">Çukurova tarlasından buketler.</h1>
+      <p class="lead">Karakılçık başağı, pamuk ve lagurus elde bağlanır; kuru buket solmaz.</p>
     </div>
     ${sayac()}
   </div>
@@ -144,7 +144,7 @@ function anasayfa() {
 
 <section class="bolum" id="urunler" aria-labelledby="urun-baslik">
   <div class="container">
-    <h2 id="urun-baslik">Tarladan, kurutulmuş</h2>
+    <h2 id="urun-baslik">Buketler ve demetler</h2>
     ${urunBolum}
   </div>
 </section>
