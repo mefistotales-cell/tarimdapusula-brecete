@@ -1,6 +1,66 @@
 {
-  "guncelleme": "2026-11-30",
+  "guncelleme": "2026-12-01",
   "yazilar": [
+    {
+      "id": "2026-12-01-dunyadan-cin-asean-serbest-ticaret-3-yururlukte",
+      "tur": "haber",
+      "tarih": "2026-12-01",
+      "yer": "Pekin, Çin",
+      "etiket": "Dünyadan",
+      "kategori": "dunyadan",
+      "baslik": "Çin ile ASEAN'ın yenilenen serbest ticaret anlaşması yürürlükte: bozulabilir ürüne altı saatte gümrük hedefi",
+      "ozet": "Çin ile Güneydoğu Asya Ulusları Birliği (ASEAN) arasındaki serbest ticaret alanının 3.0 sürümü 1 Aralık 2026'da yürürlüğe girdi. Anlaşma yeni gümrük vergisi indirimi getirmiyor; meyve, sebze gibi bozulabilir ürünlerin gümrükte mümkünse altı saatten kısa sürede bırakılmasını ve bitki ve hayvan sağlığı kurallarında eşdeğerlik tanınmasını öngörüyor.",
+      "govde": [
+        "Çin Ticaret Bakanlığının 16 Kasım 2026 tarihli açıklamasına göre Çin ile Güneydoğu Asya Ulusları Birliği (ASEAN) liderleri, 16 Kasım'da Manila'daki Çin-ASEAN liderler toplantısında serbest ticaret alanının 3.0 yükseltme protokolünün 1 Aralık 2026'da yürürlüğe gireceğini duyurdu. Müzakereler Kasım 2022'de başladı, Mayıs 2025'te bitti, protokol Ekim 2025'te imzalandı. 2010'da tamamlanan ilk sürümle iki taraf ürünlerin yüzde 90'ından fazlasında gümrük vergisini sıfırlamıştı. Bakanlığa göre ikili ticaret 2025'te 1 trilyon doları aştı.",
+        "Bakanlık, yeni sürümün doğrudan pazar erişimi tavizi içermediğini, sınırdan sonra, ülke içinde uygulanan kural ve standartları uyumlu hâle getirmeyi amaçladığını belirtiyor. Tarım ve gıda ticareti için öne çıkan madde gümrükte. Protokol metnine göre her taraf, bütün mevzuat şartları yerine getirilmişse bozulabilir ürünleri olağan koşullarda mümkün olan en kısa sürede, mümkünse ürünün varışından ve gerekli bilgilerin verilmesinden sonra altı saatten kısa sürede gümrükten bırakacak. Gerektiğinde bu işlem mesai saatleri dışında da yapılacak, muayene sırasında bu ürünlere öncelik verilecek ve beklerken uygun depolama sağlanacak. Metin, bozulabilir ürünü uygun koşulda saklanmazsa doğası gereği hızla bozulan ürün olarak tanımlıyor.",
+        "Bitki ve hayvan sağlığı bölümünde ithalatçı taraf, ihracatçının uyguladığı önlemin kendi önlemiyle aynı koruma düzeyini sağladığı nesnel olarak gösterilirse bu önlemi eşdeğer kabul edecek. Zararlı ya da hastalıktan ari bölge ve düşük yaygınlık bölgesi kavramları da tanınıyor. İthalatçı ülke, talep gelirse değerlendirme sürecini ve planını gecikmeden açıklayacak, bölgeyi tanımazsa gerekçesini yazılı bildirecek. Standartlarda ise uluslararası bir standart yoksa tarafların birbirinin standardını esas alabilmesi kabul edildi.",
+        "Türkiye bu anlaşmanın tarafı değil. Çin Ticaret Bakanlığına göre anlaşma pazar erişimi tavizi içermediği için yenilik, gümrük vergisinde değil; gümrük, karantina ve standart kurallarında."
+      ],
+      "kaynaklar": [
+        {
+          "ad": "Çin Halk Cumhuriyeti Ticaret Bakanlığı, Uluslararası Ticaret Dairesi yetkilisinin Çin-ASEAN Serbest Ticaret Alanı 3.0 yükseltme protokolünün yürürlüğe girmesine ilişkin soru-cevabı (16 Kasım 2026)",
+          "url": "https://www.mofcom.gov.cn/syxwfb/art/2026/art_65147a7e64d542ac8826ee1da0b15791.html"
+        },
+        {
+          "ad": "ASEAN Sekretaryası, ASEAN-Çin Serbest Ticaret Alanı 3.0 Yükseltme Protokolü metni, 3. bölüm gümrük işlemleri ve 5. bölüm bitki ve hayvan sağlığı önlemleri (imza: Ekim 2025)",
+          "url": "https://asean.org/wp-content/uploads/2026/10/ACFTA-3.0-Upgrade-Protocol.pdf"
+        },
+        {
+          "ad": "Xinhua, Xinhua Headlines: How an upgraded China-ASEAN free trade agreement will deepen regional integration (30 Kasım 2026)",
+          "url": "https://english.news.cn/20261130/90571fb1bb8f4494938ddc27776749e2/c.html"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-dunyadan-cin-portakal-dron-akilli-ayiklama",
+      "tur": "haber",
+      "tarih": "2026-12-01",
+      "yer": "Xunwu, Çin",
+      "etiket": "Dünyadan",
+      "kategori": "dunyadan",
+      "baslik": "Çin'de yokuşlu portakal bahçesinde hasadı dron indiriyor: taşıma maliyeti yaklaşık yüzde 30 düştü",
+      "ozet": "Çin'in Jiangxi eyaletindeki Xunwu ilçesinde bu sezon 200'den fazla dron, toplanan portakalı yamaçtan ayıklama noktasına indiriyor. Yerel kayıtlara göre taşıma maliyeti işçiyle taşımaya göre yaklaşık yüzde 30 düştü; meyve, yapay zekâlı ayıklama hatlarında şeker oranına göre sınıflandırılıyor.",
+      "govde": [
+        "Çin'in Jiangxi eyaletine bağlı Ganzhou'nun Xunwu ilçesinde 240 bin mu'luk Navel portakalı bahçelerinde hasat 6 Kasım 2026'da başladı. Mu, Çin'in yerel alan birimi. Gannan Gazetesinin 7 Kasım tarihli haberine göre ilçe bu sezon meyve taşımak için 200'den fazla dron kullanıyor. Chengjiang kasabası tarım hizmet merkezinden Lan Qiuhao'ya göre bir dron bir seferde yaklaşık 100 kilogram taşıyor, yamaçtan aşağı bir iki dakikada iniyor ve işçiyle taşımaya göre maliyeti yaklaşık yüzde 30 düşürüyor. Bir dron günde en çok 18 ton meyve taşıyabiliyor. Xinhua'nın 30 Kasım tarihli haberine göre aynı yolun işçiyle gidiş dönüşü en az yedi sekiz dakika sürüyordu.",
+        "Xinhua'ya konuşan işletmeci Xie Bao'nun 1.500 mu'luk (100 hektar) bahçesinde sensörler hava sıcaklığı, nem, toprak sıcaklığı ile zararlı ve hastalık riskini anlık izliyor, bir sorun olunca sistem uyarı veriyor. Su ve gübre boru ağıyla veriliyor, ilaçlama dronla yapılıyor. Xie'ye göre 200 mu'yu gübrelemek eskiden dört işçinin dört buçuk gününü alırken şimdi iki işçi bir buçuk günde bitiriyor; mu başına bahçe bakım maliyeti yaklaşık yüzde 36 azaldı.",
+        "İlçede 52 akıllı ayıklama hattı ve 13 soğuk zincir toplama merkezi var. Hatlar, görüntü tanıyan yapay zekâ ve kızılötesi ölçümle meyveyi kesmeden ağırlık, renk ve şeker oranına göre sınıflandırıyor. Xinhua'nın aktardığına göre bir hat günde 300-400 ton meyve işliyor, işletme sınıflandırma doğruluğunu yüzde 99 olarak veriyor; usta bir işçi günde yaklaşık 500 kilogram ayıklayabiliyordu. Üst sınıf meyve büyük marketlere, standart sınıf internet satışına, alt sınıf işlemeye gidiyor. Gannan Gazetesi ilçede bu yıl 260 bin tonun üzerinde ürün beklendiğini, yurt dışı siparişlerin yaklaşık yüzde 30 arttığını yazdı.",
+        "Türkiye'de uygulanabilir mi? Tarım ve Orman Bakanlığının 3 Nisan 2026 tarihli Resmî Gazete'de yayımlanan Kırsal Kalkınma Yatırım Programı tebliği (2026/9), kapsamına dijitalleşme, yapay zekâ tabanlı karar destek sistemleri, sensör sistemleri ve akıllı tarım teknolojileri yatırımlarını da alıyor. Hibe verilecek konular arasında bitkisel ürünlerin işlenmesi, paketlenmesi ve depolanması ile soğuk hava deposu yatırımları sayılıyor. Hibe, Katma Değer Vergisi dahil hibeye esas tutarın yüzde 50'si ile yüzde 70'i arasında, tutarın üst sınırı 30 milyon lira. Hangi konunun hangi ilde açılacağını Bakanlık her dönem uygulama rehberinde ilan ediyor. Narenciye hasadında meyvenin bahçeden dronla taşınmasına gelince, Bakanlık, Tarımsal Araştırmalar ve Politikalar Genel Müdürlüğü, araştırma enstitüleri ve üniversite kaynaklarında buna dair bir çalışmaya rastlamadık. Türkiye'de bu konuda yayımlanmış bir uygulama ya da deneme bulunamadı."
+      ],
+      "kaynaklar": [
+        {
+          "ad": "Xinhua, Economic Watch: Technology changes economics of China's navel orange industry (30 Kasım 2026)",
+          "url": "https://english.news.cn/20261130/381d73b07579494da0b417a2f2cacc14/c.html"
+        },
+        {
+          "ad": "Gannan Gazetesi (Gannan Ribao), Xunwu: akıllı ayıklama ve soğuk zincirle doğrudan alım bütün zinciri iyileştiriyor, Hakka Haber Ağı yayını (7 Kasım 2026)",
+          "url": "http://mobile.newskj.com/news/system/2026/11/07/030822408.shtml"
+        },
+        {
+          "ad": "T.C. Resmî Gazete, Tarım ve Orman Bakanlığı, Kırsal Kalkınma Yatırım Programı Çerçevesinde Yapılacak Desteklemeler Hakkında Tebliğ (Tebliğ No: 2026/9), sayı 33213 (3 Nisan 2026)",
+          "url": "https://www.resmigazete.gov.tr/eskiler/2026/04/20260403-9.htm"
+        }
+      ]
+    },
     {
       "id": "2026-11-30-dunyadan-abd-nogales-meksika-sigir-ithalat",
       "tur": "haber",

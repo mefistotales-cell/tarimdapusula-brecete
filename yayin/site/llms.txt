@@ -2,7 +2,7 @@
 
 > Tarımdaki sorunları ve hayata geçmesi gereken konuları kaynağıyla yazan bağımsız tarım yayını. Tarsus, Mersin merkezli; Çukurova ve Türkiye çiftçisinin destek, mevzuat, maliyet, vergi, B-Reçete, iklim ve teknoloji gündemini izler. Her haberin sonunda kaynak listesi vardır.
 
-Son güncelleme: 2026-11-30. Toplam 124 yazı. Yazıların tamamı https://www.cukurovadefteri.com/yazi/<kimlik>.html adreslerinde, düz HTML olarak durur.
+Son güncelleme: 2026-12-01. Toplam 126 yazı. Yazıların tamamı https://www.cukurovadefteri.com/yazi/<kimlik>.html adreslerinde, düz HTML olarak durur.
 
 ## Bölümler
 
@@ -38,6 +38,8 @@ Son güncelleme: 2026-11-30. Toplam 124 yazı. Yazıların tamamı https://www.c
 
 ## Son yazılar
 
+- [Çin ile ASEAN'ın yenilenen serbest ticaret anlaşması yürürlükte: bozulabilir ürüne altı saatte gümrük hedefi](https://www.cukurovadefteri.com/yazi/2026-12-01-dunyadan-cin-asean-serbest-ticaret-3-yururlukte.html): Çin ile Güneydoğu Asya Ulusları Birliği (ASEAN) arasındaki serbest ticaret alanının 3.0 sürümü 1 Aralık 2026'da yürürlüğe girdi.
+- [Çin'de yokuşlu portakal bahçesinde hasadı dron indiriyor: taşıma maliyeti yaklaşık yüzde 30 düştü](https://www.cukurovadefteri.com/yazi/2026-12-01-dunyadan-cin-portakal-dron-akilli-ayiklama.html): Çin'in Jiangxi eyaletindeki Xunwu ilçesinde bu sezon 200'den fazla dron, toplanan portakalı yamaçtan ayıklama noktasına indiriyor.
 - [ABD, Meksika'dan sığır ithalatını Nogales kapısından yeniden başlattı: ilk günde 308 baş geçti](https://www.cukurovadefteri.com/yazi/2026-11-30-dunyadan-abd-nogales-meksika-sigir-ithalat.html): ABD Tarım Bakanlığına bağlı APHIS, 30 Kasım 2026'da Arizona'daki Nogales sınır kapısını Meksika'dan sığır ithalatına yeniden açtı.
 - [TMO aralıkta yaklaşık 4 milyon ton hububat satacak: satış fiyatları artmıyor, arpa ve yemlik buğday satışı sürüyor](https://www.cukurovadefteri.com/yazi/2026-11-30-tmo-aralik-4-milyon-ton-hububat-satisi.html): Toprak Mahsulleri Ofisi 30 Kasım 2026 tarihli açıklamasında aralık ayında yaklaşık 4 milyon ton hububatı satışa sunduğunu, hasat döneminde açıklanan satış fiyatlarını korumaya devam edeceğini…
 - [Dünya Bankası destekli TARGET projesinde ilk çağrı önümüzdeki aylarda: tarım ve gıda yatırımına yüzde 80'e kadar, 7 yıl vadeli kredi](https://www.cukurovadefteri.com/yazi/2026-11-30-target-projesi-tarim-gida-kredisi-ilk-cagri.html): Tarım ve gıda yatırımlarına uzun vadeli kredi sağlayacak TARGET projesinin ilk başvuru çağrısı önümüzdeki aylarda yapılacak ve organize tarım bölgelerine öncelik verilecek.
@@ -61,8 +63,6 @@ Son güncelleme: 2026-11-30. Toplam 124 yazı. Yazıların tamamı https://www.c
 - [Dronla faydalı böcek salımı: ilacın yerine mi, elin yerine mi?](https://www.cukurovadefteri.com/yazi/2026-11-29-akilli-tarla-dronla-biyolojik-mucadele.html): Dron, zararlıyı yiyen ya da yumurtasını parazitleyen faydalı böcekleri tarlaya dağıtabiliyor. Kanada'daki hakemli denemede etkisi elle asılan kartlardan farklı çıkmadı.
 - [AB bütçe zirvesi anlaşmasız bitti: çiftçi destekleri için taban önerildi, karar 17 Aralık'a kaldı](https://www.cukurovadefteri.com/yazi/2026-11-29-dunyadan-ab-butce-zirvesi-ortak-tarim-politikasi.html): Avrupa Birliği liderleri 26 Kasım'daki olağanüstü zirvede 2028-2034 bütçesinde uzlaşamadı; masadaki taslak, gelir desteği için en az 261 milyar avroluk bir taban, hektar başına ödeme aralığı ve…
 - [FAO ve Dünya Gıda Programı: El Niño yüzünden açlık riski taşıyan bölge sayısı 16'ya çıktı](https://www.cukurovadefteri.com/yazi/2026-11-29-dunyadan-fao-wfp-aclik-sicak-noktalari.html): FAO ile Dünya Gıda Programı'nın 27 Kasım'da yayımladığı ortak rapor, aralık 2026 ile mayıs 2027 arasında açlığın derinleşebileceği 16 bölge sayıyor; yeni eklenen dört bölgeden üçünde neden El Niño…
-- [İlaçlamadan önce: dronla haritalama ve bitki örtüsü ölçümü](https://www.cukurovadefteri.com/yazi/2026-11-29-akilli-tarla-dronla-haritalama.html): Dronla çekilen bitki örtüsü haritası, tarlanın hangi bölümünün zayıf kaldığını gösterir.
-- [Akıllı serada ilk adım: sensörden güvenilir iklim kararına](https://www.cukurovadefteri.com/yazi/2026-11-29-akilli-tarla-sera-iklim-denetimi.html): Sera otomasyonu yalnız sensör takmakla tamamlanmıyor. Hollanda'daki yapay zekâ yarışmasında algoritmaların çoğu yetiştiriciyi geçemedi.
 
 ## Konu sayfaları
 
