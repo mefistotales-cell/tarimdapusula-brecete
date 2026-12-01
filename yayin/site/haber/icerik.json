@@ -2,6 +2,69 @@
   "guncelleme": "2026-12-01",
   "yazilar": [
     {
+      "id": "2026-12-01-tzob-kasim-limon-fiyat-farki-mazot",
+      "tur": "haber",
+      "tarih": "2026-12-01",
+      "yer": "Ankara",
+      "etiket": "Sorunlar",
+      "kategori": "sorunlar",
+      "baslik": "Limon tarlada 6,80, markette 41,99 lira: kasımda fiyat farkı yüzde 517,5'e çıktı, mazot bir ayda yüzde 12,5 arttı",
+      "seoBaslik": "Limonda tarla ile market farkı yüzde 517: kasım raporu",
+      "ozet": "Türkiye Ziraat Odaları Birliğinin 1 Aralık 2026'da yayımladığı kasım raporuna göre üretici ile market arasındaki fiyat farkı en çok limonda açıldı: üreticide kilogramı 6,80 lira olan limon markette 41,99 liraya satıldı. Aynı ay mazot yüzde 12,5, süt yemi yüzde 4 pahalandı.",
+      "govde": [
+        "Türkiye Ziraat Odaları Birliği (TZOB), kasım ayına ait üretici, market ve girdi fiyatları raporunu 1 Aralık 2026'da yayımladı. Rapora göre üretici ile market arasındaki fiyat farkı en çok limonda açıldı. 27 Kasım tarihli fiyatlarla kilogramı üreticide 6,80 lira olan limon halde 18,50, pazarda 30,42, markette 41,99 liraya satıldı. Market fiyatı üreticinin eline geçenin yaklaşık 6,2 katı; aradaki fark yüzde 517,5.",
+        "Limonu yüzde 354,8 ile kuru incir, yüzde 332,5 ile maydanoz, yüzde 325,5 ile pırasa ve yüzde 291,4 ile havuç izledi. TZOB'a göre limonda erkenci çeşitler alıcı bulamadığı için dalda kaldı, orta erkenci çeşitlerin hasadı başladı. Çeşit değişince limonun üretici fiyatı ekime göre yüzde 74,4 arttı ve üreticide en çok artan ürün oldu. Yani üreticinin aldığı fiyat yükselse de tarla ile market arasındaki makas hâlâ en geniş limonda.",
+        "Üreticide en çok düşen ürün yüzde 21,4 ile sivri biber oldu; yeşil soğan yüzde 20,3, zeytinyağı yüzde 17,2, maydanoz yüzde 17,1, elma yüzde 11,4 geriledi. TZOB zeytinyağındaki düşüşü yüksek zeytin rekoltesine ve mevcut stoklara bağladı. Markette ise en çok salatalık yüzde 87,1 pahalandı, en çok mısırözü yağı yüzde 16,5 ucuzladı.",
+        "Girdi tarafında kasımda mazot aylık yüzde 12,5, yıllık yüzde 47,5 arttı. Ekime göre üre gübresi yüzde 1,3, 20.20.0 kompoze gübre yüzde 0,8, amonyum sülfat ve DAP yüzde 0,5 artarken amonyum nitrat yüzde 1,9 ucuzladı. Bir yıllık artış amonyum nitratta yüzde 55,9, amonyum sülfatta yüzde 51,2, kompoze gübrede yüzde 40,4, DAP'ta yüzde 40, ürede yüzde 17. Süt yemi bir ayda yüzde 4, besi yemi yüzde 3,5; bir yılda sırasıyla yüzde 43 ve yüzde 42,3 pahalandı. Elektrik yıllık yüzde 25,1, tarım ilacı yüzde 38,9 arttı.",
+        "Raporun notuna göre hal, pazar ve market fiyatları Ankara, İzmir, İstanbul, Mersin, Antalya ve Bursa'dan derlenen ortalamalar; üretici fiyatları ise her ürünün önemli üretim merkezlerinden toplanıyor. Bu yüzden rakamlar tek bir ilin ya da tek bir bahçenin fiyatı değil, ülke genelinden bir kesit olarak okunmalı."
+      ],
+      "kaynaklar": [
+        {
+          "ad": "Türkiye Ziraat Odaları Birliği, Kasım ayında üretici market ile girdi fiyatlarında yaşanan değişimler (1 Aralık 2026)",
+          "url": "https://www.tzob.org.tr/kasim-ayinda-uretici-market-ile-girdi-fiyatlarinda-yasanan-degisimler/"
+        },
+        {
+          "ad": "İhlas Haber Ajansı, Kasım ayında üretici ve market arasındaki fiyat farkı en fazla yüzde 517,5 ile limonda görüldü (1 Aralık 2026)",
+          "url": "https://www.iha.com.tr/ankara-haberleri/kasim-ayinda-uretici-ve-market-arasindaki-fiyat-farki-en-fazla-yuzde-517-5-ile-limonda-goruldu-524567555"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01-dunyadan-abd-yapay-zeka-nokta-ilaclama-sogan",
+      "tur": "haber",
+      "tarih": "2026-12-01",
+      "yer": "Tifton, ABD",
+      "etiket": "Dünyadan",
+      "kategori": "dunyadan",
+      "baslik": "ABD'de yapay zekâlı nokta ilaçlama: Georgia Üniversitesinin soğan denemesinde ot ilacı yüzde 60 azaldı",
+      "seoBaslik": "Yapay zekâlı ilaçlama soğanda ot ilacını yüzde 60 azalttı",
+      "ozet": "Georgia Üniversitesinin 25 Kasım 2026'da yayımladığı rapora göre, kamerayla otu tanıyıp yalnız otun üstündeki memeyi açan 156 memeli makine, soğan denemesinde tam alan ilaçlamaya göre yüzde 60 daha az ot ilacı kullandı. Türkiye'de mısır ve şeker pancarında benzer üniversite denemeleri var; soğanda yayımlanmış bir deneme bulunamadı.",
+      "govde": [
+        "Georgia Üniversitesi Tarım ve Çevre Bilimleri Fakültesinin 25 Kasım 2026'da yayımladığı rapora göre, üniversitenin Tifton yerleşkesindeki hassas bahçe bitkileri ekibinin denediği yabancı ot ilaçlama makinesi, soğanda yapılan bir denemede tam alana ilaç atan makinelere göre yüzde 60 daha az ot ilacı kullandı. Raporda, makinenin soğan bitkisine verdiği zararın da belirgin biçimde azaldığı belirtiliyor.",
+        "Makinede aralarında yaklaşık yarım inç, yani 1,3 santimetre olan 156 meme var. Raporun karşılaştırmasına göre sıradan bir makinede her 20 ile 30 inçte, yani yaklaşık 50 ile 75 santimetrede bir meme bulunuyor. Her meme ayrı açılıp kapanıyor. Makine tarlada ilerlerken yapay zekâ destekli kamera görüntüsü yabancı otu tanıyor ve yalnız otun üstündeki meme ilaç püskürtüyor. Ekibin başındaki tarım mühendisi Luan Oliveira, bu yolla hem ilaç parasından tasarruf edildiğini hem de ürüne kimyasal zarar verilmediğini söylüyor.",
+        "Aynı ekip, lazerle tarayarak ağaç tacının üç boyutlu haritasını çıkaran Smart Apply adlı sistemi pekan cevizi bahçesinde denedi. Sistem yalnız ağaç taçlarını ilaçladı, ağaç aralarındaki boşlukları atladı. Oliveira'ya göre geçen yıl biten bu denemede mantar ilacında tasarruf yaklaşık yüzde 60 oldu. Rapor deneme alanının büyüklüğünü, kamerayı ve yazılımı ayrıntılı vermiyor. Bu yüzden yüzde 60, tek üründe yapılmış tek bir denemenin sonucu olarak okunmalı, her tarlada aynı tasarruf beklenmemeli.",
+        "Türkiye'de uygulanabilir mi? Kamerayla otu görüp yalnız ona ilaç atan sistemler Türkiye'de üniversite denemelerinde sınandı. Kahramanmaraş Sütçü İmam Üniversitesi araştırmacılarının 2020'de Tarım Bilimleri Dergisi'nde yayımlanan çalışmasında, mısır tarlasında traktörün önüne takılan kamerayla ot yoğunluğuna göre ilaçlayan sistem, saatte 4, 6 ve 8 kilometre hızda geleneksel uygulamaya göre sırasıyla yüzde 30,21, yüzde 28,82 ve yüzde 32,28 daha az ilaç sıvısı kullandı; isabet oranı yüzde 75 ile yüzde 81,66 arasında kaldı. Aynı dergide 2014'te yayımlanan bir çalışmada, şeker pancarında görüntü işlemeyle çalışan hassas ilaçlama robotu 1,6 metrekarelik alanda geleneksel ilaçlamaya göre yüzde 55,22 tasarruf sağladı. Tarım ve Orman Bakanlığına bağlı Zirai Mücadele Merkez Araştırma Enstitüsü de yapay zekâ ve görüntü işlemeyle ilaçlama yapabilen otonom bir sera robotu geliştiren, 1 Ocak 2026'da başlayan ve 31 Aralık 2027'de bitmesi planlanan TÜBİTAK destekli bir projenin ortağı. Soğanda bu tür bir makineyle yapılmış bir çalışmaya gelince, Türkiye'de bu konuda yayımlanmış bir uygulama ya da deneme bulunamadı."
+      ],
+      "kaynaklar": [
+        {
+          "ad": "Georgia Üniversitesi Tarım ve Çevre Bilimleri Fakültesi (CAES Field Report), Artificial intelligence helps UGA researchers transform agriculture in Georgia (25 Kasım 2026)",
+          "url": "https://fieldreport.caes.uga.edu/news/uga-artificial-intelligence-precision-agriculture-georgia/"
+        },
+        {
+          "ad": "Tarım Bilimleri Dergisi (Ankara Üniversitesi), Kahramanmaraş Sütçü İmam Üniversitesi araştırmacıları, Development of an Automatic System to Detect and Spray Herbicides in Corn Fields, cilt 26, sayı 2 (4 Haziran 2020)",
+          "url": "https://doi.org/10.15832/ankutbd.495903"
+        },
+        {
+          "ad": "Tarım Bilimleri Dergisi (Ankara Üniversitesi), Görüntü İşleme Tabanlı Hassas İlaçlama Robotu, cilt 20, sayı 4 (16 Ekim 2014)",
+          "url": "https://dergipark.org.tr/en/pub/ankutbd/article/25113"
+        },
+        {
+          "ad": "Tarım ve Orman Bakanlığı, Zirai Mücadele Merkez Araştırma Enstitüsü, Yapay Zeka ve Görüntü İşleme Tabanlı Hassas Gübreleme, İlaçlama ve Hasat Yapabilen Otonom Sera Robotu projesi duyurusu (9 Ocak 2026)",
+          "url": "https://arastirma.tarimorman.gov.tr/zmmae/Sayfalar/GormeEngellilerDetay.aspx?Liste=Haber&OgeId=1063"
+        }
+      ]
+    },
+    {
       "id": "2026-12-01-adana-aralik-turuncgil-takvimi",
       "tur": "haber",
       "tarih": "2026-12-01",
