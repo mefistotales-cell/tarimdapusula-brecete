@@ -2,6 +2,57 @@
   "guncelleme": "2026-12-01",
   "yazilar": [
     {
+      "id": "2026-12-01-tarim-ucuncu-ceyrek-yuzde-19-buyudu",
+      "tur": "haber",
+      "tarih": "2026-12-01",
+      "yer": "Ankara",
+      "etiket": "Destekler ve Mevzuat",
+      "kategori": "destekler-ve-mevzuat",
+      "baslik": "Tarım temmuz-eylülde yüzde 19 büyüdü: bir yıl önce aynı dönemde yüzde 12,7 küçülmüştü",
+      "ozet": "TÜİK'in 1 Aralık 2026'da açıkladığı verilere göre tarım, ormancılık ve balıkçılık sektörünün katma değeri 2026'nın üçüncü çeyreğinde yüzde 19,0 arttı. Artış, kuraklık ve zirai donun vurduğu 2025'in düşük düzeyinin üzerine geldi; oran üretim miktarını ölçüyor, çiftçinin kazancını göstermiyor.",
+      "govde": [
+        "Türkiye İstatistik Kurumu (TÜİK), 1 Aralık 2026'da 2026 yılının üçüncü çeyreğine (temmuz-eylül) ait gayrisafi yurt içi hasıla verilerini yayımladı. Ekonomi bir önceki yılın aynı dönemine göre yüzde 3,0 büyüdü. Tarım, ormancılık ve balıkçılık sektörünün toplam katma değeri ise yüzde 19,0 artarak bu dönemde en hızlı büyüyen kol oldu. Aynı dönemde bilgi ve iletişim faaliyetleri yüzde 7,7, sanayi yüzde 1,8 büyürken inşaat yüzde 2,0, finans ve sigorta faaliyetleri yüzde 2,3 küçüldü.",
+        "Yüksek oranın arkasında geçen yılın düşük düzeyi var. TÜİK'in 1 Aralık 2025'te açıkladığı ilk tahmine göre tarım sektörü 2025'in üçüncü çeyreğinde yüzde 12,7 daralmıştı. Tarım ve Orman Bakanı İbrahim Yumaklı o gün yaptığı değerlendirmede bu daralmayı yılın ilk yarısında üst üste yaşanan zirai don olaylarına ve geniş alanları etkileyen kuraklığa bağlamış, bitkisel üretimdeki kayıpların üçüncü çeyrekte belirginleştiğini söylemişti.",
+        "Çiftçi açısından önemli bir ayrım var: Bu büyüme oranı zincirlenmiş hacim endeksiyle hesaplanıyor, yani üretilen miktarın değişimini ölçüyor. Ürünün satış fiyatını ya da üreticinin elinde kalan kazancı göstermiyor. TÜİK'in fiyat verileri bu yüzden ayrıca okunmalı: Tarımsal girdi fiyat endeksi eylül ayında yıllık yüzde 32,36 artarken tarım ürünleri üretici fiyat endeksi ekim ayında yıllık yüzde 9,69 arttı. İki endeks farklı aylara ait olsa da girdi fiyatlarının ürün fiyatlarından hızlı yükseldiğini gösteriyor.",
+        "Bölgede de bereketli hasat ile düşük fiyat yan yana görülüyor. İhlas Haber Ajansının 28 Kasım 2026'da yayımladığı habere göre Hatay'ın Hassa ilçesinde zeytin verimi geçen yıla göre yaklaşık iki katına çıkarken zeytinyağının litresi 300 liradan 200 liraya indi.",
+        "TÜİK'in büyüme bülteni il ya da bölge kırılımı vermiyor; Adana, Mersin, Hatay ve Osmaniye'nin bu artıştaki payı bu veriden okunamıyor."
+      ],
+      "kaynaklar": [
+        {
+          "ad": "Türkiye İstatistik Kurumu, Dönemsel Gayrisafi Yurt İçi Hasıla, III. Çeyrek: Temmuz-Eylül 2026 (1 Aralık 2026)",
+          "url": "https://veriportali.tuik.gov.tr/tr/press/58214"
+        },
+        {
+          "ad": "Forbes Türkiye, Türkiye ekonomisi üçüncü çeyrekte yüzde 3 büyüdü (1 Aralık 2026)",
+          "url": "https://www.forbes.com.tr/ekonomi/turkiye-ekonomisi-ucuncu-ceyrekte-yuzde-3-buyudu"
+        },
+        {
+          "ad": "Gıda Hattı, Tarım sektöründen büyüme atağı! (1 Aralık 2026)",
+          "url": "https://www.gidahatti.com/haber/29255906/tarim-sektorunden-buyume-atagi"
+        },
+        {
+          "ad": "Anadolu Ajansı, Türkiye ekonomisi yılın üçüncü çeyreğinde yüzde 3,7 büyüdü (1 Aralık 2025)",
+          "url": "https://aa.com.tr/tr/ekonomi/turkiye-ekonomisi-yilin-ucuncu-ceyreginde-yuzde-3-7-buyudu/3758531"
+        },
+        {
+          "ad": "Haber Ötesi, Bakan Yumaklı, üçüncü çeyreğe ilişkin büyüme verilerini değerlendirdi (1 Aralık 2025)",
+          "url": "https://www.haberotesi.net/haber/bakan-yumakli-ucuncu-ceyrege-iliskin-buyume-verilerini-degerlendirdi"
+        },
+        {
+          "ad": "Türkiye İstatistik Kurumu, Tarımsal Girdi Fiyat Endeksi, Eylül 2026 (20 Kasım 2026)",
+          "url": "https://veriportali.tuik.gov.tr/tr/press/58086"
+        },
+        {
+          "ad": "Türkiye İstatistik Kurumu, Tarım Ürünleri Üretici Fiyat Endeksi, Ekim 2026 (17 Kasım 2026)",
+          "url": "https://veriportali.tuik.gov.tr/tr/press/57973"
+        },
+        {
+          "ad": "Dünya Gazetesi (İhlas Haber Ajansı), Zeytinde bereket fiyatlara yansıdı: Zeytinyağının litresi 200 TL'ye düştü (28 Kasım 2026)",
+          "url": "https://www.dunya.com/ekonomi/zeytinde-bereket-fiyatlara-yansidi-zeytinyaginin-litresi-200-tlye-dustu-haberi-849163"
+        }
+      ]
+    },
+    {
       "id": "2026-12-01-hatay-zeytinyagi-200-lira-verim-iki-kat",
       "tur": "haber",
       "tarih": "2026-12-01",
