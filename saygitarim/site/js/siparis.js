@@ -11,7 +11,7 @@
       adet.value = n;
       var sel = sayac.querySelector('#paket'); var p = sel.options[sel.selectedIndex];
       var f = parseFloat(p.dataset.fiyat);
-      toplam.textContent = isNaN(f) ? 'Fiyat yakında' : tl(f * n);
+      toplam.textContent = isNaN(f) ? 'Fiyat için WhatsApp’tan yazın' : tl(f * n);
       toplam.toggleAttribute('data-yok', isNaN(f));
       sayac.querySelector('[data-adim="-1"]').disabled = n <= 1;
       if (wa) wa.href = wa.dataset.wa + '?text=' + encodeURIComponent('Merhaba, ' + n + ' adet ' + p.value + ' sipariş etmek istiyorum.');

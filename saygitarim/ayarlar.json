@@ -1,5 +1,5 @@
 {
-  "_not": "Fiyatlar TL, KDV dahil. 1 Aralık 2026'da piyasaya bakılarak önerildi (doğal buğday başağı demeti 90-420 TL, pamuk dalı 5'li ~120 TL, 10'lu ~245 TL). fiyat null ise sitede 'fiyat yakında' görünür. Telefon/WhatsApp/e-posta boşsa o kanal gösterilmez. Lagurus 1 demet 160, 3 demet 420; kır düğünü buketi 450, 5'li 2.000 TL olarak önerildi. Buketler: Hasat 380, Beyaz Altın 400, Ova 420, Bereket demeti 320 TL olarak önerildi. Yeni buketler: Pampas Gelin 650/850, Toros Esintisi 520, Gece Tarlası 480, Keten Sabahı 360, Sonbahar Kapısı 550 TL önerildi.",
+  "_not": "Fiyatlar şimdilik yazılmıyor (kullanıcı isteği, 1 Aralık 2026). 'onerilenFiyat' piyasaya göre önerilen değerdir; fiyat yazmak için 'fiyat' alanına sayı girin.",
   "urunler": [
     {
       "kod": "kir-dugunu",
@@ -14,12 +14,14 @@
         {
           "ad": "Tek buket",
           "kime": "Gelin, kına ve nişan",
-          "fiyat": 450
+          "fiyat": null,
+          "onerilenFiyat": 450
         },
         {
           "ad": "5 buket",
           "kime": "Masa süsleri ve organizasyon",
-          "fiyat": 2000
+          "fiyat": null,
+          "onerilenFiyat": 2000
         }
       ]
     },
@@ -36,12 +38,14 @@
         {
           "ad": "Gelin buketi",
           "kime": "Gelin ve fotoğraf çekimi",
-          "fiyat": 650
+          "fiyat": null,
+          "onerilenFiyat": 650
         },
         {
           "ad": "Masa vazosu",
           "kime": "Nikâh masası ve giriş",
-          "fiyat": 850
+          "fiyat": null,
+          "onerilenFiyat": 850
         }
       ]
     },
@@ -58,7 +62,8 @@
         {
           "ad": "Tek buket",
           "kime": "Ev ve ofis",
-          "fiyat": 380
+          "fiyat": null,
+          "onerilenFiyat": 380
         }
       ]
     },
@@ -75,7 +80,8 @@
         {
           "ad": "Tek buket",
           "kime": "Bebek odası ve ev",
-          "fiyat": 400
+          "fiyat": null,
+          "onerilenFiyat": 400
         }
       ]
     },
@@ -92,7 +98,8 @@
         {
           "ad": "Tek buket",
           "kime": "Hediye ve memleket özlemi",
-          "fiyat": 420
+          "fiyat": null,
+          "onerilenFiyat": 420
         }
       ]
     },
@@ -109,7 +116,8 @@
         {
           "ad": "Tek demet",
           "kime": "Ev ve dükkân hediyesi",
-          "fiyat": 320
+          "fiyat": null,
+          "onerilenFiyat": 320
         }
       ]
     },
@@ -126,7 +134,8 @@
         {
           "ad": "Tek buket",
           "kime": "Ev, ofis ve hediye",
-          "fiyat": 520
+          "fiyat": null,
+          "onerilenFiyat": 520
         }
       ]
     },
@@ -143,7 +152,8 @@
         {
           "ad": "Tek buket",
           "kime": "Ofis, kafe ve hediye",
-          "fiyat": 480
+          "fiyat": null,
+          "onerilenFiyat": 480
         }
       ]
     },
@@ -160,7 +170,8 @@
         {
           "ad": "Tek buket",
           "kime": "Küçük hediye ve masa",
-          "fiyat": 360
+          "fiyat": null,
+          "onerilenFiyat": 360
         }
       ]
     },
@@ -177,7 +188,8 @@
         {
           "ad": "Tek demet",
           "kime": "Kapı ve duvar süsü",
-          "fiyat": 550
+          "fiyat": null,
+          "onerilenFiyat": 550
         }
       ]
     },
@@ -190,17 +202,20 @@
         {
           "ad": "1 demet",
           "kime": "Vazo ve raf için",
-          "fiyat": 180
+          "fiyat": null,
+          "onerilenFiyat": 180
         },
         {
           "ad": "3 demet",
           "kime": "Masa ve kapı süsü",
-          "fiyat": 480
+          "fiyat": null,
+          "onerilenFiyat": 480
         },
         {
           "ad": "10 demet",
           "kime": "Düğün, kafe ve mağaza dekoru",
-          "fiyat": 1400
+          "fiyat": null,
+          "onerilenFiyat": 1400
         }
       ],
       "foto": "basak.jpg",
@@ -218,12 +233,14 @@
         {
           "ad": "5 dal",
           "kime": "Tek vazo için",
-          "fiyat": 150
+          "fiyat": null,
+          "onerilenFiyat": 150
         },
         {
           "ad": "10 dal",
           "kime": "Büyük vazo ve çelenk",
-          "fiyat": 280
+          "fiyat": null,
+          "onerilenFiyat": 280
         }
       ],
       "foto": "pamuk.jpg",
@@ -245,12 +262,14 @@
         {
           "ad": "1 demet",
           "kime": "Küçük vazo için",
-          "fiyat": 160
+          "fiyat": null,
+          "onerilenFiyat": 160
         },
         {
           "ad": "3 demet",
           "kime": "Masa ve raf süsü",
-          "fiyat": 420
+          "fiyat": null,
+          "onerilenFiyat": 420
         }
       ],
       "hikaye": "Lagurusa halk arasında tavşan kuyruğu denir; dokununca neden öyle dendiğini anlarsınız. Akdeniz kıyılarında, kumlu ve güneşli topraklarda kendiliğinden yetişen bu ot, ilkbaharda buğdayla aynı günlerde başak verir. Kabarık, krem rengi başakları ışığı içine çeker; pencere önüne konduğunda sabah güneşiyle parlar. Bebek odalarından düğün masalarına kadar yumuşaklık istenen her köşeye yakışır."
