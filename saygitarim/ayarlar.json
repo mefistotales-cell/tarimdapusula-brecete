@@ -194,8 +194,6 @@
       "ornek": true
     },
     {
-<<<<<<< Updated upstream
-=======
       "kod": "kalebas",
       "ad": "Kalebaş",
       "kisa": "Kurutulmuş su kabağı vazoda başak, pamuk ve pampas; tek parça masa düzeni.",
@@ -330,7 +328,6 @@
       "alt": "Kına Tepsisi için örnek görsel"
     },
     {
->>>>>>> Stashed changes
       "kod": "basak",
       "ad": "Karakılçık başak demeti",
       "kisa": "Siyah kılçıklı başaklar, doğal rengiyle kurutulmuş.",
@@ -443,5 +440,6 @@
       "kredi": "timlewisnm, CC BY-SA 2.0",
       "kaynak": "https://commons.wikimedia.org/wiki/File:Multicolored_glass_gem_corn.jpg"
     }
-  ]
+  ],
+  "marka": "MZA Kuru Buket Atölyesi"
 }
