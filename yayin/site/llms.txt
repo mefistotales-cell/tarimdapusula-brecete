@@ -2,7 +2,7 @@
 
 > Tarımdaki sorunları ve hayata geçmesi gereken konuları kaynağıyla yazan bağımsız tarım yayını. Tarsus, Mersin merkezli; Çukurova ve Türkiye çiftçisinin destek, mevzuat, maliyet, vergi, B-Reçete, iklim ve teknoloji gündemini izler. Her haberin sonunda kaynak listesi vardır.
 
-Son güncelleme: 2026-12-01. Toplam 137 yazı. Yazıların tamamı https://www.cukurovadefteri.com/yazi/<kimlik>.html adreslerinde, düz HTML olarak durur.
+Son güncelleme: 2026-12-01. Toplam 138 yazı. Yazıların tamamı https://www.cukurovadefteri.com/yazi/<kimlik>.html adreslerinde, düz HTML olarak durur.
 
 ## Bölümler
 
@@ -41,6 +41,7 @@ Son güncelleme: 2026-12-01. Toplam 137 yazı. Yazıların tamamı https://www.c
 
 ## Son yazılar
 
+- [Hatay'da karakılçık buğdayı yayılıyor: agroekolojik yöntemle üreten çiftçi sayısı üç yılda 1'den 12'ye çıktı, belediye 35 dekara ekiyor](https://www.cukurovadefteri.com/yazi/2026-12-01-hatay-karakilcik-bugdayi-agroekoloji-12-ciftci.html): Buğday Ekolojik Yaşamı Destekleme Derneği, depremden sonra Hatay'da başlattığı projede yerel karakılçık buğdayını agroekolojik yöntemle yetiştiren çiftçi sayısının üç yılda 1'den 12'ye çıktığını 30…
 - [Limon tarlada 6,80, markette 41,99 lira: kasımda fiyat farkı yüzde 517,5'e çıktı, mazot bir ayda yüzde 12,5 arttı](https://www.cukurovadefteri.com/yazi/2026-12-01-tzob-kasim-limon-fiyat-farki-mazot.html): Türkiye Ziraat Odaları Birliğinin 1 Aralık 2026'da yayımladığı kasım raporuna göre üretici ile market arasındaki fiyat farkı en çok limonda açıldı: üreticide kilogramı 6,80 lira olan limon markette…
 - [ABD'de yapay zekâlı nokta ilaçlama: Georgia Üniversitesinin soğan denemesinde ot ilacı yüzde 60 azaldı](https://www.cukurovadefteri.com/yazi/2026-12-01-dunyadan-abd-yapay-zeka-nokta-ilaclama-sogan.html): Georgia Üniversitesinin 25 Kasım 2026'da yayımladığı rapora göre, kamerayla otu tanıyıp yalnız otun üstündeki memeyi açan 156 memeli makine, soğan denemesinde tam alan ilaçlamaya göre yüzde 60 daha…
 - [Narenciye bahçesinde aralık işleri: tuzaklar toplansın, dökülen meyve imha edilsin, fidan soğuktan korunsun](https://www.cukurovadefteri.com/yazi/2026-12-01-adana-aralik-turuncgil-takvimi.html): Adana İl Tarım ve Orman Müdürlüğü, Biyolojik Mücadele Araştırma Enstitüsü önerilerine dayanan aralık ayı turunçgil takvimini 1 Aralık 2026'da yayımladı.
@@ -65,7 +66,6 @@ Son güncelleme: 2026-12-01. Toplam 137 yazı. Yazıların tamamı https://www.c
 - [Hayvancılık destekleri 2026: buzağı, malak, kuzu ve oğlak desteği için şartlar, başvuru yeri ve son gün](https://www.cukurovadefteri.com/yazi/2026-11-30-rehber-hayvancilik-destekleri-2026.html): 2026 birinci dönem buzağı, malak, kuzu ve oğlak desteği başvuruları 1 Aralık 2026 mesai bitiminde kapanıyor; yavrunun 2026'da doğmuş, küpeli, TÜRKVET'e kayıtlı ve en az 120 günlük olması gerekiyor.
 - [Müstahsil makbuzu nasıl kesilir? Kim düzenler, neler yazılır, kesinti oranları ve 2027 değişikliği](https://www.cukurovadefteri.com/yazi/2026-11-30-rehber-mustahsil-makbuzu-nasil-kesilir.html): Çiftçiden ürün alan tüccar müstahsil makbuzunu iki nüsha düzenler; bedelden gelir vergisi kesilir: bitkisel üründe borsada tescilli alımda yüzde 2, tescilsizde yüzde 4, hayvansal üründe yüzde 1 ve…
 - [İngiltere'de kuş gribi yayılıyor: sezonun vaka sayısı 18'e çıktı, 50 ve üzeri kanatlı içeride tutulacak](https://www.cukurovadefteri.com/yazi/2026-11-30-dunyadan-ingiltere-kus-gribi-kumes-kapatma.html): İngiltere'de 28 ve 29 Kasım'da üç ticari kümeste daha H5N1 kuş gribi doğrulandı; hükümet 13 Kasım'dan beri 50 ve daha fazla kanatlı besleyenlerin hayvanlarını kapalı alanda tutmasını zorunlu tutuyor.
-- [Yumurta üretimi yüzde 20 arttı, 14 Kasım'a kadar ihracat 469 milyon dolara ulaştı](https://www.cukurovadefteri.com/yazi/2026-11-29-yumurta-uretimi-artti-ihracat-469-milyon-dolar.html): Tarım ve Orman Bakan Yardımcısı Ahmet Gümen, Antalya'daki 7. Yumurta Zirvesi'nde yumurta üretiminin geçen yıla göre yüzde 20 arttığını, Türkiye'nin dünyada 9'uncu, Avrupa'da 2'nci sırada olduğunu…
 
 ## Konu sayfaları
 

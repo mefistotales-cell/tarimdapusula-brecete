@@ -2,6 +2,33 @@
   "guncelleme": "2026-12-01",
   "yazilar": [
     {
+      "id": "2026-12-01-hatay-karakilcik-bugdayi-agroekoloji-12-ciftci",
+      "tur": "haber",
+      "tarih": "2026-12-01",
+      "yer": "Hatay",
+      "etiket": "Destekler ve Mevzuat",
+      "kategori": "destekler-ve-mevzuat",
+      "baslik": "Hatay'da karakılçık buğdayı yayılıyor: agroekolojik yöntemle üreten çiftçi sayısı üç yılda 1'den 12'ye çıktı, belediye 35 dekara ekiyor",
+      "seoBaslik": "Hatay'da karakılçık buğdayı: üretici sayısı 1'den 12'ye",
+      "ozet": "Buğday Ekolojik Yaşamı Destekleme Derneği, depremden sonra Hatay'da başlattığı projede yerel karakılçık buğdayını agroekolojik yöntemle yetiştiren çiftçi sayısının üç yılda 1'den 12'ye çıktığını 30 Kasım 2026'da açıkladı. Proje çiftçileri yakında komşu üreticilere kendi tarlalarında atölye verecek. Hatay Büyükşehir Belediyesi de 1 ton tohumla 35 dekarda karakılçık ekimi yapacak.",
+      "govde": [
+        "Buğday Ekolojik Yaşamı Destekleme Derneği, depremden sonra Hatay'da başlattığı \"Tarımsal Üretimde Onarıcı Dönüşüm\" projesinin dördüncü yılına geçtiğini 30 Kasım 2026'da duyurdu. Derneğin açıklamasına göre Hatay'da karakılçık buğdayını agroekolojik yöntemlerle yetiştiren çiftçi sayısı üç yılda 1'den 12'ye yükseldi. Agroekoloji, dışarıdan alınan gübre ve ilaca bağımlılığı azaltıp toprağın kendi verim gücünü onarmayı amaçlayan bir üretim anlayışıdır. Karakılçık ise Hatay Büyükşehir Belediyesinin deyişiyle ilin yerel gen kaynakları arasında önemli yeri olan, atalık yani kuşaktan kuşağa çiftçinin elinde çoğaltılan bir buğdaydır.",
+        "Dernek, proje çiftçilerinin ilk iki yılda toprak onarımı, su yönetimi, hastalık ve zararlılarla doğa dostu mücadele, kooperatifçilik ve dijital pazarlama eğitimi aldığını, üçüncü yılda da Türkiye'nin farklı bölgelerinde agroekolojik üretim yapan deneyimli çiftçilerle buluştuğunu belirtiyor. Dördüncü yılda \"Çiftçiden Çiftçiye Deneyim Aktarımı\" adıyla yerel buluşmalar başlayacak. Bu buluşmalarda proje çiftçileri bölgedeki diğer üreticileri kendi arazilerinde ağırlayacak; kendi tohumlarını ve gübrelerini kullanarak maliyeti nasıl düşürdüklerini, kompost yapımını, su yönetimini ve bitki koruma yöntemlerini uygulamalı gösterecek. Açıklamada buluşmaların kesin tarihi yer almıyor, yalnızca önümüzdeki günlerde başlayacağı söyleniyor.",
+        "Aynı ürün için kamu tarafında da bir çalışma var. Hatay Büyükşehir Belediyesi 28 Kasım 2026'da \"Karakılçık Buğdayı ile Uygulamalı Tarım Eğitimi ve Üretim Projesi\"ni duyurdu. Proje için 1 ton tohumluk karakılçık buğdayı alındı; Hatay Saadet-Yusuf Mıstıkoğlu Tarım Lisesi ile birlikte 35 dekarlık alanda ekim yapılacak ve öğrenciler ekimden hasada kadar her aşamayı yerinde izleyecek. Belediye daha önce aynı okulun 52 dekarlık arazisinde buğday üretimine tohum, gübre, teknik personel ve hasat desteği verdiğini, elde edilen buğdayın una çevrilip 15 ilçede ihtiyaç sahibi ailelere dağıtıldığını hatırlattı.",
+        "Çiftçi açısından asıl fırsat, sonucu komşu tarlada kendi gözüyle görebilmek. Dernek de çiftçilerin sonucundan emin olmadıkları yöntemlere haklı olarak temkinli yaklaştığını, komşu arazide somut başarı görünce yeni yöntemi hızla benimsediğini vurguluyor. Ancak iki açıklamada da dekar başına verim, satış fiyatı ya da maliyet rakamı verilmiyor. Atölyelere katılacak üreticinin kendi toprağı için verimi, ürünün nereye ve kaça satıldığını ve iş gücü ihtiyacını sorması karar vermeyi kolaylaştırır."
+      ],
+      "kaynaklar": [
+        {
+          "ad": "Buğday Ekolojik Yaşamı Destekleme Derneği, Çiftçiler Agroekolojiyi Birbirinden Öğrenecek (30 Kasım 2026)",
+          "url": "https://www.bugday.org/blog/ciftciler-agroekolojiyi-birbirinden-ogrenecek/"
+        },
+        {
+          "ad": "Hatay Büyükşehir Belediyesi, HBB'den atalık karakılçık buğdayı için eğitim ve üretim projesi (28 Kasım 2026)",
+          "url": "https://www.hatay.bel.tr/haberler/bu%C4%9Fdaylise"
+        }
+      ]
+    },
+    {
       "id": "2026-12-01-tzob-kasim-limon-fiyat-farki-mazot",
       "tur": "haber",
       "tarih": "2026-12-01",
