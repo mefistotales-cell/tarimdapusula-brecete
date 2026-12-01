@@ -17,7 +17,7 @@ const WA_URL = 'https://wa.me/905347163203';
 const EPOSTA = 'bilgi@konkordatotakip.org';
 const EPOSTA_2 = 'smmm.sahbaz33@hotmail.com';
 const ADRES = 'Anıt Mah., Necip Fazıl Kısakürek Cad., Tarsus / Mersin';
-const SURUM = 'k2';
+const SURUM = 'k3';
 const FOTO = '/img/mehmet-salih-sahbaz-600';
 const FOTO_YUZ = '/img/mehmet-salih-sahbaz-yuz-240';
 const OG_GORSEL = '/img/og-mehmet-salih-sahbaz.jpg';
@@ -42,6 +42,21 @@ const yazilar = ham.map((y) => ({ ...y, slug: y.ozgun ? y.wixSlug : slugla(y.wix
 const yaziYolu = (y) => `/yazilar/${y.slug}.html`;
 const hakkinda = yazilar.find((y) => y.slug.startsWith('mehmet-salih-sahbaz-kimdir'));
 const rehberler = yazilar.filter((y) => y !== hakkinda);
+
+/* Haberler: icerik/haberler.json (günlük güncelleme: haber-ekle.mjs, bkz. HABERLER.md). */
+const TURLER = { sirket: 'Şirket', mevzuat: 'Mevzuat', karar: 'Karar', istatistik: 'İstatistik', gelisme: 'Gelişme' };
+const haberler = JSON.parse(readFileSync(join(KOK, 'icerik/haberler.json'), 'utf8'))
+  .filter((h) => TURLER[h.tur] && /^https?:\/\//.test(h.url))
+  .sort((a, b) => b.tarih.localeCompare(a.tarih));
+const HABER_YOLU = '/haberler/';
+const HABER_NOT = 'Haberler basın kaynaklarından derlenmiştir, ayrıntı için kaynağa bakınız.';
+const haberMadde = (h, baslikEtiketi = 'h3') => `<li class="haber" data-tur="${h.tur}">
+        <p class="haber-ust"><span class="haber-tur haber-tur-${h.tur}">${TURLER[h.tur]}</span><time datetime="${h.tarih}">${tarih(h.tarih)}</time></p>
+        <${baslikEtiketi} class="haber-baslik">${esc(h.baslik)}</${baslikEtiketi}>
+        ${h.yer ? `<p class="haber-yer">${esc(h.yer)}</p>` : ''}
+        <p class="haber-ozet">${esc(h.ozet)}</p>
+        <p class="haber-kaynak"><a href="${esc(h.url)}" target="_blank" rel="nofollow noopener">${esc(h.kaynak)}<span class="gizli"> (yeni sekmede açılır)</span></a></p>
+      </li>`;
 
 /* Wix'teki iç bağlantıları yeni adreslere çevir. */
 const wixHarita = new Map(yazilar.map((y) => [y.wixSlug, yaziYolu(y)]));
@@ -100,6 +115,7 @@ ${jsonLd(ld)}
     <a class="imza" href="/"><span class="imza-ad">${AD}</span><span class="imza-is">${UNVAN}</span></a>
     <nav class="ust-nav" aria-label="Ana menü">
       <a href="/#rehberler">Rehberler</a>
+      <a href="${HABER_YOLU}">Haberler</a>
       ${hakkinda ? `<a href="${yaziYolu(hakkinda)}">Hakkında</a>` : ''}
       <a class="ust-tel" href="${TEL_URL}">${TEL}</a>
       <a class="dugme dugme-kucuk" href="/#iletisim">Görüşme talep et</a>
@@ -119,7 +135,7 @@ function son() {
       <p>${UNVAN}<br>Serbest muhasebeci mali müşavir, konkordato komiseri, bilirkişi</p>
       <p><a href="${TEL_URL}">${TEL}</a><br><a href="mailto:${EPOSTA}">${EPOSTA}</a><br><a href="mailto:${EPOSTA_2}">${EPOSTA_2}</a></p>
       <p>${ADRES}</p>
-      <nav aria-label="Alt menü"><a href="/#rehberler">Rehberler</a><br>${hakkinda ? `<a href="${yaziYolu(hakkinda)}">Hakkında</a><br>` : ''}<a href="/#iletisim">İletişim</a></nav>
+      <nav aria-label="Alt menü"><a href="/#rehberler">Rehberler</a><br><a href="${HABER_YOLU}">Son konkordato haberleri</a><br>${hakkinda ? `<a href="${yaziYolu(hakkinda)}">Hakkında</a><br>` : ''}<a href="/#iletisim">İletişim</a></nav>
     </div>
     <p class="alt-not">Bu sitedeki yazılar genel bilgilendirme amaçlıdır; hukuki görüş ya da sonuç garantisi değildir. Somut bir dosyanın sonucu yürürlükteki mevzuata ve ilgili mahkemeye bağlıdır. Hukuki başvuru ve temsil avukat tarafından yürütülür.</p>
   </div>
@@ -269,7 +285,20 @@ ${ONERILER.map(([b, a], i) => `      <li><span class="adim-no">${i + 1}</span><h
   </div>
 </section>
 
-<section class="bolum" aria-labelledby="basin-baslik">
+<section class="bolum" aria-labelledby="haber-baslik">
+  <div class="container">
+    <div class="bolum-bas bolum-bas-yan">
+      <h2 id="haber-baslik">Son konkordato haberleri</h2>
+      <a class="cizgili" href="${HABER_YOLU}">Tüm haberler</a>
+    </div>
+    <ol class="haber-liste haber-liste-kisa">
+      ${haberler.slice(0, 5).map((h) => haberMadde(h)).join('\n      ')}
+    </ol>
+    <p class="haber-not">${HABER_NOT}</p>
+  </div>
+</section>
+
+<section class="bolum bolum-kagit" aria-labelledby="basin-baslik">
   <div class="container basin">
     <h2 id="basin-baslik">Basında</h2>
     <ul class="basin-liste">
@@ -352,6 +381,35 @@ ${baglantilariCevir(y.html)}
 ` + son();
 };
 
+/* ---------- Haberler sayfası ---------- */
+const haberAciklama = 'Konkordato ilan eden şirketler, mühlet ve tasdik kararları, mevzuat değişiklikleri, yargı kararları ve istatistikler: basından derlenen güncel konkordato haberleri.';
+const sayilar = Object.fromEntries(Object.keys(TURLER).map((t) => [t, haberler.filter((h) => h.tur === t).length]));
+const haberSayfasi = bas({
+  baslik: `Son Konkordato Haberleri | ${AD}`, aciklama: haberAciklama, yol: HABER_YOLU,
+  ld: { '@context': 'https://schema.org', '@graph': [
+    { '@type': 'CollectionPage', '@id': SITE + HABER_YOLU + '#sayfa', name: 'Son Konkordato Haberleri', description: haberAciklama, url: SITE + HABER_YOLU, inLanguage: 'tr-TR', dateModified: haberler[0]?.tarih, publisher: { '@id': SITE + '/#isletme' },
+      mainEntity: { '@type': 'ItemList', itemListElement: haberler.slice(0, 30).map((h, i) => ({ '@type': 'ListItem', position: i + 1, url: h.url, name: h.baslik })) } },
+    { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Ana sayfa', item: SITE + '/' }, { '@type': 'ListItem', position: 2, name: 'Haberler' }] },
+    kurum, kisi] }
+}) + `
+<section class="bolum haber-sayfa">
+  <div class="container haber-ic">
+    <nav class="yol" aria-label="Sayfa yolu"><a href="/">Ana sayfa</a> <span aria-hidden="true">/</span> Haberler</nav>
+    <h1>Son konkordato haberleri</h1>
+    <p class="lead">Konkordato ilan eden şirketler, mühlet ve tasdik kararları, mevzuat değişiklikleri, önemli yargı kararları ve istatistikler. Liste her gün güncellenir, en yeni haber en üsttedir.</p>
+    <fieldset class="suzgec">
+      <legend>Haber türü</legend>
+      <label><input type="radio" name="tur" value="hepsi" id="tur-hepsi" checked> Tümü <span class="suzgec-sayi">${haberler.length}</span></label>
+      ${Object.entries(TURLER).filter(([t]) => sayilar[t]).map(([t, ad]) => `<label><input type="radio" name="tur" value="${t}" id="tur-${t}"> ${ad} <span class="suzgec-sayi">${sayilar[t]}</span></label>`).join('\n      ')}
+    </fieldset>
+    <ol class="haber-liste">
+      ${haberler.map((h) => haberMadde(h, 'h2')).join('\n      ')}
+    </ol>
+    <p class="haber-not">${HABER_NOT} Son güncelleme: <time datetime="${haberler[0]?.tarih}">${tarih(haberler[0]?.tarih)}</time>.</p>
+  </div>
+</section>
+` + son();
+
 const bulunamadi = bas({ baslik: `Sayfa bulunamadı | ${AD}`, aciklama: 'Aradığınız sayfa bulunamadı.', yol: '/404.html', ld: { '@context': 'https://schema.org', '@graph': [kurum] } })
   .replace('<meta name="description"', '<meta name="robots" content="noindex">\n<meta name="description"') + `
 <section class="bolum">
@@ -368,6 +426,7 @@ const yaz = (yol, metin) => { const h = join(CIKTI, yol); mkdirSync(dirname(h), 
 yaz('index.html', anasayfa);
 yazilar.forEach((y) => yaz(yaziYolu(y).slice(1), yaziSayfasi(y)));
 yaz('404.html', bulunamadi);
+yaz('haberler/index.html', haberSayfasi);
 for (const f of ['tokens.css', 'base.css']) { mkdirSync(join(CIKTI, 'css'), { recursive: true }); copyFileSync(join(KOK, f), join(CIKTI, 'css', f)); }
 copyFileSync(join(KOK, 'sayfa.css'), join(CIKTI, 'css', 'site.css'));
 mkdirSync(join(CIKTI, 'js'), { recursive: true });
@@ -376,11 +435,11 @@ for (const f of readdirSync(join(KOK, 'gorsel'))) copyFileSync(join(KOK, 'gorsel
 copyFileSync(join(KOK, 'form.js'), join(CIKTI, 'js', 'form.js'));
 yaz('favicon.svg', '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" fill="#efe9df"/><text x="16" y="22" text-anchor="middle" font-family="Georgia,serif" font-size="17" fill="#2b2118">MŞ</text></svg>\n');
 const bugun = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Istanbul' }).format(new Date());
-const adresler = [['/', bugun], ...yazilar.map((y) => [yaziYolu(y), y.tarih])];
+const adresler = [['/', bugun], [HABER_YOLU, haberler[0]?.tarih || bugun], ...yazilar.map((y) => [yaziYolu(y), y.tarih])];
 yaz('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${adresler.map(([u, t]) => `<url><loc>${SITE}${u}</loc><lastmod>${t}</lastmod></url>`).join('\n')}\n</urlset>\n`);
 yaz('robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${SITE}/sitemap.xml\n`);
 yaz('llms.txt', [`# ${AD} | ${UNVAN}`, '', '> Serbest muhasebeci mali müşavir, konkordato komiseri ve bilirkişi. Tarsus, Mersin, Adana ve Türkiye genelinde işletmelere konkordato öncesi mali hazırlık, nakit akışı planlaması, ön proje ve belge desteği.', '',
   `İletişim: ${TEL}, ${EPOSTA}, ${ADRES}.`, '', '## Rehberler', '', ...rehberler.map((y) => `- [${y.kisa}](${SITE}${yaziYolu(y)}): ${kisalt(y.aciklama || '', 180)}`), '',
-  '## Diğer', '', hakkinda ? `- [Hakkında](${SITE}${yaziYolu(hakkinda)})` : '', `- [İletişim](${SITE}/#iletisim)`, ''].join('\n'));
+  '## Diğer', '', hakkinda ? `- [Hakkında](${SITE}${yaziYolu(hakkinda)})` : '', `- [Son konkordato haberleri](${SITE}${HABER_YOLU})`, `- [İletişim](${SITE}/#iletisim)`, ''].join('\n'));
 writeFileSync(join(KOK, 'yonlendirmeler.json'), JSON.stringify(Object.fromEntries(yazilar.filter((y) => !y.ozgun).map((y) => ['/g-nderi/' + y.wixSlug, yaziYolu(y)])), null, 1) + '\n');
-console.log(JSON.stringify({ sayfa: yazilar.length + 2, yazilar: yazilar.map((y) => y.slug) }, null, 1));
+console.log(JSON.stringify({ sayfa: yazilar.length + 3, haber: haberler.length, yazilar: yazilar.map((y) => y.slug) }, null, 1));

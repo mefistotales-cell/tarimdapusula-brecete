@@ -55,6 +55,8 @@ async function isle(istek, env) {
   const eski = EK[yol.replace(/\/$/, '')] || ESKI[yol] || ESKI[yol.replace(/\/$/, '')];
   if (eski) return yonlendir(url, eski);
   if (yol === '/index.html') return yonlendir(url, '/' + url.search);
+  if (yol.endsWith('/index.html') && VARLIKLAR[yol]) return yonlendir(url, yol.slice(0, -10) + url.search);
+  if (!yol.endsWith('/') && VARLIKLAR[yol + '/index.html']) return yonlendir(url, yol + '/' + url.search);
   if (yol.endsWith('/')) yol += 'index.html';
   if (VARLIKLAR[yol]) return sun(yol, istek);
   if (!/\.[a-z0-9]+$/i.test(yol) && VARLIKLAR[yol + '.html']) return yonlendir(url, yol + '.html' + url.search);

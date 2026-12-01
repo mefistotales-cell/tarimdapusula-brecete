@@ -208,6 +208,44 @@ button, input, textarea, select { font: inherit; }
 .alt a:hover { color: var(--pirinc); }
 .alt-not { margin-top: 48px; max-width: 90ch; color: #8696a5; }
 
+/* ---------- Haberler ---------- */
+.gizli { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.bolum-bas-yan { grid-template-columns: minmax(0, 1fr) auto; }
+.haber-ic { max-width: 920px; }
+.haber-ic h1 { font-size: var(--t-bolum); margin: 12px 0 16px; }
+.haber-liste { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--cizgi); }
+.haber { display: grid; grid-template-columns: 11rem minmax(0, 1fr); column-gap: 32px; padding: 26px 0; border-bottom: 1px solid var(--cizgi); }
+.haber > * { grid-column: 2; margin: 0; }
+.haber .haber-ust { grid-column: 1; grid-row: 1 / span 4; display: flex; flex-direction: column; align-items: flex-start; gap: 8px; font-size: var(--t-kucuk); color: var(--soluk); font-variant-numeric: tabular-nums; }
+.haber-tur { display: inline-block; padding: 2px 10px; border: 1px solid currentColor; border-radius: 2px; font-size: 0.8125rem; font-weight: 600; letter-spacing: 0.02em; }
+.haber-tur-sirket { color: var(--lacivert-3); }
+.haber-tur-mevzuat { color: #7a3b2e; }
+.haber-tur-karar { color: #5a3f7a; }
+.haber-tur-istatistik { color: #2f6b4f; }
+.haber-tur-gelisme { color: var(--pirinc-koyu); }
+.haber-baslik { font: 500 var(--t-ara)/1.25 var(--f-baslik); color: var(--murekkep); letter-spacing: -0.01em; max-width: none; }
+.haber-yer { margin-top: 4px; font-size: var(--t-kucuk); color: var(--soluk); }
+.haber-ozet { margin-top: 10px; max-width: 68ch; }
+.haber-kaynak { margin-top: 10px; font-size: var(--t-kucuk); }
+.haber-kaynak a { font-weight: 600; text-decoration: underline; text-decoration-color: var(--pirinc); text-decoration-thickness: 2px; text-underline-offset: 0.3em; }
+.haber-kaynak a::after { content: " ↗"; }
+.haber-kaynak a:hover { color: var(--pirinc-koyu); }
+.haber-not { margin-top: 20px; font-size: var(--t-kucuk); color: var(--soluk); }
+.suzgec { display: flex; flex-wrap: wrap; gap: 8px; margin: 28px 0 24px; padding: 0; border: 0; }
+.suzgec legend { width: 100%; margin-bottom: 8px; font-size: var(--t-kucuk); font-weight: 600; color: var(--murekkep); }
+.suzgec label { position: relative; display: inline-flex; align-items: center; gap: 8px; min-height: 40px; padding: 0 14px; border: 1px solid var(--cizgi); border-radius: 2px; background: var(--beyaz); font-size: var(--t-kucuk); cursor: pointer; transition: border-color 160ms var(--gecis), background-color 160ms var(--gecis); }
+.suzgec input { position: absolute; opacity: 0; inset: 0; margin: 0; cursor: pointer; }
+.suzgec label:hover { border-color: var(--lacivert-3); }
+.suzgec label:has(input:checked) { background: var(--lacivert); border-color: var(--lacivert); color: var(--beyaz); }
+.suzgec label:has(input:focus-visible) { outline: 2px solid var(--odak); outline-offset: 2px; }
+.suzgec-sayi { color: var(--soluk); font-variant-numeric: tabular-nums; }
+.suzgec label:has(input:checked) .suzgec-sayi { color: var(--pirinc); }
+.haber-sayfa:has(#tur-sirket:checked) .haber:not([data-tur="sirket"]),
+.haber-sayfa:has(#tur-mevzuat:checked) .haber:not([data-tur="mevzuat"]),
+.haber-sayfa:has(#tur-karar:checked) .haber:not([data-tur="karar"]),
+.haber-sayfa:has(#tur-istatistik:checked) .haber:not([data-tur="istatistik"]),
+.haber-sayfa:has(#tur-gelisme:checked) .haber:not([data-tur="gelisme"]) { display: none; }
+
 /* ---------- Duyarlı ---------- */
 @media (max-width: 1080px) {
   .ust-nav { gap: 18px; }
@@ -246,6 +284,10 @@ button, input, textarea, select { font: inherit; }
   .kanal li { grid-template-columns: 1fr; gap: 2px; }
   .yazar { grid-template-columns: 1fr; }
   .alt-satir { grid-template-columns: 1fr; }
+  .haber { grid-template-columns: 1fr; }
+  .haber > *, .haber .haber-ust { grid-column: 1; grid-row: auto; }
+  .haber .haber-ust { flex-direction: row; align-items: center; gap: 12px; margin-bottom: 10px; }
+  .bolum-bas-yan { grid-template-columns: 1fr; }
 }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; scroll-behavior: auto !important; } }
 @media (max-width: 560px) {
