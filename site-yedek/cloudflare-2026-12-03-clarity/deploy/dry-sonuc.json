@@ -1,0 +1,74 @@
+<cursor_untrusted_data_1337 source="CallDynamicTool">
+
+{
+  "dry": true,
+  "liveDeployment": "f1759e5a-786c-4c4b-ad42-c822fdea224d",
+  "liveVersion": [
+    {
+      "version_id": "78ca4f4c-3169-4013-bf08-99c857eba4ba",
+      "percentage": 100
+    }
+  ],
+  "liveMessage": "Ana sayfa: kanal kapagi afisi; reklam-alani ari...",
+  "created": "2026-12-03T17:30:34.928013Z",
+  "expectedDep": "f1759e5a-786c-4c4b-ad42-c822fdea224d",
+  "expectedVer": "78ca4f4c-3169-4013-bf08-99c857eba4ba",
+  "baselineChanged": false,
+  "liveSha": "92ba019f2cd4d3d01b5c0476337d82ebd4716d082e2a43bd891e3886a3eb0458",
+  "outSha": "d5e130b8a0d18187d04d866c7330203ccab3bc013af76db6ba128e333d259a47",
+  "srcLen": 8072841,
+  "outLen": 8073823,
+  "keys": 234,
+  "v6say": 189,
+  "v6html": 189,
+  "degisenDisi": [
+    "/cerez-bandi.js"
+  ],
+  "degisenHtmlCount": 189,
+  "bandiLenOnce": 4420,
+  "bandiLenSonra": 5217,
+  "degisenHtmlOrnek": [
+    "/404.html",
+    "/araclar/mustahsil-kesinti-hesaplama.html",
+    "/araclar/temel-destek-hesaplama.html",
+    "/arsiv.html",
+    "/borsa.html",
+    "/borsa/arpa.html",
+    "/borsa/bugday.html",
+    "/borsa/greyfurt.html",
+    "/borsa/limon.html",
+    "/borsa/mandalina.html",
+    "/borsa/misir.html",
+    "/borsa/pamuk.html",
+    "/borsa/portakal.html",
+    "/cerezler.html",
+    "/hakkimizda.html",
+    "/haller.html",
+    "/index.html",
+    "/kategori.html",
+    "/kategori/arastirma.html",
+    "/kategori/b-recete.html",
+    "/kategori/destekler-ve-mevzuat.html",
+    "/kategori/dunyadan.html",
+    "/kategori/hava-ve-iklim.html",
+    "/kategori/muhasebe-ve-vergi.html",
+    "/kategori/sorunlar.html",
+    "/kategori/teknoloji.html",
+    "/kategori/yapilmasi-gerekenler.html",
+    "/konu/ciftci-borc-yapilandirma.html",
+    "/konu/hayvancilik.html",
+    "/konu/narenciye.html",
+    "/konu/tarimsal-destek-odemeleri.html",
+    "/kvkk.html",
+    "/rehber/1-kg-bugday-kac-tl.html",
+    "/rehber/baraj-doluluk-oranlari.html",
+    "/rehber/hidroponik-arpa-yemi-rehberi.html",
+    "/rehber/tarsim-sigortasi.html",
+    "/tarimda-pusula.html",
+    "/veri-guvenligi.html",
+    "/yazi.html"
+  ]
+}
+"$file:/workspace/clarity-2026-12-03/deploy/dry.js" was replaced with the contents of /workspace/clarity-2026-12-03/deploy/dry.js (14500 bytes) before the call.
+
+</cursor_untrusted_data_1337>

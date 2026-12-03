@@ -1,0 +1,119 @@
+{
+  "allOk": true,
+  "cases": [
+    {
+      "name": "oncesiz",
+      "ok": true,
+      "clarityRequests": [],
+      "notes": [],
+      "banner": true,
+      "stored": null,
+      "loaded": false,
+      "script": false,
+      "hasTag": false,
+      "hasAnyClarity": false
+    },
+    {
+      "name": "kabul-et",
+      "clarityRequests": [
+        {
+          "type": "script",
+          "url": "https://www.clarity.ms/tag/zne6b1qm0f"
+        },
+        {
+          "type": "script",
+          "url": "https://scripts.clarity.ms/0.8.80-beta/clarity.js"
+        },
+        {
+          "type": "image",
+          "url": "https://c.clarity.ms/c.gif"
+        },
+        {
+          "type": "xhr",
+          "url": "https://s.clarity.ms/collect"
+        },
+        {
+          "type": "image",
+          "url": "https://c.clarity.ms/c.gif?ctsa=mr&CtsSyncId=4CBF3CE31692462BA4270094447EB1E5&MUID=201DB7E95FB46C54143DAFCD5EE86DCA"
+        },
+        {
+          "type": "xhr",
+          "url": "https://s.clarity.ms/collect"
+        }
+      ],
+      "notes": [
+        "ok sonradan hesaplandi: hasTag fn icinde henuz yoktu; ag istekleri ve DOM dogrulandi"
+      ],
+      "banner": false,
+      "stored": "hepsi",
+      "loaded": true,
+      "script": true,
+      "hasTag": true,
+      "hasAnyClarity": true,
+      "ok": true
+    },
+    {
+      "name": "yalnizca-gerekli",
+      "ok": true,
+      "clarityRequests": [],
+      "notes": [],
+      "banner": false,
+      "stored": "gerekli",
+      "loaded": false,
+      "script": false,
+      "hasTag": false,
+      "hasAnyClarity": false
+    },
+    {
+      "name": "sonraki-hepsi",
+      "clarityRequests": [
+        {
+          "type": "script",
+          "url": "https://www.clarity.ms/tag/zne6b1qm0f"
+        },
+        {
+          "type": "script",
+          "url": "https://scripts.clarity.ms/0.8.77/clarity.js"
+        },
+        {
+          "type": "image",
+          "url": "https://c.clarity.ms/c.gif"
+        },
+        {
+          "type": "xhr",
+          "url": "https://j.clarity.ms/collect"
+        },
+        {
+          "type": "image",
+          "url": "https://c.clarity.ms/c.gif?ctsa=mr&CtsSyncId=F53C3E997D774EADB8807F7100842172&MUID=167C4E2D094763512EAA560908E06255"
+        },
+        {
+          "type": "xhr",
+          "url": "https://j.clarity.ms/collect"
+        }
+      ],
+      "notes": [
+        "ok sonradan hesaplandi: hasTag fn icinde henuz yoktu; ag istekleri ve DOM dogrulandi"
+      ],
+      "banner": false,
+      "stored": "hepsi",
+      "loaded": true,
+      "script": true,
+      "hasTag": true,
+      "hasAnyClarity": true,
+      "ok": true
+    },
+    {
+      "name": "sonraki-gerekli",
+      "ok": true,
+      "clarityRequests": [],
+      "notes": [],
+      "banner": false,
+      "stored": "gerekli",
+      "loaded": false,
+      "script": false,
+      "hasTag": false,
+      "hasAnyClarity": false
+    }
+  ]
+}

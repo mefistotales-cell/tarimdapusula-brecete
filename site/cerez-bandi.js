@@ -1,12 +1,8 @@
-/* Çukurova Defteri çerez bandı. Seçim tarayıcıda saklanır, bir kez seçilince bant bir daha çıkmaz.
-   İstatistik izni Wix'in belgelenmiş consentPolicyManager arayüzüyle iletilir. */
+/* Çukurova Defteri çerez bandı. Seçim tarayıcıda saklanır, bir kez seçilince bant bir daha çıkmaz. */
 (function () {
   'use strict';
   var ANAHTAR = 'cd_cerez_tercihi_v2';
-  var POLITIKA = {
-    hepsi: { functional: true, analytics: true, advertising: true, dataToThirdParty: true },
-    gerekli: { functional: false, analytics: false, advertising: false, dataToThirdParty: false }
-  };
+  var CLARITY_ID = 'zne6b1qm0f';
 
   function oku() {
     try { return localStorage.getItem(ANAHTAR); } catch (e) { return null; }
@@ -15,40 +11,42 @@
     try { localStorage.setItem(ANAHTAR, deger); } catch (e) {}
   }
 
-  /* Wix'in izin yöneticisi sayfaya biraz geç gelebilir; on saniye kadar bekler. */
-  function wixIzniUygula(secim) {
-    var hedef = POLITIKA[secim] || POLITIKA.gerekli;
-    var n = 0;
-    (function dene() {
-      var m = window.consentPolicyManager;
-      if (m && typeof m.setConsentPolicy === 'function' && typeof m.getCurrentConsentPolicy === 'function') {
-        try {
-          var simdiki = (m.getCurrentConsentPolicy() || {}).policy || {};
-          if (simdiki.analytics !== hedef.analytics || simdiki.functional !== hedef.functional ||
-              simdiki.advertising !== hedef.advertising || simdiki.dataToThirdParty !== hedef.dataToThirdParty) {
-            m.setConsentPolicy(hedef);
-          }
-        } catch (e) {}
-        return;
-      }
-      if (++n < 40) setTimeout(dene, 250);
-    })();
+  function clarityYukle() {
+    if (window.__cdClarity) return;
+    window.__cdClarity = true;
+    (function (c, l, a, r, i, t, y) {
+      c[a] = c[a] || function () { (c[a].q = c[a].q || []).push(arguments); };
+      t = l.createElement(r);
+      t.async = 1;
+      t.src = 'https://www.clarity.ms/tag/' + i;
+      y = l.getElementsByTagName(r)[0];
+      if (y && y.parentNode) y.parentNode.insertBefore(t, y);
+      else (l.head || l.documentElement).appendChild(t);
+    })(window, document, 'clarity', 'script', CLARITY_ID);
+    try { window.clarity('consent'); } catch (e) {}
   }
 
   var stil = '' +
-    '#cerez-bandi{position:fixed;left:0;right:0;bottom:0;z-index:60;background:#12301C;color:#F3EEE0;' +
-    'border-top:3px solid #C8902E;box-shadow:0 -6px 24px rgba(0,0,0,.18);' +
-    'font:500 15px/1.5 "Instrument Sans","Segoe UI",system-ui,sans-serif;padding:14px 16px calc(14px + env(safe-area-inset-bottom))}' +
-    '#cerez-bandi .cb-ic{max-width:76rem;margin:0 auto;display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px}' +
-    '#cerez-bandi p{margin:0;flex:1 1 28rem;color:#F3EEE0}' +
-    '#cerez-bandi a{color:#F3EEE0;text-decoration:underline;text-underline-offset:2px;font-weight:700}' +
+    '#cerez-bandi{position:fixed;left:0;right:0;bottom:0;z-index:60;background:var(--yesil-koyu,#12301C);color:var(--uzerinde-koyu,#F3EEE0);' +
+    'border-top:2px solid var(--hasat,#C8902E);box-shadow:0 -4px 16px rgba(0,0,0,.16);' +
+    'font:500 13px/1.35 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;' +
+    'padding:8px 12px calc(8px + env(safe-area-inset-bottom,0px))}' +
+    '#cerez-bandi .cb-ic{max-width:76rem;margin:0 auto;display:flex;flex-wrap:wrap;align-items:center;gap:6px 16px}' +
+    '#cerez-bandi p{margin:0;flex:1 1 18rem;color:var(--uzerinde-koyu,#F3EEE0)}' +
+    '#cerez-bandi a{color:var(--uzerinde-koyu,#F3EEE0);text-decoration:underline;text-underline-offset:2px;font-weight:700;display:inline-block;padding-block:15px;margin-block:-15px}' +
     '#cerez-bandi .cb-dugmeler{display:flex;flex-wrap:wrap;gap:8px}' +
-    '#cerez-bandi button{font:700 14px/1 "Instrument Sans","Segoe UI",system-ui,sans-serif;cursor:pointer;' +
-    'border-radius:999px;padding:11px 18px;border:2px solid #C8902E;min-height:44px}' +
-    '#cerez-bandi .cb-kabul{background:#C8902E;color:#12301C}' +
-    '#cerez-bandi .cb-gerekli{background:transparent;color:#F3EEE0;border-color:#B9C4B4}' +
-    '#cerez-bandi button:focus-visible,#cerez-bandi a:focus-visible{outline:3px solid #F3EEE0;outline-offset:2px}' +
-    '@media (max-width:600px){#cerez-bandi{font-size:14px}#cerez-bandi .cb-dugmeler{width:100%}#cerez-bandi button{flex:1 1 auto}}';
+    '#cerez-bandi button{font:700 13px/1 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;cursor:pointer;' +
+    'border-radius:999px;padding:0 14px;border:2px solid var(--hasat,#C8902E);height:44px}' +
+    '#cerez-bandi .cb-kabul{background:var(--hasat,#C8902E);color:var(--yesil-koyu,#12301C)}' +
+    '#cerez-bandi .cb-gerekli{background:transparent;color:var(--uzerinde-koyu,#F3EEE0);border-color:var(--uzerinde-koyu-soluk,#B9C4B4)}' +
+    '#cerez-bandi button:focus-visible,#cerez-bandi a:focus-visible{outline:3px solid var(--uzerinde-koyu,#F3EEE0);outline-offset:2px}' +
+    '@media (max-width:600px){#cerez-bandi{font-size:12px;line-height:1.32;padding:6px 16px calc(6px + env(safe-area-inset-bottom,0px))}#cerez-bandi .cb-ic{gap:4px 0}#cerez-bandi p{flex:1 1 100%}#cerez-bandi .cb-dugmeler{width:100%;gap:6px}#cerez-bandi button{flex:1 1 auto;padding:0 8px}}';
+
+  function yerAc(b) {
+    var h = b.offsetHeight || 0;
+    document.body.style.paddingBottom = h + 'px';
+    document.documentElement.style.scrollPaddingBottom = h + 'px';
+  }
 
   function bandiGoster() {
     if (document.getElementById('cerez-bandi')) return;
@@ -59,28 +57,40 @@
     b.id = 'cerez-bandi';
     b.setAttribute('role', 'region');
     b.setAttribute('aria-label', 'Çerez bildirimi');
-    b.innerHTML = '<div class="cb-ic"><p>Bu sitede Google AdSense reklamları yer alır. Google, reklam göstermek için çerez, web işaretçisi ve IP adresi gibi teknik bilgiler kullanabilir. "Kabul et" derseniz istatistik çerezleri de çalışır. "Yalnızca gerekli olanlar" derseniz istatistik kapalı kalır. <a href="/cerezler.html">Ayrıntılar</a></p>' +
+    b.innerHTML = '<div class="cb-ic"><p>Bu sitede Google AdSense reklamları yer alır. Google, reklam göstermek için çerez, web işaretçisi ve IP adresi gibi teknik bilgiler kullanabilir. "Kabul et" derseniz Microsoft Clarity istatistik çerezleri de çalışır. "Yalnızca gerekli olanlar" derseniz istatistik kapalı kalır. <a href="/cerezler.html">Ayrıntılar</a></p>' +
       '<div class="cb-dugmeler"><button type="button" class="cb-gerekli">Yalnızca gerekli olanlar</button><button type="button" class="cb-kabul">Kabul et</button></div></div>';
     document.body.appendChild(b);
-    var eskiBosluk = document.body.style.paddingBottom;
-    document.body.style.paddingBottom = b.offsetHeight + 'px';
+    document.body.classList.add('cerez-acik');
+    yerAc(b);
+    function odakGorunur(ev) {
+      var e = ev.target;
+      if (!b.parentNode || !e || !e.getBoundingClientRect || b.contains(e)) return;
+      var r = e.getBoundingClientRect(), t = b.getBoundingClientRect().top;
+      if (r.bottom > t && r.top < window.innerHeight) window.scrollBy(0, r.bottom - t + 16);
+    }
+    document.addEventListener('focusin', odakGorunur);
+    if (window.visualViewport) {
+      window.visualViewport.addEventListener('resize', function () { if (b.parentNode) yerAc(b); });
+    }
     function sec(deger) {
       yaz(deger);
-      wixIzniUygula(deger);
+      if (deger === 'hepsi') clarityYukle();
       b.parentNode && b.parentNode.removeChild(b);
-      document.body.style.paddingBottom = eskiBosluk;
+      document.body.classList.remove('cerez-acik');
+      document.removeEventListener('focusin', odakGorunur);
+      document.body.style.paddingBottom = '';
+      document.documentElement.style.scrollPaddingBottom = '';
     }
     b.querySelector('.cb-kabul').addEventListener('click', function () { sec('hepsi'); });
     b.querySelector('.cb-gerekli').addEventListener('click', function () { sec('gerekli'); });
   }
 
   var secim = oku();
-  if (secim === 'hepsi' || secim === 'gerekli') {
-    wixIzniUygula(secim);
+  if (secim === 'hepsi') {
+    clarityYukle();
     return;
   }
-  /* Seçim yapılana kadar yalnızca gerekli olanlar geçerli. */
-  wixIzniUygula('gerekli');
+  if (secim === 'gerekli') return;
   if (document.readyState === 'loading') {
     document.addEventListener('DOMContentLoaded', bandiGoster);
   } else {

@@ -1,0 +1,48 @@
+{
+  "once": {
+    "perf": 94,
+    "a11y": 100,
+    "lcp": "2.8 s",
+    "cls": 0.008,
+    "tbt": "150 ms",
+    "kaynak": "kapak-afis sonra, 20:31 Europe/Istanbul"
+  },
+  "sonra": [
+    {
+      "perf": 92,
+      "a11y": 100,
+      "lcp": "2.5 s",
+      "cls": 0.006,
+      "tbt": "270 ms",
+      "clarityIstek": 0,
+      "istek": 29
+    },
+    {
+      "perf": 90,
+      "a11y": 100,
+      "lcp": "2.4 s",
+      "cls": 0.008,
+      "tbt": "330 ms",
+      "clarityIstek": 0,
+      "istek": 29
+    },
+    {
+      "perf": 87,
+      "a11y": 100,
+      "lcp": "3.5 s",
+      "cls": 0.004,
+      "tbt": "240 ms",
+      "clarityIstek": 0,
+      "istek": 29,
+      "not": "temiz URL; kutu olcumu oynak"
+    }
+  ],
+  "ag": {
+    "oncesiz": "clarity yok",
+    "kabul_et": "https://www.clarity.ms/tag/zne6b1qm0f yuklendi",
+    "yalnizca_gerekli": "clarity yok",
+    "sonraki_hepsi": "etiket yuklendi",
+    "sonraki_gerekli": "clarity yok"
+  },
+  "not": "Uc Lighthouse kosusunda da clarity.ms istegi yok, istek sayisi 29 (oncekiyle ayni). Performans farki olcum gurultusu; Clarity onaydan once yuklenmiyor."
+}
