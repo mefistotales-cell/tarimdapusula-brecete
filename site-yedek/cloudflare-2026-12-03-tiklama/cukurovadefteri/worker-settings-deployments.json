@@ -1,0 +1,74 @@
+{
+  "settings": {
+    "placement": {},
+    "compatibility_date": "2026-11-01",
+    "compatibility_flags": [],
+    "usage_model": "standard",
+    "tags": [],
+    "tail_consumers": [],
+    "logpush": false,
+    "annotations": {
+      "workers/message": "SEO 3 Aralik: tam basliklar, og/twitter etiketleri, breadcrumb adresi",
+      "workers/triggered_by": "upload"
+    },
+    "bindings": [
+      {
+        "name": "BREVO_API_KEY",
+        "type": "secret_text"
+      }
+    ]
+  },
+  "deployments": [
+    {
+      "id": "890e3966-3364-47a7-8e54-37d7cdf28203",
+      "source": "api",
+      "strategy": "percentage",
+      "author_email": "mefistotales@gmail.com",
+      "annotations": {
+        "workers/message": "SEO 3 Aralik: tam basliklar, og/twitter etiketl...",
+        "workers/triggered_by": "upload"
+      },
+      "versions": [
+        {
+          "version_id": "d2de840f-8a3f-4e8f-9657-e999cd350af1",
+          "percentage": 100
+        }
+      ],
+      "created_on": "2026-12-03T09:42:16.670027Z"
+    },
+    {
+      "id": "e39eacf8-7da7-4fc5-88a2-4fed7612f798",
+      "source": "api",
+      "strategy": "percentage",
+      "author_email": "mefistotales@gmail.com",
+      "annotations": {
+        "workers/message": "Duzeltmeler 3 Aralik: 6 video, borsa (Konya, Po...",
+        "workers/triggered_by": "upload"
+      },
+      "versions": [
+        {
+          "version_id": "86ccd5d9-7853-47da-9490-69c06656a1cd",
+          "percentage": 100
+        }
+      ],
+      "created_on": "2026-12-03T05:16:36.989453Z"
+    },
+    {
+      "id": "23fabb09-016e-4bd8-b814-7d7e386429fb",
+      "source": "api",
+      "strategy": "percentage",
+      "author_email": "mefistotales@gmail.com",
+      "annotations": {
+        "workers/message": "Rehber: bugday fiyati, TARSIM, baraj doluluk; H...",
+        "workers/triggered_by": "upload"
+      },
+      "versions": [
+        {
+          "version_id": "b8b6297a-1e9a-485f-b7e9-a023c540ad19",
+          "percentage": 100
+        }
+      ],
+      "created_on": "2026-12-03T02:48:26.830776Z"
+    }
+  ]
+}
