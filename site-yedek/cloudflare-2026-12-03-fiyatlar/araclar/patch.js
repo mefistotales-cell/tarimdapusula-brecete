@@ -1,4 +1,6 @@
-/* Çukurova Defteri: borsa ve hal fiyatları yaması. Saf işlev: apply(V, D) -> {V, rapor}. */
+/* Çukurova Defteri: borsa ve hal fiyatları yaması (veri ve yerinde yazma).
+   Görünüm ve CSS: build/sablon.js — düzen değişikliğini oraya yazın, buraya değil. */
+var _sablon = (typeof fiyatSablon === 'function') ? { fiyatSablon: fiyatSablon } : require('./sablon');
 function apply(V, D) {
   var rapor = { degisen: [], yeni: [] };
   var GUN = D.ts.gun, GUN_M = D.ts.gunMetni, SAAT = D.ts.saat;
@@ -14,50 +16,6 @@ function apply(V, D) {
   function ad(n) { return String(n).replace(/(\d)\.Sınıf/g, '$1. sınıf').replace(/\.sınıf/g, '. sınıf').replace(/ \)/g, ')'); }
   function birimEk(b) { return b === 'ADET' ? ' (adet)' : b === 'BAĞ' ? ' (bağ)' : ''; }
   function sayi(v) { var m = String(v).match(/[\d.]+/g); return m ? m.map(parseFloat) : []; }
-
-  /* ---------- Ortak parçalar ---------- */
-  var STIL = '<style>.borsa-kart table{width:100%}.tablo-kay{overflow-x:auto;-webkit-overflow-scrolling:touch}.borsa-kart tr.grup th{text-align:left;font:700 .75rem var(--f-arayuz);letter-spacing:.08em;text-transform:uppercase;color:var(--kiremit);padding-top:.9rem}.borsa-kart details{margin:.6rem 0}.borsa-kart summary{cursor:pointer;font:700 .9rem var(--f-arayuz);padding-block:13px}.hal-tek{grid-template-columns:1fr!important}.hal-git{margin:0 0 1rem;font:600 .9rem var(--f-arayuz)}.hal-git a{margin-right:1rem}.yok-not{margin:.5rem 0 0;font-size:.9rem}</style>';
-
-  function satir(s, ortVar) {
-    return '<tr><td>' + esc(ad(s.urun)) + esc(birimEk(s.birim)) + '</td><td class="sayi">' + esc(fmt(s.enAz)) + '</td><td class="sayi">' + esc(fmt(s.enCok)) + '</td>' + (ortVar ? '<td class="sayi"><b>' + esc(fmt(s.ort)) + '</b></td>' : '') + '</tr>';
-  }
-  function tabloHtml(rows, ortVar, bolumler, etiket) {
-    var h = '<div class="tablo-kay" tabindex="0" role="region" aria-label="' + esc(etiket || 'Fiyat') + ' fiyat tablosu"><table><thead><tr><th scope="col">Ürün</th><th scope="col" class="sayi">En düşük</th><th scope="col" class="sayi">En yüksek</th>' + (ortVar ? '<th scope="col" class="sayi">Ortalama</th>' : '') + '</tr></thead><tbody>';
-    bolumler.forEach(function (b) {
-      if (!b.rows.length) return;
-      if (b.baslik) h += '<tr class="grup"><th scope="colgroup" colspan="' + (ortVar ? 4 : 3) + '">' + esc(b.baslik) + '</th></tr>';
-      h += b.rows.map(function (s) { return satir(s, ortVar); }).join('');
-    });
-    return h + '</tbody></table></div>';
-  }
-  function kaynakSatiri(t, adi) {
-    var h = '<p class="borsa-kaynak">TL/kg · Kaynak: <a href="' + esc(t.kaynak) + '" target="_blank" rel="noopener nofollow">' + esc(adi) + '</a>';
-    if (t.belge) h += ' · <a href="' + esc(t.belge) + '" target="_blank" rel="noopener nofollow">PDF</a>';
-    return h + '</p>';
-  }
-  var URUN_ADI = { bugday: 'buğday', arpa: 'arpa', misir: 'mısır', cavdar: 'çavdar', yulaf: 'yulaf', soya: 'soya' };
-
-  function borsaKartiTam(b) {
-    var h = '<div class="borsa-kart" id="' + esc(b.id) + '"><h2>' + esc(b.ad) + '</h2>';
-    var tablolar = b.tablolar || [];
-    if (!tablolar.length || b.durum === 'alinamadi') {
-      h += '<p class="yok-not"><b>' + esc(GUN_M) + ' fiyatları alınamadı.</b> ' + (b.not ? esc(b.not) : 'Borsanın bülten sayfasına ulaşılamadı.') + '</p>';
-      return h + '</div>';
-    }
-    tablolar.forEach(function (t, ti) {
-      var rows = t.satirlar || [];
-      var ortVar = rows.some(function (s) { return s.ort; });
-      var ana = rows.filter(function (s) { return !/^TMO /.test(s.urun) && s.grup !== 'diger'; });
-      var tmo = rows.filter(function (s) { return /^TMO /.test(s.urun); });
-      var dg = rows.filter(function (s) { return s.grup === 'diger' && !/^TMO /.test(s.urun); });
-      var bol = [{ rows: ana }, { baslik: 'TMO alım fiyatları', rows: tmo }, { baslik: 'Diğer ürünler', rows: dg }];
-      if (!ana.length) bol[2].baslik = null;
-      h += '<p class="ara">' + esc(t.baslik) + ', ' + esc(t.tarihMetni) + '</p>' + tabloHtml(rows, ortVar, bol, b.ad + (ti ? ' ' + (ti + 1) : '')) + kaynakSatiri(t, b.ad + ', ' + t.baslik.charAt(0).toLowerCase() + t.baslik.slice(1));
-    });
-    if (b.not) h += '<p class="yok-not">' + esc(b.not) + '</p>';
-    if (b.bulteteYok && b.bulteteYok.length) h += '<p class="yok-not">Bültende yer almayan ürünler: ' + esc(b.bulteteYok.join(', ')) + '.</p>';
-    return h + '</div>';
-  }
 
   /* ---------- Ana sayfa borsa kartları (icerik.json biçimi) ---------- */
   function anaSatirlar(b) {
@@ -108,25 +66,10 @@ function apply(V, D) {
     var n = halKaynakNot(c); if (c.id === 'mersin' && c.durum !== 'alinamadi') n += (n ? ' ' : '') + 'Uç değerler bültendeki gibidir.'; if (n) k.not = n;
     return k;
   }
-  function halKartiTam(c) {
-    var h = '<div class="borsa-kart" id="' + esc(c.id) + '"><h2>' + esc(c.ad) + ' hali</h2>';
-    if (c.durum === 'alinamadi' || !c.satirlar || !c.satirlar.length) {
-      return h + '<p class="yok-not"><b>' + esc(GUN_M) + ' fiyatları alınamadı.</b> Belediyenin hal listesine ulaşılamadı.</p><p class="borsa-kaynak">Kaynak: <a href="' + esc(c.kaynak) + '" target="_blank" rel="noopener nofollow">' + esc(c.idler) + '</a></p></div>';
-    }
-    var ortVar = c.satirlar.some(function (s) { return s.ort; });
-    h += '<p class="ara">' + esc(c.idler) + ', günlük hal listesi, ' + esc(c.tarihMetni) + ' · ' + c.satirlar.length + ' ürün</p>';
-    var n = halKaynakNot(c); if (n) h += '<p class="yok-not"><b>' + esc(n) + '</b></p>';
-    ['Sebze', 'Meyve', 'İthal ürün'].forEach(function (kat) {
-      var rows = c.satirlar.filter(function (s) { return s.kategori === kat; });
-      if (!rows.length) return;
-      h += '<details open><summary>' + esc(kat) + ' (' + rows.length + ')</summary>' + tabloHtml(rows, ortVar, [{ rows: rows }], c.ad + ' hali, ' + kat) + '</details>';
-    });
-    h += '<p class="borsa-kaynak">TL/kg; adet ve bağ olarak satılan ürünlerde birim ürün adının yanında yazılıdır · Kaynak: <a href="' + esc(c.kaynak) + '" target="_blank" rel="noopener nofollow">' + esc(c.idler) + ' hal listesi</a>';
-    if (c.liste && c.liste !== c.kaynak) h += ' · <a href="' + esc(c.liste) + '" target="_blank" rel="noopener nofollow">Tüm listeler</a>';
-    h += '</p>';
-    if (c.id === 'mersin') h += '<p class="yok-not">Merkez dışındaki ilçe hallerinin fiyatları ürün adının sonunda ilçe adıyla yazılıdır. En düşük ve en yüksek fiyat bültendeki gibi yazıldı, tekil işlemlerin uç değerleri olabilir; ortalama sütunu belediyenin yayımladığı değerdir.</p>';
-    return h + '</div>';
-  }
+  var sab = _sablon.fiyatSablon({ esc: esc, fmt: fmt, ad: ad, birimEk: birimEk, GUN_M: GUN_M, halKaynakNot: halKaynakNot });
+  var STIL = sab.STIL, borsaKartiTam = sab.borsaKartiTam, halKartiTam = sab.halKartiTam;
+  var anaKartHtml = sab.anaKartHtml, halKartHtml = sab.halKartHtml;
+  var atlilikHtml = sab.atlilikHtml, anaSayfaHalBolumu = sab.anaSayfaHalBolumu, digerBaslikHtml = sab.digerBaslikHtml;
 
   /* ---------- Genel: bant, menü, alt bilgi ---------- */
   function sembol(b, id) { return b.borsalar.filter(function (x) { return x.id === id; })[0]; }
@@ -159,31 +102,69 @@ function apply(V, D) {
     return L.join('');
   }
 
-  /* 1) Tüm HTML sayfalarda bant + menü + alt bilgi */
-  var sayac = { bant: 0, menu: 0, alt: 0, html: 0 };
+
+  function kaydet(k) { if (rapor.degisen.indexOf(k) < 0) rapor.degisen.push(k); }
+  function setIfChanged(k, s) {
+    var e = V[k];
+    if (e) { need(e.t !== undefined && e.s !== undefined, k + ' metin değil'); if (e.s !== s) { e.s = s; kaydet(k); } }
+    else { V[k] = { t: 'text/html; charset=utf-8', s: s }; rapor.yeni.push(k); }
+  }
+  /* Dengeli <div id="..."> içini değiştir; yoksa null. */
+  function idIci(html, id) {
+    var re = new RegExp('<div\\b[^>]*\\bid="' + id + '"[^>]*>');
+    var m = html.match(re);
+    if (!m) return null;
+    var start = m.index + m[0].length;
+    var i = start, depth = 1;
+    while (i < html.length && depth > 0) {
+      var open = html.indexOf('<div', i), close = html.indexOf('</div>', i);
+      if (close < 0) return null;
+      if (open >= 0 && open < close && /<div[\s>]/i.test(html.slice(open, open + 5))) { depth++; i = open + 4; }
+      else { depth--; if (depth === 0) return { once: html.slice(0, start), ic: html.slice(start, close), sonra: html.slice(close), start: start, end: close, acilis: m[0] }; i = close + 6; }
+    }
+    return null;
+  }
+  function idYaz(html, id, ic) {
+    var p = idIci(html, id);
+    if (!p) return null;
+    return p.once + ic + p.sonra;
+  }
+
+  /* 1) Bant + (yalnız eski kalıpsa) menü ve alt bilgi */
+  var sayac = { bant: 0, menuYeni: 0, menuHazir: 0, altYeni: 0, altHazir: 0, html: 0 };
   var eskiBantOrnek = null;
   Object.keys(V).forEach(function (k) {
-    var e = V[k]; if (!/\.html$/.test(k) && k !== '/') return;
+    var e = V[k]; if (!/\.html$/.test(k)) return;
     if (!e || typeof e.s !== 'string') return;
     sayac.html++;
-    var s = e.s;
-    var m = s.match(/<ul class="bant-liste" id="piyasa-bant">([\s\S]*?)<\/ul>/);
-    if (m) { if (!eskiBantOrnek) eskiBantOrnek = m[1]; }
+    var m = e.s.match(/<ul class="bant-liste" id="piyasa-bant">([\s\S]*?)<\/ul>/);
+    if (m && !eskiBantOrnek) eskiBantOrnek = m[1];
   });
   need(eskiBantOrnek, 'bant bulunamadı');
   var YENI_BANT = bantListesi(eskiBantOrnek);
+  rapor.bantDegisti = YENI_BANT !== eskiBantOrnek;
   Object.keys(V).forEach(function (k) {
     var e = V[k]; if (!/\.html$/.test(k)) return;
     var s = e.s, o = s;
     s = s.replace(/<ul class="bant-liste" id="piyasa-bant">[\s\S]*?<\/ul>/, function () { sayac.bant++; return '<ul class="bant-liste" id="piyasa-bant">' + YENI_BANT + '</ul>'; });
-    s = s.replace(/<a href="\/borsa\.html"( aria-current="page")?>Borsa<\/a><a href="\/konu\//, function (_, ac) { sayac.menu++; return '<a href="/borsa.html"' + (ac || '') + '>Borsa fiyatları</a><a href="/haller.html">Hal fiyatları</a><a href="/konu/'; });
-    s = s.replace(/<li><a href="\/borsa\.html">Borsa<\/a><\/li>/, function () { sayac.alt++; return '<li><a href="/borsa.html">Borsa fiyatları</a></li>\n        <li><a href="/haller.html">Hal fiyatları</a></li>'; });
-    if (s !== o) { e.s = s; rapor.degisen.push(k); }
+    if (/<a href="\/borsa\.html"( aria-current="page")?>Borsa fiyatları<\/a><a href="\/haller\.html"( aria-current="page")?>Hal fiyatları<\/a>/.test(s) ||
+        /<a href="\/borsa\.html"( aria-current="page")?>Borsa fiyatları<\/a><a href="\/haller\.html" aria-current="page">/.test(s)) {
+      sayac.menuHazir++;
+    } else if (/<a href="\/borsa\.html"( aria-current="page")?>Borsa<\/a><a href="\/konu\//.test(s)) {
+      s = s.replace(/<a href="\/borsa\.html"( aria-current="page")?>Borsa<\/a><a href="\/konu\//, function (_, ac) { sayac.menuYeni++; return '<a href="/borsa.html"' + (ac || '') + '>Borsa fiyatları</a><a href="/haller.html">Hal fiyatları</a><a href="/konu/'; });
+    }
+    if (/<li><a href="\/borsa\.html">Borsa fiyatları<\/a><\/li>\s*<li><a href="\/haller\.html">Hal fiyatları<\/a><\/li>/.test(s)) {
+      sayac.altHazir++;
+    } else if (/<li><a href="\/borsa\.html">Borsa<\/a><\/li>/.test(s)) {
+      s = s.replace(/<li><a href="\/borsa\.html">Borsa<\/a><\/li>/, function () { sayac.altYeni++; return '<li><a href="/borsa.html">Borsa fiyatları</a></li>\n        <li><a href="/haller.html">Hal fiyatları</a></li>'; });
+    }
+    if (s !== o) { e.s = s; kaydet(k); }
   });
   rapor.sayac = sayac;
-  need(sayac.bant >= 170 && sayac.menu === sayac.bant && sayac.alt === sayac.bant, 'bant/menü/alt sayıları tutarsız ' + JSON.stringify(sayac));
+  need(sayac.bant >= 170, 'bant sayısı düşük ' + JSON.stringify(sayac));
+  need(sayac.menuYeni + sayac.menuHazir >= 170 && sayac.altYeni + sayac.altHazir >= 170, 'menü/alt eksik ' + JSON.stringify(sayac));
 
-  /* 2) /borsa.html */
+  /* 2–3) /borsa.html ve /haller.html: yalnız fiyat bölgesi */
   var bors = D.borsa.borsalar;
   var BORSA_BASLIK = 'Borsa fiyatları bugün: Adana, Mersin, Konya, Gaziantep | Çukurova Defteri';
   var BORSA_ACIK = 'Adana, Mersin, Konya ve Gaziantep ticaret borsalarında buğday, arpa, mısır ve soya fiyatları: en düşük, en yüksek, ortalama TL/kg; bülten tarihi ve kaynağıyla.';
@@ -192,9 +173,7 @@ function apply(V, D) {
   [BORSA_BASLIK, HAL_BASLIK].forEach(function (x) { need(x.length <= 75 && x.indexOf('—') < 0 && x.indexOf('–') < 0, 'başlık: ' + x); });
   [BORSA_ACIK, HAL_ACIK].forEach(function (x) { need(x.length <= 160 && x.indexOf('—') < 0, 'açıklama: ' + x); });
 
-  var borsaSrc = V['/borsa.html'] && V['/borsa.html'].s; need(borsaSrc, '/borsa.html yok');
   var GUNCEL_RE = /<span id="guncel">[^<]*<\/span>/;
-  need(GUNCEL_RE.test(borsaSrc), 'guncel span yok');
 
   function sayfaKur(src, o) {
     var s = src;
@@ -215,122 +194,159 @@ function apply(V, D) {
     bir(/<h1 id="kat-baslik">[\s\S]*?<\/h1>/, '<h1 id="kat-baslik">' + esc(o.h1) + '</h1>', 'h1');
     bir(/<p class="kat-ozet" id="kat-ozet">[\s\S]*?<\/p>/, '<p class="kat-ozet" id="kat-ozet">' + o.ozet + '</p>', 'kat-ozet');
     if (o.rehberKaldir) bir(/\s*<!-- kalici-rehberler -->[\s\S]*?<!-- \/kalici-rehberler -->/, '', 'kalici-rehber');
-    bir(/(?:<style>[\s\S]*?<\/style><p class="hal-git">[\s\S]*?<\/p>)?<div class="borsa-izgara" id="kat-liste"[\s\S]*?(?=\n  <\/div>\n<\/main>)/, function () { return STIL + o.liste; }(), 'kat-liste');
-    bir(GUNCEL_RE, '<span id="guncel">' + o.dip + '</span>', 'guncel');
+    bir(/(?:<style>[\s\S]*?<\/style><p class="hal-git">[\s\S]*?<\/p>)?<div class="borsa-izgara(?: hal-tek)?" id="kat-liste"[\s\S]*?(?=\n  <\/div>\n<\/main>)/, function () { return (s.indexOf('<style>.borsa-kart table') >= 0 ? '' : STIL) + o.liste; }(), 'kat-liste');
+    if (GUNCEL_RE.test(s)) bir(GUNCEL_RE, '<span id="guncel">' + o.dip + '</span>', 'guncel');
     return s;
   }
 
-  var borsaOzet = 'Adana, Mersin, Konya ve Gaziantep ticaret borsalarının son yayımlanan bültenlerinden buğday, arpa, mısır, çavdar, yulaf ve soya fiyatları. Fiyatlar TL/kg; her tablonun altında bültenin tarihi ve kaynağı var. Bir ürün bültende yer almıyorsa kartta yazar, rakam tahmin edilmez. Son güncelleme: ' + GUN_M + ', saat ' + SAAT + '.' +
-    '<br>Sebze ve meyve için: <a href="/haller.html">Hal fiyatları</a><br>Ürüne göre: <a href="/borsa/misir.html">Mısır fiyatı</a> · <a href="/borsa/pamuk.html">Pamuk fiyatı</a> · <a href="/borsa/bugday.html">Buğday fiyatı</a> · <a href="/borsa/arpa.html">Arpa fiyatı</a>';
-  var borsaGit = '<p class="hal-git">' + bors.map(function (b) { return '<a href="#' + b.id + '">' + esc(b.ad.replace(' Ticaret Borsası', '')) + '</a>'; }).join('') + '</p>';
-  var borsaListe = '<div class="borsa-izgara" id="kat-liste" aria-live="polite">' + bors.map(borsaKartiTam).join('') + '</div>';
-  // Ek bilgi kartları: Polatlı, ESK, USK (icerik.json'daki mevcut kartlar) ana sayfada kalır; bu sayfada eski içerik korunur
-  var eskiListe = (borsaSrc.match(/<div class="borsa-izgara" id="kat-liste"[\s\S]*?(?=\n  <\/div>\n<\/main>)/) || [''])[0];
-  need(eskiListe, 'eski kat-liste yok');
-  var digerKartlar = [];
-  eskiListe.replace(/<div class="borsa-kart">(?:(?!<div class="borsa-kart">)[\s\S])*/g, function (m) {
-    var h3 = (m.match(/<h3>([^<]*)<\/h3>/) || [])[1] || '';
-    if (/^(Polatlı Ticaret Borsası|Et ve Süt Kurumu|Ulusal Süt Konseyi)$/.test(h3)) digerKartlar.push(m.replace(/<\/div><\/div>\s*$/, '</div>').replace(/(<\/p>)\s*<\/div>\s*$/, '$1</div>'));
-    return m;
-  });
-  need(digerKartlar.length === 3, 'diğer kartlar: ' + digerKartlar.length);
-  borsaListe = '<div class="borsa-izgara" id="kat-liste" aria-live="polite">' + bors.map(borsaKartiTam).join('') + '<h2 style="grid-column:1/-1;margin:1rem 0 0;font:700 1.1rem var(--f-arayuz)">Diğer borsa ve kurum fiyatları</h2>' + digerKartlar.join('') + '</div>';
-  var yeniBorsa = sayfaKur(borsaSrc, { baslik: BORSA_BASLIK, acik: BORSA_ACIK, url: ORIGIN + '/borsa.html', adYol: 'Borsa fiyatları', h1: 'Borsa fiyatları: Adana, Mersin, Konya, Gaziantep', ozet: borsaOzet, liste: borsaGit + borsaListe, dip: 'Borsa güncelleme: ' + GUN_M });
-  setKey('/borsa.html', yeniBorsa);
+  function digerBolumu(listeIc) {
+    var ix = listeIc.search(/<h2[^>]*>Diğer borsa ve kurum fiyatları<\/h2>/);
+    if (ix >= 0) return listeIc.slice(ix);
+    var kartlar = [];
+    listeIc.replace(/<div class="borsa-kart">(?:(?!<div class="borsa-kart">)[\s\S])*/g, function (m) {
+      var h3 = (m.match(/<h[23]>([^<]*)<\/h[23]>/) || [])[1] || '';
+      if (/^(Polatlı Ticaret Borsası|Et ve Süt Kurumu|Ulusal Süt Konseyi)$/.test(h3)) kartlar.push(m.replace(/<\/div><\/div>\s*$/, '</div>').replace(/(<\/p>)\s*<\/div>\s*$/, '$1</div>'));
+      return m;
+    });
+    if (kartlar.length === 3) return digerBaslikHtml() + kartlar.join('');
+    return null;
+  }
 
-  /* 3) /haller.html (borsa sayfasının yeni halinden türetilir) */
-  var halOzet = 'Mersin, Adana ve Antalya büyükşehir belediyelerinin resmî günlük hal listelerinden sebze ve meyve toptan fiyatları. Bunlar haldeki toptan fiyatlardır, market fiyatı değildir. Fiyatlar TL/kg; adet ya da bağ olarak satılanlarda birim ürün adının yanında yazılıdır. Her şehrin kartında listenin tarihi ve kaynağı var. Son güncelleme: ' + GUN_M + ', saat ' + SAAT + '.' +
-    '<br>Hububat ve soya için: <a href="/borsa.html">Borsa fiyatları</a>';
-  var halGit = '<p class="hal-git">' + D.hal.haller.map(function (c) { return '<a href="#' + c.id + '">' + esc(c.ad) + '</a>'; }).join('') + '</p>';
-  var halListe = '<div class="borsa-izgara hal-tek" id="kat-liste" aria-live="polite">' + D.hal.haller.map(halKartiTam).join('') + '</div>';
-  var haller = sayfaKur(yeniBorsa, { baslik: HAL_BASLIK, acik: HAL_ACIK, url: ORIGIN + '/haller.html', adYol: 'Hal fiyatları', h1: 'Hal fiyatları: Mersin, Adana, Antalya', ozet: halOzet, liste: halGit + halListe, dip: 'Hal güncelleme: ' + GUN_M, rehberKaldir: true });
-  // menüde aktif sayfa
-  var n1 = 0; haller = haller.replace(/<a href="\/borsa\.html" aria-current="page">Borsa fiyatları<\/a><a href="\/haller\.html">/, function () { n1++; return '<a href="/borsa.html">Borsa fiyatları</a><a href="/haller.html" aria-current="page">'; });
-  need(n1 === 1, 'menü aria-current');
-  setKey('/haller.html', haller);
+  function guncelYaz(s, metin) {
+    if (!GUNCEL_RE.test(s)) return s;
+    return s.replace(GUNCEL_RE, '<span id="guncel">' + metin + '</span>');
+  }
+  function dateModYaz(s) {
+    return s.replace(/("dateModified":")[^"]+(")/, function (_, a, b) { return a + GUN + b; });
+  }
+  function halGitYaz(s, html) {
+    if (/<p class="hal-git">[\s\S]*?<\/p>/.test(s)) return s.replace(/<p class="hal-git">[\s\S]*?<\/p>/, html);
+    var p = idIci(s, 'kat-liste');
+    if (!p) return s;
+    return s.slice(0, p.start - p.acilis.length) + html + p.acilis + s.slice(p.start);
+  }
 
-  /* 4) icerik.json */
+  var borsaSrc = V['/borsa.html'] && V['/borsa.html'].s; need(borsaSrc, '/borsa.html yok');
+  var borsaGit = atlilikHtml(bors.map(function (b) { return { id: b.id, ad: b.ad.replace(' Ticaret Borsası', '') }; }));
+  var borsaListeP = idIci(borsaSrc, 'kat-liste');
+  need(borsaListeP, '/borsa.html #kat-liste yok');
+  var diger = digerBolumu(borsaListeP.ic);
+  need(diger && /Polatlı Ticaret Borsası/.test(diger) && /Et ve Süt Kurumu/.test(diger) && /Ulusal Süt Konseyi/.test(diger), 'Diğer kartlar korunamiyor');
+  var borsaIc = bors.map(borsaKartiTam).join('') + diger;
+  var yeniBorsa = halGitYaz(borsaSrc, borsaGit);
+  yeniBorsa = idYaz(yeniBorsa, 'kat-liste', borsaIc);
+  need(yeniBorsa, '/borsa.html yazılamadı');
+  yeniBorsa = guncelYaz(yeniBorsa, 'Borsa güncelleme: ' + GUN_M);
+  yeniBorsa = dateModYaz(yeniBorsa);
+  setIfChanged('/borsa.html', yeniBorsa);
+
+  var halGit = atlilikHtml(D.hal.haller.map(function (c) { return { id: c.id, ad: c.ad }; }));
+  var halIc = D.hal.haller.map(halKartiTam).join('');
+  if (V['/haller.html'] && V['/haller.html'].s) {
+    var hs = V['/haller.html'].s;
+    need(idIci(hs, 'kat-liste'), '/haller.html #kat-liste yok');
+    hs = halGitYaz(hs, halGit);
+    hs = idYaz(hs, 'kat-liste', halIc);
+    hs = guncelYaz(hs, 'Hal güncelleme: ' + GUN_M);
+    hs = dateModYaz(hs);
+    setIfChanged('/haller.html', hs);
+  } else {
+    var halOzet = 'Mersin, Adana ve Antalya büyükşehir belediyelerinin resmî günlük hal listelerinden sebze ve meyve toptan fiyatları. Bunlar haldeki toptan fiyatlardır, market fiyatı değildir. Fiyatlar TL/kg; adet ya da bağ olarak satılanlarda birim ürün adının yanında yazılıdır. Her şehrin kartında listenin tarihi ve kaynağı var. Son güncelleme: ' + GUN_M + '.' +
+      '<br>Hububat ve soya için: <a href="/borsa.html">Borsa fiyatları</a>';
+    var halListe = '<div class="borsa-izgara hal-tek" id="kat-liste" aria-live="polite">' + halIc + '</div>';
+    var stilVar = yeniBorsa.indexOf('<style>.borsa-kart table') >= 0;
+    var haller = sayfaKur(yeniBorsa, { baslik: HAL_BASLIK, acik: HAL_ACIK, url: ORIGIN + '/haller.html', adYol: 'Hal fiyatları', h1: 'Hal fiyatları: Mersin, Adana, Antalya', ozet: halOzet, liste: (stilVar ? '' : STIL) + halGit + halListe, dip: 'Hal güncelleme: ' + GUN_M, rehberKaldir: true });
+    var n1 = 0;
+    haller = haller.replace(/<a href="\/borsa\.html" aria-current="page">Borsa fiyatları<\/a><a href="\/haller\.html">/, function () { n1++; return '<a href="/borsa.html">Borsa fiyatları</a><a href="/haller.html" aria-current="page">'; });
+    need(n1 === 1, 'menü aria-current');
+    setIfChanged('/haller.html', haller);
+  }
+
+  /* 4) icerik.json: yalnız borsa ve hal */
   var ic = JSON.parse(V['/haber/icerik.json'].s);
   need(ic.borsa && ic.borsa.borsalar, 'icerik.borsa yok');
   var tut = ic.borsa.borsalar.filter(function (b) { return /^(Polatlı Ticaret Borsası|Et ve Süt Kurumu|Ulusal Süt Konseyi)$/.test(b.ad); });
   need(tut.length === 3, 'icerik tutulan kart: ' + tut.length);
   var ana = ['adana', 'mersin', 'konya', 'gaziantep'].map(function (id) { return anaKart(sembol(D.borsa, id)); });
-  ic.borsa.guncelleme = GUN;
-  ic.borsa.borsalar = ana.concat(tut);
-  ic.hal = { guncelleme: GUN, sehirler: D.hal.haller.map(halAna) };
-  V['/haber/icerik.json'].s = JSON.stringify(ic, null, 2) + '\n'; rapor.degisen.push('/haber/icerik.json');
+  var yeniBorsaJson = { guncelleme: GUN, borsalar: ana.concat(tut) };
+  var yeniHalJson = { guncelleme: GUN, sehirler: D.hal.haller.map(halAna) };
+  var icerikFiyatDegisti = JSON.stringify(ic.borsa) !== JSON.stringify(yeniBorsaJson) || JSON.stringify(ic.hal || null) !== JSON.stringify(yeniHalJson);
+  ic.borsa = yeniBorsaJson;
+  ic.hal = yeniHalJson;
+  setIfChanged('/haber/icerik.json', JSON.stringify(ic, null, 2) + '\n');
 
-  /* 5) Ana sayfa */
-  function anaKartHtml(b) {
-    var ortVar = (b.satirlar || []).some(function (s) { return s.ort; });
-    var tl = function (v) { return v == null || v === '' ? '–' : esc(v); };
-    return '<div class="borsa-kart"><h3>' + esc(b.ad) + '</h3><p class="ara">' + esc(b.tarih || '') + '</p>' +
-      '<table><thead><tr><th scope="col">Ürün</th><th scope="col" class="sayi">En düşük</th><th scope="col" class="sayi">En yüksek</th>' + (ortVar ? '<th scope="col" class="sayi">Ortalama</th>' : '') + '</tr></thead><tbody>' +
-      (b.satirlar || []).map(function (s) { return '<tr><td>' + esc(s.urun) + '</td><td class="sayi">' + tl(s.enAz) + '</td><td class="sayi">' + tl(s.enCok) + '</td>' + (ortVar ? '<td class="sayi"><b>' + tl(s.ort) + '</b></td>' : '') + '</tr>'; }).join('') + '</tbody></table>' +
-      '<p class="borsa-kaynak">TL/kg · Kaynak: <a href="' + esc(b.kaynak) + '" target="_blank" rel="noopener nofollow">' + esc(b.ad) + '</a>' + (b.not ? ' · ' + esc(b.not) : '') + '</p></div>';
-  }
-  function halKartHtml(c) {
-    var tl = function (v) { return v == null || v === '' ? '–' : esc(v); };
-    return '<div class="borsa-kart"><h3>' + esc(c.ad) + ' hali</h3><p class="ara">' + esc(c.tarih || '') + '</p>' +
-      ((c.satirlar || []).length ? '<table><thead><tr><th scope="col">Ürün</th><th scope="col" class="sayi">En düşük</th><th scope="col" class="sayi">En yüksek</th></tr></thead><tbody>' +
-      c.satirlar.map(function (s) { return '<tr><td>' + esc(s.urun) + '</td><td class="sayi">' + tl(s.enAz) + '</td><td class="sayi">' + tl(s.enCok) + '</td></tr>'; }).join('') + '</tbody></table>' : '<p class="yok-not"><b>Bu gün alınamadı.</b></p>') +
-      '<p class="borsa-kaynak">TL/kg · Kaynak: <a href="' + esc(c.kaynak) + '" target="_blank" rel="noopener nofollow">' + esc(c.kaynakAd) + '</a>' + (c.not ? ' · ' + esc(c.not) : '') + ' · <a href="/haller.html#' + esc(c.ad === 'Mersin' ? 'mersin' : c.ad === 'Adana' ? 'adana' : 'antalya') + '">Tüm liste</a></p></div>';
-  }
+  /* 5) Ana sayfa: borsa ve hal ızgaraları */
   var idx = V['/index.html'].s;
-  var bas = idx.indexOf('<div class="borsa-izgara" id="borsa-tablolar">'); need(bas > 0, 'index borsa-tablolar');
-  var son = idx.indexOf('\n    </div>\n  </section>', bas); need(son > bas, 'index borsa sonu');
-  var kesit = idx.slice(bas, son); need(/borsa-kart/.test(kesit) && /^<div class="borsa-izgara" id="borsa-tablolar">[\s\S]*<\/div>$/.test(kesit), 'index kesit biçimi');
-  var yeniBorsaIdx = '<div class="borsa-izgara" id="borsa-tablolar">' + ic.borsa.borsalar.map(anaKartHtml).join('') + '</div>';
-  var yeniHalSec = '\n  <section class="bolum borsa" id="hal" aria-labelledby="hal-baslik">\n    <div class="kap">\n      <div class="bolum-bas">\n        <div>\n          <h2 id="hal-baslik">Hal fiyatları</h2>\n          <p>Mersin, Adana ve Antalya hallerinin günlük toptan sebze ve meyve fiyatları, her şehrin kendi liste tarihiyle. <span id="hal-guncel">Güncelleme: ' + esc(GUN_M) + ' · <a href="/haller.html">Tüm hal fiyatları</a></span></p>\n        </div>\n      </div>\n      <div class="borsa-izgara" id="hal-tablolar">' + ic.hal.sehirler.map(halKartHtml).join('') + '</div>\n    </div>\n  </section>';
-  idx = idx.slice(0, bas) + yeniBorsaIdx + idx.slice(son);
-  var sonSec = idx.indexOf('\n  </section>', idx.indexOf('id="borsa-tablolar"')); need(sonSec > 0, 'index section sonu');
-  need(idx.indexOf('id="hal-tablolar"') < 0, 'index zaten hal bölümü içeriyor');
-  idx = idx.slice(0, sonSec + '\n  </section>'.length) + '\n' + yeniHalSec + idx.slice(sonSec + '\n  </section>'.length);
-  var n2 = 0;
-  idx = idx.replace(/(<h2 id="borsa-baslik">Borsa fiyatları<\/h2>\s*<p>)[\s\S]*?(<span id="borsa-guncel">)[\s\S]*?(<\/span>)/, function (_, a, b) { n2++; return a + 'Adana, Mersin, Konya ve Gaziantep ticaret borsalarının hububat ve soya fiyatları; Polatlı, Et ve Süt Kurumu ve Ulusal Süt Konseyi kartları da kendi bülten tarihleriyle. ' + b + 'Güncelleme: ' + esc(GUN_M) + ' · <a href="/borsa.html">Tüm borsa fiyatları</a></span>'; });
-  need(n2 === 1, 'index borsa başlık paragrafı');
-  var n3 = 0;
-  idx = idx.replace(/haber\/anasayfa\.js\?v=([A-Za-z0-9._-]+)/, function (_, v) { n3++; return 'haber/anasayfa.js?v=' + v.replace(/-fiyat\d+$/, '') + '-fiyat' + GUN.replace(/-/g, ''); });
-  need(n3 === 1, 'anasayfa.js ?v');
-  V['/index.html'].s = idx; rapor.degisen.push('/index.html');
-
-  /* 6) anasayfa.js: hal bölümü */
-  var js = V['/haber/anasayfa.js'].s;
-  var ek = "    // Hal fiyatları (icerik.json → hal): her şehir için seçili ürünler.\n" +
-    "    var hl = d.hal;\n" +
-    "    if (hl && $('hal-tablolar')) {\n" +
-    "      var tlh = function (v) { return v == null || v === '' ? '–' : esc(v); };\n" +
-    "      $('hal-tablolar').innerHTML = (hl.sehirler || []).map(function (c) {\n" +
-    "        var id = c.ad === 'Mersin' ? 'mersin' : c.ad === 'Adana' ? 'adana' : 'antalya';\n" +
-    "        return '<div class=\"borsa-kart\"><h3>' + esc(c.ad) + ' hali</h3><p class=\"ara\">' + esc(c.tarih || '') + '</p>' +\n" +
-    "          ((c.satirlar || []).length ? '<table><thead><tr><th scope=\"col\">Ürün</th><th scope=\"col\" class=\"sayi\">En düşük</th><th scope=\"col\" class=\"sayi\">En yüksek</th></tr></thead><tbody>' +\n" +
-    "          c.satirlar.map(function (s) { return '<tr><td>' + esc(s.urun) + '</td><td class=\"sayi\">' + tlh(s.enAz) + '</td><td class=\"sayi\">' + tlh(s.enCok) + '</td></tr>'; }).join('') + '</tbody></table>' : '<p class=\"yok-not\"><b>Bu gün alınamadı.</b></p>') +\n" +
-    "          '<p class=\"borsa-kaynak\">TL/kg · Kaynak: <a href=\"' + esc(c.kaynak) + '\" target=\"_blank\" rel=\"noopener nofollow\">' + esc(c.kaynakAd) + '</a>' + (c.not ? ' · ' + esc(c.not) : '') + ' · <a href=\"/haller.html#' + id + '\">Tüm liste</a></p></div>';\n" +
-    "      }).join('');\n" +
-    "      if ($('hal-guncel')) $('hal-guncel').innerHTML = 'Güncelleme: ' + tarih(hl.guncelleme) + ' · <a href=\"/haller.html\">Tüm hal fiyatları</a>';\n" +
-    "    }\n";
-  var kalip = "    if ($('guncel')) $('guncel').textContent = 'İçerik son güncelleme: '";
-  need(js.split(kalip).length === 2, 'anasayfa.js kalıbı');
-  need(js.indexOf('hal-tablolar') < 0, 'anasayfa.js zaten hal içeriyor');
-  V['/haber/anasayfa.js'].s = js.replace(kalip, function () { return ek + kalip; }); rapor.degisen.push('/haber/anasayfa.js');
-  // Ana sayfadaki borsa-guncel metni JS'te "Güncelleme: tarih" olarak yeniden yazılıyor; bağlantıyı koruması için aşağıdaki satırı düzelt
-  var jj = V['/haber/anasayfa.js'].s, nj = 0;
-  jj = jj.replace("if ($('borsa-guncel')) $('borsa-guncel').textContent = 'Güncelleme: ' + tarih(bo.guncelleme);", function () { nj++; return "if ($('borsa-guncel')) $('borsa-guncel').innerHTML = 'Güncelleme: ' + tarih(bo.guncelleme) + ' · <a href=\"/borsa.html\">Tüm borsa fiyatları</a>';"; });
-  need(nj === 1, 'borsa-guncel satırı');
-  V['/haber/anasayfa.js'].s = jj;
-
-  /* 7) sitemap, llms.txt */
-  var sm = V['/sitemap.xml'].s, ns = 0;
-  need(sm.indexOf('/haller.html') < 0, 'sitemap zaten haller içeriyor');
-  sm = sm.replace(/(<url><loc>https:\/\/www\.cukurovadefteri\.com\/borsa\.html<\/loc><lastmod>)[^<]*(<\/lastmod><\/url>)/, function (_, a, b) { ns++; return a + GUN + b + '\n<url><loc>' + ORIGIN + '/haller.html</loc><lastmod>' + GUN + '</lastmod></url>'; });
-  need(ns === 1, 'sitemap borsa girdisi');
-  V['/sitemap.xml'].s = sm; rapor.degisen.push('/sitemap.xml');
-  if (V['/llms.txt']) {
-    var ll = V['/llms.txt'].s, nl = 0;
-    ll = ll.replace(/^- \[Borsa fiyatları\]\(https:\/\/www\.cukurovadefteri\.com\/borsa\.html\):.*$/m, function () { nl++; return '- [Borsa fiyatları](' + ORIGIN + '/borsa.html): ' + BORSA_ACIK + '\n- [Hal fiyatları](' + ORIGIN + '/haller.html): ' + HAL_ACIK; });
-    need(nl === 1, 'llms.txt borsa satırı');
-    V['/llms.txt'].s = ll; rapor.degisen.push('/llms.txt');
+  need(idIci(idx, 'borsa-tablolar'), 'index #borsa-tablolar yok');
+  idx = idYaz(idx, 'borsa-tablolar', ic.borsa.borsalar.map(anaKartHtml).join(''));
+  if (idIci(idx, 'hal-tablolar')) {
+    idx = idYaz(idx, 'hal-tablolar', ic.hal.sehirler.map(halKartHtml).join(''));
+  } else {
+    var sonSec = idx.indexOf('\n  </section>', idx.indexOf('id="borsa-tablolar"'));
+    need(sonSec > 0, 'index borsa bölüm sonu yok');
+    var yeniHalSec = anaSayfaHalBolumu(ic.hal.sehirler);
+    idx = idx.slice(0, sonSec + '\n  </section>'.length) + '\n' + yeniHalSec + idx.slice(sonSec + '\n  </section>'.length);
   }
+  idx = idx.replace(/<span id="borsa-guncel">[\s\S]*?<\/span>/, '<span id="borsa-guncel">Güncelleme: ' + esc(GUN_M) + ' · <a href="/borsa.html">Tüm borsa fiyatları</a></span>');
+  idx = idx.replace(/<span id="hal-guncel">[\s\S]*?<\/span>/, '<span id="hal-guncel">Güncelleme: ' + esc(GUN_M) + ' · <a href="/haller.html">Tüm hal fiyatları</a></span>');
+  setIfChanged('/index.html', idx);
+
+  /* 6) anasayfa.js: yoksa hal çizici ekle; varsa dokunma */
+  var js = V['/haber/anasayfa.js'].s;
+  if (js.indexOf('hal-tablolar') < 0) {
+    var ek = "    // Hal fiyatları (icerik.json → hal): her şehir için seçili ürünler.\n" +
+      "    var hl = d.hal;\n" +
+      "    if (hl && $('hal-tablolar')) {\n" +
+      "      var tlh = function (v) { return v == null || v === '' ? '–' : esc(v); };\n" +
+      "      $('hal-tablolar').innerHTML = (hl.sehirler || []).map(function (c) {\n" +
+      "        var id = c.ad === 'Mersin' ? 'mersin' : c.ad === 'Adana' ? 'adana' : 'antalya';\n" +
+      "        return '<div class=\"borsa-kart\"><h3>' + esc(c.ad) + ' hali</h3><p class=\"ara\">' + esc(c.tarih || '') + '</p>' +\n" +
+      "          ((c.satirlar || []).length ? '<table><thead><tr><th scope=\"col\">Ürün</th><th scope=\"col\" class=\"sayi\">En düşük</th><th scope=\"col\" class=\"sayi\">En yüksek</th></tr></thead><tbody>' +\n" +
+      "          c.satirlar.map(function (s) { return '<tr><td>' + esc(s.urun) + '</td><td class=\"sayi\">' + tlh(s.enAz) + '</td><td class=\"sayi\">' + tlh(s.enCok) + '</td></tr>'; }).join('') + '</tbody></table>' : '<p class=\"yok-not\"><b>Bu gün alınamadı.</b></p>') +\n" +
+      "          '<p class=\"borsa-kaynak\">TL/kg · Kaynak: <a href=\"' + esc(c.kaynak) + '\" target=\"_blank\" rel=\"noopener nofollow\">' + esc(c.kaynakAd) + '</a>' + (c.not ? ' · ' + esc(c.not) : '') + ' · <a href=\"/haller.html#' + id + '\">Tüm liste</a></p></div>';\n" +
+      "      }).join('');\n" +
+      "      if ($('hal-guncel')) $('hal-guncel').innerHTML = 'Güncelleme: ' + tarih(hl.guncelleme) + ' · <a href=\"/haller.html\">Tüm hal fiyatları</a>';\n" +
+      "    }\n";
+    var kalip = "    if ($('guncel')) $('guncel').textContent = 'İçerik son güncelleme: '";
+    need(js.split(kalip).length === 2, 'anasayfa.js kalıbı');
+    js = js.replace(kalip, function () { return ek + kalip; });
+    js = js.replace("if ($('borsa-guncel')) $('borsa-guncel').textContent = 'Güncelleme: ' + tarih(bo.guncelleme);",
+      "if ($('borsa-guncel')) $('borsa-guncel').innerHTML = 'Güncelleme: ' + tarih(bo.guncelleme) + ' · <a href=\"/borsa.html\">Tüm borsa fiyatları</a>';");
+    setIfChanged('/haber/anasayfa.js', js);
+    var idx2 = V['/index.html'].s, n3 = 0;
+    idx2 = idx2.replace(/haber\/anasayfa\.js\?v=([A-Za-z0-9._-]+)/, function (_, v) { n3++; return 'haber/anasayfa.js?v=' + v.replace(/-fiyat\d+$/, '') + '-fiyat' + GUN.replace(/-/g, ''); });
+    need(n3 === 1, 'anasayfa.js ?v');
+    setIfChanged('/index.html', idx2);
+  }
+
+  /* 7) sitemap, llms.txt: varsa lastmod; yoksa ekle */
+  var sm = V['/sitemap.xml'].s;
+  if (sm.indexOf('/haller.html') < 0) {
+    var ns = 0;
+    sm = sm.replace(/(<url><loc>https:\/\/www\.cukurovadefteri\.com\/borsa\.html<\/loc><lastmod>)[^<]*(<\/lastmod><\/url>)/, function (_, a, b) { ns++; return a + GUN + b + '\n<url><loc>' + ORIGIN + '/haller.html</loc><lastmod>' + GUN + '</lastmod></url>'; });
+    need(ns === 1, 'sitemap borsa girdisi');
+  } else {
+    sm = sm.replace(/(<url><loc>https:\/\/www\.cukurovadefteri\.com\/(?:borsa|haller)\.html<\/loc><lastmod>)[^<]*(<\/lastmod><\/url>)/g, function (_, a, b) { return a + GUN + b; });
+  }
+  setIfChanged('/sitemap.xml', sm);
+  if (V['/llms.txt']) {
+    var ll = V['/llms.txt'].s;
+    var borsaSatir = '- [Borsa fiyatları](' + ORIGIN + '/borsa.html): ' + BORSA_ACIK;
+    var halSatir = '- [Hal fiyatları](' + ORIGIN + '/haller.html): ' + HAL_ACIK;
+    if (/^- \[Borsa fiyatları\]\(https:\/\/www\.cukurovadefteri\.com\/borsa\.html\):.*$/m.test(ll)) {
+      ll = ll.replace(/^- \[Borsa fiyatları\]\(https:\/\/www\.cukurovadefteri\.com\/borsa\.html\):.*$/m, borsaSatir);
+    }
+    if (/^- \[Hal fiyatları\]\(https:\/\/www\.cukurovadefteri\.com\/haller\.html\):.*$/m.test(ll)) {
+      ll = ll.replace(/^- \[Hal fiyatları\]\(https:\/\/www\.cukurovadefteri\.com\/haller\.html\):.*$/m, halSatir);
+    } else {
+      ll = ll.replace(borsaSatir, borsaSatir + '\n' + halSatir);
+    }
+    setIfChanged('/llms.txt', ll);
+  }
+
+  rapor.icerikFiyatDegisti = icerikFiyatDegisti;
+  rapor.fiyatDegisti = !!(rapor.bantDegisti || icerikFiyatDegisti || rapor.yeni.length ||
+    rapor.degisen.filter(function (k) { return k === '/borsa.html' || k === '/haller.html' || k === '/index.html' || k === '/haber/icerik.json'; }).length);
   rapor.ozet = { bant: YENI_BANT };
   return { V: V, rapor: rapor };
 }
