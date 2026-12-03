@@ -1,0 +1,34 @@
+{
+  "settings": {
+    "placement": {},
+    "compatibility_date": "2026-11-01",
+    "compatibility_flags": [],
+    "usage_model": "standard",
+    "tags": [],
+    "tail_consumers": [],
+    "logpush": false,
+    "annotations_before": {
+      "workers/message": "Borsa bugday tablosu 2 Aralik; yazi basliklari kisaltildi",
+      "workers/triggered_by": "upload"
+    },
+    "bindings": [
+      {
+        "name": "BREVO_API_KEY",
+        "type": "secret_text"
+      }
+    ]
+  },
+  "before": {
+    "deployment_id": "a1da179a-0f95-45b5-b3ac-bb65375dd471",
+    "version_id": "e00ca2d2-3f40-4d78-8c89-f013c9510faf",
+    "created_on": "2026-12-03T10:13:53.428176Z",
+    "script_sha256": "391bf93a9825b8e281c27d9ff019436b4263b9128c3e113382de6c06027c2e0f"
+  },
+  "after": {
+    "deployment_id": "2ada2df2-ff50-407c-9204-0e32fd1786a1",
+    "version_id": "f79615df-84cf-4c22-90e3-7dc039caae2c",
+    "created_on": "2026-12-03T10:16:25.24372Z",
+    "script_sha256": "d8fcb6cb8f103b065fd9d2357080498e2db46e64eed0a5b1253e23bdfdf3532f",
+    "etag": "9154fc27ad33b4bc4f91620ce5eaec0c64c87ab25650da4f97b647bcc366af75"
+  }
+}
