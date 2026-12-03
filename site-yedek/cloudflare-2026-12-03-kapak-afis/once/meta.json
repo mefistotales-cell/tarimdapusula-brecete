@@ -1,0 +1,98 @@
+{
+  "depId": "f703351f-548b-46d9-8242-df87d41a2b87",
+  "created": "2026-12-03T17:00:41.859239Z",
+  "message": "YouTube: Sofradan Tarlaya #3 ve 2 short eklendi",
+  "versions": [
+    {
+      "version_id": "1c8086e7-17e3-470a-8e2f-2ccc8aa5575f",
+      "percentage": 100
+    }
+  ],
+  "liveSha": "da6700714a94e872ec03f86ed608f114ed7cc0c5c952725ba61376c7f5cf51f6",
+  "srcLen": 7427996,
+  "keyCount": 230,
+  "bindings": [
+    {
+      "type": "secret_text",
+      "name": "BREVO_API_KEY"
+    }
+  ],
+  "compatibility_date": "2026-11-01",
+  "compatibility_flags": [],
+  "sample": {
+    "/assets/og.jpg": {
+      "keys": [
+        "t",
+        "b"
+      ],
+      "t": "image/jpeg",
+      "typS": "undefined",
+      "lenS": 0,
+      "b_len": 196184
+    },
+    "/assets/favicon.png": {
+      "keys": [
+        "t",
+        "b"
+      ],
+      "t": "image/png",
+      "typS": "undefined",
+      "lenS": 0,
+      "b_len": 1932
+    },
+    "/index.html": {
+      "keys": [
+        "t",
+        "s"
+      ],
+      "t": "text/html; charset=utf-8",
+      "typS": "string",
+      "lenS": 77457,
+      "head": "<!doctype html>\n<html lang=\"tr\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"googl"
+    },
+    "/haber/reklam.js": {
+      "keys": [
+        "t",
+        "s"
+      ],
+      "t": "text/javascript; charset=utf-8",
+      "typS": "string",
+      "lenS": 4698,
+      "head": "/* Çukurova Defteri reklam yerleri.\n   Otomatik reklamlar, sayfa başlığındaki Ad"
+    },
+    "/haber/anasayfa.css": {
+      "keys": [
+        "t",
+        "s"
+      ],
+      "t": "text/css; charset=utf-8",
+      "typS": "string",
+      "lenS": 45413,
+      "head": "/* ---------- Atla ---------- */\n/* Atla bağlantısı: ilk odak içeriğe gider */\n."
+    },
+    "/haber/hava.css": {
+      "keys": [
+        "s",
+        "t"
+      ],
+      "t": "text/css; charset=utf-8",
+      "typS": "string",
+      "lenS": 3582,
+      "head": "/* Kenardaki hava kutusu: masaüstünde manşetin sağ sütunu, telefonda üstte üç şe"
+    }
+  },
+  "havaCssVer": "hava.css?v=4",
+  "cssVer": [
+    "anasayfa.css?v=duzen10"
+  ],
+  "jsVer": [
+    "anasayfa.js?v=tasarim3-20261203-fiyat20261203"
+  ],
+  "reklamVer": [
+    "reklam.js?v=3"
+  ],
+  "workerPrefix": "var __defProp = Object.defineProperty;\nvar __name = (target, value) => __defProp(target, \"name\", { value, configurable: true });\n\n// worker.js\nimport { WorkerEntrypoint } from \"cloudflare:workers\";\n\n// .derleme/varliklar.js\n",
+  "workerTailStart": "\n// functions/api/sorun.js\nvar ALICI = \"bilgi@cukurovadefteri.com\";\nvar GONDEREN = { name: \"\\xC7ukurova Defteri form\", email: \"bilgi@cukurovadefteri.com\" };\nvar EPOSTA_RE = /^[^\\s@,;<>\"]{1,64}@[^\\s@,;",
+  "hasPosta": true,
+  "yaziKeys": 150
+}

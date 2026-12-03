@@ -1,0 +1,62 @@
+{
+  "ANA ONCE": {
+    "perf": 81,
+    "a11y": 97,
+    "lcp": "4.4 s",
+    "lcp_ms": 4441.098,
+    "lcp_score": 0.38,
+    "cls": "0.004",
+    "cls_n": 0.00371945631071903,
+    "cls_score": 1,
+    "fcp": "1.1 s",
+    "a11y_failed": [
+      "aria-prohibited-attr"
+    ],
+    "aria_score": 0,
+    "aria_items": 3
+  },
+  "ANA SONRA": {
+    "perf": 94,
+    "a11y": 100,
+    "lcp": "2.8 s",
+    "lcp_ms": 2786.6911999999993,
+    "lcp_score": 0.83,
+    "cls": "0.008",
+    "cls_n": 0.008086923339655806,
+    "cls_score": 1,
+    "fcp": "1.4 s",
+    "a11y_failed": [],
+    "aria_score": 1,
+    "aria_items": 0
+  },
+  "YAZI ONCE": {
+    "perf": 98,
+    "a11y": 96,
+    "lcp": "1.0 s",
+    "lcp_ms": 961.4123,
+    "lcp_score": 1,
+    "cls": "0.022",
+    "cls_n": 0.02191624426608044,
+    "cls_score": 1,
+    "fcp": "1.0 s",
+    "a11y_failed": [
+      "aria-prohibited-attr"
+    ],
+    "aria_score": 0,
+    "aria_items": 2
+  },
+  "YAZI SONRA": {
+    "perf": 96,
+    "a11y": 100,
+    "lcp": "0.9 s",
+    "lcp_ms": 939.5433999999998,
+    "lcp_score": 1,
+    "cls": "0.022",
+    "cls_n": 0.02191624426608044,
+    "cls_score": 1,
+    "fcp": "0.9 s",
+    "a11y_failed": [],
+    "aria_score": 1,
+    "aria_items": 0
+  }
+}
