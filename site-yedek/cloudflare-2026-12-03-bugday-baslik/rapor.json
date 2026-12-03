@@ -1,0 +1,1469 @@
+{
+ "bugday": {
+  "rngLo": "15,75",
+  "rngHi": "22,711",
+  "rows": 17,
+  "days": [
+   "2 Aralık 2026"
+  ],
+  "title": "Buğday fiyatı bugün: Adana, Konya, Polatlı ve Mersin borsası | Çukurova Defteri",
+  "desc": "Adana, Konya, Polatlı borsalarında ve Mersin teslimi listesinde buğday kilosu 15,75 ile 22,24 lira arasında. Her satırın bülten tarihi ve kaynağı tabloda.",
+  "canon": "https://www.cukurovadefteri.com/borsa/bugday.html"
+ },
+ "titles": [
+  {
+   "page": "/yazi/2026-12-02-dunyadan-avustralya-abares-aralik-raporu.html",
+   "old": "ABARES tarımsal üretim değerini 104,1 milyar dolar tahmin ediyor | Çukurova Defteri",
+   "neu": "ABARES tarım üretim değerini 104,1 milyar dolar tahmin etti",
+   "lenOld": 83,
+   "lenNew": 59,
+   "droppedSuffix": false,
+   "tightened": true
+  },
+  {
+   "page": "/yazi/2026-12-02-dunyadan-ab-cbam-gubre-copa-cogeca.html",
+   "old": "Copa-Cogeca: karbon sınır vergisinde gübre maliyeti çiftçiye kalıyor | Çukurova Defteri",
+   "neu": "Copa-Cogeca: karbon sınır vergisinde gübre maliyeti çiftçide",
+   "lenOld": 87,
+   "lenNew": 60,
+   "droppedSuffix": false,
+   "tightened": true
+  },
+  {
+   "page": "/yazi/2026-12-02-turuncu-etiket-cografi-isaret-2027.html",
+   "old": "Coğrafi işaretli ürüne turuncu etiket geliyor: 1 Ocak 2027'de başlıyor | Çukurova Defteri",
+   "neu": "Coğrafi işaretli ürüne turuncu etiket 1 Ocak 2027'de başlar",
+   "lenOld": 89,
+   "lenNew": 59,
+   "droppedSuffix": false,
+   "tightened": true
+  },
+  {
+   "page": "/yazi/2026-12-02-kozan-muz-serasi-alternatif-urun.html",
+   "old": "Kozan'da 10 dönüm muz serası: kesim fiyatı 60 liradan 47 liraya indi | Çukurova Defteri",
+   "neu": "Kozan'da muz serası: kesim fiyatı 60 liradan 47 liraya indi",
+   "lenOld": 87,
+   "lenNew": 59,
+   "droppedSuffix": false,
+   "tightened": true
+  },
+  {
+   "page": "/yazi/2026-12-02-adana-kuvvetli-saganak-uretici-tedbir.html",
+   "old": "Adana'da kuvvetli sağanak uyarısı: üreticiden tedbir istendi | Çukurova Defteri",
+   "neu": "Adana'da kuvvetli sağanak uyarısı: üreticiden tedbir istendi",
+   "lenOld": 79,
+   "lenNew": 60,
+   "droppedSuffix": true,
+   "tightened": false
+  },
+  {
+   "page": "/yazi/2026-12-02-dunyadan-hindistan-el-nino-pirinc.html",
+   "old": "Asya: El Niño Hindistan'ın pirinç üretimini düşürüyor | Çukurova Defteri",
+   "neu": "Asya: El Niño Hindistan'ın pirinç üretimini düşürüyor",
+   "lenOld": 72,
+   "lenNew": 53,
+   "droppedSuffix": true,
+   "tightened": false
+  },
+  {
+   "page": "/yazi/2026-12-02-dunyadan-namibya-sap-asilama-ihracat.html",
+   "old": "Namibya şaptan arınmışlık statüsü için altı aylık plan uyguluyor | Çukurova Defteri",
+   "neu": "Namibya şaptan arınmışlık için 6 aylık plan uyguluyor",
+   "lenOld": 83,
+   "lenNew": 53,
+   "droppedSuffix": false,
+   "tightened": true
+  },
+  {
+   "page": "/yazi/2026-12-02-yozgat-esk-ucuz-et-kuyrugu.html",
+   "old": "Yozgat'ta Et ve Süt Kurumu önünde kuyruk: kıyma 400, kuşbaşı 440 lira | Çukurova Defteri",
+   "neu": "Yozgat'ta ESK önünde kuyruk: kıyma 400, kuşbaşı 440 lira",
+   "lenOld": 88,
+   "lenNew": 56,
+   "droppedSuffix": false,
+   "tightened": true
+  },
+  {
+   "page": "/yazi/2026-12-02-dunyadan-brezilya-soya-ekimi-mato-grosso.html",
+   "old": "Brezilya'da soya ekimi yüzde 89,5'e ulaştı, rekolte tahmini düştü | Çukurova Defteri",
+   "neu": "Brezilya'da soya ekimi yüzde 89,5, rekolte tahmini düştü",
+   "lenOld": 84,
+   "lenNew": 56,
+   "droppedSuffix": false,
+   "tightened": true
+  },
+  {
+   "page": "/yazi/2026-12-02-dunyadan-abd-pesin-sigir-fiyat-raporu.html",
+   "old": "ABD Tarım Bakanlığı peşin sığır için yeni bölge raporu yayımlayacak | Çukurova Defteri",
+   "neu": "ABD, peşin sığır için yeni bölge raporu yayımlayacak",
+   "lenOld": 86,
+   "lenNew": 52,
+   "droppedSuffix": false,
+   "tightened": true
+  },
+  {
+   "page": "/yazi/2026-11-08-narenciye-cks-yerinde-tespit.html",
+   "old": "Narenciye için ÇKS kayıtlarına göre yerinde tespit çağrısı | Çukurova Defteri",
+   "neu": "Narenciye için ÇKS kayıtlarına göre yerinde tespit çağrısı",
+   "lenOld": 77,
+   "lenNew": 58,
+   "droppedSuffix": true,
+   "tightened": false
+  },
+  {
+   "page": "/yazi/2026-11-14-bugday-mazot-alim-gucu.html",
+   "old": "Bir yılda 1 ton buğdayla alınan mazot 239'dan 169 litreye indi | Çukurova Defteri",
+   "neu": "1 ton buğdayla alınan mazot 239'dan 169 litreye indi",
+   "lenOld": 81,
+   "lenNew": 52,
+   "droppedSuffix": false,
+   "tightened": true
+  },
+  {
+   "page": "/yazi/2026-11-19-narenciye-karadeniz-ihracat-dalda.html",
+   "old": "Karadeniz'de gemi krizi: Adana'da mandalina dalda 1-2 liraya düştü | Çukurova Defteri",
+   "neu": "Gemi krizi: Adana'da mandalina dalda 1-2 liraya düştü",
+   "lenOld": 85,
+   "lenNew": 53,
+   "droppedSuffix": false,
+   "tightened": true
+  },
+  {
+   "page": "/yazi/2026-11-19-sulama-bedeli-erken-tahsilat.html",
+   "old": "Sulama birlikleri su bedelini bir ay erken istiyor | Çukurova Defteri",
+   "neu": "Sulama birlikleri su bedelini bir ay erken istiyor",
+   "lenOld": 69,
+   "lenNew": 50,
+   "droppedSuffix": true,
+   "tightened": false
+  },
+  {
+   "page": "/yazi/2026-11-21-tzob-kuru-fasulye-rutubet-borc.html",
+   "old": "Rutubetli kuru fasulyeyi Tarım Kredi almadı | Çukurova Defteri",
+   "neu": "Rutubetli kuru fasulyeyi Tarım Kredi almadı",
+   "lenOld": 62,
+   "lenNew": 43,
+   "droppedSuffix": true,
+   "tightened": false
+  },
+  {
+   "page": "/yazi/2026-11-22-kose-faiz-konkordato.html",
+   "old": "Faiz ekonomiyi kemiriyor, konkordato bir avuç kişiye rant oldu | Çukurova Defteri",
+   "neu": "Faiz ekonomiyi kemiriyor, konkordato az kişiye rant oldu",
+   "lenOld": 81,
+   "lenNew": 56,
+   "droppedSuffix": false,
+   "tightened": true
+  },
+  {
+   "page": "/yazi/2026-11-22-kose-tahsilat-takvimi.html",
+   "old": "Çiftçinin takvimi ile tahsildarın takvimi aynı değil | Çukurova Defteri",
+   "neu": "Çiftçinin takvimi ile tahsildarın takvimi aynı değil",
+   "lenOld": 71,
+   "lenNew": 52,
+   "droppedSuffix": true,
+   "tightened": false
+  },
+  {
+   "page": "/yazi/2026-11-22-kose-ziraat-odasi-aidat.html",
+   "old": "Ziraat odası çiftçinin dostu değil, tahsildarı oldu | Çukurova Defteri",
+   "neu": "Ziraat odası çiftçinin dostu değil, tahsildarı oldu",
+   "lenOld": 70,
+   "lenNew": 51,
+   "droppedSuffix": true,
+   "tightened": false
+  },
+  {
+   "page": "/yazi/2026-11-23-kose-misir-fiyat-farki.html",
+   "old": "Mısır aynı gün 9,89 lira da etti, 15,56 lira da | Çukurova Defteri",
+   "neu": "Mısır aynı gün 9,89 lira da etti, 15,56 lira da",
+   "lenOld": 66,
+   "lenNew": 47,
+   "droppedSuffix": true,
+   "tightened": false
+  },
+  {
+   "page": "/yazi/2026-11-24-adana-yer-fistigi-hasat-camur.html",
+   "old": "Adana'da yer fıstığı çamurda: ürünün yüzde 20'si toplanabiliyor | Çukurova Defteri",
+   "neu": "Adana'da yer fıstığı çamurda: yüzde 20'si toplanabiliyor",
+   "lenOld": 82,
+   "lenNew": 56,
+   "droppedSuffix": false,
+   "tightened": true
+  },
+  {
+   "page": "/yazi/2026-11-24-anamur-muz-kesim-cagrisi.html",
+   "old": "Anamur'da muz için çağrı: kilosu 40 liraya inmesin, kesimi durdurun | Çukurova Defteri",
+   "neu": "Anamur'da muz: kilosu 40 liraya inmesin, kesimi durdurun",
+   "lenOld": 86,
+   "lenNew": 56,
+   "droppedSuffix": false,
+   "tightened": true
+  },
+  {
+   "page": "/yazi/2026-11-24-arastirma-pestisit-dunya-azaltma-turkiye.html",
+   "old": "Dünya pestisiti nasıl azaltıyor, Türkiye bu yolun neresinde? | Çukurova Defteri",
+   "neu": "Dünya pestisiti nasıl azaltıyor, Türkiye bu yolun neresinde?",
+   "lenOld": 79,
+   "lenNew": 60,
+   "droppedSuffix": true,
+   "tightened": false
+  },
+  {
+   "page": "/yazi/2026-11-24-arastirma-pestisit-kalinti-analizi-kooperatif.html",
+   "old": "Kalıntı analizi kimin işi? Numune fiyatı, laboratuvar sayısı | Çukurova Defteri",
+   "neu": "Kalıntı analizi kimin işi? Numune fiyatı, laboratuvar sayısı",
+   "lenOld": 79,
+   "lenNew": 60,
+   "droppedSuffix": true,
+   "tightened": false
+  },
+  {
+   "page": "/yazi/2026-11-24-b-recete-kayit-sart.html",
+   "old": "B-Reçete ile ilaç almak için artık Bakanlık kaydı şart | Çukurova Defteri",
+   "neu": "B-Reçete ile ilaç almak için artık Bakanlık kaydı şart",
+   "lenOld": 73,
+   "lenNew": 54,
+   "droppedSuffix": true,
+   "tightened": false
+  },
+  {
+   "page": "/yazi/2026-11-24-dunya-ab-gubre-ortakligi.html",
+   "old": "AB gübre için çiftçiyi ve üreticiyi aynı masaya oturttu | Çukurova Defteri",
+   "neu": "AB gübre için çiftçiyi ve üreticiyi aynı masaya oturttu",
+   "lenOld": 74,
+   "lenNew": 55,
+   "droppedSuffix": true,
+   "tightened": false
+  },
+  {
+   "page": "/yazi/2026-11-24-dunya-ab-turkiye-tarim-gida-ticareti.html",
+   "old": "AB'nin Türkiye'ye tarım ve gıda satışı dokuz ayda yüzde 9 arttı | Çukurova Defteri",
+   "neu": "AB'nin Türkiye'ye tarım ve gıda satışı 9 ayda yüzde 9 arttı",
+   "lenOld": 82,
+   "lenNew": 59,
+   "droppedSuffix": false,
+   "tightened": true
+  },
+  {
+   "page": "/yazi/2026-11-24-dunya-abd-111-portakal-hlb-denemesi.html",
+   "old": "ABD'de 111 portakal çeşidi HLB'ye karşı aynı bahçede sınanacak | Çukurova Defteri",
+   "neu": "ABD'de 111 portakal çeşidi HLB'ye aynı bahçede sınanacak",
+   "lenOld": 81,
+   "lenNew": 56,
+   "droppedSuffix": false,
+   "tightened": true
+  },
+  {
+   "page": "/yazi/2026-11-24-dunya-abd-kisir-sinek-tesisi.html",
+   "old": "ABD haftada 300 milyon kısır sinek üretecek tesis kuruyor | Çukurova Defteri",
+   "neu": "ABD haftada 300 milyon kısır sinek üretecek tesis kuruyor",
+   "lenOld": 76,
+   "lenNew": 57,
+   "droppedSuffix": true,
+   "tightened": false
+  },
+  {
+   "page": "/yazi/2026-11-24-dunya-arjantin-hlb-entegre-mucadele.html",
+   "old": "Arjantin'de entegre mücadele HLB taşıyan böceği yüzde 56 azalttı | Çukurova Defteri",
+   "neu": "Arjantin'de entegre mücadele HLB böceğini yüzde 56 azalttı",
+   "lenOld": 83,
+   "lenNew": 58,
+   "droppedSuffix": false,
+   "tightened": true
+  },
+  {
+   "page": "/yazi/2026-11-24-dunya-arjantin-mastitis-antibiyotik.html",
+   "old": "Arjantin'de mastitis: kültür testi antibiyotiği yarıya indirebiliyor | Çukurova Defteri",
+   "neu": "Arjantin'de mastitis: kültürle antibiyotik yarıya inebilir",
+   "lenOld": 87,
+   "lenNew": 58,
+   "droppedSuffix": false,
+   "tightened": true
+  },
+  {
+   "page": "/yazi/2026-11-24-dunya-arjantin-misir-azot-ure-kaybi.html",
+   "old": "Arjantin'de altı sezonluk mısır denemesi: azot kârı artırdı | Çukurova Defteri",
+   "neu": "Arjantin'de altı sezonluk mısır denemesi: azot kârı artırdı",
+   "lenOld": 78,
+   "lenNew": 59,
+   "droppedSuffix": true,
+   "tightened": false
+  },
+  {
+   "page": "/yazi/2026-11-24-dunya-arjantin-sera-nem-yonetimi.html",
+   "old": "Arjantin'den sera önerisi: ilaçtan önce havalandırma ve drenaj | Çukurova Defteri",
+   "neu": "Arjantin'den sera önerisi: ilaçtan önce havalandırma, drenaj",
+   "lenOld": 81,
+   "lenNew": 60,
+   "droppedSuffix": false,
+   "tightened": true
+  },
+  {
+   "page": "/yazi/2026-11-24-dunya-brezilya-conab-kasim-hasat.html",
+   "old": "Brezilya'da hasat tahmini 366,1 milyon ton | Çukurova Defteri",
+   "neu": "Brezilya'da hasat tahmini 366,1 milyon ton",
+   "lenOld": 61,
+   "lenNew": 42,
+   "droppedSuffix": true,
+   "tightened": false
+  },
+  {
+   "page": "/yazi/2026-11-24-dunya-cin-casde-kasim.html",
+   "old": "Çin'in kasım arz ve talep tahmini: soya ithalatı yukarı çekildi | Çukurova Defteri",
+   "neu": "Çin'in kasım arz-talep tahmini: soya ithalatı yukarı çekildi",
+   "lenOld": 82,
+   "lenNew": 60,
+   "droppedSuffix": false,
+   "tightened": true
+  },
+  {
+   "page": "/yazi/2026-11-24-dunya-cin-ekim-pamuk-soya-ithalati.html",
+   "old": "Çin'in ekim ayı pamuk ithalatı yüzde 30 geriledi | Çukurova Defteri",
+   "neu": "Çin'in ekim ayı pamuk ithalatı yüzde 30 geriledi",
+   "lenOld": 67,
+   "lenNew": 48,
+   "droppedSuffix": true,
+   "tightened": false
+  },
+  {
+   "page": "/yazi/2026-11-24-dunya-cin-kislik-bugday-ekimi.html",
+   "old": "Çin'de kışlık buğday ekimi yüzde 95'i geçti | Çukurova Defteri",
+   "neu": "Çin'de kışlık buğday ekimi yüzde 95'i geçti",
+   "lenOld": 62,
+   "lenNew": 43,
+   "droppedSuffix": true,
+   "tightened": false
+  },
+  {
+   "page": "/yazi/2026-11-24-dunya-cin-sut-uretimi-2027.html",
+   "old": "ABD Tarım Bakanlığının Pekin ofisi: Çin'de inek sayısı azalıyor | Çukurova Defteri",
+   "neu": "ABD'nin Pekin ofisi: Çin'de inek sayısı azalıyor",
+   "lenOld": 82,
+   "lenNew": 48,
+   "droppedSuffix": false,
+   "tightened": true
+  },
+  {
+   "page": "/yazi/2026-11-24-dunya-cin-yapay-zeka-islah.html",
+   "old": "Çin tohum ıslahında yapay zekâya yükleniyor | Çukurova Defteri",
+   "neu": "Çin tohum ıslahında yapay zekâya yükleniyor",
+   "lenOld": 62,
+   "lenNew": 43,
+   "droppedSuffix": true,
+   "tightened": false
+  },
+  {
+   "page": "/yazi/2026-11-24-dunya-efsa-alternaria-toksin.html",
+   "old": "Alternaria küfünün beş toksini DNA'ya zarar verebiliyor | Çukurova Defteri",
+   "neu": "Alternaria küfünün beş toksini DNA'ya zarar verebiliyor",
+   "lenOld": 74,
+   "lenNew": 55,
+   "droppedSuffix": true,
+   "tightened": false
+  },
+  {
+   "page": "/yazi/2026-11-24-dunya-fao-food-outlook-kasim.html",
+   "old": "FAO: Türkiye'de zeytinyağı üretimi 400 bin tona çıkabilir | Çukurova Defteri",
+   "neu": "FAO: Türkiye'de zeytinyağı üretimi 400 bin tona çıkabilir",
+   "lenOld": 76,
+   "lenNew": 57,
+   "droppedSuffix": true,
+   "tightened": false
+  },
+  {
+   "page": "/yazi/2026-11-24-dunya-igc-kasim-hububat.html",
+   "old": "Hububat Konseyi: buğday ve mısır fiyat endeksleri yüzde 7 geriledi | Çukurova Defteri",
+   "neu": "Hububat Konseyi: buğday ve mısır endeksleri yüzde 7 geriledi",
+   "lenOld": 85,
+   "lenNew": 60,
+   "droppedSuffix": false,
+   "tightened": true
+  },
+  {
+   "page": "/yazi/2026-11-24-dunya-inrae-mandalina-kahve-yaprakbiti.html",
+   "old": "Mandalina kabuğu yağı ile kahve özü yaprakbitini uzaklaştırıyor | Çukurova Defteri",
+   "neu": "Mandalina kabuğu yağı ve kahve özü yaprakbitini uzaklaştırır",
+   "lenOld": 82,
+   "lenNew": 60,
+   "droppedSuffix": false,
+   "tightened": true
+  },
+  {
+   "page": "/yazi/2026-11-24-dunya-jrc-mars-kislik-ekim-turkiye.html",
+   "old": "AB bülteni: kışlık ekim iyi başladı, Türkiye'nin batısında ıslak hava aksatıyor | Çukurova Defteri",
+   "neu": "AB bülteni: kışlık ekim iyi, batıda ıslak hava aksatıyor",
+   "lenOld": 98,
+   "lenNew": 56,
+   "droppedSuffix": false,
+   "tightened": true
+  },
+  {
+   "page": "/yazi/2026-11-24-dunya-usda-turkiye-pamuk-tahmini.html",
+   "old": "ABD Tarım Bakanlığı Türkiye'nin pamuk tahminini düşürdü | Çukurova Defteri",
+   "neu": "ABD Tarım Bakanlığı Türkiye'nin pamuk tahminini düşürdü",
+   "lenOld": 74,
+   "lenNew": 55,
+   "droppedSuffix": true,
+   "tightened": false
+  },
+  {
+   "page": "/yazi/2026-11-24-ekim-yagisi-cukurova-66-yil.html",
+   "old": "Ekimde Mersin'e normalin beş katından fazla yağmur düştü | Çukurova Defteri",
+   "neu": "Ekimde Mersin'e normalin beş katından fazla yağmur düştü",
+   "lenOld": 75,
+   "lenNew": 56,
+   "droppedSuffix": true,
+   "tightened": false
+  },
+  {
+   "page": "/yazi/2026-11-24-girdi-fiyati-yuzde-32-turuncgil-yuzde-58-dustu.html",
+   "old": "Çiftçinin girdi maliyeti bir yılda yüzde 32 arttı | Çukurova Defteri",
+   "neu": "Çiftçinin girdi maliyeti bir yılda yüzde 32 arttı",
+   "lenOld": 68,
+   "lenNew": 49,
+   "droppedSuffix": true,
+   "tightened": false
+  },
+  {
+   "page": "/yazi/2026-11-24-hayvancilik-destek-basvuru-1-aralik.html",
+   "old": "Buzağı, malak, kuzu, oğlak desteğinde son gün 1 Aralık | Çukurova Defteri",
+   "neu": "Buzağı, malak, kuzu, oğlak desteğinde son gün 1 Aralık",
+   "lenOld": 73,
+   "lenNew": 54,
+   "droppedSuffix": true,
+   "tightened": false
+  },
+  {
+   "page": "/yazi/2026-11-24-hayvancilik-destek-teblig-degisikligi.html",
+   "old": "Hayvancılık desteklerinde kurallar değişti | Çukurova Defteri",
+   "neu": "Hayvancılık desteklerinde kurallar değişti",
+   "lenOld": 61,
+   "lenNew": 42,
+   "droppedSuffix": true,
+   "tightened": false
+  },
+  {
+   "page": "/yazi/2026-11-24-hayvancilikta-yapay-zeka.html",
+   "old": "Hayvancılıkta yapay zekâ: sürü sağlığını izleyen sistemler | Çukurova Defteri",
+   "neu": "Hayvancılıkta yapay zekâ: sürü sağlığını izleyen sistemler",
+   "lenOld": 77,
+   "lenNew": 58,
+   "droppedSuffix": true,
+   "tightened": false
+  },
+  {
+   "page": "/yazi/2026-11-24-isikla-yabanci-ot.html",
+   "old": "Yabancı ota ilaç değil ışık: sebze tarlasında 16 saat çalışan robot | Çukurova Defteri",
+   "neu": "Yabancı ota ilaç değil ışık: 16 saat çalışan tarla robotu",
+   "lenOld": 86,
+   "lenNew": 57,
+   "droppedSuffix": false,
+   "tightened": true
+  },
+  {
+   "page": "/yazi/2026-11-24-kirsalda-bereket-kucukbas-5-grup.html",
+   "old": "Kırsalda Bereket küçükbaş projesinde 5. grup açıklandı | Çukurova Defteri",
+   "neu": "Kırsalda Bereket küçükbaş projesinde 5. grup açıklandı",
+   "lenOld": 73,
+   "lenNew": 54,
+   "droppedSuffix": true,
+   "tightened": false
+  },
+  {
+   "page": "/yazi/2026-11-24-mersin-meyve-sinegi-dijital-tuzak.html",
+   "old": "Mersin'de narenciye bahçesine dijital tuzak | Çukurova Defteri",
+   "neu": "Mersin'de narenciye bahçesine dijital tuzak",
+   "lenOld": 62,
+   "lenNew": 43,
+   "droppedSuffix": true,
+   "tightened": false
+  },
+  {
+   "page": "/yazi/2026-11-24-meyve-hasat-robotu.html",
+   "old": "Meyve hasadında içi boş kol: sapı kesiyor, meyveyi kasaya kaydırıyor | Çukurova Defteri",
+   "neu": "Meyve hasat kolu: sapı kesiyor, meyveyi kasaya kaydırıyor",
+   "lenOld": 87,
+   "lenNew": 57,
+   "droppedSuffix": false,
+   "tightened": true
+  },
+  {
+   "page": "/yazi/2026-11-24-mgm-kuvvetli-saganak-adana-osmaniye-hatay.html",
+   "old": "Adana, Osmaniye ve Hatay'ın kuzeyine kuvvetli sağanak uyarısı | Çukurova Defteri",
+   "neu": "Adana, Osmaniye ve Hatay kuzeyine kuvvetli sağanak uyarısı",
+   "lenOld": 80,
+   "lenNew": 58,
+   "droppedSuffix": false,
+   "tightened": true
+  },
+  {
+   "page": "/yazi/2026-11-24-mustahsil-makbuzu-tescil.html",
+   "old": "Makbuz borsada tescil edilirse müstahsil kesintisi yarıya iniyor | Çukurova Defteri",
+   "neu": "Borsada tescilli makbuzda müstahsil kesintisi yarıya iniyor",
+   "lenOld": 83,
+   "lenNew": 59,
+   "droppedSuffix": false,
+   "tightened": true
+  },
+  {
+   "page": "/yazi/2026-11-24-narenciye-ihracat-destegi-2500.html",
+   "old": "Limon ve mandalina ihracatına ton başına 2 bin 500 lira destek | Çukurova Defteri",
+   "neu": "Limon ve mandalina ihracatına ton başına 2.500 lira destek",
+   "lenOld": 81,
+   "lenNew": 58,
+   "droppedSuffix": false,
+   "tightened": true
+  },
+  {
+   "page": "/yazi/2026-11-24-osmaniye-biyoteknik-aski-aycicegi-on-talep.html",
+   "old": "Osmaniye'de biyoteknik mücadele desteği listeleri askıda | Çukurova Defteri",
+   "neu": "Osmaniye'de biyoteknik mücadele desteği listeleri askıda",
+   "lenOld": 75,
+   "lenNew": 56,
+   "droppedSuffix": true,
+   "tightened": false
+  },
+  {
+   "page": "/yazi/2026-11-24-osmaniye-yer-fistigi-tohumluk-vergi-talebi.html",
+   "old": "Osmaniye'de yer fıstığı rekoltesi yüzde 30 düştü | Çukurova Defteri",
+   "neu": "Osmaniye'de yer fıstığı rekoltesi yüzde 30 düştü",
+   "lenOld": 67,
+   "lenNew": 48,
+   "droppedSuffix": true,
+   "tightened": false
+  },
+  {
+   "page": "/yazi/2026-11-24-otomatik-sagim.html",
+   "old": "Tarsus'ta bir sağım robotu kaç ineğe yeter? | Çukurova Defteri",
+   "neu": "Tarsus'ta bir sağım robotu kaç ineğe yeter?",
+   "lenOld": 62,
+   "lenNew": 43,
+   "droppedSuffix": true,
+   "tightened": false
+  },
+  {
+   "page": "/yazi/2026-11-24-pestisit-kalinti-dunya-standardi.html",
+   "old": "Pestisit kalıntısı: Türk ürünü AB sınırında neden takılıyor? | Çukurova Defteri",
+   "neu": "Pestisit kalıntısı: Türk ürünü AB sınırında neden takılıyor?",
+   "lenOld": 79,
+   "lenNew": 60,
+   "droppedSuffix": true,
+   "tightened": false
+  },
+  {
+   "page": "/yazi/2026-11-24-tardip-ortak-makine-parki-hibesi.html",
+   "old": "Kooperatif makine parkı hibesi: yüzde 90 destek, son gün 23 Aralık | Çukurova Defteri",
+   "neu": "Makine parkı hibesi: yüzde 90 destek, son gün 23 Aralık",
+   "lenOld": 85,
+   "lenNew": 55,
+   "droppedSuffix": false,
+   "tightened": true
+  },
+  {
+   "page": "/yazi/2026-11-24-tarim-butcesi-25-kasim-komisyon.html",
+   "old": "Tarım bütçesi 25 Kasım'da Meclis komisyonunda | Çukurova Defteri",
+   "neu": "Tarım bütçesi 25 Kasım'da Meclis komisyonunda",
+   "lenOld": 64,
+   "lenNew": 45,
+   "droppedSuffix": true,
+   "tightened": false
+  },
+  {
+   "page": "/yazi/2026-11-24-tarim-dronlari.html",
+   "old": "Tarım dronları: Türkiye'de kurallar ne, hangi üründe işe yarar? | Çukurova Defteri",
+   "neu": "Tarım dronları: Türkiye'de kural ne, hangi üründe işe yarar?",
+   "lenOld": 82,
+   "lenNew": 60,
+   "droppedSuffix": false,
+   "tightened": true
+  },
+  {
+   "page": "/yazi/2026-11-24-tbmm-tarimsal-borc-yapilandirma-teklifi.html",
+   "old": "Meclis'te teklif: çiftçi borcu hasat dönemine göre yapılandırılsın | Çukurova Defteri",
+   "neu": "Meclis: çiftçi borcu hasat dönemine göre yapılandırılsın",
+   "lenOld": 85,
+   "lenNew": 56,
+   "droppedSuffix": false,
+   "tightened": true
+  },
+  {
+   "page": "/yazi/2026-11-24-temel-destek-367-lira.html",
+   "old": "2026 temel desteği dekar başına 367 lira üzerinden hesaplanıyor | Çukurova Defteri",
+   "neu": "2026 temel destek dekar başına 367 liradan hesaplanıyor",
+   "lenOld": 82,
+   "lenNew": 55,
+   "droppedSuffix": false,
+   "tightened": true
+  },
+  {
+   "page": "/yazi/2026-11-24-vuk-598-mustahsil-bilgi-fisi.html",
+   "old": "Müstahsil makbuzunda yazar kasa fişi dönemi kapanıyor | Çukurova Defteri",
+   "neu": "Müstahsil makbuzunda yazar kasa fişi dönemi kapanıyor",
+   "lenOld": 72,
+   "lenNew": 53,
+   "droppedSuffix": true,
+   "tightened": false
+  },
+  {
+   "page": "/yazi/2026-11-24-yeniden-degerleme-orani-2783.html",
+   "old": "2026 yeniden değerleme oranı yüzde 27,83 oldu | Çukurova Defteri",
+   "neu": "2026 yeniden değerleme oranı yüzde 27,83 oldu",
+   "lenOld": 64,
+   "lenNew": 45,
+   "droppedSuffix": true,
+   "tightened": false
+  },
+  {
+   "page": "/yazi/2026-11-25-akilli-tarla-nokta-ilaclama.html",
+   "old": "Nokta ilaçlama: kamera yabancı otu görünce ilaç ne kadar azalıyor? | Çukurova Defteri",
+   "neu": "Nokta ilaçlama: kamera otu görünce ilaç ne kadar azalıyor?",
+   "lenOld": 85,
+   "lenNew": 58,
+   "droppedSuffix": false,
+   "tightened": true
+  },
+  {
+   "page": "/yazi/2026-11-25-arastirma-pestisit-ambalaj-ve-su.html",
+   "old": "Boş ilaç kutusu nereye gidiyor? Çukurova'da suda pestisit izleme | Çukurova Defteri",
+   "neu": "Boş ilaç kutusu nereye gider? Çukurova'da suda pestisit izi",
+   "lenOld": 83,
+   "lenNew": 59,
+   "droppedSuffix": false,
+   "tightened": true
+  },
+  {
+   "page": "/yazi/2026-11-25-cig-sut-birlikler-kendi-fiyatini-belirliyor.html",
+   "old": "Çiğ süt fiyatı yedi aydır 24,30 lirada: birlikler fiyat açıklıyor | Çukurova Defteri",
+   "neu": "Çiğ süt yedi aydır 24,30 lira, birlikler fiyat açıklıyor",
+   "lenOld": 84,
+   "lenNew": 56,
+   "droppedSuffix": false,
+   "tightened": true
+  },
+  {
+   "page": "/yazi/2026-11-25-dunya-ab-koyun-kece-cicegi-yunanistan-bulgaristan.html",
+   "old": "Koyun ve keçi çiçeği önlemleri Yunanistan ve Bulgaristan'da uzatıldı | Çukurova Defteri",
+   "neu": "Koyun-keçi çiçeği önlemi Yunanistan ve Bulgaristan'da uzadı",
+   "lenOld": 87,
+   "lenNew": 59,
+   "droppedSuffix": false,
+   "tightened": true
+  },
+  {
+   "page": "/yazi/2026-11-25-dunya-cin-ekim-sigir-eti-ithalati.html",
+   "old": "Çin'in sığır eti ithalatı ekimde yüzde 64,5 düştü | Çukurova Defteri",
+   "neu": "Çin'in sığır eti ithalatı ekimde yüzde 64,5 düştü",
+   "lenOld": 68,
+   "lenNew": 49,
+   "droppedSuffix": true,
+   "tightened": false
+  },
+  {
+   "page": "/yazi/2026-11-25-dunya-fao-cop31-iklim-finansmani.html",
+   "old": "FAO: tarım ve gıdaya giden iklim finansmanı 2024'te yüzde 10 azaldı | Çukurova Defteri",
+   "neu": "FAO: tarım ve gıda iklim finansmanı 2024'te yüzde 10 azaldı",
+   "lenOld": 86,
+   "lenNew": 59,
+   "droppedSuffix": false,
+   "tightened": true
+  },
+  {
+   "page": "/yazi/2026-11-25-dunya-gdt-17-kasim-sut-urunleri.html",
+   "old": "Küresel süt ürünleri açık artırmasında endeks değişmedi | Çukurova Defteri",
+   "neu": "Küresel süt ürünleri açık artırmasında endeks değişmedi",
+   "lenOld": 74,
+   "lenNew": 55,
+   "droppedSuffix": true,
+   "tightened": false
+  },
+  {
+   "page": "/yazi/2026-11-25-dunya-ingiltere-gen-duzenlemeli-bugday.html",
+   "old": "İngiltere'de gen düzenlemeli buğday çiftçi tarlasına yaklaştı | Çukurova Defteri",
+   "neu": "İngiltere'de gen düzenlemeli buğday çiftçi tarlasına yakın",
+   "lenOld": 80,
+   "lenNew": 58,
+   "droppedSuffix": false,
+   "tightened": true
+  },
+  {
+   "page": "/yazi/2026-11-25-dunya-kenya-guz-tirtili-erken-uyari.html",
+   "old": "Kenya'da mısıra güz tırtılı için 7-10 gün önceden uyarı | Çukurova Defteri",
+   "neu": "Kenya'da mısıra güz tırtılı için 7-10 gün önceden uyarı",
+   "lenOld": 74,
+   "lenNew": 55,
+   "droppedSuffix": true,
+   "tightened": false
+  },
+  {
+   "page": "/yazi/2026-11-25-dunya-midilli-sap-yunanistan-destek.html",
+   "old": "Midilli'de şap hastalığı sürüyor: odak sayısı 214'e çıktı | Çukurova Defteri",
+   "neu": "Midilli'de şap hastalığı sürüyor: odak sayısı 214'e çıktı",
+   "lenOld": 76,
+   "lenNew": 57,
+   "droppedSuffix": true,
+   "tightened": false
+  },
+  {
+   "page": "/yazi/2026-11-25-dunya-rusya-bugday-ihracat-tahminleri.html",
+   "old": "Rusya'nın buğday ihracatı tahmini aşağı çekildi | Çukurova Defteri",
+   "neu": "Rusya'nın buğday ihracatı tahmini aşağı çekildi",
+   "lenOld": 66,
+   "lenNew": 47,
+   "droppedSuffix": true,
+   "tightened": false
+  },
+  {
+   "page": "/yazi/2026-11-25-dunya-woah-kus-gribi-uyarisi.html",
+   "old": "Dünya Hayvan Sağlığı Örgütü kuş gribi için uyardı | Çukurova Defteri",
+   "neu": "Dünya Hayvan Sağlığı Örgütü kuş gribi için uyardı",
+   "lenOld": 68,
+   "lenNew": 49,
+   "droppedSuffix": true,
+   "tightened": false
+  },
+  {
+   "page": "/yazi/2026-11-25-dunyadan-ab-hayvancilik-stratejisi.html",
+   "old": "AB tarım bakanları hayvancılık stratejisine destek verdi, şart koştu | Çukurova Defteri",
+   "neu": "AB, hayvancılık stratejisine destek verdi, şart koştu",
+   "lenOld": 87,
+   "lenNew": 53,
+   "droppedSuffix": false,
+   "tightened": true
+  },
+  {
+   "page": "/yazi/2026-11-25-ekim-planlamasi-pazar-sorunu.html",
+   "old": "Tarımın en büyük planlama hatası: pazar belli olmadan ekim yapılıyor | Çukurova Defteri",
+   "neu": "Planlama hatası: pazar belli olmadan ekim yapılıyor",
+   "lenOld": 87,
+   "lenNew": 51,
+   "droppedSuffix": false,
+   "tightened": true
+  },
+  {
+   "page": "/yazi/2026-11-25-hassas-sulama.html",
+   "old": "Hassas sulama pamukta ve narenciyede suyu nerede keser? | Çukurova Defteri",
+   "neu": "Hassas sulama pamukta ve narenciyede suyu nerede keser?",
+   "lenOld": 74,
+   "lenNew": 55,
+   "droppedSuffix": true,
+   "tightened": false
+  },
+  {
+   "page": "/yazi/2026-11-25-narenciye-ureticisinin-sesi.html",
+   "old": "Narenciye üreticisinin desteğe ihtiyacı var. Sesimiz duyulsun! | Çukurova Defteri",
+   "neu": "Narenciye üreticisinin destek ihtiyacı var, sesimiz duyulsun",
+   "lenOld": 81,
+   "lenNew": 60,
+   "droppedSuffix": false,
+   "tightened": true
+  },
+  {
+   "page": "/yazi/2026-11-25-otomatik-dumenleme.html",
+   "old": "Çukurova'da otomatik dümenleme: tasarruf önce tarlada ölçülmeli | Çukurova Defteri",
+   "neu": "Çukurova'da otomatik dümenleme: tasarruf tarlada ölçülmeli",
+   "lenOld": 82,
+   "lenNew": 58,
+   "droppedSuffix": false,
+   "tightened": true
+  },
+  {
+   "page": "/yazi/2026-11-25-tarim-butcesi-2027-komisyon-sunumu.html",
+   "old": "Bakan Yumaklı: 2027'de tarıma 1 trilyon 305 milyar lira ayrılacak | Çukurova Defteri",
+   "neu": "Yumaklı: 2027'de tarıma 1 trilyon 305 milyar lira ayrılacak",
+   "lenOld": 84,
+   "lenNew": 59,
+   "droppedSuffix": false,
+   "tightened": true
+  },
+  {
+   "page": "/yazi/2026-11-25-yuregir-ziraat-odasi-kredi-borcu-erteleme.html",
+   "old": "Yüreğir Ziraat Odası: Ziraat Bankası borçları faizsiz ertelensin | Çukurova Defteri",
+   "neu": "Yüreğir Ziraat Odası: banka borcu faizsiz ertelensin",
+   "lenOld": 83,
+   "lenNew": 52,
+   "droppedSuffix": false,
+   "tightened": true
+  },
+  {
+   "page": "/yazi/2026-11-26-adana-kkyp-17-etap-sozlesme-30-kasim.html",
+   "old": "Kırsal Kalkınma 17. etap: sözleşme süresi 30 Kasım'da sona erdi | Çukurova Defteri",
+   "neu": "Kırsal Kalkınma 17. etap: sözleşme 30 Kasım'da sona erdi",
+   "lenOld": 82,
+   "lenNew": 56,
+   "droppedSuffix": false,
+   "tightened": true
+  },
+  {
+   "page": "/yazi/2026-11-26-akilli-tarla-menemen-embriyo-transfer-ciftligi.html",
+   "old": "İzmir'de 2.200 sağmal kapasiteli damızlık çiftliği yatırımı başladı | Çukurova Defteri",
+   "neu": "İzmir'de 2.200 sağmal damızlık çiftliği yatırımı başladı",
+   "lenOld": 86,
+   "lenNew": 56,
+   "droppedSuffix": false,
+   "tightened": true
+  },
+  {
+   "page": "/yazi/2026-11-26-cks-kaydi-2027-son-basvuru.html",
+   "old": "ÇKS kaydı nasıl yapılır? 2027 başvurusu 31 Aralık'ta bitiyor | Çukurova Defteri",
+   "neu": "ÇKS kaydı nasıl yapılır? 2027 başvurusu 31 Aralık'ta bitiyor",
+   "lenOld": 79,
+   "lenNew": 60,
+   "droppedSuffix": true,
+   "tightened": false
+  },
+  {
+   "page": "/yazi/2026-11-26-dunya-hong-kong-kus-gribi-ithalat.html",
+   "old": "Hong Kong, üç Avrupa ülkesinin bazı bölgelerinden kanatlı almayı durdurdu | Çukurova Defteri",
+   "neu": "Hong Kong 3 Avrupa ülkesinin bazı bölgelerine kanatlı yasağı",
+   "lenOld": 92,
+   "lenNew": 60,
+   "droppedSuffix": false,
+   "tightened": true
+  },
+  {
+   "page": "/yazi/2026-11-26-dunya-oecd-turkiye-tarim-politikasi-raporu.html",
+   "old": "OECD, Türkiye'nin 2024 sonrası tarım politikasına kapsamlı reform dedi | Çukurova Defteri",
+   "neu": "OECD Türkiye'nin 2024 sonrası tarım politikasına reform dedi",
+   "lenOld": 89,
+   "lenNew": 60,
+   "droppedSuffix": false,
+   "tightened": true
+  },
+  {
+   "page": "/yazi/2026-11-26-dunya-wfp-uc-bogaz-tahil.html",
+   "old": "İstanbul Boğazı'ndan geçen buğday ve mısır gemisi yüzde 63 azaldı | Çukurova Defteri",
+   "neu": "İstanbul Boğazı'ndan buğday-mısır gemisi yüzde 63 azaldı",
+   "lenOld": 84,
+   "lenNew": 56,
+   "droppedSuffix": false,
+   "tightened": true
+  },
+  {
+   "page": "/yazi/2026-11-26-ekim-bulteni-yaygin-kuraklik-yok.html",
+   "old": "Bakanlık ekim bülteni: yaygın tarımsal kuraklık görülmedi | Çukurova Defteri",
+   "neu": "Bakanlık ekim bülteni: yaygın tarımsal kuraklık görülmedi",
+   "lenOld": 76,
+   "lenNew": 57,
+   "droppedSuffix": true,
+   "tightened": false
+  },
+  {
+   "page": "/yazi/2026-11-26-mazot-gubre-temel-destek-odeme.html",
+   "old": "Mazot ve gübre desteği nasıl alınır, ödeme ne zaman yatar? | Çukurova Defteri",
+   "neu": "Mazot ve gübre desteği nasıl alınır, ödeme ne zaman yatar?",
+   "lenOld": 77,
+   "lenNew": 58,
+   "droppedSuffix": true,
+   "tightened": false
+  },
+  {
+   "page": "/yazi/2026-11-26-sap-eskisehir-hayvan-pazari-aydin-karantina.html",
+   "old": "Eskişehir'de şap nedeniyle hayvan pazarı kapatıldı | Çukurova Defteri",
+   "neu": "Eskişehir'de şap nedeniyle hayvan pazarı kapatıldı",
+   "lenOld": 69,
+   "lenNew": 50,
+   "droppedSuffix": true,
+   "tightened": false
+  },
+  {
+   "page": "/yazi/2026-11-26-tarsim-sigortasi-basvurusu-nasil-yapilir.html",
+   "old": "TARSİM sigortası nasıl yaptırılır, prim desteği ne kadar? | Çukurova Defteri",
+   "neu": "TARSİM sigortası nasıl yaptırılır, prim desteği ne kadar?",
+   "lenOld": 76,
+   "lenNew": 57,
+   "droppedSuffix": true,
+   "tightened": false
+  },
+  {
+   "page": "/yazi/2026-11-26-tmo-urun-bedeli-ne-zaman-odenir.html",
+   "old": "TMO ürün bedeli ne zaman yatar, teslim nasıl yapılır? | Çukurova Defteri",
+   "neu": "TMO ürün bedeli ne zaman yatar, teslim nasıl yapılır?",
+   "lenOld": 72,
+   "lenNew": 53,
+   "droppedSuffix": true,
+   "tightened": false
+  },
+  {
+   "page": "/yazi/2026-11-26-yumakli-komisyon-tmo-odeme-kalinti-plani.html",
+   "old": "Bakan Yumaklı: TMO ürün bedelini 2027'de 21. günde ödeyecek | Çukurova Defteri",
+   "neu": "Bakan Yumaklı: TMO ürün bedelini 2027'de 21. günde ödeyecek",
+   "lenOld": 78,
+   "lenNew": 59,
+   "droppedSuffix": true,
+   "tightened": false
+  },
+  {
+   "page": "/yazi/2026-11-27-narenciye-dalda-kaldi.html",
+   "old": "Çukurova'da narenciye dalında kaldı, üretici yalnız bırakıldı | Çukurova Defteri",
+   "neu": "Çukurova'da narenciye dalında kaldı, üretici yalnız kaldı",
+   "lenOld": 80,
+   "lenNew": 57,
+   "droppedSuffix": false,
+   "tightened": true
+  },
+  {
+   "page": "/yazi/2026-11-27-tigem-dalaman-narenciye-satisi.html",
+   "old": "TİGEM Dalaman 2.730 ton narenciyeyi 1 Aralık'ta satışa çıkarıyor | Çukurova Defteri",
+   "neu": "TİGEM Dalaman 2.730 ton narenciye 1 Aralık'ta satışa çıkıyor",
+   "lenOld": 83,
+   "lenNew": 60,
+   "droppedSuffix": false,
+   "tightened": true
+  },
+  {
+   "page": "/yazi/2026-11-28-dunyadan-tahil-yem-ve-sut.html",
+   "old": "Karadeniz’de tahıl stokları birikiyor, küspe maliyeti öne çıkıyor | Çukurova Defteri",
+   "neu": "Karadeniz'de tahıl birikiyor, küspe maliyeti öne çıkıyor",
+   "lenOld": 84,
+   "lenNew": 56,
+   "droppedSuffix": false,
+   "tightened": true
+  },
+  {
+   "page": "/yazi/2026-11-28-turkiye-tarim-ve-hayvancilik-gundemi.html",
+   "old": "TİGEM çiğ süt ihalesi 2 Aralık’ta, tarım bütçesi komisyondan geçti | Çukurova Defteri",
+   "neu": "TİGEM çiğ süt ihalesi 2 Aralık'ta, bütçe komisyondan geçti",
+   "lenOld": 85,
+   "lenNew": 58,
+   "droppedSuffix": false,
+   "tightened": true
+  },
+  {
+   "page": "/yazi/2026-11-29-akilli-tarla-dronla-biyolojik-mucadele.html",
+   "old": "Dronla faydalı böcek salımı: ilacın yerine mi, elin yerine mi? | Çukurova Defteri",
+   "neu": "Dronla faydalı böcek salımı: ilacın mı, elin mi yerine?",
+   "lenOld": 81,
+   "lenNew": 55,
+   "droppedSuffix": false,
+   "tightened": true
+  },
+  {
+   "page": "/yazi/2026-11-29-akilli-tarla-dronla-haritalama.html",
+   "old": "İlaçlamadan önce: dronla haritalama ve bitki örtüsü ölçümü | Çukurova Defteri",
+   "neu": "İlaçlamadan önce: dronla haritalama ve bitki örtüsü ölçümü",
+   "lenOld": 77,
+   "lenNew": 58,
+   "droppedSuffix": true,
+   "tightened": false
+  },
+  {
+   "page": "/yazi/2026-11-29-akilli-tarla-goruntuden-bitki-hastaligi.html",
+   "old": "Telefon fotoğrafı bitki hastalığını ne kadar güvenilir tanır? | Çukurova Defteri",
+   "neu": "Telefon fotoğrafı bitki hastalığını ne kadar güvenilir tanır",
+   "lenOld": 80,
+   "lenNew": 60,
+   "droppedSuffix": false,
+   "tightened": true
+  },
+  {
+   "page": "/yazi/2026-11-29-akilli-tarla-kizginlik-tasmasi.html",
+   "old": "Kızgınlık tasması: alarmın doğruluğu ahırda nasıl ölçülür? | Çukurova Defteri",
+   "neu": "Kızgınlık tasması: alarmın doğruluğu ahırda nasıl ölçülür?",
+   "lenOld": 77,
+   "lenNew": 58,
+   "droppedSuffix": true,
+   "tightened": false
+  },
+  {
+   "page": "/yazi/2026-11-29-akilli-tarla-sera-iklim-denetimi.html",
+   "old": "Akıllı serada ilk adım: sensörden güvenilir iklim kararına | Çukurova Defteri",
+   "neu": "Akıllı serada ilk adım: sensörden güvenilir iklim kararına",
+   "lenOld": 77,
+   "lenNew": 58,
+   "droppedSuffix": true,
+   "tightened": false
+  },
+  {
+   "page": "/yazi/2026-11-29-arastirma-cuma-ortak-makine.html",
+   "old": "Bir traktör, on çiftçi: CUMA modeli makine borcunu azaltabilir mi? | Çukurova Defteri",
+   "neu": "Bir traktör, on çiftçi: CUMA makine borcunu düşürür mü?",
+   "lenOld": 85,
+   "lenNew": 55,
+   "droppedSuffix": false,
+   "tightened": true
+  },
+  {
+   "page": "/yazi/2026-11-29-arastirma-pestisit-narenciye-entegre-mucadele.html",
+   "old": "Narenciyede ilacı azaltmak: meyve sineği, unlu bit, kırmızı örümcek | Çukurova Defteri",
+   "neu": "Narenciyede az ilaç: meyve sineği, unlu bit, kırmızı örümcek",
+   "lenOld": 86,
+   "lenNew": 60,
+   "droppedSuffix": false,
+   "tightened": true
+  },
+  {
+   "page": "/yazi/2026-11-29-dunyadan-ab-butce-zirvesi-ortak-tarim-politikasi.html",
+   "old": "AB bütçe zirvesi anlaşmasız bitti, karar 17 Aralık'a kaldı | Çukurova Defteri",
+   "neu": "AB bütçe zirvesi anlaşmasız bitti, karar 17 Aralık'a kaldı",
+   "lenOld": 77,
+   "lenNew": 58,
+   "droppedSuffix": true,
+   "tightened": false
+  },
+  {
+   "page": "/yazi/2026-11-29-dunyadan-fao-suriye-sap-asisi.html",
+   "old": "FAO ve Belçika, Suriye'de 150 bin sığırı şapa karşı aşıladı | Çukurova Defteri",
+   "neu": "FAO ve Belçika, Suriye'de 150 bin sığırı şapa karşı aşıladı",
+   "lenOld": 78,
+   "lenNew": 59,
+   "droppedSuffix": true,
+   "tightened": false
+  },
+  {
+   "page": "/yazi/2026-11-29-dunyadan-fao-wfp-aclik-sicak-noktalari.html",
+   "old": "El Niño nedeniyle açlık riski taşıyan bölge sayısı 16'ya çıktı | Çukurova Defteri",
+   "neu": "El Niño ile açlık riski taşıyan bölge sayısı 16'ya çıktı",
+   "lenOld": 81,
+   "lenNew": 56,
+   "droppedSuffix": false,
+   "tightened": true
+  },
+  {
+   "page": "/yazi/2026-11-29-growtech-antalya-sera-teknolojileri-mersin-agropark.html",
+   "old": "Growtech Antalya 2026’da sera robotları ve gübre ne kazandırabilir? | Çukurova Defteri",
+   "neu": "Growtech 2026: sera robotları ve gübre ne kazandırabilir?",
+   "lenOld": 86,
+   "lenNew": 57,
+   "droppedSuffix": false,
+   "tightened": true
+  },
+  {
+   "page": "/yazi/2026-11-29-rusya-gecis-belgesi-kotasi-narenciye-sinirda.html",
+   "old": "Rusya geçiş belgesi kotası doldu: Mersin 5 bin ek belge istiyor | Çukurova Defteri",
+   "neu": "Rusya geçiş kotası doldu: Mersin 5 bin ek belge istiyor",
+   "lenOld": 82,
+   "lenNew": 55,
+   "droppedSuffix": false,
+   "tightened": true
+  },
+  {
+   "page": "/yazi/2026-11-29-tarsusta-nar-torbalama-denemesi.html",
+   "old": "Tarsus’ta narı güneş yanığından korumak: torba masrafını çıkarır mı? | Çukurova Defteri",
+   "neu": "Tarsus'ta nar torbalama: güneş yanığı masrafını çıkarır mı?",
+   "lenOld": 87,
+   "lenNew": 59,
+   "droppedSuffix": false,
+   "tightened": true
+  },
+  {
+   "page": "/yazi/2026-11-29-tzob-ciftci-borclari-yapilandirma-talebi.html",
+   "old": "TZOB çiftçi borçlarının yapılandırılmasını istedi | Çukurova Defteri",
+   "neu": "TZOB çiftçi borçlarının yapılandırılmasını istedi",
+   "lenOld": 68,
+   "lenNew": 49,
+   "droppedSuffix": true,
+   "tightened": false
+  },
+  {
+   "page": "/yazi/2026-11-29-yem-uretimi-30-milyon-tona-yaklasti.html",
+   "old": "Yem üretimi 30 milyon tona yaklaştı, ihracat 1 milyon tonu aştı | Çukurova Defteri",
+   "neu": "Yem üretimi 30 milyon tona yakın, ihracat 1 milyon tonu aştı",
+   "lenOld": 82,
+   "lenNew": 60,
+   "droppedSuffix": false,
+   "tightened": true
+  },
+  {
+   "page": "/yazi/2026-11-29-yumurta-uretimi-artti-ihracat-469-milyon-dolar.html",
+   "old": "Yumurta üretimi yüzde 20 arttı, ihracat 469 milyon dolara ulaştı | Çukurova Defteri",
+   "neu": "Yumurta üretimi yüzde 20 arttı, ihracat 469 milyon dolar",
+   "lenOld": 83,
+   "lenNew": 56,
+   "droppedSuffix": false,
+   "tightened": true
+  },
+  {
+   "page": "/yazi/2026-11-30-akilli-tarla-ahir-kamerasiyla-topallik.html",
+   "old": "Ahır kamerası topallığı nasıl fark eder, nerede yanılabilir? | Çukurova Defteri",
+   "neu": "Ahır kamerası topallığı nasıl fark eder, nerede yanılabilir?",
+   "lenOld": 79,
+   "lenNew": 60,
+   "droppedSuffix": true,
+   "tightened": false
+  },
+  {
+   "page": "/yazi/2026-11-30-arastirma-pestisit-bayi-ve-danisman.html",
+   "old": "İlacı satan reçeteyi de yazabilir mi? B-Reçete'nin ilk yılı | Çukurova Defteri",
+   "neu": "İlacı satan reçeteyi de yazabilir mi? B-Reçete'nin ilk yılı",
+   "lenOld": 78,
+   "lenNew": 59,
+   "droppedSuffix": true,
+   "tightened": false
+  },
+  {
+   "page": "/yazi/2026-11-30-bir-suru-olsun-kesin-hak-sahipleri-listesi.html",
+   "old": "“Bir Sürü Olsun” projesinde kesin liste açıklandı | Çukurova Defteri",
+   "neu": "“Bir Sürü Olsun” projesinde kesin liste açıklandı",
+   "lenOld": 68,
+   "lenNew": 49,
+   "droppedSuffix": true,
+   "tightened": false
+  },
+  {
+   "page": "/yazi/2026-11-30-dunyadan-abd-nogales-meksika-sigir-ithalat.html",
+   "old": "ABD, Meksika'dan sığır ithalatını Nogales'ten yeniden başlattı | Çukurova Defteri",
+   "neu": "ABD, Meksika'dan sığır ithalatını Nogales'ten yeniden açtı",
+   "lenOld": 81,
+   "lenNew": 58,
+   "droppedSuffix": false,
+   "tightened": true
+  },
+  {
+   "page": "/yazi/2026-11-30-dunyadan-fransa-iklim-riski-hayvancilik-bolgesel.html",
+   "old": "İklim riski hayvancılığı bölgeye ve türe göre farklı etkiliyor | Çukurova Defteri",
+   "neu": "İklim riski hayvancılığı bölge ve türe göre farklı etkiliyor",
+   "lenOld": 81,
+   "lenNew": 60,
+   "droppedSuffix": false,
+   "tightened": true
+  },
+  {
+   "page": "/yazi/2026-11-30-dunyadan-ingiltere-kus-gribi-kumes-kapatma.html",
+   "old": "İngiltere'de kuş gribi yayılıyor: sezonun vaka sayısı 18'e çıktı | Çukurova Defteri",
+   "neu": "İngiltere'de kuş gribi: sezonun vaka sayısı 18'e çıktı",
+   "lenOld": 83,
+   "lenNew": 54,
+   "droppedSuffix": false,
+   "tightened": true
+  },
+  {
+   "page": "/yazi/2026-11-30-osmaniye-yer-fistigi-panel-kayip-erkenci-cesit.html",
+   "old": "Osmaniye Valiliği: yer fıstığında kayıp yüzde 25 civarında | Çukurova Defteri",
+   "neu": "Osmaniye Valiliği: yer fıstığında kayıp yüzde 25 civarında",
+   "lenOld": 77,
+   "lenNew": 58,
+   "droppedSuffix": true,
+   "tightened": false
+  },
+  {
+   "page": "/yazi/2026-11-30-rehber-hayvancilik-destekleri-2026.html",
+   "old": "Hayvancılık destekleri 2026: şartlar, başvuru yeri ve son gün | Çukurova Defteri",
+   "neu": "Hayvancılık destekleri 2026: şartlar, başvuru yeri, son gün",
+   "lenOld": 80,
+   "lenNew": 59,
+   "droppedSuffix": false,
+   "tightened": true
+  },
+  {
+   "page": "/yazi/2026-11-30-rehber-mustahsil-makbuzu-nasil-kesilir.html",
+   "old": "Müstahsil makbuzu nasıl kesilir? Oranlar ve 2027 değişikliği | Çukurova Defteri",
+   "neu": "Müstahsil makbuzu nasıl kesilir? Oranlar ve 2027 değişikliği",
+   "lenOld": 79,
+   "lenNew": 60,
+   "droppedSuffix": true,
+   "tightened": false
+  },
+  {
+   "page": "/yazi/2026-11-30-target-projesi-tarim-gida-kredisi-ilk-cagri.html",
+   "old": "TARGET projesinde ilk çağrı önümüzdeki aylarda: 7 yıl vadeli kredi | Çukurova Defteri",
+   "neu": "TARGET'te ilk çağrı önümüzdeki aylarda: 7 yıl vadeli kredi",
+   "lenOld": 85,
+   "lenNew": 58,
+   "droppedSuffix": false,
+   "tightened": true
+  },
+  {
+   "page": "/yazi/2026-11-30-tmo-aralik-4-milyon-ton-hububat-satisi.html",
+   "old": "TMO aralıkta yaklaşık 4 milyon ton hububat satacak | Çukurova Defteri",
+   "neu": "TMO aralıkta yaklaşık 4 milyon ton hububat satacak",
+   "lenOld": 69,
+   "lenNew": 50,
+   "droppedSuffix": true,
+   "tightened": false
+  },
+  {
+   "page": "/yazi/2026-11-30-turkiye-misir-bitki-karantinasi-mutabakat.html",
+   "old": "Türkiye-Mısır bitki karantinası mutabakatı onaylandı | Çukurova Defteri",
+   "neu": "Türkiye-Mısır bitki karantinası mutabakatı onaylandı",
+   "lenOld": 71,
+   "lenNew": 52,
+   "droppedSuffix": true,
+   "tightened": false
+  },
+  {
+   "page": "/yazi/2026-12-01-adana-aralik-turuncgil-takvimi.html",
+   "old": "Narenciye bahçesinde aralık işleri ve dökülen meyvenin imhası | Çukurova Defteri",
+   "neu": "Narenciye bahçesinde aralık işi ve dökülen meyvenin imhası",
+   "lenOld": 80,
+   "lenNew": 58,
+   "droppedSuffix": false,
+   "tightened": true
+  },
+  {
+   "page": "/yazi/2026-12-01-akilli-tarla-narenciye-soguk-zincir.html",
+   "old": "Araç soğuk, peki portakal? Sensörle soğuk zincirin görünmeyen farkı | Çukurova Defteri",
+   "neu": "Araç soğuk, portakal? Sensörle soğuk zincirin gizli farkı",
+   "lenOld": 86,
+   "lenNew": 57,
+   "droppedSuffix": false,
+   "tightened": true
+  },
+  {
+   "page": "/yazi/2026-12-01-aym-tarim-arazisi-payli-mulkiyet-izin-iptal.html",
+   "old": "Anayasa Mahkemesi miras tarım arazisinde Bakanlık iznini iptal etti | Çukurova Defteri",
+   "neu": "AYM, miras tarım arazisinde Bakanlık iznini iptal etti",
+   "lenOld": 86,
+   "lenNew": 54,
+   "droppedSuffix": false,
+   "tightened": true
+  },
+  {
+   "page": "/yazi/2026-12-01-dunyadan-abd-mazot-destegi-urun-bazli-oran.html",
+   "old": "ABD'de çiftçiye mazot desteği: oranlar açıklandı | Çukurova Defteri",
+   "neu": "ABD'de çiftçiye mazot desteği: oranlar açıklandı",
+   "lenOld": 67,
+   "lenNew": 48,
+   "droppedSuffix": true,
+   "tightened": false
+  },
+  {
+   "page": "/yazi/2026-12-01-dunyadan-abd-yapay-zeka-nokta-ilaclama-sogan.html",
+   "old": "Yapay zekâlı nokta ilaçlama soğanda ot ilacını yüzde 60 azalttı | Çukurova Defteri",
+   "neu": "Nokta ilaçlama soğanda ot ilacını yüzde 60 azalttı",
+   "lenOld": 82,
+   "lenNew": 50,
+   "droppedSuffix": false,
+   "tightened": true
+  },
+  {
+   "page": "/yazi/2026-12-01-dunyadan-avrupa-shamonda-virusu-risk-degerlendirmesi.html",
+   "old": "Shamonda virüsünün yeni bölgelere yayılması kuvvetle muhtemel | Çukurova Defteri",
+   "neu": "Shamonda virüsünün yeni bölgelere yayılması çok muhtemel",
+   "lenOld": 80,
+   "lenNew": 56,
+   "droppedSuffix": false,
+   "tightened": true
+  },
+  {
+   "page": "/yazi/2026-12-01-dunyadan-cin-asean-serbest-ticaret-3-yururlukte.html",
+   "old": "Çin ile ASEAN'ın yenilenen serbest ticaret anlaşması yürürlükte | Çukurova Defteri",
+   "neu": "Çin-ASEAN yenilenen serbest ticaret anlaşması yürürlükte",
+   "lenOld": 82,
+   "lenNew": 56,
+   "droppedSuffix": false,
+   "tightened": true
+  },
+  {
+   "page": "/yazi/2026-12-01-dunyadan-cin-portakal-dron-akilli-ayiklama.html",
+   "old": "Çin'de yokuşlu portakal bahçesinde hasadı dron indiriyor | Çukurova Defteri",
+   "neu": "Çin'de yokuşlu portakal bahçesinde hasadı dron indiriyor",
+   "lenOld": 75,
+   "lenNew": 56,
+   "droppedSuffix": true,
+   "tightened": false
+  },
+  {
+   "page": "/yazi/2026-12-01-hatay-karakilcik-bugdayi-agroekoloji-12-ciftci.html",
+   "old": "Hatay'da karakılçık buğdayı yayılıyor: üretici 1'den 12'ye çıktı | Çukurova Defteri",
+   "neu": "Hatay'da karakılçık buğdayı: üretici 1'den 12'ye çıktı",
+   "lenOld": 83,
+   "lenNew": 54,
+   "droppedSuffix": false,
+   "tightened": true
+  },
+  {
+   "page": "/yazi/2026-12-01-hatay-zeytinyagi-200-lira-verim-iki-kat.html",
+   "old": "Hatay'da zeytinde verim ikiye katlandı, zeytinyağı 200 liraya indi | Çukurova Defteri",
+   "neu": "Hatay'da zeytin verimi ikiye katlandı, yağ 200 liraya indi",
+   "lenOld": 85,
+   "lenNew": 58,
+   "droppedSuffix": false,
+   "tightened": true
+  },
+  {
+   "page": "/yazi/2026-12-01-rehber-hayvan-kupesi-turkvet-kayit-sorgulama.html",
+   "old": "Hayvan küpesi nasıl alınır? TÜRKVET kaydı ve küpe sorgulama | Çukurova Defteri",
+   "neu": "Hayvan küpesi nasıl alınır? TÜRKVET kaydı ve küpe sorgulama",
+   "lenOld": 78,
+   "lenNew": 59,
+   "droppedSuffix": true,
+   "tightened": false
+  },
+  {
+   "page": "/yazi/2026-12-01-rehber-tarim-kredi-kooperatifi-tarimsal-kredi.html",
+   "old": "Tarım Kredi'den tarımsal kredi nasıl alınır, faiz nasıl işler? | Çukurova Defteri",
+   "neu": "Tarım Kredi tarımsal kredi nasıl alınır, faiz nasıl işler?",
+   "lenOld": 81,
+   "lenNew": 58,
+   "droppedSuffix": false,
+   "tightened": true
+  },
+  {
+   "page": "/yazi/2026-12-01-rehber-tarimsal-destek-odemeleri-e-devlet-sorgulama.html",
+   "old": "Tarımsal destek ödemeleri e-Devlet'ten nasıl sorgulanır? | Çukurova Defteri",
+   "neu": "Tarımsal destek ödemeleri e-Devlet'ten nasıl sorgulanır?",
+   "lenOld": 75,
+   "lenNew": 56,
+   "droppedSuffix": true,
+   "tightened": false
+  },
+  {
+   "page": "/yazi/2026-12-01-tarim-ucuncu-ceyrek-yuzde-19-buyudu.html",
+   "old": "Tarım temmuz-eylülde yüzde 19 büyüdü, yıl önce yüzde 12,7 küçülmüştü | Çukurova Defteri",
+   "neu": "Tarım temmuz-eylülde yüzde 19 büyüdü, yıl önce 12,7 küçüldü",
+   "lenOld": 87,
+   "lenNew": 59,
+   "droppedSuffix": false,
+   "tightened": true
+  },
+  {
+   "page": "/yazi/2026-12-01-tzob-kasim-limon-fiyat-farki-mazot.html",
+   "old": "Limon tarlada 6,80, markette 41,99 lira: kasımda fark yüzde 517,5 | Çukurova Defteri",
+   "neu": "Limon tarlada 6,80, markette 41,99: kasımda fark yüzde 517,5",
+   "lenOld": 84,
+   "lenNew": 60,
+   "droppedSuffix": false,
+   "tightened": true
+  }
+ ],
+ "changed": 146,
+ "changedPages": [
+  "/yazi/2026-12-02-dunyadan-avustralya-abares-aralik-raporu.html",
+  "/yazi/2026-12-02-dunyadan-ab-cbam-gubre-copa-cogeca.html",
+  "/yazi/2026-12-02-turuncu-etiket-cografi-isaret-2027.html",
+  "/yazi/2026-12-02-kozan-muz-serasi-alternatif-urun.html",
+  "/yazi/2026-12-02-adana-kuvvetli-saganak-uretici-tedbir.html",
+  "/yazi/2026-12-02-dunyadan-hindistan-el-nino-pirinc.html",
+  "/yazi/2026-12-02-dunyadan-namibya-sap-asilama-ihracat.html",
+  "/yazi/2026-12-02-yozgat-esk-ucuz-et-kuyrugu.html",
+  "/yazi/2026-12-02-dunyadan-brezilya-soya-ekimi-mato-grosso.html",
+  "/yazi/2026-12-02-dunyadan-abd-pesin-sigir-fiyat-raporu.html",
+  "/borsa/bugday.html",
+  "/yazi/2026-11-08-narenciye-cks-yerinde-tespit.html",
+  "/yazi/2026-11-14-bugday-mazot-alim-gucu.html",
+  "/yazi/2026-11-19-narenciye-karadeniz-ihracat-dalda.html",
+  "/yazi/2026-11-19-sulama-bedeli-erken-tahsilat.html",
+  "/yazi/2026-11-21-tzob-kuru-fasulye-rutubet-borc.html",
+  "/yazi/2026-11-22-kose-faiz-konkordato.html",
+  "/yazi/2026-11-22-kose-tahsilat-takvimi.html",
+  "/yazi/2026-11-22-kose-ziraat-odasi-aidat.html",
+  "/yazi/2026-11-23-kose-misir-fiyat-farki.html",
+  "/yazi/2026-11-24-adana-yer-fistigi-hasat-camur.html",
+  "/yazi/2026-11-24-anamur-muz-kesim-cagrisi.html",
+  "/yazi/2026-11-24-arastirma-pestisit-dunya-azaltma-turkiye.html",
+  "/yazi/2026-11-24-arastirma-pestisit-kalinti-analizi-kooperatif.html",
+  "/yazi/2026-11-24-b-recete-kayit-sart.html",
+  "/yazi/2026-11-24-dunya-ab-gubre-ortakligi.html",
+  "/yazi/2026-11-24-dunya-ab-turkiye-tarim-gida-ticareti.html",
+  "/yazi/2026-11-24-dunya-abd-111-portakal-hlb-denemesi.html",
+  "/yazi/2026-11-24-dunya-abd-kisir-sinek-tesisi.html",
+  "/yazi/2026-11-24-dunya-arjantin-hlb-entegre-mucadele.html",
+  "/yazi/2026-11-24-dunya-arjantin-mastitis-antibiyotik.html",
+  "/yazi/2026-11-24-dunya-arjantin-misir-azot-ure-kaybi.html",
+  "/yazi/2026-11-24-dunya-arjantin-sera-nem-yonetimi.html",
+  "/yazi/2026-11-24-dunya-brezilya-conab-kasim-hasat.html",
+  "/yazi/2026-11-24-dunya-cin-casde-kasim.html",
+  "/yazi/2026-11-24-dunya-cin-ekim-pamuk-soya-ithalati.html",
+  "/yazi/2026-11-24-dunya-cin-kislik-bugday-ekimi.html",
+  "/yazi/2026-11-24-dunya-cin-sut-uretimi-2027.html",
+  "/yazi/2026-11-24-dunya-cin-yapay-zeka-islah.html",
+  "/yazi/2026-11-24-dunya-efsa-alternaria-toksin.html",
+  "/yazi/2026-11-24-dunya-fao-food-outlook-kasim.html",
+  "/yazi/2026-11-24-dunya-igc-kasim-hububat.html",
+  "/yazi/2026-11-24-dunya-inrae-mandalina-kahve-yaprakbiti.html",
+  "/yazi/2026-11-24-dunya-jrc-mars-kislik-ekim-turkiye.html",
+  "/yazi/2026-11-24-dunya-usda-turkiye-pamuk-tahmini.html",
+  "/yazi/2026-11-24-ekim-yagisi-cukurova-66-yil.html",
+  "/yazi/2026-11-24-girdi-fiyati-yuzde-32-turuncgil-yuzde-58-dustu.html",
+  "/yazi/2026-11-24-hayvancilik-destek-basvuru-1-aralik.html",
+  "/yazi/2026-11-24-hayvancilik-destek-teblig-degisikligi.html",
+  "/yazi/2026-11-24-hayvancilikta-yapay-zeka.html",
+  "/yazi/2026-11-24-isikla-yabanci-ot.html",
+  "/yazi/2026-11-24-kirsalda-bereket-kucukbas-5-grup.html",
+  "/yazi/2026-11-24-mersin-meyve-sinegi-dijital-tuzak.html",
+  "/yazi/2026-11-24-meyve-hasat-robotu.html",
+  "/yazi/2026-11-24-mgm-kuvvetli-saganak-adana-osmaniye-hatay.html",
+  "/yazi/2026-11-24-mustahsil-makbuzu-tescil.html",
+  "/yazi/2026-11-24-narenciye-ihracat-destegi-2500.html",
+  "/yazi/2026-11-24-osmaniye-biyoteknik-aski-aycicegi-on-talep.html",
+  "/yazi/2026-11-24-osmaniye-yer-fistigi-tohumluk-vergi-talebi.html",
+  "/yazi/2026-11-24-otomatik-sagim.html",
+  "/yazi/2026-11-24-pestisit-kalinti-dunya-standardi.html",
+  "/yazi/2026-11-24-tardip-ortak-makine-parki-hibesi.html",
+  "/yazi/2026-11-24-tarim-butcesi-25-kasim-komisyon.html",
+  "/yazi/2026-11-24-tarim-dronlari.html",
+  "/yazi/2026-11-24-tbmm-tarimsal-borc-yapilandirma-teklifi.html",
+  "/yazi/2026-11-24-temel-destek-367-lira.html",
+  "/yazi/2026-11-24-vuk-598-mustahsil-bilgi-fisi.html",
+  "/yazi/2026-11-24-yeniden-degerleme-orani-2783.html",
+  "/yazi/2026-11-25-akilli-tarla-nokta-ilaclama.html",
+  "/yazi/2026-11-25-arastirma-pestisit-ambalaj-ve-su.html",
+  "/yazi/2026-11-25-cig-sut-birlikler-kendi-fiyatini-belirliyor.html",
+  "/yazi/2026-11-25-dunya-ab-koyun-kece-cicegi-yunanistan-bulgaristan.html",
+  "/yazi/2026-11-25-dunya-cin-ekim-sigir-eti-ithalati.html",
+  "/yazi/2026-11-25-dunya-fao-cop31-iklim-finansmani.html",
+  "/yazi/2026-11-25-dunya-gdt-17-kasim-sut-urunleri.html",
+  "/yazi/2026-11-25-dunya-ingiltere-gen-duzenlemeli-bugday.html",
+  "/yazi/2026-11-25-dunya-kenya-guz-tirtili-erken-uyari.html",
+  "/yazi/2026-11-25-dunya-midilli-sap-yunanistan-destek.html",
+  "/yazi/2026-11-25-dunya-rusya-bugday-ihracat-tahminleri.html",
+  "/yazi/2026-11-25-dunya-woah-kus-gribi-uyarisi.html",
+  "/yazi/2026-11-25-dunyadan-ab-hayvancilik-stratejisi.html",
+  "/yazi/2026-11-25-ekim-planlamasi-pazar-sorunu.html",
+  "/yazi/2026-11-25-hassas-sulama.html",
+  "/yazi/2026-11-25-narenciye-ureticisinin-sesi.html",
+  "/yazi/2026-11-25-otomatik-dumenleme.html",
+  "/yazi/2026-11-25-tarim-butcesi-2027-komisyon-sunumu.html",
+  "/yazi/2026-11-25-yuregir-ziraat-odasi-kredi-borcu-erteleme.html",
+  "/yazi/2026-11-26-adana-kkyp-17-etap-sozlesme-30-kasim.html",
+  "/yazi/2026-11-26-akilli-tarla-menemen-embriyo-transfer-ciftligi.html",
+  "/yazi/2026-11-26-cks-kaydi-2027-son-basvuru.html",
+  "/yazi/2026-11-26-dunya-hong-kong-kus-gribi-ithalat.html",
+  "/yazi/2026-11-26-dunya-oecd-turkiye-tarim-politikasi-raporu.html",
+  "/yazi/2026-11-26-dunya-wfp-uc-bogaz-tahil.html",
+  "/yazi/2026-11-26-ekim-bulteni-yaygin-kuraklik-yok.html",
+  "/yazi/2026-11-26-mazot-gubre-temel-destek-odeme.html",
+  "/yazi/2026-11-26-sap-eskisehir-hayvan-pazari-aydin-karantina.html",
+  "/yazi/2026-11-26-tarsim-sigortasi-basvurusu-nasil-yapilir.html",
+  "/yazi/2026-11-26-tmo-urun-bedeli-ne-zaman-odenir.html",
+  "/yazi/2026-11-26-yumakli-komisyon-tmo-odeme-kalinti-plani.html",
+  "/yazi/2026-11-27-narenciye-dalda-kaldi.html",
+  "/yazi/2026-11-27-tigem-dalaman-narenciye-satisi.html",
+  "/yazi/2026-11-28-dunyadan-tahil-yem-ve-sut.html",
+  "/yazi/2026-11-28-turkiye-tarim-ve-hayvancilik-gundemi.html",
+  "/yazi/2026-11-29-akilli-tarla-dronla-biyolojik-mucadele.html",
+  "/yazi/2026-11-29-akilli-tarla-dronla-haritalama.html",
+  "/yazi/2026-11-29-akilli-tarla-goruntuden-bitki-hastaligi.html",
+  "/yazi/2026-11-29-akilli-tarla-kizginlik-tasmasi.html",
+  "/yazi/2026-11-29-akilli-tarla-sera-iklim-denetimi.html",
+  "/yazi/2026-11-29-arastirma-cuma-ortak-makine.html",
+  "/yazi/2026-11-29-arastirma-pestisit-narenciye-entegre-mucadele.html",
+  "/yazi/2026-11-29-dunyadan-ab-butce-zirvesi-ortak-tarim-politikasi.html",
+  "/yazi/2026-11-29-dunyadan-fao-suriye-sap-asisi.html",
+  "/yazi/2026-11-29-dunyadan-fao-wfp-aclik-sicak-noktalari.html",
+  "/yazi/2026-11-29-growtech-antalya-sera-teknolojileri-mersin-agropark.html",
+  "/yazi/2026-11-29-rusya-gecis-belgesi-kotasi-narenciye-sinirda.html",
+  "/yazi/2026-11-29-tarsusta-nar-torbalama-denemesi.html",
+  "/yazi/2026-11-29-tzob-ciftci-borclari-yapilandirma-talebi.html",
+  "/yazi/2026-11-29-yem-uretimi-30-milyon-tona-yaklasti.html",
+  "/yazi/2026-11-29-yumurta-uretimi-artti-ihracat-469-milyon-dolar.html",
+  "/yazi/2026-11-30-akilli-tarla-ahir-kamerasiyla-topallik.html",
+  "/yazi/2026-11-30-arastirma-pestisit-bayi-ve-danisman.html",
+  "/yazi/2026-11-30-bir-suru-olsun-kesin-hak-sahipleri-listesi.html",
+  "/yazi/2026-11-30-dunyadan-abd-nogales-meksika-sigir-ithalat.html",
+  "/yazi/2026-11-30-dunyadan-fransa-iklim-riski-hayvancilik-bolgesel.html",
+  "/yazi/2026-11-30-dunyadan-ingiltere-kus-gribi-kumes-kapatma.html",
+  "/yazi/2026-11-30-osmaniye-yer-fistigi-panel-kayip-erkenci-cesit.html",
+  "/yazi/2026-11-30-rehber-hayvancilik-destekleri-2026.html",
+  "/yazi/2026-11-30-rehber-mustahsil-makbuzu-nasil-kesilir.html",
+  "/yazi/2026-11-30-target-projesi-tarim-gida-kredisi-ilk-cagri.html",
+  "/yazi/2026-11-30-tmo-aralik-4-milyon-ton-hububat-satisi.html",
+  "/yazi/2026-11-30-turkiye-misir-bitki-karantinasi-mutabakat.html",
+  "/yazi/2026-12-01-adana-aralik-turuncgil-takvimi.html",
+  "/yazi/2026-12-01-akilli-tarla-narenciye-soguk-zincir.html",
+  "/yazi/2026-12-01-aym-tarim-arazisi-payli-mulkiyet-izin-iptal.html",
+  "/yazi/2026-12-01-dunyadan-abd-mazot-destegi-urun-bazli-oran.html",
+  "/yazi/2026-12-01-dunyadan-abd-yapay-zeka-nokta-ilaclama-sogan.html",
+  "/yazi/2026-12-01-dunyadan-avrupa-shamonda-virusu-risk-degerlendirmesi.html",
+  "/yazi/2026-12-01-dunyadan-cin-asean-serbest-ticaret-3-yururlukte.html",
+  "/yazi/2026-12-01-dunyadan-cin-portakal-dron-akilli-ayiklama.html",
+  "/yazi/2026-12-01-hatay-karakilcik-bugdayi-agroekoloji-12-ciftci.html",
+  "/yazi/2026-12-01-hatay-zeytinyagi-200-lira-verim-iki-kat.html",
+  "/yazi/2026-12-01-rehber-hayvan-kupesi-turkvet-kayit-sorgulama.html",
+  "/yazi/2026-12-01-rehber-tarim-kredi-kooperatifi-tarimsal-kredi.html",
+  "/yazi/2026-12-01-rehber-tarimsal-destek-odemeleri-e-devlet-sorgulama.html",
+  "/yazi/2026-12-01-tarim-ucuncu-ceyrek-yuzde-19-buyudu.html",
+  "/yazi/2026-12-01-tzob-kasim-limon-fiyat-farki-mazot.html"
+ ]
+}
