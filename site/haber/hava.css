@@ -1,0 +1,29 @@
+/* Hava durumu kutusu (ana sayfa). Renkler sitenin değişkenlerinden gelir; koyu tema otomatik. */
+.hava{padding-block:var(--b5) var(--b6);border-top:1px solid var(--murekkep)}
+.hava-bas{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:var(--b1) var(--b4);margin-bottom:var(--b4)}
+.hava-bas h2{font-size:clamp(1.4rem,3vw,1.9rem);letter-spacing:-0.01em}
+.hava-guncel{font:500 0.875rem/1.4 var(--f-arayuz);color:var(--soluk);margin:0}
+.hava-izgara{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17.5rem),1fr));gap:var(--b4) var(--b5);min-height:21rem}
+.hava-yedek{font:500 0.9375rem/1.5 var(--f-arayuz);color:var(--soluk);grid-column:1/-1;margin:0;max-width:60ch}
+.hava-yedek a{color:var(--yesil);font-weight:700}
+.hava-kart{border-top:2px solid var(--murekkep);padding-top:var(--b3);font-family:var(--f-arayuz);min-width:0}
+.hava-kart h3{font-size:1.25rem;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:0 var(--b3)}
+.hava-kart h3 small{font:500 0.75rem/1.4 var(--f-arayuz);color:var(--soluk)}
+.hava-simdi{display:flex;align-items:baseline;gap:var(--b3);margin-top:var(--b2)}
+.hava-sic{font:700 2.5rem/1 var(--f-baslik);font-variant-numeric:tabular-nums}
+.hava-durum{font:600 1rem/1.3 var(--f-arayuz)}
+.hava-ayrinti{font:500 0.9375rem/1.45 var(--f-arayuz);color:var(--soluk);margin:var(--b2) 0 0}
+.hava-ozet{font:500 0.9375rem/1.45 var(--f-arayuz);margin:var(--b1) 0 0;font-variant-numeric:tabular-nums}
+.hava-ipucu{border-left:3px solid var(--kiremit);padding:0.2rem 0 0.2rem var(--b3);margin:var(--b3) 0 0;font:600 0.9rem/1.4 var(--f-arayuz)}
+.hava-kart details{margin-top:var(--b2);border-top:1px solid var(--cizgi)}
+.hava-kart summary{min-height:44px;display:flex;align-items:center;cursor:pointer;font:700 0.875rem/1.2 var(--f-arayuz);color:var(--yesil);list-style:none;gap:var(--b2)}
+.hava-kart summary::-webkit-details-marker{display:none}
+.hava-kart summary::before{content:"+";display:inline-block;width:1rem;font-weight:700}
+.hava-kart details[open] summary::before{content:"\2212"}
+.hava-kart table{width:100%;border-collapse:collapse;font:500 0.9rem/1.35 var(--f-arayuz);font-variant-numeric:tabular-nums}
+.hava-kart th,.hava-kart td{text-align:left;padding:0.5rem var(--b2) 0.5rem 0;border-top:1px solid var(--cizgi);vertical-align:top;font-weight:500}
+.hava-kart th{font-weight:700}
+.hava-kart .sayi{white-space:nowrap}
+.hava-kaynak{font:500 0.8125rem/1.5 var(--f-arayuz);color:var(--soluk);margin:var(--b4) 0 0;max-width:80ch}
+.hava-kaynak a{color:var(--yesil);font-weight:600}
+@media (max-width:719px){.hava-izgara{min-height:0;gap:var(--b3)}.hava-sic{font-size:2.25rem}.hava-kart details{margin-top:var(--b1)}}
