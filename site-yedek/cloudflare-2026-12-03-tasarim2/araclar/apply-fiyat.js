@@ -1,0 +1,15 @@
+const fs = require('fs');
+const { loadV } = require('./lib.js');
+const { apply } = require('/workspace/fiyatlar/build/patch.js');
+const [,, inp, out, gun] = process.argv;
+const B = JSON.parse(fs.readFileSync(`/workspace/fiyatlar/${gun}/borsa.json`, 'utf8'));
+const H = JSON.parse(fs.readFileSync(`/workspace/fiyatlar/${gun}/hal.json`, 'utf8'));
+const a = ['Ocak','Şubat','Mart','Nisan','Mayıs','Haziran','Temmuz','Ağustos','Eylül','Ekim','Kasım','Aralık'];
+const [y, m, d] = gun.split('-').map(Number);
+const ts = { gun: B.gun, gunMetni: d + ' ' + a[m-1] + ' ' + y, saat: (B.olusturma || '').slice(11,16).replace(':','.') };
+const { src, a: s0, b: s1, V } = loadV(inp);
+const before = {}; Object.keys(V).forEach(k => before[k] = JSON.stringify(V[k]));
+const r = apply(V, { borsa: B, hal: H, ts });
+const ch = Object.keys(V).filter(k => before[k] !== JSON.stringify(V[k]));
+console.log('değişen', ch.filter(k => !k.startsWith('/yazi/')), 'yazı', ch.filter(k => k.startsWith('/yazi/')).length, 'fiyatDegisti', r.rapor.fiyatDegisti, 'bant', r.rapor.bantDegisti);
+fs.writeFileSync(out, src.slice(0, s0) + 'var VARLIKLAR = ' + JSON.stringify(V) + ';' + src.slice(s1));

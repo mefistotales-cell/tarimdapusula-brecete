@@ -232,3 +232,10 @@ En net üç kare:
 3. `ekranlar/yazi-1280-ust.png`: yazı sayfası tipografisi (band yine altı kapatıyor)
 
 Ayrıca: `ana-1280-ust.png` (masaüstü kimlik), `ana-1280-dark-ust.png` (koyu tema), `arsiv-1280-ust.png` (asıl liste), `ana-1280-videolar.png` (video bölümü), `ana-1280-form.png` (sorun formu).
+
+
+## Tasarım 3: hal fiyatları (3 Aralık 2026, 14:49)
+- /haller.html mobil (390) yükseklik 19.511 px -> 3.305 px; masaüstü (1280) 17.761 -> 2.198 px. Hal alanı masaüstünde 3 sütun, ~394 px.
+- Her şehirde ilk 8 sık aranan ürün; kalan satırların tümü "Tüm ürünleri göster" içinde (365 satır korunuyor). Ana sayfa hal alanı 4 satırlık özet.
+- Erişilebilirlik: özet düğmeleri 44 px, kaydırılan tablolar role=region ve klavye ile odaklanır, h2 korunuyor. Koyu mod doğrulandı.
+- Performans: sayfa ağırlığı ve DOM yüksekliği düştü; skor 18/20 olarak bırakıldı (yeniden puanlanmadı; hal sayfası mobilde ~3,9 ekran).

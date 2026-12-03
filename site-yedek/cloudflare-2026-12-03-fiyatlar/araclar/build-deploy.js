@@ -17,6 +17,7 @@ const args = process.argv.slice(2);
 const gun = args.find(a => /^\d{4}-\d{2}-\d{2}$/.test(a));
 const DRY = args.includes('--dry') || args.includes('dry') || !args.includes('--live') && !args.includes('live');
 const LIVE = args.includes('--live') || args.includes('live');
+const FORCE = args.includes('--force'); /* görünüm (sablon.js) değişikliği için: veri aynı olsa da dağıt; yalnız noop ise atla */
 if (!gun) usage();
 if (LIVE && DRY && !args.includes('--dry') && !args.includes('dry')) { /* --live wins if both */ }
 
@@ -161,7 +162,7 @@ const code = `async () => {
   info.noop=noop;
 
   if(DRY) return {dry:true, ...info};
-  if(noop || !fiyatSatirDegisti && !res.rapor.bantDegisti && !yeni.length){
+  if(noop || !${FORCE} && !fiyatSatirDegisti && !res.rapor.bantDegisti && !yeni.length){
     return {ok:true, skipped:'fiyat verisi degismedi, dagitim yok', ...info};
   }
 

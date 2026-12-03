@@ -37,3 +37,11 @@ Geri almadan önce fiyat rutinlerinin (09:30 ve 19:00) sayfaları yeniden üretm
 ## Araçlar
 
 `araclar/core.js` (ana yama), `core3.js`, `core4.js`, `core5.js` (ekler), `build-deploy2..5.js` (bulut betiği üretir), `apply-tasarim2.js` (yerelde uygular), `serve.js` (yerel sınama sunucusu). `once/` yamadan önceki canlı varlıkları tutar.
+
+## Tasarım 3 (3 Aralık 2026, 14:49 Europe/Istanbul): hal fiyatları sık görünüm
+- Öncesi: deployment b4149dd0-460d-4e60-8ade-1fb92d09c0b8 (version d78d5b13-2cc5-44dd-9103-d825762c7e11, hava kutusu işi); ondan önce bdebcdd3 (version 3ed3e1e4-77a1-465f-88e5-e222ec25f203).
+- Sonrası: 29b1091e (CSS + JS, version ba1edd0f) ve 8d13171d-75ea-471a-80a0-46f520e32120 (hal işaretlemesi, version 793781af-4d2d-46e0-8ce3-a8da1bafe85f). Canlı olan: 8d13171d.
+- Geri alma: POST /accounts/a48b67cc313c48d75bdcb3893d543a25/workers/scripts/cukurovadefteri/deployments
+  {"strategy":"percentage","versions":[{"version_id":"d78d5b13-2cc5-44dd-9103-d825762c7e11","percentage":100}]}
+  (Yalnız tasarım 3'ü geri alır; hava kutusu kalır.) Sonra build/sablon.js.bak-hal-kompakt dosyasını sablon.js yapın, yoksa günlük rutin yeni görünümü geri getirir.
+- Araçlar: araclar/core6.js, apply-tasarim3.js, build-deploy6.js, deploy/{dry6,live6}.js. İşaretleme /workspace/fiyatlar/build/sablon.js içinde.
