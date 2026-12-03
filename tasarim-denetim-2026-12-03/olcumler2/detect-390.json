@@ -1,0 +1,123 @@
+[
+  {
+    "antipattern": "overused-font",
+    "name": "Overused font",
+    "description": "Inter, Roboto, Fraunces, Geist, Plus Jakarta Sans, and Space Grotesk are used on so many sites they no longer feel distinctive. Each new wave of AI-generated UIs converges on the same handful of faces. Choose a face that gives your interface personality.",
+    "severity": "warning",
+    "category": "slop",
+    "file": "https://www.cukurovadefteri.com/",
+    "line": 0,
+    "snippet": "Primary font: instrument sans (74% of text)",
+    "selector": "body"
+  },
+  {
+    "antipattern": "cream-palette",
+    "name": "Cream / beige palette",
+    "description": "A warm cream or beige page background has become the default \"tasteful\" AI surface, reached for by reflex. Choose a background that comes from a deliberate palette, not the safe warm off-white.",
+    "severity": "warning",
+    "category": "slop",
+    "file": "https://www.cukurovadefteri.com/",
+    "line": 0,
+    "snippet": "cream/beige page background rgb(246, 242, 232)",
+    "selector": "body"
+  },
+  {
+    "antipattern": "overused-font",
+    "name": "Overused font",
+    "description": "Inter, Roboto, Fraunces, Geist, Plus Jakarta Sans, and Space Grotesk are used on so many sites they no longer feel distinctive. Each new wave of AI-generated UIs converges on the same handful of faces. Choose a face that gives your interface personality.",
+    "severity": "warning",
+    "category": "slop",
+    "file": "https://www.cukurovadefteri.com/arsiv.html",
+    "line": 0,
+    "snippet": "Primary font: instrument sans (58% of text)",
+    "selector": "body"
+  },
+  {
+    "antipattern": "cream-palette",
+    "name": "Cream / beige palette",
+    "description": "A warm cream or beige page background has become the default \"tasteful\" AI surface, reached for by reflex. Choose a background that comes from a deliberate palette, not the safe warm off-white.",
+    "severity": "warning",
+    "category": "slop",
+    "file": "https://www.cukurovadefteri.com/arsiv.html",
+    "line": 0,
+    "snippet": "cream/beige page background rgb(246, 242, 232)",
+    "selector": "body"
+  },
+  {
+    "antipattern": "overused-font",
+    "name": "Overused font",
+    "description": "Inter, Roboto, Fraunces, Geist, Plus Jakarta Sans, and Space Grotesk are used on so many sites they no longer feel distinctive. Each new wave of AI-generated UIs converges on the same handful of faces. Choose a face that gives your interface personality.",
+    "severity": "warning",
+    "category": "slop",
+    "file": "https://www.cukurovadefteri.com/yazi/2026-12-03-turkiye-ve-dunya-tarim-hayvancilik-gundemi.html",
+    "line": 0,
+    "snippet": "Primary font: instrument sans (77% of text)",
+    "selector": "body"
+  },
+  {
+    "antipattern": "cream-palette",
+    "name": "Cream / beige palette",
+    "description": "A warm cream or beige page background has become the default \"tasteful\" AI surface, reached for by reflex. Choose a background that comes from a deliberate palette, not the safe warm off-white.",
+    "severity": "warning",
+    "category": "slop",
+    "file": "https://www.cukurovadefteri.com/yazi/2026-12-03-turkiye-ve-dunya-tarim-hayvancilik-gundemi.html",
+    "line": 0,
+    "snippet": "cream/beige page background rgb(246, 242, 232)",
+    "selector": "body"
+  },
+  {
+    "antipattern": "overused-font",
+    "name": "Overused font",
+    "description": "Inter, Roboto, Fraunces, Geist, Plus Jakarta Sans, and Space Grotesk are used on so many sites they no longer feel distinctive. Each new wave of AI-generated UIs converges on the same handful of faces. Choose a face that gives your interface personality.",
+    "severity": "warning",
+    "category": "slop",
+    "file": "https://www.cukurovadefteri.com/borsa.html",
+    "line": 0,
+    "snippet": "Primary font: instrument sans (93% of text)",
+    "selector": "body"
+  },
+  {
+    "antipattern": "cream-palette",
+    "name": "Cream / beige palette",
+    "description": "A warm cream or beige page background has become the default \"tasteful\" AI surface, reached for by reflex. Choose a background that comes from a deliberate palette, not the safe warm off-white.",
+    "severity": "warning",
+    "category": "slop",
+    "file": "https://www.cukurovadefteri.com/borsa.html",
+    "line": 0,
+    "snippet": "cream/beige page background rgb(246, 242, 232)",
+    "selector": "body"
+  },
+  {
+    "antipattern": "overused-font",
+    "name": "Overused font",
+    "description": "Inter, Roboto, Fraunces, Geist, Plus Jakarta Sans, and Space Grotesk are used on so many sites they no longer feel distinctive. Each new wave of AI-generated UIs converges on the same handful of faces. Choose a face that gives your interface personality.",
+    "severity": "warning",
+    "category": "slop",
+    "file": "https://www.cukurovadefteri.com/haller.html",
+    "line": 0,
+    "snippet": "Primary font: instrument sans (99% of text)",
+    "selector": "body"
+  },
+  {
+    "antipattern": "skipped-heading",
+    "name": "Skipped heading level",
+    "description": "Heading levels should not skip (e.g. h1 then h3 with no h2). Screen readers use heading hierarchy for navigation. Skipping levels breaks the document outline.",
+    "severity": "warning",
+    "category": "quality",
+    "file": "https://www.cukurovadefteri.com/haller.html",
+    "line": 0,
+    "snippet": "<h1> \"Hal fiyatları: Mersin, Adana, Antalya\" followed by <h3> \"Mersin hali\" (missing h2)",
+    "selector": "body"
+  },
+  {
+    "antipattern": "cream-palette",
+    "name": "Cream / beige palette",
+    "description": "A warm cream or beige page background has become the default \"tasteful\" AI surface, reached for by reflex. Choose a background that comes from a deliberate palette, not the safe warm off-white.",
+    "severity": "warning",
+    "category": "slop",
+    "file": "https://www.cukurovadefteri.com/haller.html",
+    "line": 0,
+    "snippet": "cream/beige page background rgb(246, 242, 232)",
+    "selector": "body"
+  }
+]

@@ -21,8 +21,8 @@ function apply(V, D) {
   function satir(s, ortVar) {
     return '<tr><td>' + esc(ad(s.urun)) + esc(birimEk(s.birim)) + '</td><td class="sayi">' + esc(fmt(s.enAz)) + '</td><td class="sayi">' + esc(fmt(s.enCok)) + '</td>' + (ortVar ? '<td class="sayi"><b>' + esc(fmt(s.ort)) + '</b></td>' : '') + '</tr>';
   }
-  function tabloHtml(rows, ortVar, bolumler) {
-    var h = '<div class="tablo-kay"><table><thead><tr><th scope="col">Ürün</th><th scope="col" class="sayi">En düşük</th><th scope="col" class="sayi">En yüksek</th>' + (ortVar ? '<th scope="col" class="sayi">Ortalama</th>' : '') + '</tr></thead><tbody>';
+  function tabloHtml(rows, ortVar, bolumler, etiket) {
+    var h = '<div class="tablo-kay" tabindex="0" role="region" aria-label="' + esc(etiket || 'Fiyat') + ' fiyat tablosu"><table><thead><tr><th scope="col">Ürün</th><th scope="col" class="sayi">En düşük</th><th scope="col" class="sayi">En yüksek</th>' + (ortVar ? '<th scope="col" class="sayi">Ortalama</th>' : '') + '</tr></thead><tbody>';
     bolumler.forEach(function (b) {
       if (!b.rows.length) return;
       if (b.baslik) h += '<tr class="grup"><th scope="colgroup" colspan="' + (ortVar ? 4 : 3) + '">' + esc(b.baslik) + '</th></tr>';
@@ -38,13 +38,13 @@ function apply(V, D) {
   var URUN_ADI = { bugday: 'buğday', arpa: 'arpa', misir: 'mısır', cavdar: 'çavdar', yulaf: 'yulaf', soya: 'soya' };
 
   function borsaKartiTam(b) {
-    var h = '<div class="borsa-kart" id="' + esc(b.id) + '"><h3>' + esc(b.ad) + '</h3>';
+    var h = '<div class="borsa-kart" id="' + esc(b.id) + '"><h2>' + esc(b.ad) + '</h2>';
     var tablolar = b.tablolar || [];
     if (!tablolar.length || b.durum === 'alinamadi') {
       h += '<p class="yok-not"><b>' + esc(GUN_M) + ' fiyatları alınamadı.</b> ' + (b.not ? esc(b.not) : 'Borsanın bülten sayfasına ulaşılamadı.') + '</p>';
       return h + '</div>';
     }
-    tablolar.forEach(function (t) {
+    tablolar.forEach(function (t, ti) {
       var rows = t.satirlar || [];
       var ortVar = rows.some(function (s) { return s.ort; });
       var ana = rows.filter(function (s) { return !/^TMO /.test(s.urun) && s.grup !== 'diger'; });
@@ -52,7 +52,7 @@ function apply(V, D) {
       var dg = rows.filter(function (s) { return s.grup === 'diger' && !/^TMO /.test(s.urun); });
       var bol = [{ rows: ana }, { baslik: 'TMO alım fiyatları', rows: tmo }, { baslik: 'Diğer ürünler', rows: dg }];
       if (!ana.length) bol[2].baslik = null;
-      h += '<p class="ara">' + esc(t.baslik) + ', ' + esc(t.tarihMetni) + '</p>' + tabloHtml(rows, ortVar, bol) + kaynakSatiri(t, b.ad + ', ' + t.baslik.charAt(0).toLowerCase() + t.baslik.slice(1));
+      h += '<p class="ara">' + esc(t.baslik) + ', ' + esc(t.tarihMetni) + '</p>' + tabloHtml(rows, ortVar, bol, b.ad + (ti ? ' ' + (ti + 1) : '')) + kaynakSatiri(t, b.ad + ', ' + t.baslik.charAt(0).toLowerCase() + t.baslik.slice(1));
     });
     if (b.not) h += '<p class="yok-not">' + esc(b.not) + '</p>';
     if (b.bulteteYok && b.bulteteYok.length) h += '<p class="yok-not">Bültende yer almayan ürünler: ' + esc(b.bulteteYok.join(', ')) + '.</p>';
@@ -109,7 +109,7 @@ function apply(V, D) {
     return k;
   }
   function halKartiTam(c) {
-    var h = '<div class="borsa-kart" id="' + esc(c.id) + '"><h3>' + esc(c.ad) + ' hali</h3>';
+    var h = '<div class="borsa-kart" id="' + esc(c.id) + '"><h2>' + esc(c.ad) + ' hali</h2>';
     if (c.durum === 'alinamadi' || !c.satirlar || !c.satirlar.length) {
       return h + '<p class="yok-not"><b>' + esc(GUN_M) + ' fiyatları alınamadı.</b> Belediyenin hal listesine ulaşılamadı.</p><p class="borsa-kaynak">Kaynak: <a href="' + esc(c.kaynak) + '" target="_blank" rel="noopener nofollow">' + esc(c.idler) + '</a></p></div>';
     }
@@ -119,7 +119,7 @@ function apply(V, D) {
     ['Sebze', 'Meyve', 'İthal ürün'].forEach(function (kat) {
       var rows = c.satirlar.filter(function (s) { return s.kategori === kat; });
       if (!rows.length) return;
-      h += '<details open><summary>' + esc(kat) + ' (' + rows.length + ')</summary>' + tabloHtml(rows, ortVar, [{ rows: rows }]) + '</details>';
+      h += '<details open><summary>' + esc(kat) + ' (' + rows.length + ')</summary>' + tabloHtml(rows, ortVar, [{ rows: rows }], c.ad + ' hali, ' + kat) + '</details>';
     });
     h += '<p class="borsa-kaynak">TL/kg; adet ve bağ olarak satılan ürünlerde birim ürün adının yanında yazılıdır · Kaynak: <a href="' + esc(c.kaynak) + '" target="_blank" rel="noopener nofollow">' + esc(c.idler) + ' hal listesi</a>';
     if (c.liste && c.liste !== c.kaynak) h += ' · <a href="' + esc(c.liste) + '" target="_blank" rel="noopener nofollow">Tüm listeler</a>';
