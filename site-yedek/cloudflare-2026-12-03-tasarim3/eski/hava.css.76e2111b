@@ -1,0 +1,50 @@
+/* Kenardaki hava kutusu: masaüstünde manşetin sağ sütunu, telefonda üstte üç şehirlik şerit. */
+.hava{font-family:var(--f-arayuz);min-width:0}
+.hava-bas{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:0.15rem 0.5rem;margin:0 0 0.4rem}
+.hava-bas h2{font-size:0.75rem;letter-spacing:0.08em;text-transform:uppercase;font-family:var(--f-arayuz);font-weight:700;margin:0}
+.hava-guncel{font:500 0.75rem/1.3 var(--f-arayuz);color:var(--soluk);margin:0}
+.hava-izgara{display:grid;gap:0.35rem}
+.hava-yedek{font:500 0.8125rem/1.4 var(--f-arayuz);color:var(--soluk);margin:0;grid-column:1/-1}
+.hava-yedek a{color:var(--yesil);font-weight:700}
+.hava-kart{display:grid;grid-template-columns:2rem minmax(0,1fr) auto;column-gap:0.45rem;align-items:center;min-width:0;text-decoration:none;color:inherit}
+.hava-ikon{width:2rem;height:2rem;flex:none;display:block}
+.hava-ad{font:700 0.9375rem/1.15 var(--f-arayuz);margin:0}
+.hava-aralik{font:500 0.75rem/1.2 var(--f-arayuz);color:var(--soluk);font-variant-numeric:tabular-nums;margin:0.1rem 0 0}
+.hava-sic{font:700 1.35rem/1 var(--f-baslik);font-variant-numeric:tabular-nums;justify-self:end}
+/* ipucu artik .hava-uyari */
+.hava-uyari, .hava-ipucu{grid-column:2/-1;border-left:3px solid var(--kiremit);padding:0 0 0 0.4rem;margin:0.15rem 0 0;font:600 0.75rem/1.3 var(--f-arayuz)}
+.hava-uyari,.hava-gunler,.hava-yedek{grid-column:1/-1}
+.hava-gunler{display:flex;flex-wrap:wrap;gap:0.35rem 0.6rem;margin:0.45rem 0 0;padding:0.4rem 0 0;border-top:1px solid var(--cizgi);list-style:none}
+.hava-gunler li{display:flex;align-items:center;gap:0.2rem;font:500 0.6875rem/1 var(--f-arayuz);color:var(--soluk);font-variant-numeric:tabular-nums}
+.hava-gunler .hava-ikon{width:1.15rem;height:1.15rem}
+.hava-kaynak{font:500 0.6875rem/1.4 var(--f-arayuz);color:var(--soluk);margin:0.45rem 0 0}
+.hava-kaynak a{color:var(--yesil);font-weight:600}
+
+/* Telefonda ve dar ekranda: manşetin üstünde tek şerit, yaklaşık 80–120 piksel. */
+@media (max-width:1099px){
+  .manset-izgara>.hava{order:-1;grid-column:1/-1;border-top:0;border-bottom:1px solid var(--cizgi);padding:0 0 0.55rem;margin:0 0 0.7rem}
+  .hava-izgara{grid-template-columns:repeat(3,minmax(0,1fr));gap:0.35rem 0.5rem;align-items:start}
+  .hava-kart{grid-template-columns:1.7rem minmax(0,1fr);column-gap:0.3rem;row-gap:0;align-items:start}
+  .hava-ikon{width:1.7rem;height:1.7rem;grid-row:1/span 3}
+  .hava-metin{display:contents}
+  .hava-sic{justify-self:start;font-size:1.15rem;grid-column:2;grid-row:1}
+  .hava-ad{grid-column:2;grid-row:2;font-size:0.75rem;font-weight:600;margin:0}
+  .hava-aralik{grid-column:2;grid-row:3;margin:0;font-size:0.6875rem}
+  /* ipucu artik .hava-uyari */
+.hava-uyari, .hava-ipucu{grid-column:1/-1;margin-top:0.2rem}
+  .hava-gunler{display:none}
+  .hava-bas{margin-bottom:0.2rem}
+  .hava-kaynak{margin-top:0.25rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+}
+
+/* Masaüstünde manşetin sağ sütunu, ilk bakışta görünür. */
+@media (min-width:1100px){
+  .manset-izgara:has(>.hava){grid-template-columns:minmax(0,1.5fr) minmax(14rem,.8fr) 15rem}
+  .manset-izgara>.hava{grid-column:3;grid-row:1;border-left:1px solid var(--cizgi);padding:0 0 0 var(--b5);align-self:start}
+  .manset-izgara:has(>.hava)>.manset-yan{padding-left:var(--b5)}
+  .hava-kart+.hava-kart{border-top:1px solid var(--cizgi);padding-top:0.45rem;margin-top:0.15rem}
+}
+
+@media (prefers-reduced-motion:no-preference){
+  .hava-ikon{transition:transform 180ms ease}
+}

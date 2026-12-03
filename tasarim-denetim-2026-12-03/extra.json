@@ -1,0 +1,119 @@
+{
+  "cls": {
+    "390/": {
+      "cls": 0.0183,
+      "items": [
+        {
+          "t": 328,
+          "v": 0.0038,
+          "src": [
+            "?",
+            "NAV.sosyal#",
+            "?",
+            "A.#",
+            "A.#"
+          ]
+        },
+        {
+          "t": 391,
+          "v": 0.0143,
+          "src": [
+            "P.ozet#",
+            "H2.#",
+            "NAV.sosyal#",
+            "?",
+            "?"
+          ]
+        }
+      ],
+      "smallNonInline": [],
+      "n": 0,
+      "h": 23420,
+      "ox": false
+    },
+    "390/arsiv.html": {
+      "cls": 0.0008,
+      "items": [],
+      "smallNonInline": [],
+      "n": 0,
+      "h": 7337,
+      "ox": false
+    },
+    "390/haller.html": {
+      "cls": 0,
+      "items": [],
+      "smallNonInline": [],
+      "n": 0,
+      "h": 3305,
+      "ox": false
+    },
+    "390/borsa.html": {
+      "cls": 0,
+      "items": [],
+      "smallNonInline": [],
+      "n": 0,
+      "h": 7943,
+      "ox": false
+    },
+    "390/yazi/2026-12-03-turkiye-ve-dunya-tarim-hayvancilik-gundemi.html": {
+      "cls": 0,
+      "items": [],
+      "smallNonInline": [],
+      "n": 0,
+      "h": 9721,
+      "ox": false
+    },
+    "1280/": {
+      "cls": 0.0065,
+      "items": [
+        {
+          "t": 174,
+          "v": 0.0065,
+          "src": [
+            "DIV.hava-izgara#hava-izgara",
+            "P.hava-kaynak#hava-kaynak",
+            "P.hava-guncel#hava-guncel"
+          ]
+        }
+      ],
+      "smallNonInline": [],
+      "n": 0,
+      "h": 15791,
+      "ox": false
+    },
+    "1280/arsiv.html": {
+      "cls": 0,
+      "items": [],
+      "smallNonInline": [],
+      "n": 0,
+      "h": 5884,
+      "ox": false
+    },
+    "1280/haller.html": {
+      "cls": 0,
+      "items": [],
+      "smallNonInline": [],
+      "n": 0,
+      "h": 2198,
+      "ox": false
+    },
+    "1280/borsa.html": {
+      "cls": 0,
+      "items": [],
+      "smallNonInline": [],
+      "n": 0,
+      "h": 5144,
+      "ox": false
+    },
+    "1280/yazi/2026-12-03-turkiye-ve-dunya-tarim-hayvancilik-gundemi.html": {
+      "cls": 0,
+      "items": [],
+      "smallNonInline": [],
+      "n": 0,
+      "h": 7511,
+      "ox": false
+    }
+  },
+  "obsc": {},
+  "targets": {}
+}
