@@ -27,7 +27,7 @@ Dedektör sonucu: ilk denetimde 1280'de 30, 390'da 11 uyarı vardı. Şimdi her 
 
 1. **Performans (−1):** haller ve arşiv sayfaları mobilde çok uzun, haller'de 206 satırlık tablolar varsayılan açık. Kısaltmak içerik görünürlüğünü değiştirirdi, sana sormadan yapmadım.
 2. **Uygulama bütünlüğü (−1):** `cream-palette` ve `overused-font` uyarıları markanın kendisi (krem zemin, Fraunces/Newsreader/Instrument Sans). Değiştirmemi istemedin. `/haberler/` 404 için 301 gerekir, onay verilmedi.
-3. Fiyat sayfalarını üreten betik (`/workspace/fiyatlar/build/patch.js`) tek seferlik yazılmış, aynı sayfaya ikinci kez uygulanınca kendi doğrulamasında durur. Başlık ve tablo bölgesi değişikliklerini oraya da işledim, CSS ve ana sayfa betiği global olduğu için rutinler onları geri almaz.
+3. Fiyat sayfalarını üreten betik (`/workspace/fiyatlar/build/patch.js`, rutinler `/workspace/fiyatlar/deploy/build-deploy.js` üzerinden çalışır) tek seferlik yazılmış: haller sayfası ve ana sayfa hal bölümü zaten durduğu için 19:00 rutini kendi doğrulamasında durur ve yayınlamaz. Bu, bu görevde değişmedi. Yine de h2 başlık, tablo bölgesi (`role=region`) ve özet dolgusu `patch.js` ile yeniden üretilen `deploy/dry.js` ve `deploy/live.js` içine işlendi; CSS ve ana sayfa betiği global olduğu için rutinler onları geri almaz. Tek seferlik kilidi rutin sahibinin açması gerekir, yoksa akşam fiyat güncellemesi de durur.
 
 ### Düzeltme
 
