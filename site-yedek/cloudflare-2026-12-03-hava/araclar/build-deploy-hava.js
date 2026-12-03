@@ -7,7 +7,7 @@ const A = {
   blok: fs.readFileSync(path.join(dir, 'blok.html'), 'utf8').trim(),
   worker: fs.readFileSync(path.join(dir, 'hava-worker.js'), 'utf8')
 };
-const MSG = 'Hava durumu kutusu: /api/hava (MET Norway + NOAA METAR) ve ana sayfa kutusu';
+const MSG = 'Hava kutusu: manşetin yanında küçük ikonlu şerit (kenar düzeni)';
 
 function gen(DRY) {
   return `async () => {
@@ -16,6 +16,34 @@ function gen(DRY) {
   const AS=${JSON.stringify(A)};
   const sha=async s=>{const h=await crypto.subtle.digest('SHA-256', new TextEncoder().encode(s));return [...new Uint8Array(h)].map(x=>x.toString(16).padStart(2,'0')).join('');};
   const getDep=async()=>(await cloudflare.request({method:'GET',path:\`/accounts/\${A}/workers/scripts/\${W}/deployments\`})).result.deployments[0];
+  const tasiHava=(h,blok)=>{
+    h=h.replace(/<!-- hava-kutusu -->[\\s\\S]*?<!-- \\/hava-kutusu -->\\n?/g,'');
+    const imza='<div class="manset-yan" id="manset-yan">';
+    const i=h.indexOf(imza);
+    if(i<0) throw new Error('manset-yan yok');
+    if(h.indexOf(imza,i+1)>=0) throw new Error('manset-yan birden fazla');
+    const kapanis='\\n    </div>\\n  </section>';
+    const j=h.indexOf(kapanis,i);
+    if(j<0) throw new Error('giris kapanisi yok');
+    return h.slice(0,j)+'\\n'+blok+h.slice(j);
+  };
+  const baglantilar=(h)=>{
+    if(h.indexOf('/haber/hava.css')<0){
+      const m=h.match(/<link rel="stylesheet" href="\\/haber\\/anasayfa\\.css[^"]*">/);
+      if(!m) throw new Error('anasayfa.css baglantisi yok');
+      h=h.replace(m[0], m[0]+'\\n<link rel="stylesheet" href="/haber/hava.css?v=2">');
+    } else {
+      h=h.replace(/\\/haber\\/hava\\.css\\?v=[^"]+/g,'/haber/hava.css?v=2');
+    }
+    if(h.indexOf('/haber/hava.js')<0){
+      const m=h.match(/<script src="\\/haber\\/anasayfa\\.js[^"]*" defer><\\/script>/);
+      if(!m) throw new Error('anasayfa.js etiketi yok');
+      h=h.replace(m[0], m[0]+'\\n<script src="/haber/hava.js?v=2" defer></script>');
+    } else {
+      h=h.replace(/\\/haber\\/hava\\.js\\?v=[^"]+/g,'/haber/hava.js?v=2');
+    }
+    return h;
+  };
   const dep0=await getDep();
   const r=await cloudflare.request({method:'GET',path:\`/accounts/\${A}/workers/scripts/\${W}/content/v2\`});
   if(typeof r!=='string') return {aborted:'icerik string degil', dep0:dep0.id};
@@ -38,26 +66,17 @@ function gen(DRY) {
   const keys0=Object.keys(V);
   const once0={}; for(const k of keys0) once0[k]=JSON.stringify(V[k]);
 
-  // ---- varlik yamasi (yeniden calistirilabilir) ----
   const ix=V['/index.html'];
   if(!ix||typeof ix.s!=='string') return {aborted:'index.html yok'};
-  let h=ix.s;
-  if(h.indexOf('<!-- hava-kutusu -->')<0){
-    const anc='  <section class="bolum" id="ciftcinin-sesi"';
-    const i=h.indexOf(anc);
-    if(i<0||h.indexOf(anc,i+1)>=0) return {aborted:'cipa noktasi bulunamadi/benzersiz degil'};
-    h=h.slice(0,i)+AS.blok+'\\n'+h.slice(i);
-  }
-  if(h.indexOf('/haber/hava.css')<0){
-    const m=h.match(/<link rel="stylesheet" href="\\/haber\\/anasayfa\\.css[^"]*">/);
-    if(!m) return {aborted:'anasayfa.css baglantisi yok'};
-    h=h.replace(m[0], m[0]+'\\n<link rel="stylesheet" href="/haber/hava.css?v=1">');
-  }
-  if(h.indexOf('/haber/hava.js')<0){
-    const m=h.match(/<script src="\\/haber\\/anasayfa\\.js[^"]*" defer><\\/script>/);
-    if(!m) return {aborted:'anasayfa.js etiketi yok'};
-    h=h.replace(m[0], m[0]+'\\n<script src="/haber/hava.js?v=1" defer></script>');
-  }
+  let h;
+  try { h=baglantilar(tasiHava(ix.s, AS.blok)); }
+  catch (err) { return {aborted:'yama uygulanamadi', msg:String(err&&err.message||err), dep0:dep0.id, liveSha}; }
+  if((h.match(/<!-- hava-kutusu -->/g)||[]).length!==1) return {aborted:'hava isareti sayisi bozuldu'};
+  if(h.indexOf('id="manset-yan"')<0) return {aborted:'manset-yan kayboldu'};
+  const havaIdx=h.indexOf('<!-- hava-kutusu -->');
+  const yanIdx=h.indexOf('id="manset-yan"');
+  const girisSon=h.indexOf('</section>', yanIdx);
+  if(!(yanIdx<havaIdx && havaIdx<girisSon)) return {aborted:'hava kutusu giris bolumunde degil', yanIdx, havaIdx, girisSon};
   ix.s=h;
   V['/haber/hava.css']={s:AS.css,t:'text/css; charset=utf-8'};
   V['/haber/hava.js']={s:AS.js,t:'text/javascript; charset=utf-8'};
@@ -67,13 +86,10 @@ function gen(DRY) {
   const beklenen=['/haber/hava.css','/haber/hava.js','/index.html'];
   if(JSON.stringify(degisen)!==JSON.stringify(beklenen)) return {aborted:'beklenmeyen degisen anahtarlar', degisen};
   for(const k of ['/sitemap.xml','/robots.txt','/haber/rss.xml','/haber/icerik.json','/borsa.html','/haller.html','/haber/anasayfa.css','/haber/anasayfa.js']) if(JSON.stringify(V[k])!==once0[k]) return {aborted:'dokunulmamasi gereken degisti', k};
-  // fiyat bolgeleri ana sayfada aynen duruyor mu
   const eski=JSON.parse(once0['/index.html']).s;
   for(const id of ['id="borsa-tablolar"','id="hal-tablolar"','id="borsa-guncel"','id="hal-guncel"']) if(eski.indexOf(id)>=0 && h.indexOf(id)<0) return {aborted:'fiyat bolgesi kayboldu', id};
-  const eskiKirp=eski.replace(/<!-- hava-kutusu -->[\\s\\S]*?<!-- \\/hava-kutusu -->\\n?/,'');
-  const farkIdx=h.length-eski.length;
+  if(h.indexOf('id="ciftcinin-sesi"')<0) return {aborted:'ciftcinin-sesi kayboldu'};
 
-  // ---- worker yamasi ----
   let out=src.slice(0,a)+'var VARLIKLAR = '+JSON.stringify(V)+';'+src.slice(b);
   if(out.indexOf('// functions/api/hava.js')<0){
     const yer='\\n// yonlendirmeler.js';
@@ -83,10 +99,10 @@ function gen(DRY) {
     if(out.split(kanca).length!==2) return {aborted:'sorun kancasi benzersiz degil'};
     out=out.replace(kanca, ()=>kanca+'  if (url.pathname === "/api/hava") {\\n    if (istek.method !== "GET" && istek.method !== "HEAD") return new Response("Yaln\\\\u0131zca GET", { status: 405 });\\n    return havaIstek(istek);\\n  }\\n');
   }
-  for(const s of ["fetch('/api/sorun'", 'functions/api/sorun.js','export {\\n  Posta,','var Posta = class extends WorkerEntrypoint','IZINLI_ALICI','havaIstek(istek)','api.met.no']) if(out.indexOf(s)<0 && s!=="fetch('/api/sorun'") return {aborted:'beklenen parca yok', s};
+  for(const s of ['functions/api/sorun.js','functions/api/hava.js','havaIstek(istek)','export {\\n  Posta,','var Posta = class extends WorkerEntrypoint','IZINLI_ALICI','api.met.no']) if(out.indexOf(s)<0) return {aborted:'beklenen parca yok', s};
   if((V['/haber/anasayfa.js'].s||'').indexOf("fetch('/api/sorun'")<0) return {aborted:'form yolu kayboldu'};
   const outSha=await sha(out);
-  const info={liveDeployment:dep0.id, liveVersion:dep0.versions, liveMessage:dep0.annotations&&dep0.annotations['workers/message'], created:dep0.created_on, liveSha, outSha, degisen, srcLen:src.length, outLen:out.length, indexFark:farkIdx, keys:keys0.length, keysSonra:afterKeys.length};
+  const info={liveDeployment:dep0.id, liveVersion:dep0.versions, liveMessage:dep0.annotations&&dep0.annotations['workers/message'], created:dep0.created_on, liveSha, outSha, degisen, srcLen:src.length, outLen:out.length, keys:keys0.length, keysSonra:afterKeys.length, havaYeri:'manset-yan sonrasi'};
   if(DRY) return {dry:true, ...info};
 
   const dep1=await getDep();
