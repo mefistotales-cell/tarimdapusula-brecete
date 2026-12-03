@@ -1,0 +1,5 @@
+/haber/anasayfa.css
+/haber/anasayfa.js
+/cerez-bandi.js
+190 HTML sayfa (atla bağlantısı, #icerik, honeypot tabindex, css/js sürümleri)
+Dokunulmayanlar: sitemap.xml, robots.txt, rss, icerik.json, yönlendirmeler, /haberler/ 301 yok
