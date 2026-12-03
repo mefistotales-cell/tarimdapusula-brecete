@@ -1,0 +1,10 @@
+/haber/icerik.json
+/haber/rss.xml
+/haber/statik.js
+/index.html
+/kategori/destekler-ve-mevzuat.html
+/konu/hayvancilik.html
+/konu/narenciye.html
+/konu/tarimsal-destek-odemeleri.html
+/llms.txt
+/yazi/2026-12-03-turkiye-ve-dunya-tarim-hayvancilik-gundemi.html
