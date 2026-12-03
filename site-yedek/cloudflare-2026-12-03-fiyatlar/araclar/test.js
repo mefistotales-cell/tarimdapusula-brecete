@@ -1,0 +1,21 @@
+const {fs,loadV}=require('./lib.js');
+const {apply}=require('./patch.js');
+const {src,a,b,V}=loadV(process.argv[2]||'base.js');
+const slice=src.slice(src.indexOf('var VARLIKLAR = ')+16,b).trim();
+const rt=JSON.stringify(V)+';';
+console.log('roundtrip eşit:', rt===slice, slice.length, rt.length);
+const orig=JSON.parse(JSON.stringify(V));
+const B=JSON.parse(fs.readFileSync('/workspace/fiyatlar/2026-12-03/borsa.json','utf8'));
+const H=JSON.parse(fs.readFileSync('/workspace/fiyatlar/2026-12-03/hal.json','utf8'));
+const ts={gun:B.gun,gunMetni:'3 Aralık 2026',saat:B.olusturma.slice(11,16).replace(':','.')};
+const r=apply(V,{borsa:B,hal:H,ts});
+console.log(JSON.stringify(r.rapor.sayac), 'değişen',r.rapor.degisen.length,'yeni',r.rapor.yeni);
+const nonTicker=r.rapor.degisen.filter(k=>!/\.html$/.test(k)||['/index.html','/borsa.html'].includes(k));
+console.log(nonTicker);
+// değişmeyen anahtarlar
+let diff=0;for(const k of Object.keys(orig)) if(JSON.stringify(orig[k])!==JSON.stringify(V[k])) diff++;
+console.log('toplam farklı',diff, 'anahtar', Object.keys(orig).length,'->',Object.keys(V).length);
+fs.writeFileSync('out.V.json',JSON.stringify(V));
+fs.mkdirSync('out',{recursive:true});
+for(const k of ['/borsa.html','/haller.html','/index.html','/haber/anasayfa.js','/sitemap.xml','/llms.txt','/haber/icerik.json']) fs.writeFileSync('out/'+k.replace(/\//g,'_').slice(1),V[k].s);
+console.log(r.rapor.ozet.bant);

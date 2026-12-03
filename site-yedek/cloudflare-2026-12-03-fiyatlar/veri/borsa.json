@@ -1,0 +1,479 @@
+{
+ "olusturma": "2026-12-03T13:34:22+03:00",
+ "gun": "2026-12-03",
+ "birim": "TL/kg",
+ "borsalar": [
+  {
+   "id": "adana",
+   "ad": "Adana Ticaret Borsası",
+   "durum": "ok",
+   "tablolar": [
+    {
+     "baslik": "Günlük işlem fiyatları",
+     "tarih": "2026-12-03",
+     "tarihMetni": "3 Aralık 2026",
+     "kaynak": "https://adanatb.org.tr/bultenler/gunluk-islem/03-12-2026/",
+     "belge": "https://adanatb.org.tr/wp-content/uploads/2026/12/03122026.pdf",
+     "birim": "TL/kg",
+     "satirlar": [
+      {
+       "urun": "Buğday (1.Sınıf Serbest Piyasa Fiyatı)",
+       "grup": "bugday",
+       "enAz": "İşlem yok",
+       "enCok": "İşlem yok",
+       "ort": null
+      },
+      {
+       "urun": "Buğday (2.Sınıf Serbest Piyasa Fiyatı)",
+       "grup": "bugday",
+       "enAz": "İşlem yok",
+       "enCok": "İşlem yok",
+       "ort": null
+      },
+      {
+       "urun": "Buğday (3.Sınıf Serbest Piyasa Fiyatı)",
+       "grup": "bugday",
+       "enAz": "İşlem yok",
+       "enCok": "İşlem yok",
+       "ort": null
+      },
+      {
+       "urun": "Mısır (1.Sınıf Serbest Piyasa Fiyatı)",
+       "grup": "misir",
+       "enAz": "14.60",
+       "enCok": "14.60",
+       "ort": null
+      },
+      {
+       "urun": "Mısır (1.Sınıf TÜRİB Ort. Fiyatı)",
+       "grup": "misir",
+       "enAz": "14.60",
+       "enCok": "14.60",
+       "ort": null
+      },
+      {
+       "urun": "Ayçiçeği (40 Rand. Serbest Piyasa Fiyatı)",
+       "grup": "diger",
+       "enAz": "32.50",
+       "enCok": "33.50",
+       "ort": null
+      },
+      {
+       "urun": "Soya Fasulyesi",
+       "grup": "soya",
+       "enAz": "27.00–28.00",
+       "enCok": "28.00–29.00",
+       "ort": null
+      },
+      {
+       "urun": "Çiğit (Roll.Mak.Top %5 Emp.)",
+       "grup": "diger",
+       "enAz": "17.50",
+       "enCok": "18.00",
+       "ort": null
+      },
+      {
+       "urun": "Kütlü Pamuk (40 Rand. Makine Toplama)",
+       "grup": "diger",
+       "enAz": "38.00",
+       "enCok": "39.50",
+       "ort": null
+      },
+      {
+       "urun": "Roll. Çuk. Std. Eks.(41R)",
+       "grup": "diger",
+       "enAz": "93.00",
+       "enCok": "94.00",
+       "ort": null
+      },
+      {
+       "urun": "Roll. Çuk. Std. 1B (51-52R)",
+       "grup": "diger",
+       "enAz": "92.00",
+       "enCok": "93.00",
+       "ort": null
+      },
+      {
+       "urun": "TMO Ekmeklik Buğday (1.Sınıf)",
+       "grup": "bugday",
+       "enAz": "16.75",
+       "enCok": "16.75",
+       "ort": null
+      },
+      {
+       "urun": "TMO Ekmeklik Buğday (2.Sınıf)",
+       "grup": "bugday",
+       "enAz": "16.50",
+       "enCok": "16.50",
+       "ort": null
+      },
+      {
+       "urun": "TMO Ekmeklik Buğday (3.Sınıf)",
+       "grup": "bugday",
+       "enAz": "15.75",
+       "enCok": "15.75",
+       "ort": null
+      }
+     ]
+    },
+    {
+     "baslik": "Günlük bülten, gerçekleşen işlemler",
+     "tarih": "2026-12-02",
+     "tarihMetni": "2 Aralık 2026",
+     "kaynak": "https://adanatb.org.tr/bultenler/gunluk-bulten/02-12-2026-4/",
+     "belge": "https://adanatb.org.tr/wp-content/uploads/2026/12/02.12.2026.pdf",
+     "birim": "TL/kg",
+     "satirlar": [
+      {
+       "urun": "Buğday (2.sınıf)",
+       "grup": "bugday",
+       "enAz": null,
+       "enCok": null,
+       "ort": "18.50",
+       "miktarKg": 104080
+      },
+      {
+       "urun": "Mısır",
+       "grup": "misir",
+       "enAz": "15.1205",
+       "enCok": "15.55",
+       "ort": null,
+       "miktarKg": 5068280
+      },
+      {
+       "urun": "Ayçiçeği (Yemlik)",
+       "grup": "diger",
+       "enAz": "4.20",
+       "enCok": "7.50",
+       "ort": "6.1026",
+       "miktarKg": 146460
+      },
+      {
+       "urun": "Soya Fasulyesi",
+       "grup": "soya",
+       "enAz": null,
+       "enCok": null,
+       "ort": "28.55",
+       "miktarKg": 83100
+      },
+      {
+       "urun": "Soya Fasulyesi",
+       "grup": "soya",
+       "enAz": null,
+       "enCok": null,
+       "ort": "29.3047",
+       "miktarKg": 407680
+      }
+     ]
+    }
+   ],
+   "not": null,
+   "bulteteYok": [
+    "arpa",
+    "çavdar",
+    "yulaf"
+   ]
+  },
+  {
+   "id": "mersin",
+   "ad": "Mersin Ticaret Borsası",
+   "durum": "eski",
+   "tablolar": [
+    {
+     "baslik": "Teslim fiyatları",
+     "tarih": "2026-12-02",
+     "tarihMetni": "2 Aralık 2026",
+     "kaynak": "https://mersintb.org.tr/gunlukFiyatlar/GUNLUK_FIYAT_LISTESI",
+     "birim": "TL/kg",
+     "satirlar": [
+      {
+       "urun": "Kırmızı mercimek",
+       "grup": "diger",
+       "enAz": "42.00",
+       "enCok": "42.00",
+       "ort": null,
+       "not": "Kaynakta ton başına yazılı; kg'a çevrildi"
+      },
+      {
+       "urun": "Nohut",
+       "grup": "diger",
+       "enAz": "37.50",
+       "enCok": "37.50",
+       "ort": null,
+       "not": "Kaynakta ton başına yazılı; kg'a çevrildi"
+      },
+      {
+       "urun": "Fasulye",
+       "grup": "diger",
+       "enAz": "67.00",
+       "enCok": "67.00",
+       "ort": null,
+       "not": "Kaynakta ton başına yazılı; kg'a çevrildi"
+      },
+      {
+       "urun": "Pop corn",
+       "grup": "diger",
+       "enAz": "33.00",
+       "enCok": "33.00",
+       "ort": null,
+       "not": "Kaynakta ton başına yazılı; kg'a çevrildi"
+      },
+      {
+       "urun": "Buğday (Konya malları)",
+       "grup": "bugday",
+       "enAz": "18.00",
+       "enCok": "18.00",
+       "ort": null,
+       "not": "Kaynakta ton başına yazılı; kg'a çevrildi"
+      },
+      {
+       "urun": "Buğday (Doğu malları)",
+       "grup": "bugday",
+       "enAz": "19.50",
+       "enCok": "19.50",
+       "ort": null,
+       "not": "Kaynakta ton başına yazılı; kg'a çevrildi"
+      }
+     ]
+    },
+    {
+     "baslik": "Günlük bülten, salon satışları",
+     "tarih": "2026-12-02",
+     "tarihMetni": "2 Aralık 2026",
+     "kaynak": "https://mersintb.org.tr/bulten/GUNLUK_BULTEN",
+     "birim": "TL/kg",
+     "satirlar": [
+      {
+       "urun": "Buğday (ekmeklik)",
+       "grup": "bugday",
+       "enAz": "17.12",
+       "enCok": "20.62",
+       "ort": "18.57",
+       "miktarKg": 5816960,
+       "not": "TACİR"
+      }
+     ]
+    }
+   ],
+   "not": "Teslim fiyatları listesi 2 Aralık 2026 tarihli; 3 Aralık 2026 için henüz güncellenmedi. Salon bülteninde 3 Aralık 2026 için henüz işlem yok; son bülten 2 Aralık 2026.",
+   "bulteteYok": [
+    "arpa",
+    "mısır",
+    "çavdar",
+    "yulaf",
+    "soya"
+   ]
+  },
+  {
+   "id": "konya",
+   "ad": "Konya Ticaret Borsası",
+   "durum": "ok",
+   "tablolar": [
+    {
+     "baslik": "Günlük bülten, salon satış işlemleri",
+     "tarih": "2026-12-03",
+     "tarihMetni": "3 Aralık 2026",
+     "kaynak": "https://www.ktb.org.tr/anlikfiyat?cat=121",
+     "birim": "TL/kg",
+     "satirlar": [
+      {
+       "urun": "Makarnalık buğday (düşük vasıflı)",
+       "grup": "bugday",
+       "enAz": "16.953",
+       "enCok": "16.953",
+       "ort": "16.953",
+       "miktarKg": 27000
+      },
+      {
+       "urun": "Kırmızı sert ekmeklik buğday (1. grup)",
+       "grup": "bugday",
+       "enAz": "21.501",
+       "enCok": "21.502",
+       "ort": "21.5015",
+       "miktarKg": 68000
+      },
+      {
+       "urun": "Kırmızı sert ekmeklik buğday (düşük vasıflı)",
+       "grup": "bugday",
+       "enAz": "19.572",
+       "enCok": "20.712",
+       "ort": "20.1247",
+       "miktarKg": 66000
+      },
+      {
+       "urun": "Diğer beyaz ekmeklik buğday (düşük vasıflı)",
+       "grup": "bugday",
+       "enAz": "16.854",
+       "enCok": "16.854",
+       "ort": "16.854",
+       "miktarKg": 31000
+      },
+      {
+       "urun": "Diğer beyaz ekmeklik buğday (standart dışı)",
+       "grup": "bugday",
+       "enAz": "16.668",
+       "enCok": "16.668",
+       "ort": "16.668",
+       "miktarKg": 26000
+      },
+      {
+       "urun": "Diğer kırmızı ekmeklik buğday (3. grup)",
+       "grup": "bugday",
+       "enAz": "18.507",
+       "enCok": "18.507",
+       "ort": "18.507",
+       "miktarKg": 30000
+      },
+      {
+       "urun": "Diğer kırmızı ekmeklik buğday (düşük vasıflı)",
+       "grup": "bugday",
+       "enAz": "18.502",
+       "enCok": "18.502",
+       "ort": "18.502",
+       "miktarKg": 30000
+      },
+      {
+       "urun": "Diğer kırmızı ekmeklik buğday (standart dışı)",
+       "grup": "bugday",
+       "enAz": "17.00",
+       "enCok": "17.00",
+       "ort": "17.00",
+       "miktarKg": 35000
+      },
+      {
+       "urun": "Arpa (1. grup)",
+       "grup": "arpa",
+       "enAz": "15.011",
+       "enCok": "15.011",
+       "ort": "15.011",
+       "miktarKg": 26000
+      },
+      {
+       "urun": "Arpa (2. grup)",
+       "grup": "arpa",
+       "enAz": "15.009",
+       "enCok": "15.009",
+       "ort": "15.009",
+       "miktarKg": 26000
+      },
+      {
+       "urun": "Mısır (standart dışı)",
+       "grup": "misir",
+       "enAz": "9.043",
+       "enCok": "14.901",
+       "ort": "12.8239",
+       "miktarKg": 1836000
+      }
+     ],
+     "okuma": "ktb.org.tr (manuel)"
+    }
+   ],
+   "not": "Borsanın günlük bülten sayfasındaki salon satış işlemleri; salon işlemleri sona erdikten sonra okundu.",
+   "bulteteYok": [
+    "çavdar",
+    "yulaf",
+    "soya"
+   ]
+  },
+  {
+   "id": "gaziantep",
+   "ad": "Gaziantep Ticaret Borsası",
+   "durum": "ok",
+   "tablolar": [
+    {
+     "baslik": "Salon satış fiyatları",
+     "tarih": "2026-12-03",
+     "tarihMetni": "3 Aralık 2026",
+     "kaynak": "https://www.gtb.org.tr/salon-satis-fiyatlari",
+     "birim": "TL/kg",
+     "satirlar": [
+      {
+       "urun": "Sert buğday (Güneydoğu - baklavalık)",
+       "grup": "bugday",
+       "enAz": "19.50",
+       "enCok": "19.70",
+       "ort": null
+      },
+      {
+       "urun": "Sert buğday (Güneydoğu - 1. grup)",
+       "grup": "bugday",
+       "enAz": "18.50",
+       "enCok": "19.00",
+       "ort": null
+      },
+      {
+       "urun": "Sert buğday (Güneydoğu - 2. grup)",
+       "grup": "bugday",
+       "enAz": "18.00",
+       "enCok": "18.20",
+       "ort": null
+      },
+      {
+       "urun": "Ekmeklik buğday (1. grup)",
+       "grup": "bugday",
+       "enAz": "19.00",
+       "enCok": "19.50",
+       "ort": null
+      },
+      {
+       "urun": "Ekmeklik buğday (2. grup)",
+       "grup": "bugday",
+       "enAz": "18.40",
+       "enCok": "18.70",
+       "ort": null
+      },
+      {
+       "urun": "Ekmeklik buğday (3. grup)",
+       "grup": "bugday",
+       "enAz": "17.20",
+       "enCok": "17.50",
+       "ort": null
+      },
+      {
+       "urun": "Ekmeklik buğday (yemlik)",
+       "grup": "bugday",
+       "enAz": "16.00",
+       "enCok": "16.40",
+       "ort": null
+      },
+      {
+       "urun": "Çakır arpa",
+       "grup": "arpa",
+       "enAz": "15.60",
+       "enCok": "15.70",
+       "ort": null
+      },
+      {
+       "urun": "Beyaz arpa (İç Anadolu)",
+       "grup": "arpa",
+       "enAz": "15.60",
+       "enCok": "15.65",
+       "ort": null
+      },
+      {
+       "urun": "Mısır (1. grup - naturel)",
+       "grup": "misir",
+       "enAz": "14.60",
+       "enCok": "14.80",
+       "ort": null
+      },
+      {
+       "urun": "Mısır (3. grup - rutubetli)",
+       "grup": "misir",
+       "enAz": "13.50",
+       "enCok": "13.60",
+       "ort": null
+      }
+     ]
+    }
+   ],
+   "not": "Borsanın TÜRİB fiyatları sayfasındaki son bülten 10 Ocak 2025 tarihli olduğu için kullanılmadı.",
+   "bulteteYok": [
+    "çavdar",
+    "yulaf",
+    "soya"
+   ]
+  }
+ ],
+ "alinamayan": []
+}

@@ -1,0 +1,99 @@
+{
+ "tarih": "2026-12-03",
+ "tarihMetni": "3 Aralık 2026",
+ "baslik": "Günlük bülten, salon satış işlemleri",
+ "kaynak": "https://www.ktb.org.tr/anlikfiyat?cat=121",
+ "okunma": "2026-12-03T13:45:00+03:00",
+ "not": "Borsanın günlük bülten sayfasındaki salon satış işlemleri; salon işlemleri sona erdikten sonra okundu.",
+ "satirlar": [
+  {
+   "urun": "Makarnalık buğday (düşük vasıflı)",
+   "grup": "bugday",
+   "enAz": "16.953",
+   "enCok": "16.953",
+   "ort": "16.953",
+   "miktarKg": 27000
+  },
+  {
+   "urun": "Kırmızı sert ekmeklik buğday (1. grup)",
+   "grup": "bugday",
+   "enAz": "21.501",
+   "enCok": "21.502",
+   "ort": "21.5015",
+   "miktarKg": 68000
+  },
+  {
+   "urun": "Kırmızı sert ekmeklik buğday (düşük vasıflı)",
+   "grup": "bugday",
+   "enAz": "19.572",
+   "enCok": "20.712",
+   "ort": "20.1247",
+   "miktarKg": 66000
+  },
+  {
+   "urun": "Diğer beyaz ekmeklik buğday (düşük vasıflı)",
+   "grup": "bugday",
+   "enAz": "16.854",
+   "enCok": "16.854",
+   "ort": "16.854",
+   "miktarKg": 31000
+  },
+  {
+   "urun": "Diğer beyaz ekmeklik buğday (standart dışı)",
+   "grup": "bugday",
+   "enAz": "16.668",
+   "enCok": "16.668",
+   "ort": "16.668",
+   "miktarKg": 26000
+  },
+  {
+   "urun": "Diğer kırmızı ekmeklik buğday (3. grup)",
+   "grup": "bugday",
+   "enAz": "18.507",
+   "enCok": "18.507",
+   "ort": "18.507",
+   "miktarKg": 30000
+  },
+  {
+   "urun": "Diğer kırmızı ekmeklik buğday (düşük vasıflı)",
+   "grup": "bugday",
+   "enAz": "18.502",
+   "enCok": "18.502",
+   "ort": "18.502",
+   "miktarKg": 30000
+  },
+  {
+   "urun": "Diğer kırmızı ekmeklik buğday (standart dışı)",
+   "grup": "bugday",
+   "enAz": "17.00",
+   "enCok": "17.00",
+   "ort": "17.00",
+   "miktarKg": 35000
+  },
+  {
+   "urun": "Arpa (1. grup)",
+   "grup": "arpa",
+   "enAz": "15.011",
+   "enCok": "15.011",
+   "ort": "15.011",
+   "miktarKg": 26000
+  },
+  {
+   "urun": "Arpa (2. grup)",
+   "grup": "arpa",
+   "enAz": "15.009",
+   "enCok": "15.009",
+   "ort": "15.009",
+   "miktarKg": 26000
+  },
+  {
+   "urun": "Mısır (standart dışı)",
+   "grup": "misir",
+   "enAz": "9.043",
+   "enCok": "14.901",
+   "ort": "12.8239",
+   "miktarKg": 1836000
+  }
+ ],
+ "okumaNotu": "ktb.org.tr Angular uygulaması; düz HTTP isteğiyle veri vermiyor, tarayıcı görünümü gibi okundu (WebFetch). Bülten tarihi ana sayfadaki '03.12.2026 Tarihli Günlük Bülten' başlığıyla eşleşiyor."
+}

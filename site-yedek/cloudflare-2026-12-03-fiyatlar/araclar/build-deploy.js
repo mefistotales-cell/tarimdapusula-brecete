@@ -1,0 +1,64 @@
+const fs=require('fs');
+const DRY=process.argv[2]==='dry';
+const patch=fs.readFileSync('/workspace/fiyatlar/build/patch.js','utf8').replace(/\nif \(typeof module[\s\S]*$/,'\n');
+const B=JSON.parse(fs.readFileSync('/workspace/fiyatlar/2026-12-03/borsa.json','utf8'));
+const H=JSON.parse(fs.readFileSync('/workspace/fiyatlar/2026-12-03/hal.json','utf8'));
+const ts={gun:B.gun,gunMetni:'3 Aralık 2026',saat:B.olusturma.slice(11,16).replace(':','.')};
+const expected=process.argv[3]||'';
+const code=`async () => {
+  const DRY=${DRY};
+  const EXPECT=${JSON.stringify(expected)};
+  const A='a48b67cc313c48d75bdcb3893d543a25', W='cukurovadefteri';
+  ${patch}
+  const D={borsa:${JSON.stringify(B)},hal:${JSON.stringify(H)},ts:${JSON.stringify(ts)}};
+  const sha=async s=>{const h=await crypto.subtle.digest('SHA-256', new TextEncoder().encode(s));return [...new Uint8Array(h)].map(x=>x.toString(16).padStart(2,'0')).join('');};
+  const getDep=async()=>(await cloudflare.request({method:'GET',path:\`/accounts/\${A}/workers/scripts/\${W}/deployments\`})).result.deployments[0];
+  const dep0=await getDep();
+  if(EXPECT && dep0.id.slice(0,8)!==EXPECT) return {aborted:'canli surum beklenenden farkli', beklenen:EXPECT, dep0:dep0.id, created:dep0.created_on, msg:dep0.annotations&&dep0.annotations['workers/message']};
+  const r=await cloudflare.request({method:'GET',path:\`/accounts/\${A}/workers/scripts/\${W}/content/v2\`});
+  if(typeof r!=='string') return {aborted:'icerik string degil', dep0:dep0.id};
+  const bnd=r.slice(2,r.indexOf('\\r\\n'));
+  const parts=r.split('\\r\\n--'+bnd);
+  if(parts.length!==2||!parts[1].startsWith('--')) return {aborted:'beklenmeyen parca sayisi',n:parts.length, dep0:dep0.id};
+  const p0=parts[0];
+  const src=p0.slice(p0.indexOf('\\r\\n\\r\\n')+4);
+  const a=src.indexOf('var VARLIKLAR = ');
+  const b=src.indexOf('\\n// functions/api/sorun.js');
+  if(a<0||b<a) return {aborted:'VARLIKLAR bulunamadi', dep0:dep0.id};
+  const e=src.lastIndexOf('};',b)+1;
+  const ham=src.slice(a+16,e);
+  let V; try { V=JSON.parse(ham); } catch(err){ return {aborted:'parse', msg:String(err)}; }
+  if(JSON.stringify(V)!==ham) return {aborted:'roundtrip esit degil'};
+  const liveSha=await sha(src);
+  const once={}; for(const k of Object.keys(V)) once[k]=JSON.stringify(V[k]);
+  const icOnce=JSON.parse(V['/haber/icerik.json'].s);
+  const info={dep0:dep0.id, versions:dep0.versions, created:dep0.created_on, message:dep0.annotations&&dep0.annotations['workers/message'], liveSha, srcLen:src.length, keysBefore:Object.keys(V).length};
+  let res;
+  try { res=apply(V, D); } catch(err) { return {aborted:'yama hatasi', msg:String(err&&err.message||err), ...info}; }
+  const degisen=Object.keys(V).filter(k=>once[k]===undefined||once[k]!==JSON.stringify(V[k]));
+  const htmlDisi=degisen.filter(k=>!/\\.html$/.test(k)).sort();
+  const beklenenDisi=['/haber/anasayfa.js','/haber/icerik.json','/llms.txt','/sitemap.xml'].sort();
+  if(JSON.stringify(htmlDisi)!==JSON.stringify(beklenenDisi)) return {aborted:'beklenmeyen degisen anahtarlar', htmlDisi, ...info};
+  const icSon=JSON.parse(V['/haber/icerik.json'].s);
+  for(const k of Object.keys(icOnce)) if(k!=='borsa' && JSON.stringify(icOnce[k])!==JSON.stringify(icSon[k])) return {aborted:'icerik anahtari degisti: '+k, ...info};
+  if(icSon.yazilar.length!==icOnce.yazilar.length) return {aborted:'yazi sayisi degisti'};
+  if(Object.keys(V).length!==info.keysBefore+1) return {aborted:'anahtar sayisi beklenmedik', n:Object.keys(V).length, ...info};
+  const kontrol={ index_css: (V['/index.html'].s.match(/anasayfa\\.css\\?v=[a-z0-9]+/)||[])[0], index_js:(V['/index.html'].s.match(/anasayfa\\.js\\?v=[A-Za-z0-9._-]+/)||[])[0], yazi:icSon.yazilar.length, sitemapUrl:(V['/sitemap.xml'].s.match(/<loc>/g)||[]).length, hesap:Object.keys(V).length };
+  const out=src.slice(0,a)+'var VARLIKLAR = '+JSON.stringify(V)+';'+src.slice(b);
+  if(out.slice(0,a)!==src.slice(0,a) || out.slice(out.length-(src.length-b))!==src.slice(b)) return {aborted:'kod kismi degisti'};
+  info.outSha=await sha(out); info.outLen=out.length; info.rapor={sayac:res.rapor.sayac, degisenSayisi:degisen.length, yeni:res.rapor.yeni, htmlDisi}; info.kontrol=kontrol;
+  if(DRY) return {dry:true, ...info};
+  const dep1=await getDep();
+  if(dep1.id!==dep0.id) return {aborted:'canli surum degisti, tekrar dene', dep1:dep1.id, ...info};
+  const metadata={main_module:'worker.js',compatibility_date:'2026-11-01',keep_bindings:['secret_text'],annotations:{'workers/message':'Fiyatlar: borsa (Adana, Mersin, Konya, Gaziantep) ve hal (Mersin, Adana, Antalya) sayfalari, bant ve menu'}};
+  const form=new FormData();
+  form.append('metadata',new Blob([JSON.stringify(metadata)],{type:'application/json'}));
+  form.append('worker.js',new Blob([out],{type:'application/javascript+module'}),'worker.js');
+  const put=await cloudflare.request({method:'PUT',path:\`/accounts/\${A}/workers/scripts/\${W}\`,body:form});
+  const set=(await cloudflare.request({method:'GET',path:\`/accounts/\${A}/workers/scripts/\${W}/settings\`})).result;
+  const d2=await getDep();
+  return {ok:put.success, errors:put.errors, bindings:(set.bindings||[]).map(x=>({type:x.type,name:x.name})), compatibility_date:set.compatibility_date, newDeployment:d2.id, newVersions:d2.versions, newCreated:d2.created_on, ...info};
+}
+`;
+fs.writeFileSync(DRY?'dry.js':'live.js',code);
+console.log(code.length);

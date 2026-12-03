@@ -1,0 +1,4 @@
+{"settings":{"compatibility_date":"2026-11-01","bindings":[{"type":"secret_text","name":"BREVO_API_KEY"}],"usage_model":"standard"},
+"deployments":[
+{"id":"068fb870-18df-4848-9ebd-f710824a9889","created_utc":"2026-12-03T10:34:54Z","version":"2677b1e5-285c-4095-b48f-2bd732bd9bff","not":"Fiyatlar: borsa ve hal"},
+{"id":"6d3ee6c3-3e8f-4819-8a71-69674cfa1873","created_utc":"2026-12-03T10:26:42Z","version":"4713f8a0-e7f4-4043-89e8-49ab253df399","not":"Tasarim hotfix (onceki canli surum)"}]}
