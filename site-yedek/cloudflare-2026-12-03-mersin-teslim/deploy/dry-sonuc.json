@@ -1,0 +1,27 @@
+{
+  "dry": true,
+  "liveDeployment": "e48f3687-6e91-4a93-a71a-8526db5d0c33",
+  "liveVersion": [
+    {
+      "version_id": "1b243aff-4959-4510-a30f-31e2d529893f",
+      "percentage": 100
+    }
+  ],
+  "liveMessage": "Cerez onayiyla Microsoft Clarity (zne6b1qm0f)",
+  "created": "2026-12-03T17:58:21.72225Z",
+  "expectedDep": "e48f3687-6e91-4a93-a71a-8526db5d0c33",
+  "expectedVer": "1b243aff-4959-4510-a30f-31e2d529893f",
+  "baselineChanged": false,
+  "liveSha": "d5e130b8a0d18187d04d866c7330203ccab3bc013af76db6ba128e333d259a47",
+  "outSha": "e8a0e29a3d901d8b0f485a4985b43e67c56b411beb09c37212c14f1c7ae7b189",
+  "srcLen": 8073823,
+  "outLen": 8074191,
+  "keys": 234,
+  "degisen": [
+    "/borsa.html",
+    "/borsa/bugday.html",
+    "/haller.html",
+    "/index.html",
+    "/rehber/1-kg-bugday-kac-tl.html"
+  ]
+}

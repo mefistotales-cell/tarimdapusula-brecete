@@ -1,0 +1,32 @@
+{
+  "ok": true,
+  "errors": [],
+  "bindings": [
+    {
+      "type": "secret_text",
+      "name": "BREVO_API_KEY"
+    }
+  ],
+  "compatibility_date": "2026-11-01",
+  "newDeployment": "1338bf0a-6434-407b-8e0f-18ac82f7b80a",
+  "newVersions": [
+    {
+      "version_id": "cd46a1c7-8fe2-42d0-a3d4-6f7ed941a7af",
+      "percentage": 100
+    }
+  ],
+  "newMessage": "Mersin teslimi fiyatlar borsa sayfasinda one cikarildi",
+  "created_on": "2026-12-03T18:47:46.738281Z",
+  "created_istanbul": "2026-12-03 21:47 Europe/Istanbul",
+  "previousDeployment": "e48f3687-6e91-4a93-a71a-8526db5d0c33",
+  "previousVersion": "1b243aff-4959-4510-a30f-31e2d529893f",
+  "liveSha": "d5e130b8a0d18187d04d866c7330203ccab3bc013af76db6ba128e333d259a47",
+  "outSha": "e8a0e29a3d901d8b0f485a4985b43e67c56b411beb09c37212c14f1c7ae7b189",
+  "degisen": [
+    "/borsa.html",
+    "/borsa/bugday.html",
+    "/haller.html",
+    "/index.html",
+    "/rehber/1-kg-bugday-kac-tl.html"
+  ]
+}
