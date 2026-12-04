@@ -1,0 +1,55 @@
+{
+  "dry": true,
+  "dep0": "358127d3-3739-473a-9fb8-041fd977a852",
+  "versions": [
+    {
+      "version_id": "17ce92bb-22dd-430c-97aa-f75dd77a7cd5",
+      "percentage": 100
+    }
+  ],
+  "created": "2026-12-04T09:42:41.904468Z",
+  "message": "Guncelleme 4 Aralik: FAO kasim gida fiyat endek...",
+  "liveSha": "a21870aa744a93bc42be4cc0289e2b3610ec00ecf4fcbf42100b7790f33a7b34",
+  "srcLen": 8294388,
+  "keysBefore": 239,
+  "outSha": "0be05dbd601d95aecd6673ed142a0b098457b4aad3466a04901368ed5bf434c3",
+  "outLen": 8280045,
+  "rapor": {
+    "sayac": {
+      "bant": 190,
+      "menuYeni": 0,
+      "menuHazir": 190,
+      "altYeni": 0,
+      "altHazir": 190,
+      "html": 197
+    },
+    "degisenSayisi": 191,
+    "yeni": [],
+    "htmlDisi": [
+      "/haber/icerik.json"
+    ],
+    "degisenAnahtarlar": [
+      "/borsa.html",
+      "/haber/icerik.json",
+      "/index.html",
+      "/haller.html"
+    ],
+    "bantSayisi": 187,
+    "fiyatDegisti": true,
+    "icerikFiyatDegisti": true,
+    "fiyatSatirDegisti": true,
+    "bantDegisti": true
+  },
+  "kontrol": {
+    "index_css": "anasayfa.css?v=duzen11",
+    "index_js": "anasayfa.js?v=tasarim3-20261203-fiyat20261203",
+    "cerez": "cerez-bandi.js?v=7",
+    "yazi": 155,
+    "sitemapUrl": 192,
+    "hesap": 239,
+    "hallerVar": true,
+    "h2": true,
+    "region": true
+  },
+  "noop": false
+}
