@@ -1,0 +1,75 @@
+{
+  "ok": true,
+  "errors": [],
+  "bindings": [
+    {
+      "type": "secret_text",
+      "name": "BREVO_API_KEY"
+    }
+  ],
+  "compatibility_date": "2026-11-01",
+  "newDeployment": "517a25d7-d3eb-4873-b15c-6ddad689a91d",
+  "newVersions": [
+    {
+      "version_id": "32ae05aa-b433-4322-9d53-0384e51bb78a",
+      "percentage": 100
+    }
+  ],
+  "newCreated": "2026-12-04T06:51:45.848527Z",
+  "dep0": "0d11d054-13d2-4fb8-98b1-dc5b13b2d0e0",
+  "versions": [
+    {
+      "version_id": "2f329b65-3294-463e-9374-f0a549ba12ed",
+      "percentage": 100
+    }
+  ],
+  "created": "2026-12-04T06:04:15.587675Z",
+  "message": "Haber 4 Aralik: dort derin yazi (Meclis narenci...",
+  "liveSha": "b2bf46b12b2d28a02371ca4929c7d1bdceba345fc4c323b8bb72d7d9ccb49b58",
+  "srcLen": 8301181,
+  "keysBefore": 239,
+  "outSha": "b4d3333b2767bac4fd0a6fea67e6bccb7dff88dd279b4f74860872feb932a5f1",
+  "outLen": 8293042,
+  "rapor": {
+    "sayac": {
+      "bant": 190,
+      "menuYeni": 0,
+      "menuHazir": 190,
+      "altYeni": 0,
+      "altHazir": 190,
+      "html": 197
+    },
+    "degisenSayisi": 193,
+    "yeni": [],
+    "htmlDisi": [
+      "/haber/icerik.json",
+      "/llms.txt",
+      "/sitemap.xml"
+    ],
+    "degisenAnahtarlar": [
+      "/borsa.html",
+      "/haber/icerik.json",
+      "/index.html",
+      "/llms.txt",
+      "/sitemap.xml",
+      "/haller.html"
+    ],
+    "bantSayisi": 187,
+    "fiyatDegisti": true,
+    "icerikFiyatDegisti": true,
+    "fiyatSatirDegisti": true,
+    "bantDegisti": true
+  },
+  "kontrol": {
+    "index_css": "anasayfa.css?v=duzen11",
+    "index_js": "anasayfa.js?v=tasarim3-20261203-fiyat20261203",
+    "cerez": "cerez-bandi.js?v=7",
+    "yazi": 155,
+    "sitemapUrl": 192,
+    "hesap": 239,
+    "hallerVar": true,
+    "h2": true,
+    "region": true
+  },
+  "noop": false
+}

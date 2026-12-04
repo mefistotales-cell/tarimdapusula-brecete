@@ -1,0 +1,3644 @@
+{
+ "olusturma": "2026-12-04T09:27:33+03:00",
+ "gun": "2026-12-04",
+ "haller": [
+  {
+   "id": "mersin",
+   "ad": "Mersin",
+   "idler": "Mersin Büyükşehir Belediyesi",
+   "tarih": "2026-12-04",
+   "tarihMetni": "4 Aralık 2026",
+   "kaynak": "https://www.mersin.bel.tr/hal-fiyatlari",
+   "satirlar": [
+    {
+     "urun": "Alabaş (Kohlrabi) (Beyaz) (iyi tarım)",
+     "kategori": "Sebze",
+     "enAz": "40.00",
+     "enCok": "40.00",
+     "ort": "40.00",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "ALABAŞ(KOHLRABİ)"
+    },
+    {
+     "urun": "Bakla Taze (Sakız)",
+     "kategori": "Sebze",
+     "enAz": "130.00",
+     "enCok": "130.00",
+     "ort": "130.00",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "BAKLA TAZE"
+    },
+    {
+     "urun": "Beyaz Lahana",
+     "kategori": "Sebze",
+     "enAz": "4.00",
+     "enCok": "22.00",
+     "ort": "11.19",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "BEYAZ LAHANA"
+    },
+    {
+     "urun": "Biber Çarliston",
+     "kategori": "Sebze",
+     "enAz": "7.00",
+     "enCok": "45.00",
+     "ort": "19.68",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "BİBER ÇARLİSTON"
+    },
+    {
+     "urun": "Biber Çarliston (iyi tarım)",
+     "kategori": "Sebze",
+     "enAz": "15.00",
+     "enCok": "15.00",
+     "ort": "15.00",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "BİBER ÇARLİSTON"
+    },
+    {
+     "urun": "Biber Dolmalık (iyi tarım)",
+     "kategori": "Sebze",
+     "enAz": "15.00",
+     "enCok": "30.00",
+     "ort": "28.84",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "BİBER DOLMALIK"
+    },
+    {
+     "urun": "Biber Dolmalık",
+     "kategori": "Sebze",
+     "enAz": "10.00",
+     "enCok": "85.00",
+     "ort": "22.98",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "BİBER DOLMALIK"
+    },
+    {
+     "urun": "Biber Salçalık (Kapya)",
+     "kategori": "Sebze",
+     "enAz": "10.00",
+     "enCok": "80.00",
+     "ort": "50.28",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "BİBER SALÇALIK (KAPYA)"
+    },
+    {
+     "urun": "Biber Sivri (Süs)",
+     "kategori": "Sebze",
+     "enAz": "103.00",
+     "enCok": "103.00",
+     "ort": "103.00",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "BİBER SİVRİ"
+    },
+    {
+     "urun": "Biber Sivri (Meksika)",
+     "kategori": "Sebze",
+     "enAz": "60.00",
+     "enCok": "150.00",
+     "ort": "90.47",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "BİBER SİVRİ"
+    },
+    {
+     "urun": "Biber Sivri (Kıl)",
+     "kategori": "Sebze",
+     "enAz": "30.00",
+     "enCok": "70.00",
+     "ort": "49.17",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "BİBER SİVRİ"
+    },
+    {
+     "urun": "Biber Sivri (Cin)",
+     "kategori": "Sebze",
+     "enAz": "40.00",
+     "enCok": "355.00",
+     "ort": "227.42",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "BİBER SİVRİ"
+    },
+    {
+     "urun": "Biber Sivri",
+     "kategori": "Sebze",
+     "enAz": "10.00",
+     "enCok": "355.00",
+     "ort": "25.91",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "BİBER SİVRİ"
+    },
+    {
+     "urun": "Biber Sivri (Köybiberi)",
+     "kategori": "Sebze",
+     "enAz": "15.00",
+     "enCok": "62.00",
+     "ort": "32.58",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "BİBER SİVRİ"
+    },
+    {
+     "urun": "Biberiye",
+     "kategori": "Sebze",
+     "enAz": "35.00",
+     "enCok": "62.50",
+     "ort": "39.17",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "BİBERİYE"
+    },
+    {
+     "urun": "Brokoli",
+     "kategori": "Sebze",
+     "enAz": "8.00",
+     "enCok": "75.00",
+     "ort": "28.16",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "BROKOLİ"
+    },
+    {
+     "urun": "Deniz Börülcesi (Deniz Otu Ege Otu)",
+     "kategori": "Sebze",
+     "enAz": "22.00",
+     "enCok": "35.00",
+     "ort": "28.50",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "DENİZ BÖRÜLCESİ(DENİZ OTU EGE OTU)"
+    },
+    {
+     "urun": "Dereotu (Yaş-Taze)",
+     "kategori": "Sebze",
+     "enAz": "5.05",
+     "enCok": "18.00",
+     "ort": "9.97",
+     "birim": "BAĞ",
+     "sube": "Merkez",
+     "ham": "DEREOTU (YAŞ-TAZE)"
+    },
+    {
+     "urun": "Domates (Ayaş)",
+     "kategori": "Sebze",
+     "enAz": "15.00",
+     "enCok": "40.00",
+     "ort": "21.68",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "DOMATES"
+    },
+    {
+     "urun": "Domates (Petemek (Erik))",
+     "kategori": "Sebze",
+     "enAz": "31.00",
+     "enCok": "31.00",
+     "ort": "31.00",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "DOMATES"
+    },
+    {
+     "urun": "Domates (Beef) (iyi tarım)",
+     "kategori": "Sebze",
+     "enAz": "20.00",
+     "enCok": "50.00",
+     "ort": "31.75",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "DOMATES"
+    },
+    {
+     "urun": "Domates (Cherry)",
+     "kategori": "Sebze",
+     "enAz": "40.00",
+     "enCok": "45.00",
+     "ort": "43.31",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "DOMATES"
+    },
+    {
+     "urun": "Domates (Salkım)",
+     "kategori": "Sebze",
+     "enAz": "15.00",
+     "enCok": "80.00",
+     "ort": "45.77",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "DOMATES"
+    },
+    {
+     "urun": "Domates (Beef)",
+     "kategori": "Sebze",
+     "enAz": "25.00",
+     "enCok": "25.00",
+     "ort": "25.00",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "DOMATES"
+    },
+    {
+     "urun": "Domates (Kokteyl)",
+     "kategori": "Sebze",
+     "enAz": "20.00",
+     "enCok": "80.00",
+     "ort": "36.06",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "DOMATES"
+    },
+    {
+     "urun": "Domates (Pembe)",
+     "kategori": "Sebze",
+     "enAz": "53.00",
+     "enCok": "60.00",
+     "ort": "57.40",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "DOMATES"
+    },
+    {
+     "urun": "Domates",
+     "kategori": "Sebze",
+     "enAz": "7.00",
+     "enCok": "65.00",
+     "ort": "21.65",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "DOMATES"
+    },
+    {
+     "urun": "Domates (iyi tarım)",
+     "kategori": "Sebze",
+     "enAz": "70.00",
+     "enCok": "70.00",
+     "ort": "70.00",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "DOMATES"
+    },
+    {
+     "urun": "Domates (Salkım) (iyi tarım)",
+     "kategori": "Sebze",
+     "enAz": "40.00",
+     "enCok": "170.00",
+     "ort": "73.20",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "DOMATES"
+    },
+    {
+     "urun": "Enginar",
+     "kategori": "Sebze",
+     "enAz": "20.00",
+     "enCok": "35.00",
+     "ort": "25.55",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "ENGİNAR"
+    },
+    {
+     "urun": "Havuç (iyi tarım)",
+     "kategori": "Sebze",
+     "enAz": "15.00",
+     "enCok": "40.00",
+     "ort": "35.83",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "HAVUÇ"
+    },
+    {
+     "urun": "Ispanak (iyi tarım)",
+     "kategori": "Sebze",
+     "enAz": "10.00",
+     "enCok": "20.00",
+     "ort": "12.13",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "ISPANAK"
+    },
+    {
+     "urun": "Ispanak",
+     "kategori": "Sebze",
+     "enAz": "5.00",
+     "enCok": "60.00",
+     "ort": "18.28",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "ISPANAK"
+    },
+    {
+     "urun": "Kabak",
+     "kategori": "Sebze",
+     "enAz": "10.00",
+     "enCok": "90.00",
+     "ort": "51.90",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "KABAK"
+    },
+    {
+     "urun": "Karalahana",
+     "kategori": "Sebze",
+     "enAz": "6.00",
+     "enCok": "16.00",
+     "ort": "10.76",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "KARALAHANA"
+    },
+    {
+     "urun": "Karnabahar",
+     "kategori": "Sebze",
+     "enAz": "5.00",
+     "enCok": "60.00",
+     "ort": "20.38",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "KARNABAHAR"
+    },
+    {
+     "urun": "Kereviz",
+     "kategori": "Sebze",
+     "enAz": "8.00",
+     "enCok": "50.00",
+     "ort": "29.86",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "KEREVİZ"
+    },
+    {
+     "urun": "Kırmızı Lahana",
+     "kategori": "Sebze",
+     "enAz": "5.00",
+     "enCok": "31.00",
+     "ort": "14.22",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "KIRMIZI LAHANA"
+    },
+    {
+     "urun": "Kuzukulağı",
+     "kategori": "Sebze",
+     "enAz": "10.00",
+     "enCok": "30.00",
+     "ort": "10.63",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "KUZUKULAĞI"
+    },
+    {
+     "urun": "Labada",
+     "kategori": "Sebze",
+     "enAz": "5.00",
+     "enCok": "5.00",
+     "ort": "5.00",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "LABADA"
+    },
+    {
+     "urun": "Mantar (iyi tarım)",
+     "kategori": "Sebze",
+     "enAz": "155.00",
+     "enCok": "200.00",
+     "ort": "166.20",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "MANTAR"
+    },
+    {
+     "urun": "Mantar",
+     "kategori": "Sebze",
+     "enAz": "200.00",
+     "enCok": "239.76",
+     "ort": "219.17",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "MANTAR"
+    },
+    {
+     "urun": "Marul Göbekli (Marul Göbekli (Yağlı-Kop Salat))",
+     "kategori": "Sebze",
+     "enAz": "3.70",
+     "enCok": "50.00",
+     "ort": "12.18",
+     "birim": "ADET",
+     "sube": "Merkez",
+     "ham": "MARUL GÖBEKLİ"
+    },
+    {
+     "urun": "Marul Iceberg",
+     "kategori": "Sebze",
+     "enAz": "6.50",
+     "enCok": "70.00",
+     "ort": "26.47",
+     "birim": "ADET",
+     "sube": "Merkez",
+     "ham": "MARUL ICEBERG"
+    },
+    {
+     "urun": "Marul Iceberg (iyi tarım)",
+     "kategori": "Sebze",
+     "enAz": "20.00",
+     "enCok": "20.00",
+     "ort": "20.00",
+     "birim": "ADET",
+     "sube": "Merkez",
+     "ham": "MARUL ICEBERG"
+    },
+    {
+     "urun": "Marul Kıvırcık (Kıvırcık Kırmızı (Lolorosso))",
+     "kategori": "Sebze",
+     "enAz": "10.00",
+     "enCok": "55.00",
+     "ort": "36.40",
+     "birim": "ADET",
+     "sube": "Merkez",
+     "ham": "MARUL KIVIRCIK"
+    },
+    {
+     "urun": "Marul Kıvırcık",
+     "kategori": "Sebze",
+     "enAz": "6.00",
+     "enCok": "350.00",
+     "ort": "23.07",
+     "birim": "ADET",
+     "sube": "Merkez",
+     "ham": "MARUL KIVIRCIK"
+    },
+    {
+     "urun": "Marul Kıvırcık (Kıvırcık (Lolorosso Y.))",
+     "kategori": "Sebze",
+     "enAz": "15.00",
+     "enCok": "20.83",
+     "ort": "15.27",
+     "birim": "ADET",
+     "sube": "Merkez",
+     "ham": "MARUL KIVIRCIK"
+    },
+    {
+     "urun": "Maydanoz",
+     "kategori": "Sebze",
+     "enAz": "4.00",
+     "enCok": "15.00",
+     "ort": "8.32",
+     "birim": "BAĞ",
+     "sube": "Merkez",
+     "ham": "MAYDANOZ"
+    },
+    {
+     "urun": "Nane",
+     "kategori": "Sebze",
+     "enAz": "4.00",
+     "enCok": "19.00",
+     "ort": "7.61",
+     "birim": "BAĞ",
+     "sube": "Merkez",
+     "ham": "NANE"
+    },
+    {
+     "urun": "Pancar",
+     "kategori": "Sebze",
+     "enAz": "6.00",
+     "enCok": "95.00",
+     "ort": "22.78",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "PANCAR"
+    },
+    {
+     "urun": "Patates",
+     "kategori": "Sebze",
+     "enAz": "6.20",
+     "enCok": "30.25",
+     "ort": "16.48",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "PATATES"
+    },
+    {
+     "urun": "Patates (iyi tarım)",
+     "kategori": "Sebze",
+     "enAz": "7.00",
+     "enCok": "8.00",
+     "ort": "7.31",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "PATATES"
+    },
+    {
+     "urun": "Patlıcan",
+     "kategori": "Sebze",
+     "enAz": "10.00",
+     "enCok": "80.00",
+     "ort": "28.40",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "PATLICAN"
+    },
+    {
+     "urun": "Pazı",
+     "kategori": "Sebze",
+     "enAz": "5.00",
+     "enCok": "20.00",
+     "ort": "6.26",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "PAZI"
+    },
+    {
+     "urun": "Pırasa",
+     "kategori": "Sebze",
+     "enAz": "5.00",
+     "enCok": "40.00",
+     "ort": "24.45",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "PIRASA"
+    },
+    {
+     "urun": "Roka",
+     "kategori": "Sebze",
+     "enAz": "4.00",
+     "enCok": "18.00",
+     "ort": "7.40",
+     "birim": "BAĞ",
+     "sube": "Merkez",
+     "ham": "ROKA"
+    },
+    {
+     "urun": "Salatalık (Çengelköy)",
+     "kategori": "Sebze",
+     "enAz": "61.00",
+     "enCok": "61.00",
+     "ort": "61.00",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "SALATALIK"
+    },
+    {
+     "urun": "Salatalık (Silor)",
+     "kategori": "Sebze",
+     "enAz": "20.00",
+     "enCok": "85.00",
+     "ort": "27.42",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "SALATALIK"
+    },
+    {
+     "urun": "Salatalık (iyi tarım)",
+     "kategori": "Sebze",
+     "enAz": "60.15",
+     "enCok": "60.15",
+     "ort": "60.15",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "SALATALIK"
+    },
+    {
+     "urun": "Salatalık",
+     "kategori": "Sebze",
+     "enAz": "8.00",
+     "enCok": "90.00",
+     "ort": "51.74",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "SALATALIK"
+    },
+    {
+     "urun": "Sarımsak Kuru (iyi tarım)",
+     "kategori": "Sebze",
+     "enAz": "50.00",
+     "enCok": "130.00",
+     "ort": "100.27",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "SARIMSAK KURU"
+    },
+    {
+     "urun": "Sarımsak Kuru",
+     "kategori": "Sebze",
+     "enAz": "15.00",
+     "enCok": "120.00",
+     "ort": "43.87",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "SARIMSAK KURU"
+    },
+    {
+     "urun": "Sarımsak Taze (iyi tarım)",
+     "kategori": "Sebze",
+     "enAz": "10.00",
+     "enCok": "10.00",
+     "ort": "10.00",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "SARIMSAK TAZE"
+    },
+    {
+     "urun": "Semizotu",
+     "kategori": "Sebze",
+     "enAz": "6.00",
+     "enCok": "25.00",
+     "ort": "14.26",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "SEMİZOTU"
+    },
+    {
+     "urun": "Soğan Kuru (Beyaz (Gümüş))",
+     "kategori": "Sebze",
+     "enAz": "35.00",
+     "enCok": "42.00",
+     "ort": "38.94",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "SOĞAN KURU"
+    },
+    {
+     "urun": "Soğan Kuru (Mor)",
+     "kategori": "Sebze",
+     "enAz": "35.00",
+     "enCok": "40.00",
+     "ort": "38.49",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "SOĞAN KURU"
+    },
+    {
+     "urun": "Soğan Kuru (Mor) (iyi tarım)",
+     "kategori": "Sebze",
+     "enAz": "7.00",
+     "enCok": "27.25",
+     "ort": "7.24",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "SOĞAN KURU"
+    },
+    {
+     "urun": "Soğan Kuru (iyi tarım)",
+     "kategori": "Sebze",
+     "enAz": "8.00",
+     "enCok": "8.50",
+     "ort": "8.39",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "SOĞAN KURU"
+    },
+    {
+     "urun": "Soğan Kuru",
+     "kategori": "Sebze",
+     "enAz": "5.00",
+     "enCok": "45.25",
+     "ort": "11.83",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "SOĞAN KURU"
+    },
+    {
+     "urun": "Şalgam",
+     "kategori": "Sebze",
+     "enAz": "7.00",
+     "enCok": "40.00",
+     "ort": "30.10",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "ŞALGAM"
+    },
+    {
+     "urun": "Tatlı Patates",
+     "kategori": "Sebze",
+     "enAz": "30.00",
+     "enCok": "100.00",
+     "ort": "39.05",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "TATLI PATATES"
+    },
+    {
+     "urun": "Tere",
+     "kategori": "Sebze",
+     "enAz": "4.00",
+     "enCok": "18.00",
+     "ort": "12.70",
+     "birim": "BAĞ",
+     "sube": "Merkez",
+     "ham": "TERE"
+    },
+    {
+     "urun": "Turp (Kırmızı)",
+     "kategori": "Sebze",
+     "enAz": "6.00",
+     "enCok": "52.00",
+     "ort": "18.48",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "TURP"
+    },
+    {
+     "urun": "Turp (Fındık)",
+     "kategori": "Sebze",
+     "enAz": "11.00",
+     "enCok": "20.00",
+     "ort": "15.50",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "TURP"
+    },
+    {
+     "urun": "Turp (Siyah)",
+     "kategori": "Sebze",
+     "enAz": "10.00",
+     "enCok": "40.00",
+     "ort": "37.06",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "TURP"
+    },
+    {
+     "urun": "Turp (Japon)",
+     "kategori": "Sebze",
+     "enAz": "20.00",
+     "enCok": "20.00",
+     "ort": "20.00",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "TURP"
+    },
+    {
+     "urun": "Turp (Çin)",
+     "kategori": "Sebze",
+     "enAz": "8.00",
+     "enCok": "10.00",
+     "ort": "9.50",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "TURP"
+    },
+    {
+     "urun": "Turp Beyaz",
+     "kategori": "Sebze",
+     "enAz": "5.00",
+     "enCok": "50.00",
+     "ort": "15.40",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "TURP BEYAZ"
+    },
+    {
+     "urun": "Turp Beyaz (iyi tarım)",
+     "kategori": "Sebze",
+     "enAz": "15.00",
+     "enCok": "40.00",
+     "ort": "24.46",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "TURP BEYAZ"
+    },
+    {
+     "urun": "Yeşil Soğan",
+     "kategori": "Sebze",
+     "enAz": "10.00",
+     "enCok": "140.00",
+     "ort": "37.55",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "YEŞİL SOĞAN"
+    },
+    {
+     "urun": "Zencefil",
+     "kategori": "Sebze",
+     "enAz": "25.00",
+     "enCok": "270.00",
+     "ort": "154.34",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "ZENCEFİL"
+    },
+    {
+     "urun": "Mantar – Anamur",
+     "kategori": "Sebze",
+     "enAz": "135.00",
+     "enCok": "135.00",
+     "ort": "135.00",
+     "birim": "KG",
+     "sube": "Anamur",
+     "ham": "MANTAR"
+    },
+    {
+     "urun": "Patlıcan – Anamur",
+     "kategori": "Sebze",
+     "enAz": "27.00",
+     "enCok": "33.00",
+     "ort": "31.50",
+     "birim": "KG",
+     "sube": "Anamur",
+     "ham": "PATLICAN"
+    },
+    {
+     "urun": "Patlıcan – Aydıncık",
+     "kategori": "Sebze",
+     "enAz": "40.00",
+     "enCok": "40.00",
+     "ort": "40.00",
+     "birim": "KG",
+     "sube": "Aydıncık",
+     "ham": "PATLICAN"
+    },
+    {
+     "urun": "Salatalık – Aydıncık",
+     "kategori": "Sebze",
+     "enAz": "35.00",
+     "enCok": "74.00",
+     "ort": "64.10",
+     "birim": "KG",
+     "sube": "Aydıncık",
+     "ham": "SALATALIK"
+    },
+    {
+     "urun": "Domates (Salkım) – Erdemli",
+     "kategori": "Sebze",
+     "enAz": "20.00",
+     "enCok": "45.00",
+     "ort": "30.44",
+     "birim": "KG",
+     "sube": "Erdemli",
+     "ham": "DOMATES"
+    },
+    {
+     "urun": "Domates (Cherry) – Erdemli",
+     "kategori": "Sebze",
+     "enAz": "50.00",
+     "enCok": "50.00",
+     "ort": "50.00",
+     "birim": "KG",
+     "sube": "Erdemli",
+     "ham": "DOMATES"
+    },
+    {
+     "urun": "Domates – Erdemli",
+     "kategori": "Sebze",
+     "enAz": "5.00",
+     "enCok": "40.00",
+     "ort": "21.72",
+     "birim": "KG",
+     "sube": "Erdemli",
+     "ham": "DOMATES"
+    },
+    {
+     "urun": "Karnabahar – Erdemli",
+     "kategori": "Sebze",
+     "enAz": "15.00",
+     "enCok": "15.00",
+     "ort": "15.00",
+     "birim": "KG",
+     "sube": "Erdemli",
+     "ham": "KARNABAHAR"
+    },
+    {
+     "urun": "Patlıcan – Erdemli",
+     "kategori": "Sebze",
+     "enAz": "30.00",
+     "enCok": "50.00",
+     "ort": "36.67",
+     "birim": "KG",
+     "sube": "Erdemli",
+     "ham": "PATLICAN"
+    },
+    {
+     "urun": "Beyaz Lahana – Tarsus",
+     "kategori": "Sebze",
+     "enAz": "4.00",
+     "enCok": "10.00",
+     "ort": "6.90",
+     "birim": "KG",
+     "sube": "Tarsus",
+     "ham": "BEYAZ LAHANA"
+    },
+    {
+     "urun": "Biber Çarliston – Tarsus",
+     "kategori": "Sebze",
+     "enAz": "20.00",
+     "enCok": "80.00",
+     "ort": "29.62",
+     "birim": "KG",
+     "sube": "Tarsus",
+     "ham": "BİBER ÇARLİSTON"
+    },
+    {
+     "urun": "Biber Dolmalık – Tarsus",
+     "kategori": "Sebze",
+     "enAz": "21.00",
+     "enCok": "80.00",
+     "ort": "57.74",
+     "birim": "KG",
+     "sube": "Tarsus",
+     "ham": "BİBER DOLMALIK"
+    },
+    {
+     "urun": "Biber Salçalık (Kapya) – Tarsus",
+     "kategori": "Sebze",
+     "enAz": "25.00",
+     "enCok": "100.00",
+     "ort": "54.00",
+     "birim": "KG",
+     "sube": "Tarsus",
+     "ham": "BİBER SALÇALIK (KAPYA)"
+    },
+    {
+     "urun": "Biber Sivri (Köybiberi) – Tarsus",
+     "kategori": "Sebze",
+     "enAz": "22.00",
+     "enCok": "55.00",
+     "ort": "42.31",
+     "birim": "KG",
+     "sube": "Tarsus",
+     "ham": "BİBER SİVRİ"
+    },
+    {
+     "urun": "Biber Sivri – Tarsus",
+     "kategori": "Sebze",
+     "enAz": "21.00",
+     "enCok": "80.00",
+     "ort": "50.87",
+     "birim": "KG",
+     "sube": "Tarsus",
+     "ham": "BİBER SİVRİ"
+    },
+    {
+     "urun": "Biber Sivri (Kıl) – Tarsus",
+     "kategori": "Sebze",
+     "enAz": "50.00",
+     "enCok": "75.00",
+     "ort": "67.86",
+     "birim": "KG",
+     "sube": "Tarsus",
+     "ham": "BİBER SİVRİ"
+    },
+    {
+     "urun": "Brokoli – Tarsus",
+     "kategori": "Sebze",
+     "enAz": "10.00",
+     "enCok": "45.00",
+     "ort": "36.92",
+     "birim": "KG",
+     "sube": "Tarsus",
+     "ham": "BROKOLİ"
+    },
+    {
+     "urun": "Dereotu (Yaş-Taze) – Tarsus",
+     "kategori": "Sebze",
+     "enAz": "5.00",
+     "enCok": "5.00",
+     "ort": "5.00",
+     "birim": "BAĞ",
+     "sube": "Tarsus",
+     "ham": "DEREOTU (YAŞ-TAZE)"
+    },
+    {
+     "urun": "Domates – Tarsus",
+     "kategori": "Sebze",
+     "enAz": "15.00",
+     "enCok": "70.00",
+     "ort": "26.21",
+     "birim": "KG",
+     "sube": "Tarsus",
+     "ham": "DOMATES"
+    },
+    {
+     "urun": "Domates (Ayaş) – Tarsus",
+     "kategori": "Sebze",
+     "enAz": "15.00",
+     "enCok": "15.00",
+     "ort": "15.00",
+     "birim": "KG",
+     "sube": "Tarsus",
+     "ham": "DOMATES"
+    },
+    {
+     "urun": "Fasulye Taze (Sarıkız) – Tarsus",
+     "kategori": "Sebze",
+     "enAz": "35.00",
+     "enCok": "35.00",
+     "ort": "35.00",
+     "birim": "KG",
+     "sube": "Tarsus",
+     "ham": "FASULYE TAZE"
+    },
+    {
+     "urun": "Ispanak – Tarsus",
+     "kategori": "Sebze",
+     "enAz": "10.00",
+     "enCok": "25.00",
+     "ort": "23.06",
+     "birim": "KG",
+     "sube": "Tarsus",
+     "ham": "ISPANAK"
+    },
+    {
+     "urun": "Kabak – Tarsus",
+     "kategori": "Sebze",
+     "enAz": "10.00",
+     "enCok": "50.00",
+     "ort": "42.54",
+     "birim": "KG",
+     "sube": "Tarsus",
+     "ham": "KABAK"
+    },
+    {
+     "urun": "Karalahana – Tarsus",
+     "kategori": "Sebze",
+     "enAz": "6.00",
+     "enCok": "6.00",
+     "ort": "6.00",
+     "birim": "KG",
+     "sube": "Tarsus",
+     "ham": "KARALAHANA"
+    },
+    {
+     "urun": "Karnabahar – Tarsus",
+     "kategori": "Sebze",
+     "enAz": "6.00",
+     "enCok": "40.00",
+     "ort": "22.81",
+     "birim": "KG",
+     "sube": "Tarsus",
+     "ham": "KARNABAHAR"
+    },
+    {
+     "urun": "Kırmızı Lahana – Tarsus",
+     "kategori": "Sebze",
+     "enAz": "6.50",
+     "enCok": "35.00",
+     "ort": "13.35",
+     "birim": "KG",
+     "sube": "Tarsus",
+     "ham": "KIRMIZI LAHANA"
+    },
+    {
+     "urun": "Kuzukulağı – Tarsus",
+     "kategori": "Sebze",
+     "enAz": "5.00",
+     "enCok": "5.00",
+     "ort": "5.00",
+     "birim": "KG",
+     "sube": "Tarsus",
+     "ham": "KUZUKULAĞI"
+    },
+    {
+     "urun": "Marul Göbekli (Marul Göbekli (Yağlı-Kop Salat)) – Tarsus",
+     "kategori": "Sebze",
+     "enAz": "10.00",
+     "enCok": "60.00",
+     "ort": "19.60",
+     "birim": "ADET",
+     "sube": "Tarsus",
+     "ham": "MARUL GÖBEKLİ"
+    },
+    {
+     "urun": "Marul Iceberg – Tarsus",
+     "kategori": "Sebze",
+     "enAz": "10.00",
+     "enCok": "100.00",
+     "ort": "16.03",
+     "birim": "ADET",
+     "sube": "Tarsus",
+     "ham": "MARUL ICEBERG"
+    },
+    {
+     "urun": "Marul Kıvırcık – Tarsus",
+     "kategori": "Sebze",
+     "enAz": "8.00",
+     "enCok": "15.00",
+     "ort": "11.14",
+     "birim": "ADET",
+     "sube": "Tarsus",
+     "ham": "MARUL KIVIRCIK"
+    },
+    {
+     "urun": "Maydanoz – Tarsus",
+     "kategori": "Sebze",
+     "enAz": "4.00",
+     "enCok": "15.00",
+     "ort": "4.73",
+     "birim": "BAĞ",
+     "sube": "Tarsus",
+     "ham": "MAYDANOZ"
+    },
+    {
+     "urun": "Nane – Tarsus",
+     "kategori": "Sebze",
+     "enAz": "5.00",
+     "enCok": "5.00",
+     "ort": "5.00",
+     "birim": "BAĞ",
+     "sube": "Tarsus",
+     "ham": "NANE"
+    },
+    {
+     "urun": "Patates (Taze) – Tarsus",
+     "kategori": "Sebze",
+     "enAz": "10.00",
+     "enCok": "10.00",
+     "ort": "10.00",
+     "birim": "KG",
+     "sube": "Tarsus",
+     "ham": "PATATES"
+    },
+    {
+     "urun": "Patates – Tarsus",
+     "kategori": "Sebze",
+     "enAz": "15.00",
+     "enCok": "35.00",
+     "ort": "18.39",
+     "birim": "KG",
+     "sube": "Tarsus",
+     "ham": "PATATES"
+    },
+    {
+     "urun": "Patlıcan – Tarsus",
+     "kategori": "Sebze",
+     "enAz": "6.00",
+     "enCok": "60.00",
+     "ort": "26.08",
+     "birim": "KG",
+     "sube": "Tarsus",
+     "ham": "PATLICAN"
+    },
+    {
+     "urun": "Pazı – Tarsus",
+     "kategori": "Sebze",
+     "enAz": "7.00",
+     "enCok": "7.00",
+     "ort": "7.00",
+     "birim": "KG",
+     "sube": "Tarsus",
+     "ham": "PAZI"
+    },
+    {
+     "urun": "Pırasa – Tarsus",
+     "kategori": "Sebze",
+     "enAz": "15.00",
+     "enCok": "35.00",
+     "ort": "24.99",
+     "birim": "KG",
+     "sube": "Tarsus",
+     "ham": "PIRASA"
+    },
+    {
+     "urun": "Salatalık – Tarsus",
+     "kategori": "Sebze",
+     "enAz": "20.00",
+     "enCok": "80.00",
+     "ort": "52.14",
+     "birim": "KG",
+     "sube": "Tarsus",
+     "ham": "SALATALIK"
+    },
+    {
+     "urun": "Sarımsak Kuru – Tarsus",
+     "kategori": "Sebze",
+     "enAz": "30.00",
+     "enCok": "100.00",
+     "ort": "32.26",
+     "birim": "KG",
+     "sube": "Tarsus",
+     "ham": "SARIMSAK KURU"
+    },
+    {
+     "urun": "Sarımsak Taze – Tarsus",
+     "kategori": "Sebze",
+     "enAz": "25.00",
+     "enCok": "25.00",
+     "ort": "25.00",
+     "birim": "KG",
+     "sube": "Tarsus",
+     "ham": "SARIMSAK TAZE"
+    },
+    {
+     "urun": "Semizotu – Tarsus",
+     "kategori": "Sebze",
+     "enAz": "25.00",
+     "enCok": "40.00",
+     "ort": "27.86",
+     "birim": "KG",
+     "sube": "Tarsus",
+     "ham": "SEMİZOTU"
+    },
+    {
+     "urun": "Soğan Kuru – Tarsus",
+     "kategori": "Sebze",
+     "enAz": "10.00",
+     "enCok": "35.00",
+     "ort": "16.06",
+     "birim": "KG",
+     "sube": "Tarsus",
+     "ham": "SOĞAN KURU"
+    },
+    {
+     "urun": "Turp (Japon) – Tarsus",
+     "kategori": "Sebze",
+     "enAz": "7.00",
+     "enCok": "15.00",
+     "ort": "7.21",
+     "birim": "KG",
+     "sube": "Tarsus",
+     "ham": "TURP"
+    },
+    {
+     "urun": "Turp (Kırmızı) – Tarsus",
+     "kategori": "Sebze",
+     "enAz": "6.00",
+     "enCok": "7.50",
+     "ort": "7.01",
+     "birim": "KG",
+     "sube": "Tarsus",
+     "ham": "TURP"
+    },
+    {
+     "urun": "Turp Beyaz – Tarsus",
+     "kategori": "Sebze",
+     "enAz": "15.00",
+     "enCok": "15.00",
+     "ort": "15.00",
+     "birim": "KG",
+     "sube": "Tarsus",
+     "ham": "TURP BEYAZ"
+    },
+    {
+     "urun": "Salatalık – Bozyazı/Tekeli",
+     "kategori": "Sebze",
+     "enAz": "65.00",
+     "enCok": "65.00",
+     "ort": "65.00",
+     "birim": "KG",
+     "sube": "Bozyazı/Tekeli",
+     "ham": "SALATALIK"
+    },
+    {
+     "urun": "Patlıcan – Bozyazı/Tekmen",
+     "kategori": "Sebze",
+     "enAz": "55.00",
+     "enCok": "55.00",
+     "ort": "55.00",
+     "birim": "KG",
+     "sube": "Bozyazı/Tekmen",
+     "ham": "PATLICAN"
+    },
+    {
+     "urun": "Salatalık – Bozyazı/Tekmen",
+     "kategori": "Sebze",
+     "enAz": "55.00",
+     "enCok": "65.00",
+     "ort": "60.68",
+     "birim": "KG",
+     "sube": "Bozyazı/Tekmen",
+     "ham": "SALATALIK"
+    },
+    {
+     "urun": "Ahududu (Frambuaz)",
+     "kategori": "Meyve",
+     "enAz": "3160.00",
+     "enCok": "3160.00",
+     "ort": "3160.00",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "AHUDUDU(FRAMBUAZ)"
+    },
+    {
+     "urun": "Ananas",
+     "kategori": "Meyve",
+     "enAz": "60.00",
+     "enCok": "126.92",
+     "ort": "94.63",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "ANANAS"
+    },
+    {
+     "urun": "Armut (Deveci)",
+     "kategori": "Meyve",
+     "enAz": "7.00",
+     "enCok": "65.00",
+     "ort": "32.11",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "ARMUT"
+    },
+    {
+     "urun": "Armut (Santamari)",
+     "kategori": "Meyve",
+     "enAz": "10.00",
+     "enCok": "70.00",
+     "ort": "29.12",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "ARMUT"
+    },
+    {
+     "urun": "Armut",
+     "kategori": "Meyve",
+     "enAz": "10.00",
+     "enCok": "70.00",
+     "ort": "23.22",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "ARMUT"
+    },
+    {
+     "urun": "Armut (Ankara)",
+     "kategori": "Meyve",
+     "enAz": "15.00",
+     "enCok": "20.00",
+     "ort": "17.50",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "ARMUT"
+    },
+    {
+     "urun": "Avokado",
+     "kategori": "Meyve",
+     "enAz": "18.70",
+     "enCok": "125.00",
+     "ort": "33.76",
+     "birim": "ADET",
+     "sube": "Merkez",
+     "ham": "AVOKADO"
+    },
+    {
+     "urun": "Ayva",
+     "kategori": "Meyve",
+     "enAz": "5.00",
+     "enCok": "60.00",
+     "ort": "19.20",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "AYVA"
+    },
+    {
+     "urun": "Balkabağı",
+     "kategori": "Meyve",
+     "enAz": "9.00",
+     "enCok": "13.00",
+     "ort": "11.67",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "BALKABAĞI"
+    },
+    {
+     "urun": "Böğürtlen",
+     "kategori": "Meyve",
+     "enAz": "3160.00",
+     "enCok": "3160.00",
+     "ort": "3160.00",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "BÖĞÜRTLEN"
+    },
+    {
+     "urun": "Çilek",
+     "kategori": "Meyve",
+     "enAz": "251.00",
+     "enCok": "350.00",
+     "ort": "296.51",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "ÇİLEK"
+    },
+    {
+     "urun": "Çilek (iyi tarım)",
+     "kategori": "Meyve",
+     "enAz": "305.00",
+     "enCok": "450.00",
+     "ort": "320.41",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "ÇİLEK"
+    },
+    {
+     "urun": "Elma (Gala) (iyi tarım)",
+     "kategori": "Meyve",
+     "enAz": "28.00",
+     "enCok": "28.00",
+     "ort": "28.00",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "ELMA"
+    },
+    {
+     "urun": "Elma (iyi tarım)",
+     "kategori": "Meyve",
+     "enAz": "15.00",
+     "enCok": "60.00",
+     "ort": "31.80",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "ELMA"
+    },
+    {
+     "urun": "Elma",
+     "kategori": "Meyve",
+     "enAz": "7.00",
+     "enCok": "55.00",
+     "ort": "20.86",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "ELMA"
+    },
+    {
+     "urun": "Elma Golden (iyi tarım)",
+     "kategori": "Meyve",
+     "enAz": "50.00",
+     "enCok": "55.00",
+     "ort": "51.17",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "ELMA GOLDEN"
+    },
+    {
+     "urun": "Elma Golden",
+     "kategori": "Meyve",
+     "enAz": "10.00",
+     "enCok": "35.00",
+     "ort": "19.34",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "ELMA GOLDEN"
+    },
+    {
+     "urun": "Elma Granny Smıth (iyi tarım)",
+     "kategori": "Meyve",
+     "enAz": "53.00",
+     "enCok": "53.00",
+     "ort": "53.00",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "ELMA GRANNY SMITH"
+    },
+    {
+     "urun": "Elma Granny Smıth",
+     "kategori": "Meyve",
+     "enAz": "30.00",
+     "enCok": "50.00",
+     "ort": "45.26",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "ELMA GRANNY SMITH"
+    },
+    {
+     "urun": "Elma Starkıng (Elma, Starking)",
+     "kategori": "Meyve",
+     "enAz": "20.00",
+     "enCok": "50.00",
+     "ort": "31.14",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "ELMA STARKING"
+    },
+    {
+     "urun": "Erik",
+     "kategori": "Meyve",
+     "enAz": "20.00",
+     "enCok": "25.00",
+     "ort": "22.16",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "ERİK"
+    },
+    {
+     "urun": "Frenk Üzümü",
+     "kategori": "Meyve",
+     "enAz": "1480.00",
+     "enCok": "1600.00",
+     "ort": "1571.43",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "FRENK ÜZÜMÜ"
+    },
+    {
+     "urun": "Greyfurt",
+     "kategori": "Meyve",
+     "enAz": "4.20",
+     "enCok": "27.00",
+     "ort": "13.65",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "GREYFURT"
+    },
+    {
+     "urun": "Greyfurt (iyi tarım)",
+     "kategori": "Meyve",
+     "enAz": "8.00",
+     "enCok": "8.00",
+     "ort": "8.00",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "GREYFURT"
+    },
+    {
+     "urun": "Havuç",
+     "kategori": "Meyve",
+     "enAz": "4.00",
+     "enCok": "48.57",
+     "ort": "12.12",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "HAVUÇ"
+    },
+    {
+     "urun": "Havuç (İri (Takoz))",
+     "kategori": "Meyve",
+     "enAz": "4.00",
+     "enCok": "30.00",
+     "ort": "10.15",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "HAVUÇ"
+    },
+    {
+     "urun": "Havuç (Kırmızı)",
+     "kategori": "Meyve",
+     "enAz": "14.00",
+     "enCok": "14.00",
+     "ort": "14.00",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "HAVUÇ"
+    },
+    {
+     "urun": "Havuç (Siyah)",
+     "kategori": "Meyve",
+     "enAz": "10.00",
+     "enCok": "25.20",
+     "ort": "14.70",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "HAVUÇ"
+    },
+    {
+     "urun": "Havuç (Beypazarı)",
+     "kategori": "Meyve",
+     "enAz": "10.00",
+     "enCok": "10.00",
+     "ort": "10.00",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "HAVUÇ"
+    },
+    {
+     "urun": "Hindistan Cevizi",
+     "kategori": "Meyve",
+     "enAz": "57.00",
+     "enCok": "130.25",
+     "ort": "62.57",
+     "birim": "ADET",
+     "sube": "Merkez",
+     "ham": "HİNDİSTAN CEVİZİ"
+    },
+    {
+     "urun": "Karambola",
+     "kategori": "Meyve",
+     "enAz": "2300.00",
+     "enCok": "2300.00",
+     "ort": "2300.00",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "KARAMBOLA"
+    },
+    {
+     "urun": "Karpuz (Çekirdeksiz)",
+     "kategori": "Meyve",
+     "enAz": "7.00",
+     "enCok": "7.00",
+     "ort": "7.00",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "KARPUZ"
+    },
+    {
+     "urun": "Karpuz",
+     "kategori": "Meyve",
+     "enAz": "22.00",
+     "enCok": "61.00",
+     "ort": "43.71",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "KARPUZ"
+    },
+    {
+     "urun": "Kavun (Galya)",
+     "kategori": "Meyve",
+     "enAz": "165.25",
+     "enCok": "165.25",
+     "ort": "165.25",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "KAVUN"
+    },
+    {
+     "urun": "Kavun",
+     "kategori": "Meyve",
+     "enAz": "21.00",
+     "enCok": "35.00",
+     "ort": "29.22",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "KAVUN"
+    },
+    {
+     "urun": "Kavun (Kırkağaç)",
+     "kategori": "Meyve",
+     "enAz": "27.00",
+     "enCok": "40.00",
+     "ort": "32.02",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "KAVUN"
+    },
+    {
+     "urun": "Kayısı",
+     "kategori": "Meyve",
+     "enAz": "20.00",
+     "enCok": "20.00",
+     "ort": "20.00",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "KAYISI"
+    },
+    {
+     "urun": "Kestane",
+     "kategori": "Meyve",
+     "enAz": "90.00",
+     "enCok": "340.00",
+     "ort": "153.65",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "KESTANE"
+    },
+    {
+     "urun": "Kivi",
+     "kategori": "Meyve",
+     "enAz": "15.00",
+     "enCok": "100.00",
+     "ort": "58.66",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "KİVİ"
+    },
+    {
+     "urun": "Limon (Enter)",
+     "kategori": "Meyve",
+     "enAz": "8.00",
+     "enCok": "25.00",
+     "ort": "22.78",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "LİMON"
+    },
+    {
+     "urun": "Limon",
+     "kategori": "Meyve",
+     "enAz": "3.00",
+     "enCok": "600.00",
+     "ort": "10.99",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "LİMON"
+    },
+    {
+     "urun": "Limon (Mayer) (iyi tarım)",
+     "kategori": "Meyve",
+     "enAz": "12.00",
+     "enCok": "12.00",
+     "ort": "12.00",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "LİMON"
+    },
+    {
+     "urun": "Limon (iyi tarım)",
+     "kategori": "Meyve",
+     "enAz": "5.00",
+     "enCok": "5.00",
+     "ort": "5.00",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "LİMON"
+    },
+    {
+     "urun": "Limon (Mayer)",
+     "kategori": "Meyve",
+     "enAz": "3.00",
+     "enCok": "21.00",
+     "ort": "9.17",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "LİMON"
+    },
+    {
+     "urun": "Limon (Enter) (iyi tarım)",
+     "kategori": "Meyve",
+     "enAz": "8.00",
+     "enCok": "8.00",
+     "ort": "8.00",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "LİMON"
+    },
+    {
+     "urun": "Lychee",
+     "kategori": "Meyve",
+     "enAz": "1350.00",
+     "enCok": "1350.00",
+     "ort": "1350.00",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "LYCHEE"
+    },
+    {
+     "urun": "Mandalina (Rize)",
+     "kategori": "Meyve",
+     "enAz": "2.00",
+     "enCok": "11.00",
+     "ort": "7.62",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "MANDALİNA"
+    },
+    {
+     "urun": "Mandalina",
+     "kategori": "Meyve",
+     "enAz": "2.50",
+     "enCok": "35.00",
+     "ort": "11.21",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "MANDALİNA"
+    },
+    {
+     "urun": "Mandalina (iyi tarım)",
+     "kategori": "Meyve",
+     "enAz": "5.00",
+     "enCok": "10.00",
+     "ort": "6.88",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "MANDALİNA"
+    },
+    {
+     "urun": "Mandalina Satsuma (iyi tarım)",
+     "kategori": "Meyve",
+     "enAz": "30.00",
+     "enCok": "30.00",
+     "ort": "30.00",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "MANDALİNA SATSUMA"
+    },
+    {
+     "urun": "Mango",
+     "kategori": "Meyve",
+     "enAz": "42.00",
+     "enCok": "150.00",
+     "ort": "63.94",
+     "birim": "ADET",
+     "sube": "Merkez",
+     "ham": "MANGO"
+    },
+    {
+     "urun": "Mersin (Yaban Mersini)",
+     "kategori": "Meyve",
+     "enAz": "792.25",
+     "enCok": "1400.00",
+     "ort": "938.13",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "MERSİN(YABAN MERSİNİ)"
+    },
+    {
+     "urun": "Mısır Taze",
+     "kategori": "Meyve",
+     "enAz": "1.50",
+     "enCok": "11.00",
+     "ort": "7.83",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "MISIR TAZE"
+    },
+    {
+     "urun": "Muşmula",
+     "kategori": "Meyve",
+     "enAz": "15.00",
+     "enCok": "15.00",
+     "ort": "15.00",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "MUŞMULA"
+    },
+    {
+     "urun": "Muz (Muz Yerli (Anamur))",
+     "kategori": "Meyve",
+     "enAz": "20.60",
+     "enCok": "80.00",
+     "ort": "46.28",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "MUZ"
+    },
+    {
+     "urun": "Muz",
+     "kategori": "Meyve",
+     "enAz": "20.00",
+     "enCok": "121.05",
+     "ort": "89.13",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "MUZ"
+    },
+    {
+     "urun": "Muz (iyi tarım)",
+     "kategori": "Meyve",
+     "enAz": "67.00",
+     "enCok": "67.00",
+     "ort": "67.00",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "MUZ"
+    },
+    {
+     "urun": "Muz (Muz Yerli (Anamur)) (iyi tarım)",
+     "kategori": "Meyve",
+     "enAz": "52.10",
+     "enCok": "65.00",
+     "ort": "56.27",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "MUZ"
+    },
+    {
+     "urun": "Nar (iyi tarım)",
+     "kategori": "Meyve",
+     "enAz": "8.00",
+     "enCok": "8.00",
+     "ort": "8.00",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "NAR"
+    },
+    {
+     "urun": "Nar",
+     "kategori": "Meyve",
+     "enAz": "5.50",
+     "enCok": "50.00",
+     "ort": "14.20",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "NAR"
+    },
+    {
+     "urun": "Nektarin",
+     "kategori": "Meyve",
+     "enAz": "15.00",
+     "enCok": "15.00",
+     "ort": "15.00",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "NEKTARİN"
+    },
+    {
+     "urun": "Passıonfruıt",
+     "kategori": "Meyve",
+     "enAz": "1000.00",
+     "enCok": "1000.00",
+     "ort": "1000.00",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "PASSIONFRUIT"
+    },
+    {
+     "urun": "Pitahaya",
+     "kategori": "Meyve",
+     "enAz": "15.00",
+     "enCok": "22.00",
+     "ort": "16.98",
+     "birim": "ADET",
+     "sube": "Merkez",
+     "ham": "PİTAHAYA"
+    },
+    {
+     "urun": "Pomelo",
+     "kategori": "Meyve",
+     "enAz": "35.00",
+     "enCok": "128.75",
+     "ort": "57.53",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "POMELO"
+    },
+    {
+     "urun": "Portakal",
+     "kategori": "Meyve",
+     "enAz": "3.00",
+     "enCok": "24.00",
+     "ort": "10.00",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "PORTAKAL"
+    },
+    {
+     "urun": "Portakal (iyi tarım)",
+     "kategori": "Meyve",
+     "enAz": "10.00",
+     "enCok": "10.00",
+     "ort": "10.00",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "PORTAKAL"
+    },
+    {
+     "urun": "Portakal Sıkmalık",
+     "kategori": "Meyve",
+     "enAz": "10.00",
+     "enCok": "11.00",
+     "ort": "10.95",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "PORTAKAL SIKMALIK"
+    },
+    {
+     "urun": "Portakal Washington",
+     "kategori": "Meyve",
+     "enAz": "14.00",
+     "enCok": "14.00",
+     "ort": "14.00",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "PORTAKAL WASHİNGTON"
+    },
+    {
+     "urun": "Pshalis (Güvey Feneri)",
+     "kategori": "Meyve",
+     "enAz": "1800.00",
+     "enCok": "1800.00",
+     "ort": "1800.00",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "PSHALİS(GÜVEY FENERİ)"
+    },
+    {
+     "urun": "Şeftali",
+     "kategori": "Meyve",
+     "enAz": "10.00",
+     "enCok": "30.00",
+     "ort": "15.17",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "ŞEFTALİ"
+    },
+    {
+     "urun": "Tamarind (Demirhindi)",
+     "kategori": "Meyve",
+     "enAz": "822.22",
+     "enCok": "822.22",
+     "ort": "822.22",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "TAMARİND(DEMİRHİNDİ)"
+    },
+    {
+     "urun": "Trabzon Hurması (Cennet Elması)",
+     "kategori": "Meyve",
+     "enAz": "5.00",
+     "enCok": "63.00",
+     "ort": "24.36",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "TRABZON HURMASI(CENNET ELMASI)"
+    },
+    {
+     "urun": "Trabzon Hurması (Cennet Elması) (iyi tarım)",
+     "kategori": "Meyve",
+     "enAz": "25.25",
+     "enCok": "31.00",
+     "ort": "27.35",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "TRABZON HURMASI(CENNET ELMASI)"
+    },
+    {
+     "urun": "Üzüm Beyaz (Siyah)",
+     "kategori": "Meyve",
+     "enAz": "30.00",
+     "enCok": "85.00",
+     "ort": "34.92",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "ÜZÜM BEYAZ"
+    },
+    {
+     "urun": "Üzüm Beyaz (Kırmızı)",
+     "kategori": "Meyve",
+     "enAz": "16.00",
+     "enCok": "50.00",
+     "ort": "33.30",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "ÜZÜM BEYAZ"
+    },
+    {
+     "urun": "Üzüm Beyaz",
+     "kategori": "Meyve",
+     "enAz": "10.00",
+     "enCok": "30.00",
+     "ort": "20.73",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "ÜZÜM BEYAZ"
+    },
+    {
+     "urun": "Üzüm Çekirdeksiz",
+     "kategori": "Meyve",
+     "enAz": "16.00",
+     "enCok": "45.00",
+     "ort": "27.84",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "ÜZÜM ÇEKİRDEKSİZ"
+    },
+    {
+     "urun": "Yer Elması",
+     "kategori": "Meyve",
+     "enAz": "60.00",
+     "enCok": "60.00",
+     "ort": "60.00",
+     "birim": "KG",
+     "sube": "Merkez",
+     "ham": "YER ELMASI"
+    },
+    {
+     "urun": "Çilek – Anamur",
+     "kategori": "Meyve",
+     "enAz": "160.00",
+     "enCok": "355.00",
+     "ort": "312.05",
+     "birim": "KG",
+     "sube": "Anamur",
+     "ham": "ÇİLEK"
+    },
+    {
+     "urun": "Dut (Kara) – Anamur",
+     "kategori": "Meyve",
+     "enAz": "100.00",
+     "enCok": "100.00",
+     "ort": "100.00",
+     "birim": "KG",
+     "sube": "Anamur",
+     "ham": "DUT"
+    },
+    {
+     "urun": "Kamkat – Anamur",
+     "kategori": "Meyve",
+     "enAz": "45.00",
+     "enCok": "60.00",
+     "ort": "53.83",
+     "birim": "KG",
+     "sube": "Anamur",
+     "ham": "KAMKAT"
+    },
+    {
+     "urun": "Muz (Muz Yerli (Anamur)) – Anamur",
+     "kategori": "Meyve",
+     "enAz": "25.00",
+     "enCok": "69.00",
+     "ort": "48.58",
+     "birim": "KG",
+     "sube": "Anamur",
+     "ham": "MUZ"
+    },
+    {
+     "urun": "Pitahaya – Anamur",
+     "kategori": "Meyve",
+     "enAz": "180.00",
+     "enCok": "280.00",
+     "ort": "251.96",
+     "birim": "ADET",
+     "sube": "Anamur",
+     "ham": "PİTAHAYA"
+    },
+    {
+     "urun": "Muz (Muz Yerli (Anamur)) – Bozyazı",
+     "kategori": "Meyve",
+     "enAz": "35.50",
+     "enCok": "60.00",
+     "ort": "53.66",
+     "birim": "KG",
+     "sube": "Bozyazı",
+     "ham": "MUZ"
+    },
+    {
+     "urun": "Muz – Bozyazı",
+     "kategori": "Meyve",
+     "enAz": "46.00",
+     "enCok": "46.00",
+     "ort": "46.00",
+     "birim": "KG",
+     "sube": "Bozyazı",
+     "ham": "MUZ"
+    },
+    {
+     "urun": "Muz (Muz Yerli (Anamur)) – Erdemli",
+     "kategori": "Meyve",
+     "enAz": "21.00",
+     "enCok": "50.00",
+     "ort": "40.05",
+     "birim": "KG",
+     "sube": "Erdemli",
+     "ham": "MUZ"
+    },
+    {
+     "urun": "Portakal Washington – Erdemli",
+     "kategori": "Meyve",
+     "enAz": "25.00",
+     "enCok": "65.00",
+     "ort": "54.59",
+     "birim": "KG",
+     "sube": "Erdemli",
+     "ham": "PORTAKAL WASHİNGTON"
+    },
+    {
+     "urun": "Çilek – Mersin/Ören",
+     "kategori": "Meyve",
+     "enAz": "305.00",
+     "enCok": "305.00",
+     "ort": "305.00",
+     "birim": "KG",
+     "sube": "Mersin/Ören",
+     "ham": "ÇİLEK"
+    },
+    {
+     "urun": "Muz (Muz Yerli (Anamur)) – Mersin/Ören",
+     "kategori": "Meyve",
+     "enAz": "42.00",
+     "enCok": "60.00",
+     "ort": "47.64",
+     "birim": "KG",
+     "sube": "Mersin/Ören",
+     "ham": "MUZ"
+    },
+    {
+     "urun": "Elma – Tarsus",
+     "kategori": "Meyve",
+     "enAz": "65.00",
+     "enCok": "65.00",
+     "ort": "65.00",
+     "birim": "KG",
+     "sube": "Tarsus",
+     "ham": "ELMA"
+    },
+    {
+     "urun": "Havuç – Tarsus",
+     "kategori": "Meyve",
+     "enAz": "7.00",
+     "enCok": "40.00",
+     "ort": "7.37",
+     "birim": "KG",
+     "sube": "Tarsus",
+     "ham": "HAVUÇ"
+    },
+    {
+     "urun": "Havuç (Beypazarı) – Tarsus",
+     "kategori": "Meyve",
+     "enAz": "6.00",
+     "enCok": "6.00",
+     "ort": "6.00",
+     "birim": "KG",
+     "sube": "Tarsus",
+     "ham": "HAVUÇ"
+    },
+    {
+     "urun": "Kivi – Tarsus",
+     "kategori": "Meyve",
+     "enAz": "50.00",
+     "enCok": "50.00",
+     "ort": "50.00",
+     "birim": "KG",
+     "sube": "Tarsus",
+     "ham": "KİVİ"
+    },
+    {
+     "urun": "Limon – Tarsus",
+     "kategori": "Meyve",
+     "enAz": "4.00",
+     "enCok": "4.00",
+     "ort": "4.00",
+     "birim": "KG",
+     "sube": "Tarsus",
+     "ham": "LİMON"
+    },
+    {
+     "urun": "Limon (Mayer) – Tarsus (iyi tarım)",
+     "kategori": "Meyve",
+     "enAz": "5.00",
+     "enCok": "5.00",
+     "ort": "5.00",
+     "birim": "KG",
+     "sube": "Tarsus",
+     "ham": "LİMON"
+    },
+    {
+     "urun": "Mandalina (Rize) – Tarsus",
+     "kategori": "Meyve",
+     "enAz": "4.00",
+     "enCok": "8.00",
+     "ort": "6.87",
+     "birim": "KG",
+     "sube": "Tarsus",
+     "ham": "MANDALİNA"
+    },
+    {
+     "urun": "Mandalina – Tarsus",
+     "kategori": "Meyve",
+     "enAz": "3.50",
+     "enCok": "9.00",
+     "ort": "5.42",
+     "birim": "KG",
+     "sube": "Tarsus",
+     "ham": "MANDALİNA"
+    },
+    {
+     "urun": "Muz – Tarsus",
+     "kategori": "Meyve",
+     "enAz": "30.00",
+     "enCok": "30.00",
+     "ort": "30.00",
+     "birim": "KG",
+     "sube": "Tarsus",
+     "ham": "MUZ"
+    },
+    {
+     "urun": "Muz (Muz Yerli (Anamur)) – Tarsus",
+     "kategori": "Meyve",
+     "enAz": "20.00",
+     "enCok": "20.00",
+     "ort": "20.00",
+     "birim": "KG",
+     "sube": "Tarsus",
+     "ham": "MUZ"
+    },
+    {
+     "urun": "Nar – Tarsus",
+     "kategori": "Meyve",
+     "enAz": "20.00",
+     "enCok": "30.00",
+     "ort": "25.46",
+     "birim": "KG",
+     "sube": "Tarsus",
+     "ham": "NAR"
+    },
+    {
+     "urun": "Portakal – Tarsus",
+     "kategori": "Meyve",
+     "enAz": "3.00",
+     "enCok": "12.00",
+     "ort": "5.16",
+     "birim": "KG",
+     "sube": "Tarsus",
+     "ham": "PORTAKAL"
+    },
+    {
+     "urun": "Portakal Washington – Tarsus",
+     "kategori": "Meyve",
+     "enAz": "6.00",
+     "enCok": "6.00",
+     "ort": "6.00",
+     "birim": "KG",
+     "sube": "Tarsus",
+     "ham": "PORTAKAL WASHİNGTON"
+    },
+    {
+     "urun": "Trabzon Hurması (Cennet Elması) – Tarsus",
+     "kategori": "Meyve",
+     "enAz": "10.00",
+     "enCok": "15.00",
+     "ort": "14.62",
+     "birim": "KG",
+     "sube": "Tarsus",
+     "ham": "TRABZON HURMASI(CENNET ELMASI)"
+    }
+   ],
+   "durum": "ok"
+  },
+  {
+   "id": "adana",
+   "ad": "Adana",
+   "idler": "Adana Büyükşehir Belediyesi",
+   "tarih": "2026-12-04",
+   "tarihMetni": "4 Aralık 2026",
+   "kaynak": "https://www.adana.bel.tr/tr/hal-detay/2796",
+   "liste": "https://www.adana.bel.tr/tr/hal-fiyat-listesi",
+   "satirlar": [
+    {
+     "urun": "Biber (Sivri Sera)",
+     "kategori": "Sebze",
+     "enAz": "40.00",
+     "enCok": "50.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Biber (Üç Burun Köy)",
+     "kategori": "Sebze",
+     "enAz": "40.00",
+     "enCok": "50.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Biber (Çarliston)",
+     "kategori": "Sebze",
+     "enAz": "40.00",
+     "enCok": "50.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Biber Kapya",
+     "kategori": "Sebze",
+     "enAz": "50.00",
+     "enCok": "60.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Biber (Dolmalık)",
+     "kategori": "Sebze",
+     "enAz": "30.00",
+     "enCok": "40.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Biber (Jalapeno)",
+     "kategori": "Sebze",
+     "enAz": "25.00",
+     "enCok": "35.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Domates (Antalya)",
+     "kategori": "Sebze",
+     "enAz": "35.00",
+     "enCok": "45.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Domates (Cherry)",
+     "kategori": "Sebze",
+     "enAz": "50.00",
+     "enCok": "65.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Domates (Salkım)",
+     "kategori": "Sebze",
+     "enAz": "40.00",
+     "enCok": "50.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Domates (Yayla)",
+     "kategori": "Sebze",
+     "enAz": "25.00",
+     "enCok": "35.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Havuç (Sarı)",
+     "kategori": "Sebze",
+     "enAz": "14.00",
+     "enCok": "18.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Havuç (Siyah)",
+     "kategori": "Sebze",
+     "enAz": "18.00",
+     "enCok": "23.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Patlıcan (Topak)",
+     "kategori": "Sebze",
+     "enAz": "20.00",
+     "enCok": "25.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Sarımsak (Kuru)",
+     "kategori": "Sebze",
+     "enAz": "80.00",
+     "enCok": "150.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Soğan (Beyaz)",
+     "kategori": "Sebze",
+     "enAz": "18.00",
+     "enCok": "23.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Soğan (Kırmızı)",
+     "kategori": "Sebze",
+     "enAz": "20.00",
+     "enCok": "25.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Patates",
+     "kategori": "Sebze",
+     "enAz": "15.00",
+     "enCok": "25.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Lahana (Beyaz)",
+     "kategori": "Sebze",
+     "enAz": "10.00",
+     "enCok": "20.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Lahana (Kırmızı)",
+     "kategori": "Sebze",
+     "enAz": "20.00",
+     "enCok": "30.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Marul (Düz)",
+     "kategori": "Sebze",
+     "enAz": "8.00",
+     "enCok": "10.00",
+     "ort": null,
+     "birim": "ADET"
+    },
+    {
+     "urun": "Marul (Aysberg)",
+     "kategori": "Sebze",
+     "enAz": "20.00",
+     "enCok": "25.00",
+     "ort": null,
+     "birim": "ADET"
+    },
+    {
+     "urun": "Marul (Kıvırcık)",
+     "kategori": "Sebze",
+     "enAz": "20.00",
+     "enCok": "35.00",
+     "ort": null,
+     "birim": "ADET"
+    },
+    {
+     "urun": "Marul (Lolorosso)",
+     "kategori": "Sebze",
+     "enAz": "35.00",
+     "enCok": "50.00",
+     "ort": null,
+     "birim": "ADET"
+    },
+    {
+     "urun": "Turp (Fındık)",
+     "kategori": "Sebze",
+     "enAz": "10.00",
+     "enCok": "15.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Turp (Kırmızı)",
+     "kategori": "Sebze",
+     "enAz": "8.00",
+     "enCok": "10.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Turp (Beyaz)",
+     "kategori": "Sebze",
+     "enAz": "12.00",
+     "enCok": "15.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Yeşil Soğan",
+     "kategori": "Sebze",
+     "enAz": "30.00",
+     "enCok": "40.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Maydanoz",
+     "kategori": "Sebze",
+     "enAz": "4.00",
+     "enCok": "7.00",
+     "ort": null,
+     "birim": "ADET"
+    },
+    {
+     "urun": "Nane",
+     "kategori": "Sebze",
+     "enAz": "3.00",
+     "enCok": "6.00",
+     "ort": null,
+     "birim": "BAĞ"
+    },
+    {
+     "urun": "Roka",
+     "kategori": "Sebze",
+     "enAz": "4.00",
+     "enCok": "7.00",
+     "ort": null,
+     "birim": "BAĞ"
+    },
+    {
+     "urun": "Tere",
+     "kategori": "Sebze",
+     "enAz": "5.00",
+     "enCok": "7.00",
+     "ort": null,
+     "birim": "BAĞ"
+    },
+    {
+     "urun": "Dereotu",
+     "kategori": "Sebze",
+     "enAz": "4.00",
+     "enCok": "8.00",
+     "ort": null,
+     "birim": "BAĞ"
+    },
+    {
+     "urun": "Semizotu",
+     "kategori": "Sebze",
+     "enAz": "20.00",
+     "enCok": "25.00",
+     "ort": null,
+     "birim": "BAĞ"
+    },
+    {
+     "urun": "Ispanak",
+     "kategori": "Sebze",
+     "enAz": "12.00",
+     "enCok": "20.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Salatalık",
+     "kategori": "Sebze",
+     "enAz": "40.00",
+     "enCok": "65.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Kabak",
+     "kategori": "Sebze",
+     "enAz": "20.00",
+     "enCok": "30.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Pancar",
+     "kategori": "Sebze",
+     "enAz": "15.00",
+     "enCok": "20.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Mantar (Kültür)",
+     "kategori": "Sebze",
+     "enAz": "120.00",
+     "enCok": "145.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Fasulye (Taze)",
+     "kategori": "Sebze",
+     "enAz": "45.00",
+     "enCok": "60.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Brokoli",
+     "kategori": "Sebze",
+     "enAz": "20.00",
+     "enCok": "25.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Pırasa",
+     "kategori": "Sebze",
+     "enAz": "15.00",
+     "enCok": "20.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Süs Biberi (Kırmızı)",
+     "kategori": "Sebze",
+     "enAz": "30.00",
+     "enCok": "40.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Kereviz",
+     "kategori": "Sebze",
+     "enAz": "25.00",
+     "enCok": "30.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Karnabahar",
+     "kategori": "Sebze",
+     "enAz": "25.00",
+     "enCok": "35.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Bal Kabağı",
+     "kategori": "Sebze",
+     "enAz": "10.00",
+     "enCok": "15.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Elma (Golden)",
+     "kategori": "Meyve",
+     "enAz": "20.00",
+     "enCok": "45.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Elma (Starking)",
+     "kategori": "Meyve",
+     "enAz": "20.00",
+     "enCok": "45.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Elma (Grannysmıth)",
+     "kategori": "Meyve",
+     "enAz": "25.00",
+     "enCok": "50.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Armut (Deveci)",
+     "kategori": "Meyve",
+     "enAz": "15.00",
+     "enCok": "40.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Armut (Santamaria)",
+     "kategori": "Meyve",
+     "enAz": "15.00",
+     "enCok": "40.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Muz (Anamur)",
+     "kategori": "Meyve",
+     "enAz": "40.00",
+     "enCok": "65.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Muz (İthal)",
+     "kategori": "Meyve",
+     "enAz": "75.00",
+     "enCok": "90.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Üzüm (Siyah)",
+     "kategori": "Meyve",
+     "enAz": "30.00",
+     "enCok": "35.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Üzüm (Beyaz)",
+     "kategori": "Meyve",
+     "enAz": "20.00",
+     "enCok": "35.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Limon (Enter)",
+     "kategori": "Meyve",
+     "enAz": "3.00",
+     "enCok": "7.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Limon (Mayer)",
+     "kategori": "Meyve",
+     "enAz": "3.00",
+     "enCok": "7.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Limon (Dikenli)",
+     "kategori": "Meyve",
+     "enAz": "3.00",
+     "enCok": "7.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Mandalina",
+     "kategori": "Meyve",
+     "enAz": "3.00",
+     "enCok": "7.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Mandalina (Mandora)",
+     "kategori": "Meyve",
+     "enAz": "5.00",
+     "enCok": "10.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Mandalina (King)",
+     "kategori": "Meyve",
+     "enAz": "3.00",
+     "enCok": "7.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Portakal (Sıkmalık)",
+     "kategori": "Meyve",
+     "enAz": "3.00",
+     "enCok": "5.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Portakal",
+     "kategori": "Meyve",
+     "enAz": "5.00",
+     "enCok": "8.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Greyfurt",
+     "kategori": "Meyve",
+     "enAz": "5.00",
+     "enCok": "8.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Karpuz (Siyah)",
+     "kategori": "Meyve",
+     "enAz": "30.00",
+     "enCok": "40.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Çilek",
+     "kategori": "Meyve",
+     "enAz": "250.00",
+     "enCok": "350.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Ananas",
+     "kategori": "Meyve",
+     "enAz": "80.00",
+     "enCok": "100.00",
+     "ort": null,
+     "birim": "ADET"
+    },
+    {
+     "urun": "Kivi",
+     "kategori": "Meyve",
+     "enAz": "50.00",
+     "enCok": "70.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Avakado",
+     "kategori": "Meyve",
+     "enAz": "80.00",
+     "enCok": "120.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Ayva",
+     "kategori": "Meyve",
+     "enAz": "15.00",
+     "enCok": "25.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Kumkuat",
+     "kategori": "Meyve",
+     "enAz": "80.00",
+     "enCok": "100.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Nar",
+     "kategori": "Meyve",
+     "enAz": "20.00",
+     "enCok": "25.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Ejder Meyvesi (Pitaya)",
+     "kategori": "Meyve",
+     "enAz": "250.00",
+     "enCok": "280.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Hurma Siyah",
+     "kategori": "Meyve",
+     "enAz": "20.00",
+     "enCok": "30.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Hurma (Trabzon)",
+     "kategori": "Meyve",
+     "enAz": "30.00",
+     "enCok": "35.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Frigo Mısır Taze",
+     "kategori": "Meyve",
+     "enAz": "10.00",
+     "enCok": "15.00",
+     "ort": null,
+     "birim": "ADET"
+    },
+    {
+     "urun": "Kestane",
+     "kategori": "Meyve",
+     "enAz": "150.00",
+     "enCok": "350.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Mandalina (Okitsu)",
+     "kategori": "Meyve",
+     "enAz": "4.00",
+     "enCok": "8.00",
+     "ort": null,
+     "birim": "KG"
+    }
+   ],
+   "durum": "ok"
+  },
+  {
+   "id": "antalya",
+   "ad": "Antalya",
+   "idler": "Antalya Büyükşehir Belediyesi",
+   "tarih": "2026-12-03",
+   "tarihMetni": "3 Aralık 2026",
+   "kaynak": "https://gezipanel.antalya.bel.tr/Hal/Uploads/GunlukFiyatlar/09059ea7-5a55-46f5-a477-4ea3e5530ce8_03.12.2026.pdf",
+   "liste": "https://www.antalya.bel.tr/tr/halden-gunluk-fiyatlar",
+   "satirlar": [
+    {
+     "urun": "Biber (Dolma)",
+     "kategori": "Sebze",
+     "enAz": "20.00",
+     "enCok": "40.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Biber (Cin)",
+     "kategori": "Sebze",
+     "enAz": "80.00",
+     "enCok": "150.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Biber (Çarli)",
+     "kategori": "Sebze",
+     "enAz": "15.00",
+     "enCok": "35.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Biber (Kapya)",
+     "kategori": "Sebze",
+     "enAz": "45.00",
+     "enCok": "85.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Biber (Şili)",
+     "kategori": "Sebze",
+     "enAz": "80.00",
+     "enCok": "110.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Biber (Sivri)",
+     "kategori": "Sebze",
+     "enAz": "25.00",
+     "enCok": "50.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Biber (Üçburun)",
+     "kategori": "Sebze",
+     "enAz": "30.00",
+     "enCok": "60.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Brokoli",
+     "kategori": "Sebze",
+     "enAz": "30.00",
+     "enCok": "60.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Dereotu",
+     "kategori": "Sebze",
+     "enAz": "5.00",
+     "enCok": "15.00",
+     "ort": null,
+     "birim": "BAĞ"
+    },
+    {
+     "urun": "Domates (Çeri)",
+     "kategori": "Sebze",
+     "enAz": "50.00",
+     "enCok": "150.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Domates",
+     "kategori": "Sebze",
+     "enAz": "25.00",
+     "enCok": "50.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Domates (Pembe)",
+     "kategori": "Sebze",
+     "enAz": "45.00",
+     "enCok": "75.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Domates (Kokteyl)",
+     "kategori": "Sebze",
+     "enAz": "40.00",
+     "enCok": "60.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Fasulye",
+     "kategori": "Sebze",
+     "enAz": "50.00",
+     "enCok": "100.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Fesleğen",
+     "kategori": "Sebze",
+     "enAz": "8.00",
+     "enCok": "15.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Havuç (Beypazarı)",
+     "kategori": "Sebze",
+     "enAz": "10.00",
+     "enCok": "22.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Hıyar",
+     "kategori": "Sebze",
+     "enAz": "55.00",
+     "enCok": "100.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Hıyar (Silorpaket)",
+     "kategori": "Sebze",
+     "enAz": "55.00",
+     "enCok": "100.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Ispanak",
+     "kategori": "Sebze",
+     "enAz": "25.00",
+     "enCok": "50.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Kabak (Bal)",
+     "kategori": "Sebze",
+     "enAz": "10.00",
+     "enCok": "20.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Kabak (Sakız)",
+     "kategori": "Sebze",
+     "enAz": "40.00",
+     "enCok": "80.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Karadenizyaprağı",
+     "kategori": "Sebze",
+     "enAz": "7.00",
+     "enCok": "15.00",
+     "ort": null,
+     "birim": "BAĞ"
+    },
+    {
+     "urun": "Karnabahar",
+     "kategori": "Sebze",
+     "enAz": "20.00",
+     "enCok": "50.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Kereviz",
+     "kategori": "Sebze",
+     "enAz": "25.00",
+     "enCok": "40.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "KuzuKulağı",
+     "kategori": "Sebze",
+     "enAz": "5.00",
+     "enCok": "15.00",
+     "ort": null,
+     "birim": "BAĞ"
+    },
+    {
+     "urun": "Lahana (Beyaz)",
+     "kategori": "Sebze",
+     "enAz": "10.00",
+     "enCok": "15.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Lahana (Kırmızı)",
+     "kategori": "Sebze",
+     "enAz": "10.00",
+     "enCok": "20.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Mısır",
+     "kategori": "Sebze",
+     "enAz": "12.00",
+     "enCok": "20.00",
+     "ort": null,
+     "birim": "ADET"
+    },
+    {
+     "urun": "Mantar",
+     "kategori": "Sebze",
+     "enAz": "80.00",
+     "enCok": "120.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Marul (Aysberk)",
+     "kategori": "Sebze",
+     "enAz": "30.00",
+     "enCok": "60.00",
+     "ort": null,
+     "birim": "ADET"
+    },
+    {
+     "urun": "Marul (Düz)",
+     "kategori": "Sebze",
+     "enAz": "20.00",
+     "enCok": "45.00",
+     "ort": null,
+     "birim": "ADET"
+    },
+    {
+     "urun": "Marul (Kıvırcık)",
+     "kategori": "Sebze",
+     "enAz": "20.00",
+     "enCok": "45.00",
+     "ort": null,
+     "birim": "ADET"
+    },
+    {
+     "urun": "Maydanoz",
+     "kategori": "Sebze",
+     "enAz": "6.00",
+     "enCok": "15.00",
+     "ort": null,
+     "birim": "BAĞ"
+    },
+    {
+     "urun": "Nane",
+     "kategori": "Sebze",
+     "enAz": "5.00",
+     "enCok": "15.00",
+     "ort": null,
+     "birim": "BAĞ"
+    },
+    {
+     "urun": "Pancar",
+     "kategori": "Sebze",
+     "enAz": "15.00",
+     "enCok": "25.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Patates (Baby)",
+     "kategori": "Sebze",
+     "enAz": "25.00",
+     "enCok": "50.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Patates",
+     "kategori": "Sebze",
+     "enAz": "15.00",
+     "enCok": "32.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Patates (Kumpir)",
+     "kategori": "Sebze",
+     "enAz": "25.00",
+     "enCok": "50.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Patlıcan",
+     "kategori": "Sebze",
+     "enAz": "40.00",
+     "enCok": "85.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Patlıcan (Topak)",
+     "kategori": "Sebze",
+     "enAz": "40.00",
+     "enCok": "85.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Pazı",
+     "kategori": "Sebze",
+     "enAz": "6.00",
+     "enCok": "15.00",
+     "ort": null,
+     "birim": "BAĞ"
+    },
+    {
+     "urun": "Pırasa",
+     "kategori": "Sebze",
+     "enAz": "20.00",
+     "enCok": "40.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Roka",
+     "kategori": "Sebze",
+     "enAz": "8.00",
+     "enCok": "15.00",
+     "ort": null,
+     "birim": "BAĞ"
+    },
+    {
+     "urun": "Sarımsak (Yerli)",
+     "kategori": "Sebze",
+     "enAz": "70.00",
+     "enCok": "130.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Semizotu",
+     "kategori": "Sebze",
+     "enAz": "8.00",
+     "enCok": "15.00",
+     "ort": null,
+     "birim": "BAĞ"
+    },
+    {
+     "urun": "Soğan (Arpacık)",
+     "kategori": "Sebze",
+     "enAz": "30.00",
+     "enCok": "60.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Soğan (Yeşil)",
+     "kategori": "Sebze",
+     "enAz": "40.00",
+     "enCok": "80.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Soğan (Kuru)",
+     "kategori": "Sebze",
+     "enAz": "15.00",
+     "enCok": "32.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Soğan (Kırmızı)",
+     "kategori": "Sebze",
+     "enAz": "25.00",
+     "enCok": "50.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Tere",
+     "kategori": "Sebze",
+     "enAz": "7.00",
+     "enCok": "15.00",
+     "ort": null,
+     "birim": "BAĞ"
+    },
+    {
+     "urun": "Tere (Su)",
+     "kategori": "Sebze",
+     "enAz": "7.00",
+     "enCok": "15.00",
+     "ort": null,
+     "birim": "BAĞ"
+    },
+    {
+     "urun": "Turp (Fındık)",
+     "kategori": "Sebze",
+     "enAz": "10.00",
+     "enCok": "15.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Turp (Kırmızı)",
+     "kategori": "Sebze",
+     "enAz": "15.00",
+     "enCok": "25.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Ayva",
+     "kategori": "Meyve",
+     "enAz": "25.00",
+     "enCok": "50.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Armut (Santamariya)",
+     "kategori": "Meyve",
+     "enAz": "30.00",
+     "enCok": "60.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Elma (Golden)",
+     "kategori": "Meyve",
+     "enAz": "30.00",
+     "enCok": "55.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Elma (Grannysmith)",
+     "kategori": "Meyve",
+     "enAz": "40.00",
+     "enCok": "60.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Elma (Starking)",
+     "kategori": "Meyve",
+     "enAz": "30.00",
+     "enCok": "55.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Çilek",
+     "kategori": "Meyve",
+     "enAz": "200.00",
+     "enCok": "400.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Greyfurt",
+     "kategori": "Meyve",
+     "enAz": "15.00",
+     "enCok": "25.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Amme (Trabzon Hurması)",
+     "kategori": "Meyve",
+     "enAz": "30.00",
+     "enCok": "70.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Kivi (Yerli)",
+     "kategori": "Meyve",
+     "enAz": "60.00",
+     "enCok": "120.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Limon",
+     "kategori": "Meyve",
+     "enAz": "5.00",
+     "enCok": "25.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Mandalina",
+     "kategori": "Meyve",
+     "enAz": "18.00",
+     "enCok": "45.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Nar",
+     "kategori": "Meyve",
+     "enAz": "60.00",
+     "enCok": "100.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Muz (Yerli)",
+     "kategori": "Meyve",
+     "enAz": "40.00",
+     "enCok": "73.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Portakal (Sıkmalık)",
+     "kategori": "Meyve",
+     "enAz": "15.00",
+     "enCok": "20.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Üzüm (Siyah)",
+     "kategori": "Meyve",
+     "enAz": "25.00",
+     "enCok": "60.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Üzüm (Beyaz)",
+     "kategori": "Meyve",
+     "enAz": "25.00",
+     "enCok": "40.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Portakal (Meyvelik)",
+     "kategori": "Meyve",
+     "enAz": "15.00",
+     "enCok": "30.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Altınçilek (Gooseberry)",
+     "kategori": "İthal ürün",
+     "enAz": "250.00",
+     "enCok": "600.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Ahududu",
+     "kategori": "İthal ürün",
+     "enAz": "1200.00",
+     "enCok": "2180.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Böğürtlen",
+     "kategori": "İthal ürün",
+     "enAz": "1000.00",
+     "enCok": "2250.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Ananas",
+     "kategori": "İthal ürün",
+     "enAz": "60.00",
+     "enCok": "120.00",
+     "ort": null,
+     "birim": "ADET"
+    },
+    {
+     "urun": "Avakado",
+     "kategori": "İthal ürün",
+     "enAz": "30.00",
+     "enCok": "60.00",
+     "ort": null,
+     "birim": "ADET"
+    },
+    {
+     "urun": "BlueBerry",
+     "kategori": "İthal ürün",
+     "enAz": "500.00",
+     "enCok": "960.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Frenk Üzümü",
+     "kategori": "İthal ürün",
+     "enAz": "1000.00",
+     "enCok": "1600.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Lime Limon",
+     "kategori": "İthal ürün",
+     "enAz": "220.00",
+     "enCok": "420.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Hindistan Cevizi",
+     "kategori": "İthal ürün",
+     "enAz": "60.00",
+     "enCok": "90.00",
+     "ort": null,
+     "birim": "ADET"
+    },
+    {
+     "urun": "Mango",
+     "kategori": "İthal ürün",
+     "enAz": "80.00",
+     "enCok": "150.00",
+     "ort": null,
+     "birim": "ADET"
+    },
+    {
+     "urun": "Muz (İthal)",
+     "kategori": "İthal ürün",
+     "enAz": "95.00",
+     "enCok": "145.00",
+     "ort": null,
+     "birim": "KG"
+    },
+    {
+     "urun": "Zencefil",
+     "kategori": "İthal ürün",
+     "enAz": "150.00",
+     "enCok": "245.00",
+     "ort": null,
+     "birim": "KG"
+    }
+   ],
+   "durum": "eski"
+  }
+ ],
+ "alinamayan": []
+}
