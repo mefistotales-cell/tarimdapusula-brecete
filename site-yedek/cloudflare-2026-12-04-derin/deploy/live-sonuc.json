@@ -1,0 +1,16 @@
+{
+  "ok": true,
+  "errors": [],
+  "bindings": [{"type":"secret_text","name":"BREVO_API_KEY"}],
+  "compatibility_date": "2026-11-01",
+  "newDeployment": "0d11d054-13d2-4fb8-98b1-dc5b13b2d0e0",
+  "newVersion": "2f329b65-3294-463e-9374-f0a549ba12ed",
+  "newCreatedUTC": "2026-12-04T06:04:15.587675Z",
+  "oldDeployment": "1136c6a3-f7c4-4d51-ad6d-e54bf50f9bfd",
+  "oldVersion": "7423d43c-241f-4105-becf-fe81a1af9eb7",
+  "liveSha": "2c935c16e0e48224665196f0fbded9317b6f0cbdbb3f4e989707363855cd7a8c",
+  "outSha": "b2bf46b12b2d28a02371ca4929c7d1bdceba345fc4c323b8bb72d7d9ccb49b58",
+  "changed": ["/haber/icerik.json","/haber/rss.xml","/haber/statik.js","/haber/yazilar-sitemap.txt","/index.html","/kategori/destekler-ve-mevzuat.html","/kategori/dunyadan.html","/kategori/sorunlar.html","/konu/narenciye.html","/konu/tarimsal-destek-odemeleri.html","/llms.txt","/sitemap.xml","/yazi/2026-12-04-turkiye-ve-dunya-tarim-gundemi-narenciye-ihracat.html"],
+  "added": ["/yazi/2026-12-04-fao-gubre-fiyatlari-fosfat-azot.html","/yazi/2026-12-04-narenciye-meclis-arastirma-onerisi.html","/yazi/2026-12-04-rusya-bugday-ihracat-turkiye-ithalat.html","/yazi/2026-12-04-tim-yas-meyve-sebze-ihracat-kasim.html"],
+  "adet": 155
+}
