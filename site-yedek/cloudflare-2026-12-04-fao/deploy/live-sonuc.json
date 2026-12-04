@@ -1,0 +1,16 @@
+{
+  "ok": true,
+  "errors": [],
+  "bindings": [{"type":"secret_text","name":"BREVO_API_KEY"}],
+  "compatibility_date": "2026-11-01",
+  "newDeployment": "358127d3-3739-473a-9fb8-041fd977a852",
+  "newVersion": "17ce92bb-22dd-430c-97aa-f75dd77a7cd5",
+  "newCreatedUTC": "2026-12-04T09:42:41.904468Z",
+  "oldDeployment": "517a25d7-d3eb-4873-b15c-6ddad689a91d",
+  "oldVersion": "32ae05aa-b433-4322-9d53-0384e51bb78a",
+  "liveSha": "b4d3333b2767bac4fd0a6fea67e6bccb7dff88dd279b4f74860872feb932a5f1",
+  "outSha": "a21870aa744a93bc42be4cc0289e2b3610ec00ecf4fcbf42100b7790f33a7b34",
+  "changed": ["/yazi/2026-12-04-turkiye-ve-dunya-tarim-gundemi-narenciye-ihracat.html"],
+  "added": [],
+  "pageDelta": 1328
+}
