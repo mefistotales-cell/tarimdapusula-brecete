@@ -1,0 +1,10 @@
+{
+ "yedek_saati": "2026-12-04 15:35 Europe/Istanbul",
+ "canli_dagitim": "1968a5cf-1c77-47ad-b7bc-05645517cbc4",
+ "canli_surum": "24f39245-d2e0-4a4f-bf44-84c47da622e4 (surum no 51)",
+ "onceki_surumler": ["c26063a6-808d-4299-9ea6-1e015576ee01 (50)", "a2b9914b-54b4-421f-a3d0-24e0a88ad83b (49)"],
+ "worker_js_sha256": "842b69e875afe7f8dd90ac05b20fe4fc9670dc4fb50a1ab1a5133fd6a5188619",
+ "settings": {"compatibility_date":"2026-11-01","compatibility_flags":[],"usage_model":"standard","logpush":false,
+  "bindings":[{"name":"ASSETS","type":"assets"},{"name":"POSTA","type":"service","service":"cukurovadefteri","entrypoint":"Posta","environment":"production"}]},
+ "assets_config": {"html_handling":"none","not_found_handling":"none","run_worker_first":true}
+}

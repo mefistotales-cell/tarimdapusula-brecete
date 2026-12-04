@@ -1,0 +1,131 @@
+{
+ "ata-tohumu.webp": {
+  "orig": 160736,
+  "new": 160736,
+  "kept": true
+ },
+ "atolye-mza.webp": {
+  "orig": 217664,
+  "new": 217664,
+  "kept": true
+ },
+ "atolye-tezgah.webp": {
+  "orig": 171290,
+  "new": 171290,
+  "kept": true
+ },
+ "bag-bozumu.webp": {
+  "orig": 199380,
+  "new": 199380,
+  "kept": true
+ },
+ "berdan-seridi.webp": {
+  "orig": 178566,
+  "new": 156316,
+  "q": 78,
+  "ssim": 0.9872,
+  "psnr": 38.9
+ },
+ "cardak.webp": {
+  "orig": 153848,
+  "new": 153848,
+  "kept": true
+ },
+ "dam-ustu.webp": {
+  "orig": 170974,
+  "new": 150238,
+  "q": 76,
+  "ssim": 0.9858,
+  "psnr": 38.1
+ },
+ "gulek-celengi.webp": {
+  "orig": 207888,
+  "new": 207888,
+  "kept": true
+ },
+ "gumuskol-kapi-halkasi.webp": {
+  "orig": 191480,
+  "new": 191480,
+  "kept": true
+ },
+ "harman-sonu.webp": {
+  "orig": 170140,
+  "new": 170140,
+  "kept": true
+ },
+ "hasir-sac-taci.webp": {
+  "orig": 156054,
+  "new": 156054,
+  "kept": true
+ },
+ "imamoglu-sepeti.webp": {
+  "orig": 181376,
+  "new": 161758,
+  "q": 78,
+  "ssim": 0.9852,
+  "psnr": 39.5
+ },
+ "kirkkasik-duvar-panosu.webp": {
+  "orig": 152070,
+  "new": 152070,
+  "kept": true
+ },
+ "mini-nedime-buketleri.webp": {
+  "orig": 195264,
+  "new": 195264,
+  "kept": true
+ },
+ "misis-askisi.webp": {
+  "orig": 253510,
+  "new": 229724,
+  "q": 78,
+  "ssim": 0.9885,
+  "psnr": 38.6
+ },
+ "narlik-mumu.webp": {
+  "orig": 151984,
+  "new": 151984,
+  "kept": true
+ },
+ "pamuk-harmani.webp": {
+  "orig": 190208,
+  "new": 174064,
+  "q": 78,
+  "ssim": 0.9867,
+  "psnr": 39.7
+ },
+ "pozanti-demeti.webp": {
+  "orig": 197634,
+  "new": 172906,
+  "q": 78,
+  "ssim": 0.9887,
+  "psnr": 38.5
+ },
+ "sahmeran.webp": {
+  "orig": 194468,
+  "new": 194468,
+  "kept": true
+ },
+ "salca-vakti.webp": {
+  "orig": 150044,
+  "new": 150044,
+  "kept": true
+ },
+ "tarsus-kapisi.webp": {
+  "orig": 231760,
+  "new": 210764,
+  "q": 76,
+  "ssim": 0.9871,
+  "psnr": 38.1
+ },
+ "tarsus-pamuk-demeti.webp": {
+  "orig": 228364,
+  "new": 228364,
+  "kept": true
+ },
+ "yuregir-sofrasi.webp": {
+  "orig": 152014,
+  "new": 152014,
+  "kept": true
+ }
+}
