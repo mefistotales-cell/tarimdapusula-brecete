@@ -1,0 +1,17 @@
+{
+  "ok": true,
+  "errors": [],
+  "bindings": [{"type":"secret_text","name":"BREVO_API_KEY"}],
+  "compatibility_date": "2026-11-01",
+  "newDeployment": "1136c6a3-f7c4-4d51-ad6d-e54bf50f9bfd",
+  "newVersion": "7423d43c-241f-4105-becf-fe81a1af9eb7",
+  "newCreatedUTC": "2026-12-04T05:54:20.989132Z",
+  "oldDeployment": "1dd3480e-ea55-4009-bea7-21c6bf115600",
+  "oldVersion": "02c404aa-15ed-4db3-8525-1685b10b108f",
+  "liveSha": "f47581d88f3e16d4cf200dd1e8dbfd9490b59ea8df135f1563657ccd3801520e",
+  "outSha": "2c935c16e0e48224665196f0fbded9317b6f0cbdbb3f4e989707363855cd7a8c",
+  "changed": ["/haber/yazilar-sitemap.txt","/sitemap.xml"],
+  "added": [],
+  "sitemapUrls": 188,
+  "yazilarLines": 183
+}
