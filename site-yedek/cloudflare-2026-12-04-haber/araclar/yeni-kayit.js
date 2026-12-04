@@ -1,0 +1,10 @@
+const fs=require('fs');
+const Y=JSON.parse(fs.readFileSync(__dirname+'/icerik-yeni.json','utf8'));
+Y._tpl='2026-12-03-turkiye-ve-dunya-tarim-hayvancilik-gundemi';
+Y._ilgili=['2026-11-27-narenciye-dalda-kaldi','2026-11-29-rusya-gecis-belgesi-kotasi-narenciye-sinirda','2026-11-30-tmo-aralik-4-milyon-ton-hububat-satisi'];
+Y._diger=['2026-12-03-turkiye-ve-dunya-tarim-hayvancilik-gundemi','2026-11-29-tzob-ciftci-borclari-yapilandirma-talebi','2026-11-25-adana-ciftciler-birligi-10-madde'];
+Y._konuBag='<a href="/konu/narenciye.html">Narenciye: bu konudaki bütün yazılar</a><br><a href="/konu/tarimsal-destek-odemeleri.html">Tarımsal destek ödemeleri: bu konudaki bütün yazılar</a>';
+Y._ilgiliKonu='<a href="/konu/narenciye.html">Narenciye fiyatı, ihracat ve üreticinin son durumu</a> · <a href="/konu/tarimsal-destek-odemeleri.html">Tarımsal destek ödemeleri 2026</a> · <a href="/kategori/destekler-ve-mevzuat.html">Bölüm: Destekler ve Mevzuat</a>';
+Y._kisa='Meclis narenciye için araştırma önerisini reddetti. TİM verisine göre yaş meyve ve sebze ihracatı kasımda yüzde 30,7 düştü. TMO, SovEcon, FAO, TÜİK.';
+Y._konular=['narenciye','tarimsal-destek-odemeleri'];
+module.exports=Y;
