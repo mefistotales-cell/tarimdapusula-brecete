@@ -1,0 +1,662 @@
+{
+  "/404.html": {
+    "hash": "87bb5103f3a23b13107a46cbd1f73d5a",
+    "size": 10803
+  },
+  "/buket/dam-ustu.html": {
+    "hash": "1351b5d30bd8dec2283edaf2a6e535cb",
+    "size": 23375
+  },
+  "/buket/goc-yolu.html": {
+    "hash": "b1b4db29c6718c3d11cf7d267a9ac34c",
+    "size": 23659
+  },
+  "/buket/harman-sonu.html": {
+    "hash": "82963101490460647570ba13a9139e5e",
+    "size": 23711
+  },
+  "/buket/karatas-aksami.html": {
+    "hash": "c7b5d827634616d8b436840041f8c867",
+    "size": 23608
+  },
+  "/buket/kirac-tarla.html": {
+    "hash": "8977f0908c9e39ae64bab40e9d934598",
+    "size": 23541
+  },
+  "/buket/kozan-narligi.html": {
+    "hash": "797a6aca22922e13b8d419ee6d1b5024",
+    "size": 23741
+  },
+  "/buket/nar-dali.html": {
+    "hash": "249d0c9185794d00a575f6eb1b49f155",
+    "size": 23783
+  },
+  "/buket/narenc.html": {
+    "hash": "7610a14edb51acf319233e7091d2c687",
+    "size": 23527
+  },
+  "/buket/pamuk-harmani.html": {
+    "hash": "f6fc6537baafc5bb16dbd64bb4dad99d",
+    "size": 23620
+  },
+  "/buket/pozanti-demeti.html": {
+    "hash": "64df6289abfe03d13e286baf0186f4b1",
+    "size": 23826
+  },
+  "/buket/sahmeran.html": {
+    "hash": "bb275ca2bfd41d1dca52e6c6ae627c06",
+    "size": 24353
+  },
+  "/buket/seyhan-yakasi.html": {
+    "hash": "8854e845ae323496b50dd356a1286985",
+    "size": 23470
+  },
+  "/buket/tarsus-pamuk-demeti.html": {
+    "hash": "5a8f647f09792aff0851e323c5ff28fb",
+    "size": 23849
+  },
+  "/buket/toros-etegi.html": {
+    "hash": "dc56570a382f64d67aed6d8dc8324a70",
+    "size": 23387
+  },
+  "/buket/yanikkisla-makisi.html": {
+    "hash": "c2955875da61349eaccf4c02e8250290",
+    "size": 23849
+  },
+  "/css/site.css": {
+    "hash": "97ba99bd111ab17ea53e90f4b6f0515b",
+    "size": 24718
+  },
+  "/d2025f16bdcdd6f289625997472b0b55.txt": {
+    "hash": "ad56159c7008a8d822a563715ee02996",
+    "size": 32
+  },
+  "/davetiye/bag-takimi-davetiyesi.html": {
+    "hash": "826cedc0fc3e6f393e31feac14e3fa55",
+    "size": 15383
+  },
+  "/davetiye/harman-sonu-davetiyesi.html": {
+    "hash": "18a0ff7c2f98fd274748825b31f4f9d0",
+    "size": 15304
+  },
+  "/davetiye/kozan-narligi-davetiyesi.html": {
+    "hash": "4c17e53c33b33eefc4b8a06389747774",
+    "size": 15474
+  },
+  "/davetiye/nar-takimi-davetiyesi.html": {
+    "hash": "f784362176a328a62f26714549d22c98",
+    "size": 15464
+  },
+  "/davetiye/narenc-davetiyesi.html": {
+    "hash": "9dd094e885f01eb07d6accc0368a2332",
+    "size": 15022
+  },
+  "/davetiye/pamuk-harmani-davetiyesi.html": {
+    "hash": "9760c6d2f1c1bf9a872588d7bbf8dbe9",
+    "size": 15189
+  },
+  "/davetiye/sahmeran-davetiyesi.html": {
+    "hash": "8cacbe66b78cec7400b0de56287f75cc",
+    "size": 15229
+  },
+  "/davetiye/yanikkisla-makisi-davetiyesi.html": {
+    "hash": "1ffd8209b1ebc2c848fa5485320f7065",
+    "size": 15547
+  },
+  "/davetiyeler.html": {
+    "hash": "be1a7baeed9bd19722d5cb72020ef00d",
+    "size": 20224
+  },
+  "/dekor/anavarza-tepsisi.html": {
+    "hash": "2acca558e2706fa9f994a1ecfc981020",
+    "size": 15982
+  },
+  "/dekor/bag-bozumu.html": {
+    "hash": "73e97a1d65abfe2ded159b02d655cfdd",
+    "size": 15522
+  },
+  "/dekor/berdan-seridi.html": {
+    "hash": "6ba65bd6eb4d89bf7896fd13cbddf98e",
+    "size": 15858
+  },
+  "/dekor/cardak.html": {
+    "hash": "7aeefba1e986f28707f0525df81d068f",
+    "size": 14923
+  },
+  "/dekor/gozne-masa-ortasi.html": {
+    "hash": "8e93a2dcdae46bf0d281dccf47f84665",
+    "size": 16299
+  },
+  "/dekor/gulek-celengi.html": {
+    "hash": "2a50b624645fcd745a0688f115f43043",
+    "size": 15568
+  },
+  "/dekor/gumuskol-kapi-halkasi.html": {
+    "hash": "74e471ccf57bc5a446de5dc2768134f3",
+    "size": 16457
+  },
+  "/dekor/harman-mumu.html": {
+    "hash": "71afa979b572b85aef0042dbc758eda5",
+    "size": 15111
+  },
+  "/dekor/harnup-halkasi.html": {
+    "hash": "42c7ca23653f56b02cf320b5f4fc5dba",
+    "size": 15503
+  },
+  "/dekor/hurma-kandili.html": {
+    "hash": "7f5632a2c084003eb2d518175faf18f1",
+    "size": 15789
+  },
+  "/dekor/imamoglu-sepeti.html": {
+    "hash": "e3cd43ad5a70d8fe60df93f928690fb6",
+    "size": 15596
+  },
+  "/dekor/kirkkasik-duvar-panosu.html": {
+    "hash": "8e1b0ac588ae71825b4fafd702ce56e1",
+    "size": 16213
+  },
+  "/dekor/kleopatra-kubbesi.html": {
+    "hash": "ddc3c7116f2c069b1c31a96bef3603a1",
+    "size": 15984
+  },
+  "/dekor/kulp-demeti.html": {
+    "hash": "e8c40c3fb0873a7f428042eac50781e1",
+    "size": 14972
+  },
+  "/dekor/misis-askisi.html": {
+    "hash": "8617664280a3b180d968a009c7063cdc",
+    "size": 15709
+  },
+  "/dekor/nar-dugumu.html": {
+    "hash": "3a029a1798c7cdacef41af65ea5c52af",
+    "size": 15464
+  },
+  "/dekor/narlik-mumu.html": {
+    "hash": "bdb717d9029f23ed2f47230f5726daab",
+    "size": 16011
+  },
+  "/dekor/portakal-cicegi-mumu.html": {
+    "hash": "7098a7111c530c96dee68a10e982bb92",
+    "size": 15419
+  },
+  "/dekor/salca-vakti.html": {
+    "hash": "53cc496406ade2f2b6aa93152aa0c7b3",
+    "size": 15213
+  },
+  "/dekor/sandik-kesesi.html": {
+    "hash": "e746186e968f0f4201af445cac1ee264",
+    "size": 15170
+  },
+  "/dekor/sedir-feneri.html": {
+    "hash": "2d7f9fc6ca6b95f82fac311e6cfc5f30",
+    "size": 15161
+  },
+  "/dekor/seramik-vazo-takimi.html": {
+    "hash": "9b6b40018c81f6d8455ac3ab8cf54464",
+    "size": 16153
+  },
+  "/dekor/tarsus-kapisi.html": {
+    "hash": "8069fe02ef22e62551dcd36188b26771",
+    "size": 15362
+  },
+  "/dekor/toros-rafi.html": {
+    "hash": "b42480308f899d435a3b9750ec324c1b",
+    "size": 15059
+  },
+  "/dekor/turunc-avlusu.html": {
+    "hash": "1df283b48277237435f773d38f8e0404",
+    "size": 15183
+  },
+  "/dekor/turunc-kandili.html": {
+    "hash": "8975161995e965fb40ecb37da2aee332",
+    "size": 15677
+  },
+  "/dekor/yayla-ocagi.html": {
+    "hash": "36198820b47fe7c620478e344414bbea",
+    "size": 15563
+  },
+  "/dekor/yuregir-sofrasi.html": {
+    "hash": "784a6ea9f6fc2947c26bc6d8c37fbe36",
+    "size": 15346
+  },
+  "/dekorasyon.html": {
+    "hash": "d8077a3c05393c3a605f6969bf0afcb3",
+    "size": 99600
+  },
+  "/demet/akkoza.html": {
+    "hash": "a957d09183a789e7ad02335511331af5",
+    "size": 14188
+  },
+  "/demet/ata-tohumu.html": {
+    "hash": "7cd13fd5a88807002fc48e791a4c0299",
+    "size": 14685
+  },
+  "/demet/karatas-kumu.html": {
+    "hash": "0316aa44684cd83ff5a55c9f3d27eaae",
+    "size": 14388
+  },
+  "/favicon.svg": {
+    "hash": "42bb01ccebb63b28422b404505ac4cc9",
+    "size": 537
+  },
+  "/gelin-buketleri.html": {
+    "hash": "05761d6fac8586267ff280f45527e817",
+    "size": 40676
+  },
+  "/gelin/bag-takimi.html": {
+    "hash": "0afb8be03352eba53ce039a4cfb14001",
+    "size": 15901
+  },
+  "/gelin/gelin-takimi.html": {
+    "hash": "2b4bee8251cccded71f3a496efc46707",
+    "size": 15582
+  },
+  "/gelin/hasir-sac-taci.html": {
+    "hash": "c1075144b07f8b8805ab763359472301",
+    "size": 16009
+  },
+  "/gelin/kutlu-takimi.html": {
+    "hash": "837f40b8e8702e73df5f1efac7961551",
+    "size": 15673
+  },
+  "/gelin/mini-nedime-buketleri.html": {
+    "hash": "bdba28d2b0f1ccc71da4465233afb1e1",
+    "size": 16288
+  },
+  "/gelin/namrun-gelini.html": {
+    "hash": "93496f980fec6e6b3eb07976bfe4a0d1",
+    "size": 15481
+  },
+  "/gelin/nar-takimi.html": {
+    "hash": "0693215c49cb67fe56c8ab3a6a4b9f91",
+    "size": 16064
+  },
+  "/gelin/ova-gelini.html": {
+    "hash": "a101f260f05774f5cf9d347ddcdbc1c8",
+    "size": 15505
+  },
+  "/gelin/turunc-gelini.html": {
+    "hash": "69060379f1a38a1f21f9e9ab5f870ae1",
+    "size": 15590
+  },
+  "/googleb5dda50f119fbc0d.html": {
+    "hash": "24ef936c63796ff5490223271e8f4f84",
+    "size": 53
+  },
+  "/img/akkoza.webp": {
+    "hash": "7c18af7ade2ef78a4e41ca666c74002e",
+    "size": 99260
+  },
+  "/img/anavarza-tepsisi.webp": {
+    "hash": "0317d5ecda0e0d6626d0e9e283064e3b",
+    "size": 132602
+  },
+  "/img/ata-tohumu.webp": {
+    "hash": "6220e7f3a0c2c220d9195c0afb836cd4",
+    "size": 160736
+  },
+  "/img/atolye-aksam-540.webp": {
+    "hash": "c26af412bd267e914b82ab8191ca9d77",
+    "size": 55810
+  },
+  "/img/atolye-aksam.webp": {
+    "hash": "016378a963304aebf26e2308a2a998ee",
+    "size": 119042
+  },
+  "/img/atolye-baglama-540.webp": {
+    "hash": "821f1ab40154f6edb18104b68c042ef0",
+    "size": 48156
+  },
+  "/img/atolye-baglama.webp": {
+    "hash": "a9ce7726677bb4f78bcd3fe6bf910635",
+    "size": 99228
+  },
+  "/img/atolye-celenk-540.webp": {
+    "hash": "fd63476c2039c280de8498527ac4e592",
+    "size": 66686
+  },
+  "/img/atolye-celenk.webp": {
+    "hash": "f17105494eacc6fdd4e9603260c473d5",
+    "size": 140694
+  },
+  "/img/atolye-damga-540.webp": {
+    "hash": "49a54d5c00373e2d57bf05355cb9b8d4",
+    "size": 46846
+  },
+  "/img/atolye-damga.webp": {
+    "hash": "25ff19996e577f7d9ea5d105ab6f86fe",
+    "size": 99816
+  },
+  "/img/atolye-kiris-540.webp": {
+    "hash": "351a333f4c0dcf9b2e7e1ef8ebc70405",
+    "size": 54854
+  },
+  "/img/atolye-kiris.webp": {
+    "hash": "c4cfb9949df171bb61851411ac0efa1b",
+    "size": 121946
+  },
+  "/img/atolye-mza.webp": {
+    "hash": "dbcbd827d8eaba5cfab8f588b59654e2",
+    "size": 217664
+  },
+  "/img/atolye-raf-540.webp": {
+    "hash": "511552dc14d702662982d3f517101a45",
+    "size": 73494
+  },
+  "/img/atolye-raf.webp": {
+    "hash": "e2e8defc214414d409186d3f9112fa45",
+    "size": 149458
+  },
+  "/img/atolye-sepet-540.webp": {
+    "hash": "343b122a55210f590d9c4f8ca42fac0e",
+    "size": 62690
+  },
+  "/img/atolye-sepet.webp": {
+    "hash": "87e2db6e9e242fe6c9d0f13fe813ff25",
+    "size": 134872
+  },
+  "/img/atolye-tezgah-540.webp": {
+    "hash": "2925103fcbd944f128e06e0cad5dbe08",
+    "size": 80024
+  },
+  "/img/atolye-tezgah.webp": {
+    "hash": "3e121aac728ffb45208e82d5761c315c",
+    "size": 171290
+  },
+  "/img/atolye.jpg": {
+    "hash": "ded8b915081af5903f7e79d906153b57",
+    "size": 101173
+  },
+  "/img/atolye.webp": {
+    "hash": "bda2bd9476f0364df2ba29bb58915746",
+    "size": 94128
+  },
+  "/img/bag-bozumu.webp": {
+    "hash": "07579ddf88f596cdc152c26275173910",
+    "size": 199380
+  },
+  "/img/bag-takimi-davetiyesi.webp": {
+    "hash": "81becf53a9ae2f4a17e862ce608775ca",
+    "size": 112162
+  },
+  "/img/bag-takimi.webp": {
+    "hash": "7869c9dd50260377f83b5e7923fcd77b",
+    "size": 86262
+  },
+  "/img/berdan-seridi.webp": {
+    "hash": "141a8f9cf1ca6511d7c036ea5463679c",
+    "size": 156316
+  },
+  "/img/besik-kozasi.webp": {
+    "hash": "2a0a49bd3c8247b255b51c4f94a68db6",
+    "size": 61656
+  },
+  "/img/cardak.webp": {
+    "hash": "a8aac8fc4cb765d466d5da1cc6d37fd8",
+    "size": 153848
+  },
+  "/img/dam-ustu.webp": {
+    "hash": "42e2a0f67b497eab21fb2049d5b6d10d",
+    "size": 150238
+  },
+  "/img/defne-ayraci.webp": {
+    "hash": "ef89707a4c0420f8a787b686f054cdfa",
+    "size": 166860
+  },
+  "/img/gelin-takimi.webp": {
+    "hash": "b4a01ec7e97fa9c6fcc96d5c18ed2b8e",
+    "size": 112602
+  },
+  "/img/goc-yolu.webp": {
+    "hash": "ab60da01d4778a0539e06ebc6fcbc7fc",
+    "size": 121992
+  },
+  "/img/gozne-masa-ortasi.webp": {
+    "hash": "4d1498e1d52b4de4e711b4eaed500413",
+    "size": 130236
+  },
+  "/img/gulek-celengi.webp": {
+    "hash": "885fcd6f6ee2fff73e2a35df9d1fc208",
+    "size": 207888
+  },
+  "/img/gumuskol-kapi-halkasi.webp": {
+    "hash": "e6748cd3d327bed580eeea4d5691480d",
+    "size": 191480
+  },
+  "/img/harman-mumu.webp": {
+    "hash": "b168ff113cfa1d5dea81a6c2a312e2e3",
+    "size": 76790
+  },
+  "/img/harman-sonu-davetiyesi.webp": {
+    "hash": "136a831bb1f8fcb43caef364062cdccf",
+    "size": 146376
+  },
+  "/img/harman-sonu.webp": {
+    "hash": "d1c9fa5fbd5df00081984866e9657b05",
+    "size": 170140
+  },
+  "/img/harnup-halkasi.webp": {
+    "hash": "b69b2f318b4473d3105907538ff6eb97",
+    "size": 78838
+  },
+  "/img/hasir-sac-taci.webp": {
+    "hash": "15763829b7b357dc9d7fa7d16d8986ae",
+    "size": 156054
+  },
+  "/img/hurma-kandili.webp": {
+    "hash": "0d027aed8f123000a477f3805c93afab",
+    "size": 108056
+  },
+  "/img/imamoglu-sepeti.webp": {
+    "hash": "19a389deafc96805694fbc91d0e116c0",
+    "size": 161758
+  },
+  "/img/isaret.svg": {
+    "hash": "a359ed2760b4d3f66b14ac144bb50b49",
+    "size": 1203
+  },
+  "/img/karatas-aksami.webp": {
+    "hash": "9720bf745e6b2f2a78080eb7040a5ea9",
+    "size": 89294
+  },
+  "/img/karatas-kumu.webp": {
+    "hash": "8bc814f14f49297bf6d24006b7a2d7a6",
+    "size": 67172
+  },
+  "/img/kirac-tarla.webp": {
+    "hash": "dcad739a19a47b051d0b1cf880d8ce6e",
+    "size": 122726
+  },
+  "/img/kirkkasik-duvar-panosu.webp": {
+    "hash": "f7e5702e78eab3715250b1c899227e94",
+    "size": 152070
+  },
+  "/img/kleopatra-kubbesi.webp": {
+    "hash": "b677a6079b32b7e1fc534f93069acbb7",
+    "size": 74390
+  },
+  "/img/kozan-narligi-davetiyesi.webp": {
+    "hash": "0f8a78f0e7e9396772c2c7b056839f19",
+    "size": 112658
+  },
+  "/img/kozan-narligi.webp": {
+    "hash": "5954c3434676d6305d84416066d3e5f1",
+    "size": 148888
+  },
+  "/img/kulp-demeti.webp": {
+    "hash": "c952453a254926ff4dcb20c240d5b8f4",
+    "size": 111666
+  },
+  "/img/kutlu-takimi.webp": {
+    "hash": "9042b723424f4d66fdb9e2c152522975",
+    "size": 70058
+  },
+  "/img/mini-nedime-buketleri.webp": {
+    "hash": "0dfea07c8c0f2569efae441bfdd85645",
+    "size": 195264
+  },
+  "/img/misis-askisi.webp": {
+    "hash": "e47383e0eb98ff72890bce366e4792f7",
+    "size": 229724
+  },
+  "/img/namrun-gelini.webp": {
+    "hash": "a604b2bbbb2d3bdb40f84e25c8290328",
+    "size": 120736
+  },
+  "/img/nar-dali.webp": {
+    "hash": "05b0144e6690a0cec4f25878e768c731",
+    "size": 132180
+  },
+  "/img/nar-dugumu.webp": {
+    "hash": "80539d576a2e6429471c5240d95af6da",
+    "size": 105288
+  },
+  "/img/nar-takimi-davetiyesi.webp": {
+    "hash": "ec6c2d82cd0ba9ea4a5b1b850808338d",
+    "size": 107142
+  },
+  "/img/nar-takimi.webp": {
+    "hash": "705030c82603d6a5df063efb92bc2815",
+    "size": 99768
+  },
+  "/img/narenc-davetiyesi.webp": {
+    "hash": "0eb0756c62bdcf4cd24365ba282327c3",
+    "size": 107436
+  },
+  "/img/narenc.webp": {
+    "hash": "0e057f9141d89cc21376da7dcdf99097",
+    "size": 134544
+  },
+  "/img/narlik-mumu.webp": {
+    "hash": "b5abd63415ac341e02542395b9df6eac",
+    "size": 151984
+  },
+  "/img/ova-gelini.webp": {
+    "hash": "8f3e4f1dff4538e10e0eb88bc263196e",
+    "size": 76328
+  },
+  "/img/pamuk-harmani-davetiyesi.webp": {
+    "hash": "7b026622a6200128ed3c3f389d1b3aac",
+    "size": 111612
+  },
+  "/img/pamuk-harmani.webp": {
+    "hash": "e7f784dc087af6bc0f85d816cde457aa",
+    "size": 174064
+  },
+  "/img/portakal-cicegi-mumu.webp": {
+    "hash": "86df315b0af2f72623df050cd83cbc57",
+    "size": 69734
+  },
+  "/img/portakal-kozasi.webp": {
+    "hash": "c2700469ea7967d9fdcbae057de0a91c",
+    "size": 138922
+  },
+  "/img/pozanti-demeti.webp": {
+    "hash": "04303b7435542cd32f45f96b25b6c083",
+    "size": 172906
+  },
+  "/img/sahmeran-davetiyesi.webp": {
+    "hash": "b87c1515ec18e2164d1c74becc1a23d8",
+    "size": 111100
+  },
+  "/img/sahmeran.webp": {
+    "hash": "530b70177d09841e39104bbdfd537922",
+    "size": 194468
+  },
+  "/img/salca-vakti.webp": {
+    "hash": "5539bb37d2ad26efd4945ecbe2496c8f",
+    "size": 150044
+  },
+  "/img/sandik-kesesi.webp": {
+    "hash": "9eae500d5ac1b59fbe543c1eb1eda1d6",
+    "size": 110774
+  },
+  "/img/sedir-feneri.webp": {
+    "hash": "1f432b0f8a1468bf984373059054b486",
+    "size": 102686
+  },
+  "/img/seramik-vazo-takimi.webp": {
+    "hash": "b27203a170a3d53bda175f52707a1d4a",
+    "size": 93752
+  },
+  "/img/seyhan-yakasi.webp": {
+    "hash": "b5a859f8faceb564767a93ca61fb12b5",
+    "size": 127200
+  },
+  "/img/tarsus-kapisi.webp": {
+    "hash": "49cae77d2c5d16eda45c5d84aec3b1cb",
+    "size": 210764
+  },
+  "/img/tarsus-okaliptusu.webp": {
+    "hash": "d56c9718899cc3990934c3ee645377af",
+    "size": 109672
+  },
+  "/img/tarsus-pamuk-demeti.webp": {
+    "hash": "a67ad2f48ba6137f68edccff14b63fb1",
+    "size": 228364
+  },
+  "/img/tavsan-kuyrugu-isimlikleri.webp": {
+    "hash": "4da73a7ea9052cfc8a059bae202565e6",
+    "size": 214794
+  },
+  "/img/tekir-lavantasi.webp": {
+    "hash": "dfdb89de72c3d3d19aaf10fcb5253795",
+    "size": 120124
+  },
+  "/img/toros-etegi.webp": {
+    "hash": "ffd2c4d91dac1dad8d5177ccdcc33047",
+    "size": 119648
+  },
+  "/img/toros-rafi.webp": {
+    "hash": "2888e1b0a6a3e5560843e44158a9fc30",
+    "size": 93992
+  },
+  "/img/turunc-avlusu.webp": {
+    "hash": "26df55f0ade865ed6cdc3cf84d038f0b",
+    "size": 119062
+  },
+  "/img/turunc-gelini.webp": {
+    "hash": "d70741bfd1212bbe93d527fcb2837388",
+    "size": 76738
+  },
+  "/img/turunc-kandili.webp": {
+    "hash": "2e1ba43c3f78688461a7256a0cf2b320",
+    "size": 111718
+  },
+  "/img/yanikkisla-makisi-davetiyesi.webp": {
+    "hash": "8cfccac71c4fdd02ae1b18efc9f414c6",
+    "size": 134682
+  },
+  "/img/yanikkisla-makisi.webp": {
+    "hash": "fe4854519b455cbbe10c248abd1e31e0",
+    "size": 119280
+  },
+  "/img/yayla-ocagi.webp": {
+    "hash": "0167d75b4df5e0e6aeefb7aa82b314e2",
+    "size": 82932
+  },
+  "/img/yuregir-sofrasi.webp": {
+    "hash": "1b1ab96698c691959e8e7b39362a2677",
+    "size": 152014
+  },
+  "/index.html": {
+    "hash": "f96cac0748e2561b942742246b954f91",
+    "size": 135041
+  },
+  "/js/site.js": {
+    "hash": "a27486f2fa2440098d7bef8a066f9de3",
+    "size": 2311
+  },
+  "/llms.txt": {
+    "hash": "9cdc6b774093a35edd2564f9ac0a3c95",
+    "size": 12487
+  },
+  "/robots.txt": {
+    "hash": "777429709ee5928a5d169ef718ba7e6c",
+    "size": 72
+  },
+  "/sitemap.xml": {
+    "hash": "0843cf3ffa6bb124ec205e118b5ef5db",
+    "size": 24342
+  }
+}

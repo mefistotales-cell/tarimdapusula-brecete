@@ -1,0 +1,14 @@
+{
+  "yedek_saati": "2026-12-04 16:40 Europe/Istanbul",
+  "canli_dagitim": "b3d86f64-83b5-4bf7-830c-d889ed6e137c",
+  "canli_surum": "448b8d08-1cca-4371-9b46-56b2ea6963a7",
+  "compatibility_date": "2026-11-01",
+  "bindings": [
+    "ASSETS",
+    "POSTA"
+  ],
+  "worker_sha256": "842b69e875afe7f8dd90ac05b20fe4fc9670dc4fb50a1ab1a5133fd6a5188619",
+  "dosya": 159,
+  "canli_eslesen": 159,
+  "sorunlar": []
+}
