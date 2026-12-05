@@ -3,6 +3,7 @@
    Worker kodu ise yalnızca hesap anahtarıyla yüklenebiliyor. Site sıkıştırılmış hâliyle ~1 MB (sınır 3 MB). */
 import { readdirSync, readFileSync, statSync, mkdirSync, writeFileSync } from 'node:fs';
 import { join, extname, dirname } from 'node:path';
+import { fiyatVerisiniEkle } from './araclar/fiyat-veri-kumesi.mjs';
 import { fileURLToPath } from 'node:url';
 
 const kok = join(dirname(fileURLToPath(import.meta.url)), 'site');
@@ -27,7 +28,7 @@ const varliklar = {};
     if (ad.startsWith('_')) continue; /* _headers gibi Pages dosyaları: kuralları worker.js'de */
     const uz = extname(ad).toLowerCase();
     const veri = readFileSync(yol);
-    varliklar[goreli] = METIN.has(uz) ? { t: TUR[uz], s: veri.toString('utf8') } : { t: TUR[uz] || 'application/octet-stream', b: veri.toString('base64') };
+    varliklar[goreli] = METIN.has(uz) ? { t: TUR[uz], s: fiyatVerisiniEkle(goreli, veri.toString('utf8')) } : { t: TUR[uz] || 'application/octet-stream', b: veri.toString('base64') };
   }
 })(kok);
 mkdirSync(join(dirname(kok), '.derleme'), { recursive: true });

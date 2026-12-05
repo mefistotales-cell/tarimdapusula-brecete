@@ -96,6 +96,7 @@ for k, m in enumerate(olaylar):
             kayitlar.append((borsa.replace(' Ticaret Borsası', ''), tarih_m, url, metin(tr[0]), metin(tr[1]), metin(tr[2]), metin(tr[3] or '')))
 
 URUNLER = {
+    'soya': dict(ad='Soya fasulyesi', re=r'\bsoya(?: fasulyesi)?\b', haric=r'yağ|küsp|kspe|unu|kabu|lesitin|full.?fat'),
     'misir': dict(ad='Mısır', re=r'mısır', haric=r'nişasta|gluten|kırık|yağ'),
     'bugday': dict(ad='Buğday', re=r'buğday', haric=r'kepe|aşur|paket|irmik|un\b|natürel|döğme|\(kara\)'),
     'arpa': dict(ad='Arpa', re=r'\barpa\b', haric=r'\bdeğil\b'),
