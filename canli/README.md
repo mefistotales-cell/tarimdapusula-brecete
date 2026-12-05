@@ -30,3 +30,8 @@
 - Ürün fiyat sayfaları (`borsa/*.html`) son bültenlerle yenilendi: hububat ve pamuk `borsa.html`'deki 4 Aralık bültenlerinden, narenciye Mersin Büyükşehir hal bülteninden (4 Aralık). `fiyat_guncelle.py`.
 - Dört yeni haber (Tarım ve Orman Bakanlığı kaynaklı): IPARD-III kasım ödemesi, 781 milyon liralık destekleme ödemesi, Adana'daki Akdeniz bitki sağlığı toplantısı, sanayiye aktarılan süt. Metinler `yeni_haberler.json`; sayfalar `haber-seo` üreteciyle üretilip `haber_ekle.py` ile eklendi.
 - Akış: canlı kopya → `fiyat_guncelle.py` → `seo_uygula.py` → `haber_ekle.py` → `paketle_canli.py` → Cloudflare API.
+
+## Günlük güncelleme betikleri
+- `canli_indir.py <klasor>`: canlı Worker'ı indirir (`worker.js`, `site/`, `modified_on`). Her güncelleme buradan başlar, böylece başka kopyanın yayımladığı içerik kaybolmaz.
+- `varlik_yama.py <worker.js> <site> <cikti.js>`: kodu değiştirmeden gömülü dosyaları günceller.
+- `yayimla.sh <cikti.js> <modified_on>`: canlı sürüm indirildiğinden beri değiştiyse yayımlamaz; 3 MB sınırını ve sözdizimini denetler.
