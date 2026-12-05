@@ -8,7 +8,13 @@ const sayfalar = new Map([
   ['/borsa/arpa.html', 'Arpa'],
   ['/borsa/pamuk.html', 'Pamuk'],
   ['/borsa/soya.html', 'Soya fasulyesi'],
+  // Narenciye sayfaları /borsa/ altında durur ama verisi Mersin Büyükşehir hal bülteninden gelir.
+  ['/borsa/limon.html', 'Limon'],
+  ['/borsa/mandalina.html', 'Mandalina'],
+  ['/borsa/portakal.html', 'Portakal'],
+  ['/borsa/greyfurt.html', 'Greyfurt'],
 ]);
+const halBulteni = new Set(['/borsa/limon.html', '/borsa/mandalina.html', '/borsa/portakal.html', '/borsa/greyfurt.html']);
 
 export function fiyatVerisiniEkle(yol, html) {
   const ad = sayfalar.get(yol);
@@ -22,12 +28,15 @@ export function fiyatVerisiniEkle(yol, html) {
     throw new Error('Fiyat tablosu veya asıl sayfa adresi doğrulanamadı: ' + yol);
   }
   const hal = yol.startsWith('/hal/');
+  const narenciye = halBulteni.has(yol);
   const veri = {
     '@type': 'Dataset', '@id': url + '#fiyat-verileri', url,
-    name: ad + (hal ? ' toptan fiyatları' : ' borsa fiyatları'),
+    name: ad + (hal || narenciye ? ' toptan fiyatları' : ' borsa fiyatları'),
     description: hal
       ? ad + ' için belediye hal bülteninden derlenen ürün ve fiyat aralıkları.'
-      : ad + ' için ticaret borsalarının tarihli bültenlerinden derlenen kilogram fiyatları.',
+      : narenciye
+        ? ad + ' için Mersin Büyükşehir Belediyesi hal bülteninden derlenen cins cins toptan fiyatlar.'
+        : ad + ' için ticaret borsalarının tarihli bültenlerinden derlenen kilogram fiyatları.',
     inLanguage: 'tr-TR', isPartOf: { '@id': sayfa['@id'] },
     creator: { '@id': 'https://www.cukurovadefteri.com/#kurulus' },
     variableMeasured: 'Toptan fiyat (TL/kg)',

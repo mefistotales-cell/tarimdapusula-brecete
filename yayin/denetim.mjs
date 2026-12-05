@@ -10,7 +10,7 @@ export function denetle(kok) {
   const oku = (p) => { try { return readFileSync(join(kok, p), 'utf8'); } catch { hata.push('eksik dosya: ' + p); return ''; } };
   for (const p of ['borsa/soya.html', 'haller.html', 'hal/mersin.html', 'hal/adana.html', 'hal/antalya.html', 'araclar/donum-maliyet-hesaplama.html', 'rehber'])
     if (!existsSync(join(kok, p))) hata.push('eksik: ' + p);
-  for (const p of ['borsa/bugday.html', 'borsa/misir.html', 'borsa/arpa.html', 'borsa/pamuk.html', 'hal/mersin.html', 'hal/adana.html', 'hal/antalya.html', 'araclar/donum-maliyet-hesaplama.html'])
+  for (const p of ['borsa/bugday.html', 'borsa/misir.html', 'borsa/arpa.html', 'borsa/pamuk.html', 'borsa/soya.html', 'hal/mersin.html', 'hal/adana.html', 'hal/antalya.html', 'araclar/donum-maliyet-hesaplama.html'])
     if (existsSync(join(kok, p)) && !oku(p).includes('"FAQPage"')) hata.push('SSS (FAQPage) silinmiş: ' + p);
   const sm = oku('sitemap.xml');
   for (const u of ['/borsa/soya.html', '/hal/mersin.html', '/araclar/donum-maliyet-hesaplama.html']) if (!sm.includes(u)) hata.push('sitemap.xml içinde yok: ' + u);
