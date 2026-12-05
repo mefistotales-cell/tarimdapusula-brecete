@@ -18,3 +18,10 @@
 2. `borsa/*.html`: Buğday sayfasındaki SSS'e `FAQPage` verisi eklendi; diğer 7 ürün sayfasına kısa SSS ve `FAQPage` eklendi.
 3. `araclar/donum-maliyet-hesaplama.html`: dönüm başı maliyet ve kâr hesaplayıcı (gelir, maliyet, net kâr, başabaş fiyat ve verim; isteğe bağlı 2026 temel desteği). Diğer araç sayfalarından bağlantı.
 4. `sitemap.xml` ve `llms.txt`: 4 yeni adres.
+
+## Yayın (5 Aralık 2026, 21.22 İstanbul)
+`worker.js` Cloudflare API'siyle doğrudan yüklendi (`BREVO_API_KEY` gizli anahtarı korunarak). Bu yayına 5 Aralık'ın iki yazısı da `main`'den eklendi; canlıdaki 2–4 Aralık yazıları korundu. Yeni adresler IndexNow ve Yandex'e bildirildi.
+
+`paketle_canli.py`: canlı Worker kodundaki gömülü site dosyalarını bir klasörle değiştirip yeni `worker.js` üretir.
+
+**Uyarı:** Siteyi yayımlayan diğer kopya (GitHub'da olmayan) bu değişiklikleri içermiyor; oradan yeniden yayımlanırsa silinirler. O kopya bu dalı almalı ya da yayın tek kaynağa bağlanmalı.
