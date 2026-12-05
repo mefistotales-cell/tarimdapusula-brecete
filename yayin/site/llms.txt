@@ -2,7 +2,7 @@
 
 > Tarımdaki sorunları ve hayata geçmesi gereken konuları kaynağıyla yazan bağımsız tarım yayını. Tarsus, Mersin merkezli; Çukurova ve Türkiye çiftçisinin destek, mevzuat, maliyet, vergi, B-Reçete, iklim ve teknoloji gündemini izler. Her haberin sonunda kaynak listesi vardır.
 
-Son güncelleme: 2026-12-01. Toplam 139 yazı. Yazıların tamamı https://www.cukurovadefteri.com/yazi/<kimlik>.html adreslerinde, düz HTML olarak durur.
+Son güncelleme: 2026-12-05. Toplam 141 yazı. Yazıların tamamı https://www.cukurovadefteri.com/yazi/<kimlik>.html adreslerinde, düz HTML olarak durur.
 
 ## Bölümler
 
@@ -41,6 +41,8 @@ Son güncelleme: 2026-12-01. Toplam 139 yazı. Yazıların tamamı https://www.c
 
 ## Son yazılar
 
+- [FAO gıda fiyat endeksi kasımda 132 puana indi: tahıl ve şeker ucuzladı, süt tozu pahalandı, Türkiye ithalatı kısan ülkeler arasında](https://www.cukurovadefteri.com/yazi/2026-12-05-dunyadan-fao-gida-fiyat-endeksi-kasim-132.html): FAO'nun 4 Aralık'ta açıkladığı verilere göre dünya gıda fiyat endeksi kasımda yüzde 1,3 düşerek 132 puana geriledi. Tahıl yüzde 2,8, şeker yüzde 9,7 ucuzladı; süt ürünleri yüzde 1,4 arttı.
+- [Dünya Toprak Günü'nün konusu sıkışma: yağıştan sonra ıslak tarlaya traktörle girmek buğday verimini yüzde 34'e kadar düşürebilir](https://www.cukurovadefteri.com/yazi/2026-12-05-dunya-toprak-gunu-islak-tarlada-sikisma.html): FAO, 5 Aralık 2026 Dünya Toprak Günü'nü toprak sıkışmasına ayırdı. Kuruluşa göre sıkışma buğday, arpa ve soyada tane verimini yüzde 6 ile 34 arasında düşürebiliyor.
 - [Araç soğuk, peki portakal? Sensörle soğuk zincirin görünmeyen farkı](https://www.cukurovadefteri.com/yazi/2026-12-01-akilli-tarla-narenciye-soguk-zincir.html): Soğutmalı aracın ekranındaki derece, yükün her yerindeki meyveyi anlatmaz. İsviçre'deki bir sevkiyatta aracın ortasındaki portakallar soğuk havaya rağmen ısındı.
 - [Hatay'da karakılçık buğdayı yayılıyor: agroekolojik yöntemle üreten çiftçi sayısı üç yılda 1'den 12'ye çıktı, belediye 35 dekara ekiyor](https://www.cukurovadefteri.com/yazi/2026-12-01-hatay-karakilcik-bugdayi-agroekoloji-12-ciftci.html): Buğday Ekolojik Yaşamı Destekleme Derneği, depremden sonra Hatay'da başlattığı projede yerel karakılçık buğdayını agroekolojik yöntemle yetiştiren çiftçi sayısının üç yılda 1'den 12'ye çıktığını 30…
 - [Limon tarlada 6,80, markette 41,99 lira: kasımda fiyat farkı yüzde 517,5'e çıktı, mazot bir ayda yüzde 12,5 arttı](https://www.cukurovadefteri.com/yazi/2026-12-01-tzob-kasim-limon-fiyat-farki-mazot.html): Türkiye Ziraat Odaları Birliğinin 1 Aralık 2026'da yayımladığı kasım raporuna göre üretici ile market arasındaki fiyat farkı en çok limonda açıldı: üreticide kilogramı 6,80 lira olan limon markette…
@@ -64,8 +66,6 @@ Son güncelleme: 2026-12-01. Toplam 139 yazı. Yazıların tamamı https://www.c
 - [Osmaniye Valiliği: yer fıstığında kayıp yüzde 25 civarında, erkenci iki çeşidin tohumluk ekimine 2027'de başlanması hedefleniyor](https://www.cukurovadefteri.com/yazi/2026-11-30-osmaniye-yer-fistigi-panel-kayip-erkenci-cesit.html): Vali Mehmet Fatih Serdengeçti, 28 Kasım'da Osmaniye Ticaret Borsasındaki Yer Fıstığı Panelinde, ekimdeki yoğun yağışlar yüzünden 45 bin ton civarında beklenen rekoltede ilk saha sonuçlarına göre…
 - [Türkiye ile Mısır arasındaki bitki karantinası mutabakatı onaylandı: her sevkiyata İngilizce ve düzeltmesiz bitki sağlığı sertifikası](https://www.cukurovadefteri.com/yazi/2026-11-30-turkiye-misir-bitki-karantinasi-mutabakat.html): Kahire'de 4 Şubat 2026'da imzalanan bitki karantinası mutabakat zaptı, 27 Kasım 2026 tarihli Resmî Gazete'de yayımlanan Cumhurbaşkanı Kararıyla onaylandı.
 - [Fransa'da araştırma: iklim riski hayvancılığı bölgeye ve hayvan türüne göre farklı etkiliyor](https://www.cukurovadefteri.com/yazi/2026-11-30-dunyadan-fransa-iklim-riski-hayvancilik-bolgesel.html): Fransa Ulusal Tarım, Gıda ve Çevre Araştırma Enstitüsü (INRAE) 25 Kasım'da duyurduğu çalışmada, kuraklık ve sıcak hava dalgasının geviş getiren hayvan yetiştiricisini en çok yem tarafından, domuz ve…
-- [Hayvancılık destekleri 2026: buzağı, malak, kuzu ve oğlak desteği için şartlar, başvuru yeri ve son gün](https://www.cukurovadefteri.com/yazi/2026-11-30-rehber-hayvancilik-destekleri-2026.html): 2026 birinci dönem buzağı, malak, kuzu ve oğlak desteği başvuruları 1 Aralık 2026 mesai bitiminde kapanıyor; yavrunun 2026'da doğmuş, küpeli, TÜRKVET'e kayıtlı ve en az 120 günlük olması gerekiyor.
-- [Müstahsil makbuzu nasıl kesilir? Kim düzenler, neler yazılır, kesinti oranları ve 2027 değişikliği](https://www.cukurovadefteri.com/yazi/2026-11-30-rehber-mustahsil-makbuzu-nasil-kesilir.html): Çiftçiden ürün alan tüccar müstahsil makbuzunu iki nüsha düzenler; bedelden gelir vergisi kesilir: bitkisel üründe borsada tescilli alımda yüzde 2, tescilsizde yüzde 4, hayvansal üründe yüzde 1 ve…
 
 ## Konu sayfaları
 
