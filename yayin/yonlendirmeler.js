@@ -23,7 +23,11 @@ export const ESKI_YOLLAR = {
   "/pages-sitemap.xml": "/sitemap.xml",
   "/pricing-plans-sitemap.xml": "/",
   "/yazi.html": "/arsiv.html",
-  "/yazi": "/arsiv.html"
+  "/yazi": "/arsiv.html",
+  "/blog": "/arsiv.html",
+  "/blog/index.html": "/arsiv.html",
+  "/blog-posts-sitemap.xml": "/sitemap.xml",
+  "/blog-categories-sitemap.xml": "/sitemap.xml"
 };
 export function eskiHedef(yol) {
   if (ESKI_YOLLAR[yol]) return ESKI_YOLLAR[yol];

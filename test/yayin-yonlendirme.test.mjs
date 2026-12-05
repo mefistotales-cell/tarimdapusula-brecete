@@ -19,6 +19,10 @@ test('eski Wix kısa adresleri yeni sayfalara gider', () => {
   assert.strictEqual(eskiHedef('/yazi.html'), '/arsiv.html');
   assert.strictEqual(eskiHedef('/yazi'), '/arsiv.html');
   assert.strictEqual(eskiHedef('/yazi/abc.html'), null);
+  assert.strictEqual(eskiHedef('/blog'), '/arsiv.html');
+  assert.strictEqual(eskiHedef('/blog/index.html'), '/arsiv.html');
+  assert.strictEqual(eskiHedef('/blog/tarimsal-yazilim-pilot-saha-testleri.html'), null);
+  assert.strictEqual(eskiHedef('/blog-posts-sitemap.xml'), '/sitemap.xml');
   assert.ok(Object.keys(ESKI_YOLLAR).length >= 10);
 });
 
