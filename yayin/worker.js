@@ -4,19 +4,21 @@
    - Eski yazi.html?id= / kategori.html?id= adresleri sabit sayfa varsa oraya 301.
    - Olmayan adres 404.html'i 404 koduyla gösterir.
    - /api/sorun: "Sorununu anlat" formu (functions/api/sorun.js).
+   - /api/hava: Mersin, Adana, Tarsus hava durumu (functions/api/hava.js).
    - *.workers.dev önizlemesi arama motorlarına kapalıdır. */
 import { WorkerEntrypoint } from 'cloudflare:workers';
 import { VARLIKLAR } from './.derleme/varliklar.js';
-import { onRequestPost as sorunGonder } from './functions/api/sorun.js';
+import { onRequestPost } from './functions/api/sorun.js';
+import { havaIstek } from './functions/api/hava.js';
 import { eskiHedef, onbellek } from './yonlendirmeler.js';
 
-const ASIL = 'www.cukurovadefteri.com';
-const ikili = {};
-
+var ASIL = "www.cukurovadefteri.com";
+var ikili = {};
 function govde(v) {
-  if (v.s !== undefined) return v.s;
+  if (v.s !== void 0) return v.s;
   if (!ikili[v.b.length + v.t]) {
-    const ham = atob(v.b); const dizi = new Uint8Array(ham.length);
+    const ham = atob(v.b);
+    const dizi = new Uint8Array(ham.length);
     for (let i = 0; i < ham.length; i++) dizi[i] = ham.charCodeAt(i);
     ikili[v.b.length + v.t] = dizi;
   }
@@ -24,65 +26,68 @@ function govde(v) {
 }
 function basliklar(ek) {
   const h = new Headers(ek);
-  h.set('X-Content-Type-Options', 'nosniff');
-  h.set('Referrer-Policy', 'strict-origin-when-cross-origin');
-  h.set('Permissions-Policy', 'camera=(), microphone=(), geolocation=()');
+  h.set("X-Content-Type-Options", "nosniff");
+  h.set("Referrer-Policy", "strict-origin-when-cross-origin");
+  h.set("Permissions-Policy", "camera=(), microphone=(), geolocation=()");
   return h;
 }
 function sun(yol, istek, durum) {
   const v = VARLIKLAR[yol];
-  const h = basliklar({ 'Content-Type': v.t, 'Cache-Control': durum === 404 ? 'no-store' : onbellek(yol) });
-  return new Response(istek.method === 'HEAD' ? null : govde(v), { status: durum || 200, headers: h });
+  const h = basliklar({ "Content-Type": v.t, "Cache-Control": durum === 404 ? "no-store" : onbellek(yol) });
+  return new Response(istek.method === "HEAD" ? null : govde(v), { status: durum || 200, headers: h });
 }
-function yonlendir(url, yol) { return Response.redirect(new URL(yol, url.origin).toString(), 301); }
-
+function yonlendir(url, yol) {
+  return Response.redirect(new URL(yol, url.origin).toString(), 301);
+}
 async function isle(istek, env) {
   const url = new URL(istek.url);
-  if (url.hostname === 'cukurovadefteri.com') { url.hostname = ASIL; return Response.redirect(url.toString(), 301); }
-
-  if (url.pathname === '/api/sorun') {
-    if (istek.method !== 'POST') return new Response('Yalnızca POST', { status: 405 });
-    return sorunGonder({ request: istek, env });
+  if (url.hostname === "cukurovadefteri.com") {
+    url.hostname = ASIL;
+    return Response.redirect(url.toString(), 301);
   }
-  if (istek.method !== 'GET' && istek.method !== 'HEAD') return new Response('İzin verilmeyen yöntem', { status: 405 });
-
+  if (url.pathname === "/api/sorun") {
+    if (istek.method !== "POST") return new Response("Yaln\u0131zca POST", { status: 405 });
+    return onRequestPost({ request: istek, env });
+  }
+  if (url.pathname === "/api/hava") {
+    if (istek.method !== "GET" && istek.method !== "HEAD") return new Response("Yaln\u0131zca GET", { status: 405 });
+    return havaIstek(istek);
+  }
+  if (istek.method !== "GET" && istek.method !== "HEAD") return new Response("\u0130zin verilmeyen y\xF6ntem", { status: 405 });
   let yol = decodeURIComponent(url.pathname);
-  const id = url.searchParams.get('id');
-  if (id && /^[a-z0-9-]+$/.test(id) && (yol === '/yazi.html' || yol === '/kategori.html')) {
-    const hedef = (yol === '/yazi.html' ? '/yazi/' : '/kategori/') + id + '.html';
+  const id = url.searchParams.get("id") || (yol === "/kategori.html" ? url.searchParams.get("kategori") : null);
+  if (id && /^[a-z0-9-]+$/.test(id) && (yol === "/yazi.html" || yol === "/kategori.html")) {
+    const hedef = (yol === "/yazi.html" ? "/yazi/" : "/kategori/") + id + ".html";
     if (VARLIKLAR[hedef]) return yonlendir(url, hedef);
   }
-  if (yol === '/index.html') return yonlendir(url, '/' + url.search);
-  if (yol.endsWith('/')) yol += 'index.html';
+  if (yol === "/index.html") return yonlendir(url, "/" + url.search);
+  if (yol.endsWith("/")) yol += "index.html";
   const eski = eskiHedef(yol);
   if (eski) return yonlendir(url, eski);
   if (VARLIKLAR[yol]) return sun(yol, istek);
-  if (!/\.[a-z0-9]+$/i.test(yol) && VARLIKLAR[yol + '.html']) return yonlendir(url, yol + '.html' + url.search);
-  return sun('/404.html', istek, 404);
+  if (!/\.[a-z0-9]+$/i.test(yol) && VARLIKLAR[yol + ".html"]) return yonlendir(url, yol + ".html" + url.search);
+  return sun("/404.html", istek, 404);
 }
-
 export default {
   async fetch(istek, env) {
-    const yanit = await isle(istek, env);
-    if (new URL(istek.url).hostname.endsWith('.workers.dev')) {
-      const kopya = new Response(yanit.body, yanit);
-      kopya.headers.set('X-Robots-Tag', 'noindex, nofollow');
+    const yanit2 = await isle(istek, env);
+    if (new URL(istek.url).hostname.endsWith(".workers.dev")) {
+      const kopya = new Response(yanit2.body, yanit2);
+      kopya.headers.set("X-Robots-Tag", "noindex, nofollow");
       return kopya;
     }
-    return yanit;
+    return yanit2;
   }
 };
-
-/* İç e-posta kapısı: yalnızca aynı hesaptaki Worker'lar servis bağlantısıyla çağırabilir, internetten erişilemez.
-   konkordatotakip Worker'ı görüşme formunu bununla gönderir; Brevo anahtarı tek yerde (bu Worker'da) kalır. */
-const IZINLI_ALICI = new Set(['smmm.sahbaz33@hotmail.com', 'bilgi@cukurovadefteri.com']);
+var IZINLI_ALICI = /* @__PURE__ */ new Set(["smmm.sahbaz33@hotmail.com", "bilgi@cukurovadefteri.com"]);
 export class Posta extends WorkerEntrypoint {
-  async gonder(govde) {
-    if (!this.env.BREVO_API_KEY || !govde || !Array.isArray(govde.to) || !govde.to.every((a) => IZINLI_ALICI.has(a.email))) return false;
-    const r = await fetch('https://api.brevo.com/v3/smtp/email', {
-      method: 'POST', headers: { 'api-key': this.env.BREVO_API_KEY, 'Content-Type': 'application/json', 'Accept': 'application/json' },
-      body: JSON.stringify({ ...govde, sender: { name: govde.sender?.name || 'Form', email: 'bilgi@cukurovadefteri.com' } })
+  async gonder(govde2) {
+    if (!this.env.BREVO_API_KEY || !govde2 || !Array.isArray(govde2.to) || !govde2.to.every((a) => IZINLI_ALICI.has(a.email))) return false;
+    const r = await fetch("https://api.brevo.com/v3/smtp/email", {
+      method: "POST",
+      headers: { "api-key": this.env.BREVO_API_KEY, "Content-Type": "application/json", "Accept": "application/json" },
+      body: JSON.stringify({ ...govde2, sender: { name: govde2.sender?.name || "Form", email: "bilgi@cukurovadefteri.com" } })
     });
     return r.ok;
   }
-}
+};

@@ -20,6 +20,7 @@
     bicim = bicim || 'auto';
     var wrap = document.createElement('div');
     wrap.className = 'reklam-alani' + (extraClass ? ' ' + extraClass : '');
+    wrap.setAttribute('role', 'region');
     wrap.setAttribute('aria-label', 'Reklam');
     if (bicim === 'autorelaxed') wrap.style.minHeight = '250px';
     var ins = document.createElement('ins');

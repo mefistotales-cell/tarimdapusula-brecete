@@ -6,6 +6,12 @@ import { join, extname, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const kok = join(dirname(fileURLToPath(import.meta.url)), 'site');
+const { denetle } = await import('./denetim.mjs');
+const sorunlar = denetle(kok);
+if (sorunlar.length && process.env.DENETIM_ATLA !== '1') {
+  console.error('YAYIN DURDURULDU: site/ canlıdaki SEO çalışmasını içermiyor.\n - ' + sorunlar.join('\n - ') + '\nAyrıntı: yayin/YAYIN.md. Bilerek atlamak için DENETIM_ATLA=1.');
+  process.exit(1);
+}
 const TUR = {
   '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.css': 'text/css; charset=utf-8',
   '.json': 'application/json; charset=utf-8', '.xml': 'application/xml; charset=utf-8', '.txt': 'text/plain; charset=utf-8',

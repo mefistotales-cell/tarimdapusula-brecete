@@ -8,7 +8,7 @@
 <meta name="theme-color" content="#12301C">
 <link rel="canonical" href="https://www.cukurovadefteri.com/veri-guvenligi.html">
 <title>Veri Güvenliği ve Başvuru | Çukurova Defteri</title>
-<meta name="description" content="Çukurova Defteri sorun bildirimlerini nasıl korur, KVKK başvurusu nasıl yapılır.">
+<meta name="description" content="Çukurova Defteri sorun bildirimlerini nasıl korur: bilgiler nerede durur, forma ne yazılmamalı, KVKK başvurusu ve güvenlik açığı bildirimi nasıl yapılır.">
 <link rel="icon" type="image/png" href="/assets/favicon.png">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <link rel="manifest" href="/manifest.json">
@@ -16,11 +16,11 @@
 <meta property="og:locale" content="tr_TR">
 <meta property="og:site_name" content="Çukurova Defteri">
 <meta property="og:title" content="Veri Güvenliği ve Başvuru | Çukurova Defteri">
-<meta property="og:description" content="Çukurova Defteri sorun bildirimlerini nasıl korur, KVKK başvurusu nasıl yapılır.">
+<meta property="og:description" content="Çukurova Defteri sorun bildirimlerini nasıl korur: bilgiler nerede durur, forma ne yazılmamalı, KVKK başvurusu ve güvenlik açığı bildirimi nasıl yapılır.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600..700&family=Instrument+Sans:wght@500..700&family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..500&display=optional">
-<link rel="stylesheet" href="/haber/anasayfa.css?v=duzen5">
+<link rel="stylesheet" href="/haber/anasayfa.css?v=duzen12">
 <style>
 .yasal p:first-child::first-letter{float:none;font:inherit;padding:0;color:inherit}
 .yasal h2{font-size:1.45rem;line-height:1.25;margin:2.2rem 0 .6rem}
@@ -29,9 +29,10 @@
 .yasal p+p{margin-top:.9em}
 .yasal a{text-decoration:underline}
 </style>
-<script src="/cerez-bandi.js?v=3" defer></script>
+<script src="/cerez-bandi.js?v=7" defer></script>
 </head>
 <body>
+<a class="atla" href="#icerik">İçeriğe geç</a>
 <header class="kunye">
   <div class="kap">
     <div class="kunye-ust ara">
@@ -47,18 +48,15 @@
       <span class="sure">Tarımdaki sorunlar ve hayata geçmesi gerekenler</span>
     </a>
   </div>
-  <div class="kunye-alt">
-    <div class="kap">
-      <nav class="menu menu-kat" aria-label="Kategoriler">
-        <a href="/kategori.html?id=sorunlar">Sorunlar</a><a href="/kategori.html?id=yapilmasi-gerekenler">Yapılması Gerekenler</a><a href="/kategori.html?id=destekler-ve-mevzuat">Destekler ve Mevzuat</a><a href="/kategori.html?id=muhasebe-ve-vergi">Muhasebe ve Vergi</a><a href="/kategori.html?id=b-recete">B-Reçete</a><a href="/kategori.html?id=hava-ve-iklim">Hava ve iklim</a><a href="/kategori.html?id=dunyadan">Dünyadan</a><a href="/kategori.html?id=arastirma">Araştırma</a><a href="/kategori.html?id=teknoloji">Akıllı Tarla</a>
-      </nav>
-      <nav class="menu menu-yardim" aria-label="Sayfalar">
-        <a href="/#haberler">Son yazılar</a><a href="/arsiv.html">Arşiv</a><a href="/#borsa">Borsa</a><a href="/hal/adana.html">Adana hali</a><a href="/#youtube">YouTube</a><a href="/#sorun">Sorununu anlat</a><a href="/tarimda-pusula.html" class="one">Tarımda Pusula</a>
-      </nav>
-    </div>
-  </div>
 </header>
-<main>
+<div class="kunye-alt">
+  <div class="kap">
+    <nav class="menu" aria-label="Bölümler">
+      <a href="/kategori/sorunlar.html">Sorunlar</a><a href="/kategori/destekler-ve-mevzuat.html">Destekler</a><a href="/borsa.html">Borsa fiyatları</a><a href="/haller.html">Hal fiyatları</a><a href="/konu/narenciye.html">Narenciye</a><a href="/konu/hayvancilik.html">Hayvancılık</a><a href="/kategori/dunyadan.html">Dünyadan</a><a href="/kategori/arastirma.html">Araştırma</a><a href="/kategori/teknoloji.html">Akıllı Tarla</a><a href="/arsiv.html">Arşiv</a>
+    </nav>
+  </div>
+</div>
+<main id="icerik">
   <div class="kap">
     <article class="yazi">
       <p class="ara"><a href="/">Ana sayfa</a> · Veri güvenliği</p>
@@ -68,7 +66,7 @@
 <p><em>Son güncelleme: 26 Kasım 2026</em></p>
 <p>Çukurova Defteri'nde üyelik, giriş ya da parola yoktur. Sizden bilgi aldığımız tek yer, ana sayfadaki "Sorununu anlat" formudur. Bu sayfada o bilgileri nasıl koruduğumuzu ve haklarınızı nasıl kullanacağınızı anlatıyoruz.</p>
 <h2>1. Bilgileriniz nerede duruyor?</h2>
-<p>Form bildirimleri Wix'in form hizmetinde saklanır. Bildirimleri yalnızca site yönetimi görebilir. Siteyle tarayıcınız arasındaki bağlantı şifrelidir (HTTPS).</p>
+<p>Form bildirimleri sitede saklanmaz; Brevo e-posta hizmeti aracılığıyla bilgi@cukurovadefteri.com adresimize e-posta olarak iletilir ve yalnızca site yönetiminin eriştiği bu e-posta kutusunda durur. Siteyle tarayıcınız arasındaki bağlantı şifrelidir (HTTPS).</p>
 <h2>2. Forma ne yazmamalısınız?</h2>
 <ul>
 <li>T.C. kimlik numarası, banka ya da kart bilgisi, parola yazmayın.</li>
@@ -98,15 +96,15 @@
     <div>
       <h2>Kategoriler</h2>
       <ul>
-        <li><a href="/kategori.html?id=sorunlar">Sorunlar</a></li>
-        <li><a href="/kategori.html?id=yapilmasi-gerekenler">Yapılması Gerekenler</a></li>
-        <li><a href="/kategori.html?id=destekler-ve-mevzuat">Destekler ve Mevzuat</a></li>
-        <li><a href="/kategori.html?id=muhasebe-ve-vergi">Muhasebe ve Vergi</a></li>
-        <li><a href="/kategori.html?id=b-recete">B-Reçete</a></li>
-        <li><a href="/kategori.html?id=hava-ve-iklim">Hava ve iklim</a></li>
-        <li><a href="/kategori.html?id=dunyadan">Dünyadan</a></li>
-        <li><a href="/kategori.html?id=arastirma">Araştırma</a></li>
-        <li><a href="/kategori.html?id=teknoloji">Akıllı Tarla</a></li>
+        <li><a href="/kategori/sorunlar.html">Sorunlar</a></li>
+        <li><a href="/kategori/yapilmasi-gerekenler.html">Yapılması Gerekenler</a></li>
+        <li><a href="/kategori/destekler-ve-mevzuat.html">Destekler ve Mevzuat</a></li>
+        <li><a href="/kategori/muhasebe-ve-vergi.html">Muhasebe ve Vergi</a></li>
+        <li><a href="/kategori/b-recete.html">B-Reçete</a></li>
+        <li><a href="/kategori/hava-ve-iklim.html">Hava ve iklim</a></li>
+        <li><a href="/kategori/dunyadan.html">Dünyadan</a></li>
+        <li><a href="/kategori/arastirma.html">Araştırma</a></li>
+        <li><a href="/kategori/teknoloji.html">Akıllı Tarla</a></li>
       </ul>
     </div>
     <div>
@@ -114,7 +112,12 @@
       <ul>
         <li><a href="/#haberler">Son yazılar</a></li>
         <li><a href="/arsiv.html">Arşiv</a></li>
-        <li><a href="/#borsa">Borsa</a><a href="/hal/adana.html">Adana hali</a></li>
+        <li><a href="/borsa.html">Borsa fiyatları</a></li>
+        <li><a href="/haller.html">Hal fiyatları</a></li>
+        <li><a href="/rehber/1-kg-bugday-kac-tl.html">1 kg buğday kaç TL?</a></li>
+        <li><a href="/rehber/tarsim-sigortasi.html">TARSİM sigortası</a></li>
+        <li><a href="/rehber/baraj-doluluk-oranlari.html">Baraj doluluk oranları</a></li>
+        <li><a href="/rehber/hidroponik-arpa-yemi-rehberi.html">Hidroponik arpa yemi</a></li>
         <li><a href="/tarimda-pusula.html">Tarımda Pusula</a></li>
         <li><a href="https://www.youtube.com/@CukurovaDefteri" target="_blank" rel="noopener">YouTube kanalı</a></li>
         <li><a href="https://www.instagram.com/cukurova.defteri/" target="_blank" rel="noopener">Instagram</a></li>
@@ -123,12 +126,13 @@
     <div>
       <h2>Bilgi</h2>
       <ul>
+        <li><a href="/hakkimizda.html">Hakkımızda</a></li>
         <li><a href="/kvkk.html">KVKK</a></li>
         <li><a href="/cerezler.html">Çerezler</a></li>
         <li><a href="/veri-guvenligi.html">Veri güvenliği</a></li>
       </ul>
     </div>
-    <p class="dip"><span>© 2026 Çukurova Defteri.</span></p>
+    <p class="dip"><span>© 2026 Çukurova Defteri.</span> <span id="guncel"></span></p>
   </div>
 </footer>
 </body>

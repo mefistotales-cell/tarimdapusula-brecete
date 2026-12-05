@@ -14,14 +14,19 @@ Cloudflare Pages dosyaları geçici bir yükleme anahtarıyla alıyor; Claude'un
 | `paketle.mjs` | `site/` klasörünü `.derleme/varliklar.js` dosyasına gömer (depoya girmez) |
 | `worker.js` | Sunucu. `cukurovadefteri.com` adresini `www` adresine yönlendirir. Adresler `.html` ile kalır; uzantısız adres `.html`'e yönlenir. Eski `yazi.html?id=` ve `kategori.html?id=` adresleri sabit sayfaya kalıcı yönlenir. Olmayan sayfa 404 verir. Güvenlik ve önbellek başlıklarını ekler |
 | `functions/api/sorun.js` | "Sorununu anlat" formu: gönderiyi Brevo üzerinden bilgi@cukurovadefteri.com adresine e-posta olarak iletir, hiçbir yerde saklamaz. Gizli tuzak alanı ve saatte 5 gönderi sınırı vardır |
+| `functions/api/hava.js` | Mersin, Adana, Tarsus hava durumu (`/api/hava`), 30 dakika önbellekli |
+| `denetim.mjs` | Yayın öncesi denetim: şehir hal sayfaları, SSS, hesaplayıcı, sitemap, yazı sayısı, başlık uzunluğu |
+| `araclar/` | `yazi-ekle.mjs` (güvenli yazı ekleme), `fiyat_guncelle.py` (ürün fiyat sayfaları), `seo_uygula.py` (5 Aralık SEO değişiklikleri) |
 | `wrangler.toml` | Worker ayarı. Yüklemeden önce `paketle.mjs` kendiliğinden çalışır |
 
 ## Güncelleme ve yayın
 
 ```bash
-node haber-seo/cli.mjs yayin/site yayin/site          # sayfaları yeniden üret
-cd yayin && CLOUDFLARE_API_TOKEN=proxy-injected npx wrangler@4 deploy   # yayımla
+node yayin/araclar/yazi-ekle.mjs yeni-yazilar.json   # yeni yazı (bütün siteyi yeniden ÜRETME; YAYIN.md)
+cd yayin && CLOUDFLARE_API_TOKEN=proxy-injected npx wrangler@4 deploy   # denetim + paketleme + yayın
 ```
+
+**Tek kaynak burası.** 5 Aralık 2026'dan beri canlı site bu klasörden yayımlanır. Başka bir kopyadan yayın, buradaki SEO çalışmasını siler. `denetim.mjs` eksik SEO sayfası olan bir siteyi yayımlatmaz.
 
 Bulut oturumlarında Cloudflare anahtarı ortamın ağ sırrıdır; `proxy-injected` yer tutucudur, gerçek anahtar isteğe ağ katmanında eklenir. Yerelde denemek için: `cd yayin && npx wrangler@4 dev --var BREVO_API_KEY:sahte`.
 

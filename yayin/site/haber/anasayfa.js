@@ -113,6 +113,7 @@
           '<h3><a href="' + link(y) + '">' + esc(y.baslik) + '</a></h3>' +
           '<p class="ozet">' + esc(y.ozet) + '</p>' + ara(y, 'Haber') + '</article>';
       }).join('') || (bos ? '<p class="yer-tutucu">' + bos + '</p>' : '');
+      sinirla($('haber-listesi'), 'article.haber', 10, 'Daha fazla haber göster');
       var k = $('konular');
       if (k) {
         k.innerHTML = etiketler.length > 2 ? etiketler.map(function (e) {
@@ -153,10 +154,17 @@
     }
     function videoCiz() {
       var L = listeler[secL];
-      if ($('video-sekmeler')) {
-        $('video-sekmeler').innerHTML = listeler.length > 1 ? listeler.map(function (l, i) {
-          return '<button type="button" role="tab" class="konu" aria-selected="' + (i === secL) + '" data-liste="' + i + '">' + esc(l.ad) + ' <small>' + (l.videolar || []).length + '</small></button>';
+      var sekmeler = $('video-sekmeler');
+      if (sekmeler) {
+        sekmeler.innerHTML = listeler.length > 1 ? listeler.map(function (l, i) {
+          return '<button type="button" role="tab" class="konu" id="video-sekme-' + i + '" aria-controls="video-panel" aria-selected="' + (i === secL) + '" tabindex="' + (i === secL ? '0' : '-1') + '" data-liste="' + i + '">' + esc(l.ad) + ' <small>' + (l.videolar || []).length + '</small></button>';
         }).join('') : '';
+      }
+      var panel = document.querySelector('.video-izgara');
+      if (panel) {
+        panel.id = 'video-panel';
+        panel.setAttribute('role', 'tabpanel');
+        panel.setAttribute('aria-labelledby', 'video-sekme-' + secL);
       }
       if ($('videolar')) {
         $('videolar').innerHTML = (L.videolar || []).map(function (x, i) {
@@ -165,11 +173,29 @@
         }).join('') + (L.aciklama ? '<li class="liste-not">' + esc(L.aciklama) + '</li>' : '');
       }
       oynat();
+      if (sekmeler && document.activeElement && sekmeler.contains(document.activeElement)) {
+        var secili = sekmeler.querySelector('[aria-selected="true"]');
+        if (secili) secili.focus();
+      }
     }
     if ($('video-sekmeler')) {
       $('video-sekmeler').addEventListener('click', function (ev) {
         var b = ev.target.closest('[data-liste]'); if (!b) return;
         secL = +b.getAttribute('data-liste'); secV = 0; videoCiz();
+      });
+      $('video-sekmeler').addEventListener('keydown', function (ev) {
+        var tabs = Array.prototype.slice.call(this.querySelectorAll('[role="tab"]'));
+        if (!tabs.length) return;
+        var i = tabs.indexOf(document.activeElement);
+        if (i < 0) return;
+        var next = -1;
+        if (ev.key === 'ArrowRight' || ev.key === 'ArrowDown') next = (i + 1) % tabs.length;
+        else if (ev.key === 'ArrowLeft' || ev.key === 'ArrowUp') next = (i - 1 + tabs.length) % tabs.length;
+        else if (ev.key === 'Home') next = 0;
+        else if (ev.key === 'End') next = tabs.length - 1;
+        if (next < 0) return;
+        ev.preventDefault();
+        secL = next; secV = 0; videoCiz();
       });
     }
     if ($('videolar')) {
@@ -193,9 +219,23 @@
           }).join('') + '</tbody></table>' +
           '<p class="borsa-kaynak">TL/kg · Kaynak: <a href="' + esc(b.kaynak) + '" target="_blank" rel="noopener nofollow">' + esc(b.ad) + '</a>' + (b.not ? ' · ' + esc(b.not) : '') + '</p></div>';
       }).join('');
-      if ($('borsa-guncel')) $('borsa-guncel').textContent = 'Güncelleme: ' + tarih(bo.guncelleme);
+      if ($('borsa-guncel')) $('borsa-guncel').innerHTML = 'Güncelleme: ' + tarih(bo.guncelleme) + ' · <a href="/borsa.html">Tüm borsa fiyatları</a>';
+    }
+    // Hal fiyatları (icerik.json → hal): her şehir için seçili ürünler.
+    var hl = d.hal;
+    if (hl && $('hal-tablolar') && !$('hal-tablolar').querySelector('.hal-kart')) {
+      var tlh = function (v) { return v == null || v === '' ? '–' : esc(v); };
+      $('hal-tablolar').innerHTML = (hl.sehirler || []).map(function (c) {
+        var id = c.ad === 'Mersin' ? 'mersin' : c.ad === 'Adana' ? 'adana' : 'antalya';
+        return '<div class="borsa-kart"><h3>' + esc(c.ad) + ' hali</h3><p class="ara">' + esc(c.tarih || '') + '</p>' +
+          ((c.satirlar || []).length ? '<table><thead><tr><th scope="col">Ürün</th><th scope="col" class="sayi">En düşük</th><th scope="col" class="sayi">En yüksek</th></tr></thead><tbody>' +
+          c.satirlar.map(function (s) { return '<tr><td>' + esc(s.urun) + '</td><td class="sayi">' + tlh(s.enAz) + '</td><td class="sayi">' + tlh(s.enCok) + '</td></tr>'; }).join('') + '</tbody></table>' : '<p class="yok-not"><b>Bu gün alınamadı.</b></p>') +
+          '<p class="borsa-kaynak">TL/kg · Kaynak: <a href="' + esc(c.kaynak) + '" target="_blank" rel="noopener nofollow">' + esc(c.kaynakAd) + '</a>' + (c.not ? ' · ' + esc(c.not) : '') + ' · <a href="/haller.html#' + id + '">Tüm liste</a></p></div>';
+      }).join('');
+      if ($('hal-guncel')) $('hal-guncel').innerHTML = 'Güncelleme: ' + tarih(hl.guncelleme) + ' · <a href="/haller.html">Tüm hal fiyatları</a>';
     }
     if ($('guncel')) $('guncel').textContent = 'İçerik son güncelleme: ' + tarih(d.guncelleme);
+    anaSayfaKisalt();
     if (window.CD_REKLAM && typeof CD_REKLAM.anasayfayaKoy === 'function') CD_REKLAM.anasayfayaKoy();
   }
 
@@ -220,16 +260,64 @@
     });
   }
 
+  /* Uzun listeleri kısaltır; içerik silinmez, düğmeyle açılır. */
+  function kisaltDugme(yer, once, kap, ad, sayi) {
+    var b = document.createElement('button');
+    b.type = 'button'; b.className = 'daha-var'; b.setAttribute('aria-expanded', 'false');
+    var kapali = ad + ' (' + sayi + ' daha)';
+    b.textContent = kapali;
+    b.addEventListener('click', function () {
+      var ac = kap.classList.contains('kisaltildi');
+      kap.classList.toggle('kisaltildi', !ac);
+      b.setAttribute('aria-expanded', ac ? 'true' : 'false');
+      b.textContent = ac ? 'Daha az göster' : kapali;
+    });
+    yer.insertBefore(b, once);
+    return b;
+  }
+  function sinirla(kap, secici, n, ad) {
+    if (!kap || !kap.parentNode) return;
+    var eski = kap.nextElementSibling;
+    if (eski && eski.classList && eski.classList.contains('daha-var')) eski.parentNode.removeChild(eski);
+    kap.classList.remove('kisaltildi');
+    var l = [].slice.call(kap.querySelectorAll(secici));
+    l.forEach(function (e) { e.classList.remove('fazla'); });
+    if (l.length <= n + 1) return;
+    l.slice(n).forEach(function (e) { e.classList.add('fazla'); });
+    kap.classList.add('kisaltildi');
+    kisaltDugme(kap.parentNode, kap.nextSibling, kap, ad, l.length - n);
+  }
+  function tabloSinirla(kart, n, ad) {
+    var tablo = kart.querySelector('table'); if (!tablo || kart.querySelector('.daha-var')) return;
+    var satirlar = [].slice.call(tablo.querySelectorAll('tbody tr'));
+    if (satirlar.length <= n + 2) return;
+    satirlar.slice(n).forEach(function (e) { e.classList.add('fazla'); });
+    kart.classList.add('kisaltildi');
+    var yer = tablo.parentNode;
+    kisaltDugme(yer, tablo.nextSibling, kart, ad, satirlar.length - n);
+  }
+  function anaSayfaKisalt() {
+    sinirla(document.querySelector('#sik-sorulanlar .haber-izgara'), 'article.haber', 4, 'Tüm soruları göster');
+    [].slice.call(document.querySelectorAll('#borsa-tablolar .borsa-kart')).forEach(function (k) { tabloSinirla(k, 6, 'Tüm satırları göster'); });
+    [].slice.call(document.querySelectorAll('#hal-tablolar .borsa-kart')).forEach(function (k) { tabloSinirla(k, 4, 'Tüm satırları göster'); });
+  }
+
   /* Bölümler ekrana girerken bir kez belirir */
   function belirme() {
     var hedefler = [].slice.call(document.querySelectorAll('.belir, .rakam'));
-    function goster(el) { el.classList.add('gorunur'); }
-    if (!('IntersectionObserver' in window)) { hedefler.forEach(goster); return; }
+    function goster(el) { el.classList.remove('belir-bekler'); el.classList.add('gorunur'); }
+    var azalt = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (azalt || !('IntersectionObserver' in window)) { hedefler.forEach(goster); return; }
     var io = new IntersectionObserver(function (girdiler) {
       girdiler.forEach(function (g) { if (g.isIntersecting) { goster(g.target); io.unobserve(g.target); } });
-    }, { rootMargin: '0px 0px -10% 0px' });
-    hedefler.forEach(function (el) { io.observe(el); });
-    setTimeout(function () { hedefler.forEach(goster); }, 4000);
+    }, { rootMargin: '0px' });
+    hedefler.forEach(function (el) {
+      var r = el.getBoundingClientRect();
+      if (r.top < window.innerHeight && r.bottom > 0) { goster(el); return; }
+      el.classList.add('belir-bekler');
+      io.observe(el);
+    });
+    setTimeout(function () { hedefler.forEach(goster); }, 2000);
   }
 
 

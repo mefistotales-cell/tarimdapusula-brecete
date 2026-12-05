@@ -38,17 +38,23 @@
     function listele() {
       var liste = hepsi.filter(function (y) { return secili === 'Tümü' || katAd(y) === secili; });
       var html = '';
-      var sonAy = '';
+      var filtreli = secili !== 'Tümü';
+      var aylar = [];
       liste.forEach(function (y) {
-        var ay = ayAd(y.tarih);
-        if (ay !== sonAy) {
-          if (sonAy) html += '</div>';
-          html += '<div class="arsiv-ay-blok"><h2 class="arsiv-ay">' + esc(ay) + '</h2>';
-          sonAy = ay;
-        }
-        html += kart(y);
+        var ay = ayAd(y.tarih), gun = tarih(y.tarih);
+        if (!aylar.length || aylar[aylar.length - 1].ad !== ay) aylar.push({ ad: ay, sayi: 0, gunler: [] });
+        var A = aylar[aylar.length - 1];
+        if (!A.gunler.length || A.gunler[A.gunler.length - 1].ad !== gun) A.gunler.push({ ad: gun, yazilar: [] });
+        A.gunler[A.gunler.length - 1].yazilar.push(y);
+        A.sayi += 1;
       });
-      if (sonAy) html += '</div>';
+      aylar.forEach(function (A, i) {
+        html += '<details class="arsiv-ay-blok"' + (filtreli || i === 0 ? ' open' : '') + '><summary><h2 class="arsiv-ay">' + esc(A.ad) + '<span class="arsiv-say">' + A.sayi + ' yazı</span></h2></summary>';
+        A.gunler.forEach(function (G, k) {
+          html += '<details class="arsiv-gun"' + (filtreli || (i === 0 && k === 0) ? ' open' : '') + '><summary><span class="arsiv-gun-ad">' + esc(G.ad) + '<span class="arsiv-say">' + G.yazilar.length + ' yazı</span></span></summary>' + G.yazilar.map(kart).join('') + '</details>';
+        });
+        html += '</details>';
+      });
       $('arsiv-liste').innerHTML = html || '<p class="yer-tutucu">Bu süzgeçte yazı yok.</p>';
       var k = $('arsiv-suzgec');
       if (k) {

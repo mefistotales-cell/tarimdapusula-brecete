@@ -1,0 +1,56 @@
+#!/usr/bin/env node
+/* Yeni yazıları siteye güvenle ekler. haber-seo/uret.js'yi geçici klasöre çalıştırır ve YALNIZCA yeni yazıların
+   sayfalarını (ve varsa paylaşım görsellerini) alır; sitenin geri kalanına dokunmaz.
+   Kullanım: node yayin/araclar/yazi-ekle.mjs <yeni-yazilar.json>
+   yeni-yazilar.json: {"yazilar":[{id,tur,tarih,yer,etiket,kategori,baslik,seoBaslik,ozet,govde[],kaynaklar[{ad,url}]}]} */
+import { readFileSync, writeFileSync, copyFileSync, existsSync, mkdtempSync, rmSync } from 'node:fs';
+import { join, dirname } from 'node:path';
+import { tmpdir } from 'node:os';
+import { fileURLToPath } from 'node:url';
+import { execFileSync } from 'node:child_process';
+
+const kok = join(dirname(fileURLToPath(import.meta.url)), '..', 'site');
+const cli = join(dirname(fileURLToPath(import.meta.url)), '..', '..', 'haber-seo', 'cli.mjs');
+const kaynak = process.argv[2];
+if (!kaynak) { console.error('Kullanım: node yayin/araclar/yazi-ekle.mjs <yeni-yazilar.json>'); process.exit(1); }
+const bugun = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Istanbul' }).format(new Date());
+const gerekli = ['id', 'tur', 'tarih', 'kategori', 'baslik', 'ozet', 'govde', 'kaynaklar'];
+const gelen = JSON.parse(readFileSync(kaynak, 'utf8')).yazilar;
+const ip = join(kok, 'haber/icerik.json');
+const d = JSON.parse(readFileSync(ip, 'utf8'));
+const var_ = new Set(d.yazilar.map((y) => y.id));
+const yeni = gelen.filter((y) => !var_.has(y.id));
+for (const y of yeni) {
+  const eksik = gerekli.filter((k) => y[k] === undefined);
+  if (eksik.length || !/^[a-z0-9-]+$/.test(y.id)) { console.error('Hatalı kayıt ' + y.id + ': eksik ' + eksik.join(',')); process.exit(1); }
+}
+if (!yeni.length) { console.log('eklenecek yeni yazı yok'); process.exit(0); }
+d.yazilar = [...yeni, ...d.yazilar].sort((a, b) => (a.tarih < b.tarih ? 1 : a.tarih > b.tarih ? -1 : 0));
+d.guncelleme = bugun;
+const eskiIcerik = readFileSync(ip, 'utf8');
+writeFileSync(ip, JSON.stringify(d, null, 2) + '\n');
+const gecici = mkdtempSync(join(tmpdir(), 'uret-'));
+try {
+  execFileSync('node', [cli, kok, gecici, bugun], { stdio: 'inherit' });
+  let sm = readFileSync(join(kok, 'sitemap.xml'), 'utf8');
+  let st = readFileSync(join(kok, 'haber/statik.js'), 'utf8');
+  for (const y of yeni) {
+    const sayfa = join(gecici, 'yazi', y.id + '.html');
+    if (!existsSync(sayfa)) throw new Error('sayfa üretilmedi: ' + y.id);
+    copyFileSync(sayfa, join(kok, 'yazi', y.id + '.html'));
+    for (const uz of ['jpg', 'webp', 'png']) {
+      const g = join(gecici, 'assets/og', y.id + '.' + uz);
+      if (existsSync(g)) copyFileSync(g, join(kok, 'assets/og', y.id + '.' + uz));
+    }
+    const u = 'https://www.cukurovadefteri.com/yazi/' + y.id + '.html';
+    if (!sm.includes(u)) sm = sm.replace('</urlset>', '<url><loc>' + u + '</loc><lastmod>' + y.tarih + '</lastmod></url>\n</urlset>');
+    if (!st.includes('"' + y.id + '":1')) st = st.replace('"yazi":{', '"yazi":{"' + y.id + '":1,');
+  }
+  writeFileSync(join(kok, 'sitemap.xml'), sm);
+  writeFileSync(join(kok, 'haber/statik.js'), st);
+  console.log('eklendi: ' + yeni.map((y) => y.id).join(', '));
+} catch (e) {
+  writeFileSync(ip, eskiIcerik);
+  console.error('Hata, icerik.json geri alındı: ' + e.message);
+  process.exit(1);
+} finally { rmSync(gecici, { recursive: true, force: true }); }

@@ -1,6 +1,8 @@
 # cukurovadefteri.com: yazı ekleme ve yayın talimatı
 
-**30 Kasım 2026'dan itibaren site Wix'te değil, Cloudflare'de.** Wix'teki `haber/icerik.json` artık yayında değil; oraya yazma, oradan okuma. Bütün görevler bu dosyadaki adımları izler.
+> **TEK KAYNAK: bu deponun `main` dalındaki `yayin/` klasörü.** 5 Aralık 2026'da canlı site (o güne kadar başka bir kopyadan yayımlanıyordu) bütünüyle buraya alındı: `site/` canlıdaki 254 dosyanın aynısı, `worker.js` + `functions/api/{sorun,hava}.js` + `yonlendirmeler.js` canlı Worker kodunun kaynağıdır (derlenmiş hâli canlıyla 306 istekte birebir aynı yanıtı verdi). Siteyi **yalnızca buradan** yayımla. Başka bir bilgisayardaki ya da eski bir kopyadan `wrangler deploy` yapmak buradaki her şeyi siler.
+>
+> **`haber-seo/cli.mjs`'yi `yayin/site` üzerine ÇALIŞTIRMA.** Bu üreteç canlı siteyi üreten sürümden eskidir; bütün siteye uygulanınca SSS bölümlerini, şehir hal sayfalarını ve başlıkları geri alır. Yeni yazı için `yayin/araclar/yazi-ekle.mjs` kullan (üreteci geçici klasörde çalıştırır, yalnızca yeni yazının sayfasını alır). `paketle.mjs` yayından önce `denetim.mjs` ile siteyi denetler; SEO sayfaları eksikse yayını durdurur.
 
 ## Okuma (yalnızca okuyan görevler)
 
@@ -12,14 +14,14 @@ Yazı bağlantısı biçimi: `https://www.cukurovadefteri.com/yazi/<id>.html` (e
 ## Yazı, video veya borsa ekleme
 
 1. **Depo:** `mefistotales-cell/tarimdapusula-brecete` deposunu push erişimiyle ekle (add_repo, access "push") ve klonla. `git fetch origin main && git checkout -B yayin-is origin/main`
-2. **İçerik:** `yayin/site/haber/icerik.json` dosyasını oku. Aynı `id` yoksa yeni yazıları `yazilar` dizisinin **başına** ekle; video için `videolar` / `videoListeleri`, borsa için yalnızca `borsa` alanı. `guncelleme` = bugünün İstanbul tarihi. Mevcut kayıtları silme, değiştirme. `JSON.stringify(d, null, 2) + "\n"` ile yaz ve `node -e "require('./yayin/site/haber/icerik.json')"` ile geçerliliğini kontrol et.
-3. **Üret ve dene:**
+2. **İçerik:** `yayin/site/haber/icerik.json` dosyasını oku. Yazı eklemek için 3. adımdaki aracı kullan. Video için `videolar` / `videoListeleri`, borsa için yalnızca `borsa` alanı. `guncelleme` = bugünün İstanbul tarihi. Mevcut kayıtları silme, değiştirme. `JSON.stringify(d, null, 2) + "\n"` ile yaz ve `node -e "require('./yayin/site/haber/icerik.json')"` ile geçerliliğini kontrol et.
+3. **Yazıyı ekle ve dene:** Yeni yazıları `icerik.json`'a elle EKLEME; bir dosyaya yaz (`{"yazilar":[...]}`, şema aynı) ve:
    ```bash
-   node haber-seo/hal-cek.mjs yayin/site            # Mersin/Tarsus hal narenciye fiyatları (resmî bülten); veri yoksa dosyaya dokunmaz
-   node haber-seo/adana-hal-cek.mjs yayin/site      # Adana Büyükşehir resmi hal rayiçleri; veri yoksa dosyaya dokunmaz
-   node haber-seo/cli.mjs yayin/site yayin/site "$(TZ=Europe/Istanbul date +%F)"
-   node --test test/haber-seo.test.js
+   node yayin/araclar/yazi-ekle.mjs /tmp/yeni-yazilar.json   # icerik.json, yazi/<id>.html, sitemap.xml, haber/statik.js
+   node yayin/paketle.mjs                                   # denetim + paketleme; "YAYIN DURDURULDU" derse yayımlama
+   node --test test/haber-seo.test.js test/yayin-yonlendirme.test.mjs
    ```
+   Fiyatlar: `haller.html`/`borsa.html` kartlarını resmî bültenden güncelle, ardından `python3 -I yayin/araclar/fiyat_guncelle.py yayin/site <mersin-hal.json>` ürün sayfalarını (`borsa/*.html`) kartlardan yeniler. Ulaşılamayan kaynakta eski veriyi tarihiyle bırak; tahmini fiyat yazma.
 4. **Kaydet:** `git add yayin/site && git commit -m "<Türkçe açıklama>"` ve `git push origin HEAD:main`. Reddedilirse `git fetch origin main && git rebase origin/main`. `icerik.json` çakışırsa iki tarafın yazılarının hepsini koruyarak birleştir (hiçbir yazı silinmez), 3. adımı yeniden çalıştır, yeniden push et. Push olmadan yayımlama: bir sonraki görev depodan yayımlayınca yazı kaybolur.
 5. **Yayımla** (push başarılı olduktan sonra, depodaki son hâlden):
    ```bash
