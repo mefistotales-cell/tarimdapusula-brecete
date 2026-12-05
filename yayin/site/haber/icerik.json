@@ -2,6 +2,72 @@
   "guncelleme": "2026-12-05",
   "yazilar": [
     {
+      "id": "2026-12-05-tigem-dalaman-9-aralik-1350-ton-narenciye-ihalesi",
+      "tur": "haber",
+      "tarih": "2026-12-05",
+      "yer": "Dalaman, Muğla",
+      "etiket": "Yapılması Gerekenler",
+      "kategori": "yapilmasi-gerekenler",
+      "baslik": "TİGEM Dalaman 9 Aralık'ta 1.350 ton narenciyeyi yeniden satışa çıkarıyor: portakalda muhammen 9 lira",
+      "seoBaslik": "Dalaman TİGEM narenciye ihalesi 9 Aralık",
+      "ozet": "Adana Ticaret Borsası'nın 3 Aralık'ta duyurduğu ilana göre TİGEM Dalaman Tarım İşletmesi, 705 ton portakal, 40 ton mandarin ve 605 ton greyfurt olmak üzere 1.350 ton narenciyeyi 9 Aralık Çarşamba saat 14.00'te pazarlık usulüyle, tofur olarak satacak. Muhammen fiyat portakalda 9, mandarin ve greyfurtta 7 lira/kg; toplam tahmini tutar 10,86 milyon lira.",
+      "govde": [
+        "Tarım İşletmeleri Genel Müdürlüğü'ne (TİGEM) bağlı Dalaman Tarım İşletmesi, 2026 üretimi narenciye için yeni bir satış ilanı yayımladı. Adana Ticaret Borsası'nın 3 Aralık 2026'da üyelerine duyurduğu ilana göre satışa çıkan miktar tahmini 705 ton portakal, 40 ton mandarin ve 605 ton greyfurt olmak üzere toplam 1.350 ton. Ürün tofur olarak, yani ağaçtaki tahmini miktar üzerinden partiler hâlinde satılacak.",
+        "İhale 9 Aralık 2026 Çarşamba günü saat 14.00'te işletmenin ihale salonunda, pazarlık usulüyle yapılacak. İşletme, 1 Aralık'ta da 2.730 ton narenciye için ihale açmıştı. Yeni ilanda o ihalenin sonucuna ilişkin bilgi yer almıyor.",
+        "İlandaki muhammen fiyat Nevelina portakal partilerinde kilo başına 9,00 lira, Clemantin mandarin ile kırmızı greyfurt (Star Ruby ve Rio Red) partilerinde 7,00 lira. Portakal yedi parti hâlinde 60 ile 165 ton arasında, greyfurt dört parti hâlinde 60 ile 290 ton arasında satılacak. Bütün partilerin tahmini tutarı 10 milyon 860 bin lira, geçici teminatların toplamı 543 bin lira. Bu rakamlar ihalenin başlangıç değeridir, gerçekleşen satış fiyatı değildir.",
+        "Karşılaştırma için: Adana Büyükşehir Belediyesi'nin 6 Aralık tarihli hal rayiç listesinde portakalın toptan fiyatı kilo başına 5 ile 8 lira arasında. TİGEM'in 9 liralık muhammen fiyatı ağaçtaki ürün içindir ve toplama, taşıma alıcıya aittir; hal fiyatı ise hale gelmiş ürünün toptan fiyatıdır. İki rakam bu yüzden birebir aynı şeyi ölçmez.",
+        "İhaleye girecekler tebligat adresini, geçici teminat belgesini ve imza belgelerini, üzerine adını ve ihale konusunu yazdıkları bir zarfla en geç ihale saatine kadar işletmenin genel evrak servisine teslim etmeli. Geçici teminat her partinin tahmini bedelinin yüzde 5'i; ihale başladıktan sonra teminat alınmıyor. Kesin teminat ihale bedelinin yüzde 10'u. Bedel peşin ödenebiliyor; satış tutarının yüzde 25'i peşin ödenir ve kalan yüzde 75 için banka teminat mektubu verilirse sözleşmeden itibaren 30, 60 ve 90 gün vadeli üç eşit taksit uygulanabiliyor.",
+        "Satış tofur olduğu için ilan, miktarın tahmini olduğunu ve eksik çıkarsa alıcının hak talep edemeyeceğini, fazla çıkarsa da işletmenin fark istemeyeceğini yazıyor. İhale 2886 ve 4734 sayılı kanunlara tabi değil, TİGEM Alım Satım ve İhale Yönetmeliği'ne göre yapılıyor. Şartname işletmede, TİGEM'in internet sayfasında, İzmir, Muğla, Antalya ve Mersin ticaret borsalarında ve ihracatçı birliklerinde görülebilir. İşletmenin telefonu ilanda 0252 692 37 21 olarak yazılı."
+      ],
+      "kaynaklar": [
+        {
+          "ad": "Adana Ticaret Borsası, Dalaman TİGEM Narenciye Satışı duyurusu (3 Aralık 2026)",
+          "url": "https://adanatb.org.tr/duyurular/ihale-duyurusu/dalaman-tigem-narenciye-satisi-5/"
+        },
+        {
+          "ad": "TİGEM Dalaman Tarım İşletmesi, Muhtelif Narenciye Satış İhalesi ilanı (PDF)",
+          "url": "https://adanatb.org.tr/wp-content/uploads/2026/12/1.350-Ton-Narenciye-Satis-Ilani-Hk_Ek_Ilan.pdf"
+        },
+        {
+          "ad": "Adana Büyükşehir Belediyesi, 6 Aralık 2026 tarihli hal rayiç bedelleri",
+          "url": "https://www.adana.bel.tr/tr/hal-detay/2798"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05-rusya-narenciye-ihracati-10-ayda-yuzde-22-ekimde-dusus",
+      "tur": "haber",
+      "tarih": "2026-12-05",
+      "yer": "Türkiye",
+      "etiket": "Narenciye",
+      "kategori": "sorunlar",
+      "baslik": "Rusya'ya narenciye ihracatı on ayda yüzde 22 arttı, ama ekimde yüzde 42 düştü: mandalina ve limonda sert gerileme",
+      "seoBaslik": "Rusya'ya narenciye ihracatı ekimde düştü",
+      "ozet": "TÜİK verilerinden derlenen rakamlara göre Türkiye'nin Rusya'ya narenciye ihracatı Ocak–Ekim 2026'da yüzde 22,23 artarak 267,8 milyon dolara çıktı. Sezonun başladığı ekimde ise ihracat geçen yılın aynı ayına göre yüzde 42,46 düşerek 32,9 milyon dolarda kaldı; mandalina yüzde 41,9, limon yüzde 42,7 geriledi.",
+      "govde": [
+        "Rusya'da yayımlanan Türkçe gazete GazetemRu'nun 4 Aralık'ta TÜİK dış ticaret verilerinden derlediği rakamlara göre, Türkiye'nin Rusya'ya narenciye ihracatı Ocak–Ekim 2026 döneminde 267 milyon 782 bin dolara ulaştı. Bu, geçen yılın aynı dönemindeki 219 milyon 86 bin dolara göre yüzde 22,23 artış demek.",
+        "On aylık artışın yaklaşık üçte ikisi mandalinadan geldi. Mandalina ve melezlerinin ihracatı yüzde 22,92 artarak 179 milyon 929 bin dolara, limon ihracatı yüzde 28,44 artarak 57 milyon 842 bin dolara çıktı. Greyfurt ve pomelo yüzde 15,36 artışla 15 milyon 282 bin dolara, portakal yüzde 2,26 artışla 14 milyon 639 bin dolara yükseldi.",
+        "Tablo, yeni sezonun başladığı ekimde tersine dönüyor. Ekim 2026'da Rusya'ya narenciye ihracatı 32 milyon 928 bin dolar oldu; bu, Ekim 2025'teki 57 milyon 222 bin dolarlık düzeyin yüzde 42,46 altında. Ekimde mandalina ihracatı yüzde 41,90 azalarak 23 milyon 774 bin dolara, limon ihracatı yüzde 42,71 azalarak 8 milyon 332 bin dolara geriledi. Greyfurt yüzde 56,18, portakal yüzde 43,74 düştü.",
+        "Yani on aylık artış büyük ölçüde geçen sezonun ürünüyle yılın ilk aylarında yapılan satışlardan geliyor; Çukurova üreticisinin bugün dalda beklettiği yeni sezon ürününün ihracatı ise zayıf başladı. Ekim rakamları dolar bazında tutardır; miktar (ton) verisi haberde yer almıyor, bu yüzden düşüşün ne kadarının fiyattan, ne kadarının hacimden geldiği bu veriyle ayrıştırılamıyor.",
+        "Düşüşün ekim ayına denk gelmesi, sitemizde son haftalarda aktardığımız sorunlarla aynı döneme düşüyor: Rusya'ya giden tırlar için geçiş belgesi kotasının dolması ve Mersin'den ek belge talebi, Karadeniz'deki gemi ve sigorta sorunları ile Adana'da mandalinanın dalda 1-2 liraya düşmesi. Bu verinin hangi nedenin ne kadar etkili olduğunu göstermediğini de not etmek gerekir.",
+        "Kasım ayı ihracat verisi TÜİK tarafından ocak ayında açıklanacak. Sezonun asıl yükü kasım, aralık ve ocakta taşındığı için, geçiş belgesi sorununun çözülüp çözülmediği o rakamlarda daha net görülecek."
+      ],
+      "kaynaklar": [
+        {
+          "ad": "GazetemRu, Türkiye'nin Rusya'ya narenciye ihracatı 10 ayda yüzde 22 arttı (4 Aralık 2026, TÜİK verileri)",
+          "url": "https://www.gazetemru.com/ekonomi/turkiyenin-rusyaya-narenciye-ihracati-10-ayda-yuzde-22-artti/"
+        },
+        {
+          "ad": "Çukurova Defteri, Rusya geçiş belgesi kotası doldu: narenciye tırları sınırda (29 Kasım 2026)",
+          "url": "https://www.cukurovadefteri.com/yazi/2026-11-29-rusya-gecis-belgesi-kotasi-narenciye-sinirda.html"
+        },
+        {
+          "ad": "Çukurova Defteri, Karadeniz'de gemi krizi: Adana'da mandalina dalda 1-2 liraya düştü (19 Kasım 2026)",
+          "url": "https://www.cukurovadefteri.com/yazi/2026-11-19-narenciye-karadeniz-ihracat-dalda.html"
+        }
+      ]
+    },
+    {
       "id": "2026-12-05-dunyadan-fao-gida-fiyat-endeksi-kasim-132",
       "tur": "haber",
       "tarih": "2026-12-05",
