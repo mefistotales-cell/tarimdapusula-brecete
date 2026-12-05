@@ -41,7 +41,7 @@ node haber-seo/cli.mjs <site-klasoru> <cikti-klasoru>
 # Çıktı klasöründeki dosyaları siteye yükle (diğer dosyalar korunarak).
 ```
 
-Yeni veya güncellenen yazıdan sonra üreteç `yayin/YAYIN.md` adımlarıyla çalıştırılır (`node haber-seo/cli.mjs yayin/site yayin/site`). Çıktı `yayin/site` altına yazılır; ardından depo `main` dalına gönderilir ve Worker yayımlanır. Wix'te çalıştırılmaz, Wix'e yüklenmez.
+**Uyarı (5 Aralık 2026):** Bu üreteç canlı siteyi üreten sürümden eskidir; `yayin/site` üzerine bütün olarak ÇALIŞTIRMA (SSS'leri, şehir hal sayfalarını ve başlıkları geri alır). Yeni yazı `node yayin/araclar/yazi-ekle.mjs <yeni-yazilar.json>` ile eklenir; araç üreteci geçici klasörde çalıştırıp yalnızca yeni yazının sayfasını alır. Sonra ardından depo `main` dalına gönderilir ve Worker yayımlanır. Wix'te çalıştırılmaz, Wix'e yüklenmez.
 
 Arama motoru bildirimi (IndexNow ve Yandex) `yayin/YAYIN.md` dosyasındadır; yalnız yeni veya güncellenen adresler gönderilir.
 
