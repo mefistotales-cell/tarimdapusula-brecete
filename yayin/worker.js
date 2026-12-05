@@ -1,5 +1,5 @@
 /* cukurovadefteri.com sunucusu (Cloudflare Worker).
-   - Dosyalar paketle.mjs ile .derleme/varliklar.js içine gömülür.
+   - Dosyalar paketle.mjs ile .derleme/varliklar.js içine gömülür; jpg/jpeg/webp görseller Workers KV'den (GORSEL) gelir.
    - cukurovadefteri.com -> www (301). Adresler .html ile kalır; uzantısız adres .html'e yönlenir.
    - Eski yazi.html?id= / kategori.html?id= adresleri sabit sayfa varsa oraya 301.
    - Olmayan adres 404.html'i 404 koduyla gösterir.
@@ -36,6 +36,14 @@ function sun(yol, istek, durum) {
   const h = basliklar({ "Content-Type": v.t, "Cache-Control": durum === 404 ? "no-store" : onbellek(yol) });
   return new Response(istek.method === "HEAD" ? null : govde(v), { status: durum || 200, headers: h });
 }
+/* Büyük görseller Workers KV'dedir (paketle.mjs, araclar/gorsel-kv.mjs). Anahtar içerik özetidir, değişmez. */
+async function kvSun(yol, istek, env) {
+  const v = VARLIKLAR[yol];
+  const veri = istek.method === "HEAD" ? null : await env.GORSEL.get(v.k, { type: "arrayBuffer", cacheTtl: 86400 });
+  if (istek.method !== "HEAD" && veri === null) return sun("/404.html", istek, 404);
+  const h = basliklar({ "Content-Type": v.t, "Cache-Control": onbellek(yol), "ETag": '"' + v.k.slice(2, 34) + '"' });
+  return new Response(veri, { status: 200, headers: h });
+}
 function yonlendir(url, yol) {
   return Response.redirect(new URL(yol, url.origin).toString(), 301);
 }
@@ -64,7 +72,7 @@ async function isle(istek, env) {
   if (yol.endsWith("/")) yol += "index.html";
   const eski = eskiHedef(yol);
   if (eski) return yonlendir(url, eski);
-  if (VARLIKLAR[yol]) return sun(yol, istek);
+  if (VARLIKLAR[yol]) return VARLIKLAR[yol].k ? kvSun(yol, istek, env) : sun(yol, istek);
   if (!/\.[a-z0-9]+$/i.test(yol) && VARLIKLAR[yol + ".html"]) return yonlendir(url, yol + ".html" + url.search);
   return sun("/404.html", istek, 404);
 }

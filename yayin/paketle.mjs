@@ -1,9 +1,10 @@
 /* site/ klasöründeki bütün dosyaları tek bir modüle (.derleme/varliklar.js) gömer; worker.js bunları sunar.
    Neden: Cloudflare'in dosya yükleme uçları geçici bir anahtar ister ve bu ortamdan kullanılamıyor.
-   Worker kodu ise yalnızca hesap anahtarıyla yüklenebiliyor. Site sıkıştırılmış hâliyle ~1 MB (sınır 3 MB). */
+   Worker kodu ise yalnızca hesap anahtarıyla yüklenebiliyor. Sınır sıkıştırılmış 3 MB; jpg/jpeg/webp görseller bu yüzden Workers KV'dedir (araclar/gorsel-kv.mjs). */
 import { readdirSync, readFileSync, statSync, mkdirSync, writeFileSync } from 'node:fs';
 import { join, extname, dirname } from 'node:path';
 import { fiyatVerisiniEkle } from './araclar/fiyat-veri-kumesi.mjs';
+import { KV_UZANTI, kvAnahtari, yukluAnahtarlar } from './araclar/gorsel-kv.mjs';
 import { fileURLToPath } from 'node:url';
 
 const kok = join(dirname(fileURLToPath(import.meta.url)), 'site');
@@ -20,6 +21,8 @@ const TUR = {
 };
 const METIN = new Set(['.html', '.js', '.css', '.json', '.xml', '.txt', '.svg']);
 const varliklar = {};
+const kvYuklu = yukluAnahtarlar();
+const kvEksik = [];
 (function gez(klasor) {
   for (const ad of readdirSync(klasor)) {
     const yol = join(klasor, ad);
@@ -28,9 +31,19 @@ const varliklar = {};
     if (ad.startsWith('_')) continue; /* _headers gibi Pages dosyaları: kuralları worker.js'de */
     const uz = extname(ad).toLowerCase();
     const veri = readFileSync(yol);
+    if (KV_UZANTI.has(uz)) { /* görsel KV'den sunulur; pakete yalnızca anahtarı girer */
+      const k = kvAnahtari(veri);
+      if (!kvYuklu.has(k)) kvEksik.push(goreli);
+      varliklar[goreli] = { t: TUR[uz], k };
+      continue;
+    }
     varliklar[goreli] = METIN.has(uz) ? { t: TUR[uz], s: fiyatVerisiniEkle(goreli, veri.toString('utf8')) } : { t: TUR[uz] || 'application/octet-stream', b: veri.toString('base64') };
   }
 })(kok);
+if (kvEksik.length) {
+  console.error('YAYIN DURDURULDU: şu görseller Workers KV\'ye yüklenmemiş: ' + kvEksik.join(', ') + '\nÖnce: node araclar/gorsel-yukle.mjs');
+  process.exit(1);
+}
 mkdirSync(join(dirname(kok), '.derleme'), { recursive: true });
 writeFileSync(join(dirname(kok), '.derleme', 'varliklar.js'), 'export const VARLIKLAR = ' + JSON.stringify(varliklar) + ';\n');
 console.log('paketlendi: ' + Object.keys(varliklar).length + ' dosya');

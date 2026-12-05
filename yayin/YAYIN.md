@@ -26,6 +26,7 @@ Yazı bağlantısı biçimi: `https://www.cukurovadefteri.com/yazi/<id>.html` (e
 5. **Yayımla** (push başarılı olduktan sonra, depodaki son hâlden):
    ```bash
    cd yayin && CLOUDFLARE_API_TOKEN=proxy-injected npx -y wrangler@4 deploy
+   Yeni görseller (jpg, jpeg, webp) bu komut sırasında Workers KV'ye kendiliğinden yüklenir (`araclar/gorsel-yukle.mjs`) ve `yayin/gorsel-kv.json` güncellenir; bu dosyayı da commit et.
    ```
    Cloudflare anahtarı ortamın ağ sırrıdır; `proxy-injected` yer tutucudur.
 6. **Doğrula:** `https://www.cukurovadefteri.com/yazi/<id>.html` 200 dönmeli ve başlığı içermeli; canlı `haber/icerik.json` yeni kaydı içermeli.

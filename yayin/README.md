@@ -4,7 +4,7 @@ Site 30 Kasım 2026'da Wix'ten Cloudflare Worker'a taşındı. Asıl adres `http
 
 ## Neden Pages değil, Worker
 
-Cloudflare Pages dosyaları geçici bir yükleme anahtarıyla alıyor; Claude'un bulut ortamındaki ağ ayarı bu isteklere kalıcı hesap anahtarını yazdığı için yükleme reddediliyor. Worker ise yalnızca hesap anahtarıyla yüklenir. Bu yüzden `paketle.mjs` bütün site dosyalarını tek bir modüle gömer, `worker.js` onları sunar. Site sıkıştırılmış hâliyle yaklaşık 0,85 MB (ücretsiz sınır 3 MB). Sınıra yaklaşılırsa görseller ayrı bir yere (R2) taşınır.
+Cloudflare Pages dosyaları geçici bir yükleme anahtarıyla alıyor; Claude'un bulut ortamındaki ağ ayarı bu isteklere kalıcı hesap anahtarını yazdığı için yükleme reddediliyor. Worker ise yalnızca hesap anahtarıyla yüklenir. Bu yüzden `paketle.mjs` bütün site dosyalarını tek bir modüle gömer, `worker.js` onları sunar. Ücretsiz sınır sıkıştırılmış 3 MB'tır. 5 Aralık 2026'da paket 2,6 MB'a çıkınca jpg/jpeg/webp görseller Workers KV'ye (`cukurovadefteri-gorsel`, bağlama adı `GORSEL`) taşındı ve paket 1,1 MB'a indi. R2 bu hesapta açık değil; KV ücretsiz planda var ve hesap anahtarıyla yüklenir.
 
 ## Yapı
 
@@ -17,7 +17,8 @@ Cloudflare Pages dosyaları geçici bir yükleme anahtarıyla alıyor; Claude'un
 | `functions/api/hava.js` | Mersin, Adana, Tarsus hava durumu (`/api/hava`), 30 dakika önbellekli |
 | `denetim.mjs` | Yayın öncesi denetim: şehir hal sayfaları, SSS, hesaplayıcı, sitemap, yazı sayısı, başlık uzunluğu |
 | `araclar/` | `yazi-ekle.mjs` (güvenli yazı ekleme), `fiyat_guncelle.py` (ürün fiyat sayfaları), `seo_uygula.py` (5 Aralık SEO değişiklikleri) |
-| `wrangler.toml` | Worker ayarı. Yüklemeden önce `paketle.mjs` kendiliğinden çalışır |
+| `wrangler.toml` | Worker ayarı. Yüklemeden önce `araclar/gorsel-yukle.mjs` (yeni görselleri KV'ye yükler) ve `paketle.mjs` kendiliğinden çalışır |
+| `araclar/gorsel-kv.mjs`, `araclar/gorsel-yukle.mjs`, `gorsel-kv.json` | Görseller (jpg, jpeg, webp) pakete gömülmez, Workers KV'de içerik özetiyle (SHA-256) saklanır. `gorsel-kv.json` yüklenmiş anahtarların listesidir; KV'de olmayan bir görsel varsa `paketle.mjs` yayını durdurur. PNG simgeler pakette kalır |
 
 ## Güncelleme ve yayın
 

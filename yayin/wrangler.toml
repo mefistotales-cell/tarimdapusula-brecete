@@ -6,4 +6,9 @@ account_id = "a48b67cc313c48d75bdcb3893d543a25"
 workers_dev = true
 
 [build]
-command = "node paketle.mjs"
+command = "node araclar/gorsel-yukle.mjs && node paketle.mjs"
+
+# Büyük görseller (jpg, jpeg, webp) pakette değil, burada durur. Bkz. araclar/gorsel-kv.mjs.
+[[kv_namespaces]]
+binding = "GORSEL"
+id = "d649004bee034322b82287ce15b66335"
