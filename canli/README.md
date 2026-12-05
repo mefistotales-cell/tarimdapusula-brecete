@@ -25,3 +25,8 @@
 `paketle_canli.py`: canlı Worker kodundaki gömülü site dosyalarını bir klasörle değiştirip yeni `worker.js` üretir.
 
 **Uyarı:** Siteyi yayımlayan diğer kopya (GitHub'da olmayan) bu değişiklikleri içermiyor; oradan yeniden yayımlanırsa silinirler. O kopya bu dalı almalı ya da yayın tek kaynağa bağlanmalı.
+
+## Güncelleme (5 Aralık 2026, 21.32 İstanbul)
+- Ürün fiyat sayfaları (`borsa/*.html`) son bültenlerle yenilendi: hububat ve pamuk `borsa.html`'deki 4 Aralık bültenlerinden, narenciye Mersin Büyükşehir hal bülteninden (4 Aralık). `fiyat_guncelle.py`.
+- Dört yeni haber (Tarım ve Orman Bakanlığı kaynaklı): IPARD-III kasım ödemesi, 781 milyon liralık destekleme ödemesi, Adana'daki Akdeniz bitki sağlığı toplantısı, sanayiye aktarılan süt. Metinler `yeni_haberler.json`; sayfalar `haber-seo` üreteciyle üretilip `haber_ekle.py` ile eklendi.
+- Akış: canlı kopya → `fiyat_guncelle.py` → `seo_uygula.py` → `haber_ekle.py` → `paketle_canli.py` → Cloudflare API.
