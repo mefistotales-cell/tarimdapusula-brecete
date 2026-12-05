@@ -1,0 +1,20 @@
+# Canlı sitenin kopyası ve 5 Aralık 2026 SEO değişiklikleri
+
+## Neden bu klasör var
+5 Aralık 2026'da canlı site (Cloudflare Worker `cukurovadefteri`) ile bu deponun `main` dalı birbirinden ayrılmış durumdaydı:
+
+- **Canlıda olup GitHub'da hiçbir dalda olmayanlar:** 2–4 Aralık yazıları (16 yazı), `haller.html` (Mersin, Adana, Antalya hal listeleri), `rehber/` sayfaları, buğday sayfasındaki SSS bölümü. Bunları üreten kod GitHub'da yok; canlı Worker başka bir kopyadan yayımlanıyor.
+- **`main`'de olup canlıda olmayanlar:** 5 Aralık yazıları (FAO gıda fiyat endeksi, Dünya Toprak Günü) ve `hal/adana.html`. Canlıda bu adresler 404 dönüyor, `/hal/adana.html` ise `borsa.html`'e yönleniyor.
+
+`main` olduğu gibi yayımlanırsa canlıdaki 16 yazı ve hal sayfaları silinir. Canlıyı yayımlayan kopya yeniden yayımlarsa bu klasördeki değişiklikler silinir. İki kaynak tek kopyada birleştirilmeli.
+
+## İçerik
+- `site/`: Cloudflare'deki canlı Worker'dan (5 Aralık 2026, 11:04 İstanbul sürümü) çıkarılan site dosyaları, SEO değişiklikleri uygulanmış hâli.
+- `worker.js`: Canlı Worker kodu, yeni site dosyaları gömülü. `/hal/adana*` → `/borsa.html` yönlendirmesi kaldırıldı. Doğrudan yüklenebilir (sıkıştırılmış ~2,7 MB, sınır 3 MB).
+- `seo_uygula.py`: Değişiklikleri canlı kopyaya uygulayan betik: `python3 -I seo_uygula.py <canli-klasoru> <cikti-klasoru>`.
+
+## SEO değişiklikleri
+1. `hal/mersin.html`, `hal/adana.html`, `hal/antalya.html`: şehir başına hal fiyat sayfası; tarihli başlık, SSS ve `FAQPage` yapılandırılmış verisi. `haller.html` her şehir kartından bu sayfalara bağlanır.
+2. `borsa/*.html`: Buğday sayfasındaki SSS'e `FAQPage` verisi eklendi; diğer 7 ürün sayfasına kısa SSS ve `FAQPage` eklendi.
+3. `araclar/donum-maliyet-hesaplama.html`: dönüm başı maliyet ve kâr hesaplayıcı (gelir, maliyet, net kâr, başabaş fiyat ve verim; isteğe bağlı 2026 temel desteği). Diğer araç sayfalarından bağlantı.
+4. `sitemap.xml` ve `llms.txt`: 4 yeni adres.

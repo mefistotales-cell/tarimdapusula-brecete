@@ -1,0 +1,101 @@
+{
+  "aciklama": "Ürün başına borsa fiyat aralığı (TL/kg), borsa güncelleme tarihine göre. haber-seo/uret.js yazar.",
+  "kayitlar": [
+    {
+      "tarih": "2026-11-28",
+      "urunler": {
+        "misir": {
+          "en": 10.8,
+          "ust": 15.3
+        },
+        "pamuk": {
+          "en": 38,
+          "ust": 39.5
+        },
+        "bugday": {
+          "en": 15.75,
+          "ust": 22.24
+        },
+        "arpa": {
+          "en": 13.31,
+          "ust": 15.04
+        }
+      }
+    },
+    {
+      "tarih": "2026-11-30",
+      "urunler": {
+        "limon": {
+          "en": 4,
+          "ust": 21
+        },
+        "mandalina": {
+          "en": 4.25,
+          "ust": 7.56
+        },
+        "portakal": {
+          "en": 7.07,
+          "ust": 35
+        },
+        "greyfurt": {
+          "en": 12.12,
+          "ust": 15
+        },
+        "misir": {
+          "en": 10.8,
+          "ust": 15.3
+        },
+        "pamuk": {
+          "en": 38,
+          "ust": 39.5
+        },
+        "bugday": {
+          "en": 15.75,
+          "ust": 22.24
+        },
+        "arpa": {
+          "en": 14.5,
+          "ust": 15.04
+        }
+      }
+    },
+    {
+      "tarih": "2026-12-01",
+      "urunler": {
+        "limon": {
+          "en": 3,
+          "ust": 8
+        },
+        "mandalina": {
+          "en": 3,
+          "ust": 15.13
+        },
+        "portakal": {
+          "en": 3.33,
+          "ust": 14
+        },
+        "greyfurt": {
+          "en": 9.23,
+          "ust": 9.23
+        }
+      }
+    },
+    {
+      "tarih": "2026-12-02",
+      "urunler": {
+        "misir": {
+          "en": 15,
+          "ust": 15
+        },
+        "pamuk": {
+          "en": 38,
+          "ust": 39.5
+        },
+        "bugday": {
+          "en": 18,
+          "ust": 19.5
+        }
+      }
+    }
+  ]
+}
