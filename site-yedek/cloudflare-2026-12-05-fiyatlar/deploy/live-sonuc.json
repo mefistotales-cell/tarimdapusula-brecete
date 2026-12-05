@@ -1,0 +1,73 @@
+{
+  "ok": true,
+  "errors": [],
+  "bindings": [
+    {
+      "type": "secret_text",
+      "name": "BREVO_API_KEY"
+    }
+  ],
+  "compatibility_date": "2026-11-01",
+  "newDeployment": "f037ccdf-44d3-4e45-8df4-6adcfb9ad792",
+  "newVersions": [
+    {
+      "version_id": "715b36b0-54d3-4f98-b06b-5c355c640b0e",
+      "percentage": 100
+    }
+  ],
+  "newCreated": "2026-12-05T05:56:37.903007Z",
+  "dep0": "4e49eb4e-5e18-4839-8af1-8732c0a7457c",
+  "versions": [
+    {
+      "version_id": "06a5068c-efc3-41ef-8de9-27bb0df3a937",
+      "percentage": 100
+    }
+  ],
+  "created": "2026-12-05T05:51:21.582699Z",
+  "message": "TMO yazisi baslik ve aciklama: urun bedeli ne z...",
+  "liveSha": "3f65780188159abcee16a2760cc88b5ad3603968357103c5027b77e55e07da8d",
+  "srcLen": 8755966,
+  "keysBefore": 244,
+  "outSha": "7911832d5bc5d8e3e26665da65c2b567abda3d671ed9c1e95e54e4c7e7ca7ae0",
+  "outLen": 8757157,
+  "rapor": {
+    "sayac": {
+      "bant": 190,
+      "menuYeni": 0,
+      "menuHazir": 190,
+      "altYeni": 0,
+      "altHazir": 190,
+      "html": 197
+    },
+    "degisenSayisi": 5,
+    "yeni": [],
+    "htmlDisi": [
+      "/haber/icerik.json",
+      "/sitemap.xml"
+    ],
+    "degisenAnahtarlar": [
+      "/borsa.html",
+      "/haber/icerik.json",
+      "/index.html",
+      "/sitemap.xml",
+      "/haller.html"
+    ],
+    "bantSayisi": 0,
+    "fiyatDegisti": true,
+    "icerikFiyatDegisti": true,
+    "fiyatSatirDegisti": false,
+    "bantDegisti": false
+  },
+  "kontrol": {
+    "index_css": "anasayfa.css?v=duzen12",
+    "index_js": "anasayfa.js?v=tasarim3-20261203-fiyat20261203",
+    "cerez": "cerez-bandi.js?v=7",
+    "yazi": 155,
+    "sitemapUrl": 192,
+    "hesap": 244,
+    "hallerVar": true,
+    "h2": true,
+    "region": true
+  },
+  "noop": false
+}
