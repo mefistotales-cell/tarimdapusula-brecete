@@ -31,6 +31,21 @@ cd yayin && CLOUDFLARE_API_TOKEN=proxy-injected npx wrangler@4 deploy   # deneti
 
 Bulut oturumlarında Cloudflare anahtarı ortamın ağ sırrıdır; `proxy-injected` yer tutucudur, gerçek anahtar isteğe ağ katmanında eklenir. Yerelde denemek için: `cd yayin && npx wrangler@4 dev --var BREVO_API_KEY:sahte`.
 
+## Son değişiklikler (5–6 Aralık 2026)
+
+Diğer oturumlar (Zeynep, Codex, zamanlanmış görevler) için özet. Hepsi `main`'de ve canlıda.
+
+| Commit | Ne değişti | Senin yapacağın |
+|---|---|---|
+| `49c779a` | Hal ve borsa fiyat sayfalarına `Dataset` şeması (paketlenirken eklenir, `araclar/fiyat-veri-kumesi.mjs`). Yeni sayfa `borsa/soya.html` (Adana Ticaret Borsası 4 Aralık bülteniyle doğrulandı) | Yok |
+| `d6977c0` | Narenciye sayfalarına (`borsa/{limon,mandalina,portakal,greyfurt}.html`) da `Dataset`; açıklaması Mersin Büyükşehir hal bültenini gösterir. Soya için sitemap tarihi. `denetim.mjs` soya sayfasındaki SSS'yi de korur | Yok |
+| `1eae039` | jpg/jpeg/webp görseller Worker paketinden Workers KV'ye (`cukurovadefteri-gorsel`) taşındı. Paket 2,6 MB'tan 1,1 MB'a indi (sınır 3 MB) | Görsel eklediğinde `yayin/gorsel-kv.json` dosyasını da commit et. Yükleme `wrangler deploy` sırasında kendiliğinden olur; KV'de olmayan görsel varsa yayın durur |
+| `6521bac` | Eski Wix adresleri: `/blog`, `/blog/` arşive; `/blog-posts-sitemap.xml`, `/blog-categories-sitemap.xml` `sitemap.xml`'e 301 | Yok |
+
+Kontrol (6 Aralık): sitemap'teki 205, RSS'teki 57 ve haber haritasındaki 26 adresin hepsi 200; site içinde kırık bağlantı yok; her sayfada tek H1, tek açıklama, kendi adresini gösteren canonical; `noindex` yok; JSON-LD hatasız. 14 fiyat sayfası IndexNow ile Bing ve Yandex'e bildirildi (200). Google Search Console'da site haritası site sahibince yeniden gönderildi.
+
+Eski Wix yazı adresleri (`/post/...`) hâlâ 404 verir; doğru karşılıkları bilinmediği için toplu yönlendirme yapılmadı. Search Console "Bulunamadı (404)" listesinde gerçek adresler görünürse `yonlendirmeler.js` içindeki `ESKI_YOLLAR`'a tek tek eklenir.
+
 ## Kalan adımlar
 
 1. **Brevo anahtarı (site sahibi):** Cloudflare → Workers ve Pages → `cukurovadefteri` → Ayarlar → Değişkenler ve Gizli Anahtarlar içinde `BREVO_API_KEY` gizli anahtarı durmalıdır. Bu olmadan "Sorununu anlat" formu "gönderilemedi" der. Varsa dokunma.
