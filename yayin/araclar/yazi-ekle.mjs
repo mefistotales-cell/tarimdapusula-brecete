@@ -37,7 +37,15 @@ try {
   for (const y of yeni) {
     const sayfa = join(gecici, 'yazi', y.id + '.html');
     if (!existsSync(sayfa)) throw new Error('sayfa üretilmedi: ' + y.id);
-    copyFileSync(sayfa, join(kok, 'yazi', y.id + '.html'));
+    let html = readFileSync(sayfa, 'utf8');
+    /* Eski üreteç seoBaslik'i kullanmıyor, uzun başlığı kelime ortasında kesiyor: arama başlığını burada düzelt. */
+    if (y.seoBaslik) {
+      const kac = (t) => t.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+      const ek = ' | Çukurova Defteri', yeniT = kac(y.seoBaslik.length + ek.length <= 60 ? y.seoBaslik : y.seoBaslik.slice(0, 60 - ek.length).replace(/\s+\S*$/, ''));
+      const m = html.match(/<title>(.*?) \| Çukurova Defteri<\/title>/);
+      if (m) html = html.split(m[1] + ek).join(yeniT + ek);
+    }
+    writeFileSync(join(kok, 'yazi', y.id + '.html'), html);
     for (const uz of ['jpg', 'webp', 'png']) {
       const g = join(gecici, 'assets/og', y.id + '.' + uz);
       if (existsSync(g)) copyFileSync(g, join(kok, 'assets/og', y.id + '.' + uz));
