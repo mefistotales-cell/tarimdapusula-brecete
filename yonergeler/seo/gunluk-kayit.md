@@ -8,4 +8,5 @@
 - URL denetimi: şap rehberi "Google tarafından bilinmiyor" çıktı, dizine ekleme istendi.
 - Site haritası: canlı sitemap.xml 218 adres, XML hatası yok; 6 Aralık yazıları listede.
 - Günün tek işi: Brif 4, şap hastalığı rehberi yazıldı ve yayımlandı (/yazi/2026-12-06-rehber-sap-hastaligi-belirtileri-ne-yapilmali.html). Ana sayfa "Çiftçinin sık sorduğu" listesine eklendi; FAQPage yapılandırılmış verisi 5 soruyla üretildi.
-- Yarın için aday: TMO ürün bedeli sayfasının başlık ve açıklaması (konum 4,6, 0 tık).
+- Site haritaları: HTML sayfası olarak yanlış gönderilen iki kayıt (greyfurt; limon, portakal, mandalina) sahibin onayıyla silindi.
+- Ek iş (sahibin isteğiyle): TMO ürün bedeli sayfasının arama başlığı "TMO parası (ürün bedeli) ne zaman yatar? 21-45 gün" ve açıklaması yenilendi (konum 4,6, 0 tık). Sorgular Search Console'da gizli; etkisi 2-3 hafta sonra karşılaştırılacak.

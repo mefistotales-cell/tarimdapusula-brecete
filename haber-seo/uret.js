@@ -55,7 +55,7 @@
     { id: '2026-11-24-b-recete-kayit-sart', soru: 'B-Reçete nedir, hangi ilaçlar reçeteye bağlı?', seoBaslik: 'B-Reçete nedir? Reçete zorunlu 5 etken madde ve Bakanlık kaydı şartı' },
     { id: '2026-11-30-rehber-hayvancilik-destekleri-2026', soru: 'Buzağı, malak, kuzu ve oğlak desteği şartları neler, son gün ne zaman?' },
     { id: '2026-11-30-rehber-mustahsil-makbuzu-nasil-kesilir', soru: 'Müstahsil makbuzu nasıl kesilir, neler yazılır?' },
-    { id: '2026-11-26-tmo-urun-bedeli-ne-zaman-odenir', soru: 'TMO ürün bedeli ne zaman yatar?' },
+    { id: '2026-11-26-tmo-urun-bedeli-ne-zaman-odenir', soru: 'TMO ürün bedeli ne zaman yatar?', seoBaslik: 'TMO parası (ürün bedeli) ne zaman yatar? 21-45 gün' },
     { id: '2026-12-06-rehber-sap-hastaligi-belirtileri-ne-yapilmali', soru: 'Şap hastalığı belirtileri neler, insana bulaşır mı, şüphede ne yapılır?', seoBaslik: 'Şap hastalığı belirtileri ve ne yapılmalı' }
   ];
   var ISARET_SSS = 'sik-sorulanlar';
