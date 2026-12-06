@@ -38,5 +38,8 @@ Yazı bağlantısı biçimi: `https://www.cukurovadefteri.com/yazi/<id>.html` (e
 
 Bir adım iki-üç denemede olmazsa dur ve bildir; yarım ya da bozuk JSON asla yayımlama.
 
+## Yapılandırılmış veri (JSON-LD)
+`paketle.mjs` her yayında `araclar/sema-tamamla.mjs` ile bütün HTML sayfalarını tamamlar: bir sayfa kuruluşu (`#kurulus`) ya da siteyi (`#site`) yalnızca kimlikle anıyorsa tanımı o sayfanın `@graph`'ına eklenir. Google sayfaları ayrı okuduğu için tanımsız atıf Search Console'da "creator"/"publisher" hatası verir. Kuruluş bilgisi (logo, sosyal hesaplar) değişirse o dosyadaki `KURULUS` sabitini güncelle.
+
 ## Kısa başlık kuralı
 `<title>` en fazla 60 karakterdir. Üreteç kısaltır; yazının H1 başlığı ve `icerik.json` içindeki `baslik` olduğu gibi kalır. İstersen yazıya `seoBaslik` ekleyerek arama başlığını sen seç (bu alan da 60 karakteri aşarsa kelime sınırında kesilir). Site adı sığarsa sonda kalır.

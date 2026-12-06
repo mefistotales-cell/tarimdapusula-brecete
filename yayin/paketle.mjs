@@ -4,6 +4,7 @@
 import { readdirSync, readFileSync, statSync, mkdirSync, writeFileSync } from 'node:fs';
 import { join, extname, dirname } from 'node:path';
 import { fiyatVerisiniEkle } from './araclar/fiyat-veri-kumesi.mjs';
+import { semayiTamamla } from './araclar/sema-tamamla.mjs';
 import { KV_UZANTI, kvAnahtari, yukluAnahtarlar } from './araclar/gorsel-kv.mjs';
 import { fileURLToPath } from 'node:url';
 
@@ -20,6 +21,8 @@ const TUR = {
   '.png': 'image/png', '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.svg': 'image/svg+xml', '.ico': 'image/x-icon', '.webp': 'image/webp'
 };
 const METIN = new Set(['.html', '.js', '.css', '.json', '.xml', '.txt', '.svg']);
+/* HTML: fiyat tablosu Dataset'i eklenir, sonra kimlikle anılan kuruluş/site tanımları tamamlanır (araclar/sema-tamamla.mjs). */
+const metniHazirla = (goreli, uz, metin) => uz === '.html' ? semayiTamamla(fiyatVerisiniEkle(goreli, metin)) : fiyatVerisiniEkle(goreli, metin);
 const varliklar = {};
 const kvYuklu = yukluAnahtarlar();
 const kvEksik = [];
@@ -37,7 +40,7 @@ const kvEksik = [];
       varliklar[goreli] = { t: TUR[uz], k };
       continue;
     }
-    varliklar[goreli] = METIN.has(uz) ? { t: TUR[uz], s: fiyatVerisiniEkle(goreli, veri.toString('utf8')) } : { t: TUR[uz] || 'application/octet-stream', b: veri.toString('base64') };
+    varliklar[goreli] = METIN.has(uz) ? { t: TUR[uz], s: metniHazirla(goreli, uz, veri.toString('utf8')) } : { t: TUR[uz] || 'application/octet-stream', b: veri.toString('base64') };
   }
 })(kok);
 if (kvEksik.length) {
