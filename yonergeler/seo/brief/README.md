@@ -7,7 +7,7 @@ Bu brifler 1 Aralık 2026 konu haritasından çıkarılmıştır. Günlük SEO t
 | `01-hayvan-kupesi-turkvet.md` | NOW | Hayvan küpesi, TÜRKVET kaydı ve sorgulama |
 | `02-tarimsal-destek-edevlet-sorgulama.md` | NOW | Destek ödemelerini e-Devlet'ten sorgulama |
 | `03-tarim-kredi-kooperatifi-kredi.md` | NOW | Tarım Kredi Kooperatifi tarımsal kredisi |
-| `04-sap-hastaligi.md` | NEXT | Şap: belirtiler, bildirim, resmi tedbir |
+| `04-sap-hastaligi.md` | YAYINDA (6 Aralık 2026) | Şap: belirtiler, bildirim, resmi tedbir |
 | `05-b-recete.md` | NEXT | B-Reçete nedir, kim yazar, hangi maddeler |
 | `06-adana-pamuk-ekim-hasat.md` | NEXT | Adana'da pamuk ekim ve hasat zamanı |
 | `07-sarbon-hastaligi.md` | NEXT | Hayvanlarda şarbon: belirti ve resmi bildirim |
