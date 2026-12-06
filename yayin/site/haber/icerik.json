@@ -2,6 +2,339 @@
   "guncelleme": "2026-12-06",
   "yazilar": [
     {
+      "id": "2026-12-06-akilli-tarla-tahil-deposu-erken-uyari",
+      "tur": "haber",
+      "tarih": "2026-12-06",
+      "yer": "Çukurova",
+      "etiket": "Akıllı Tarla",
+      "kategori": "teknoloji",
+      "baslik": "Tahıl deposunda sıcaklık yetiyor mu? CO₂ sensörü neyi haber verir?",
+      "ozet": "Tahıldaki biyolojik etkinlik, sıcaklık belirgin değişmeden CO₂ kaydına yansıyabilir. Dünya araştırmaları, sensörün erken uyarı değerini ve laboratuvar analizinin neden gerekli kaldığını gösteriyor.",
+      "govde": [
+        "Depodaki sıcaklık kaydı sakin görünürken tahılın bir bölümünde sorun başlayabilir mi? Araştırmalar, yalnız sıcaklık izleyerek bütün değişimleri yakalamanın zor olduğunu gösteriyor. Karbondioksit, yani CO₂ ölçümü, sıcaklık ve nem kayıtlarına ek bir pencere açıyor. Çukurova'da mısır ve buğday depoları için asıl soru sensörün kaç alarm verdiği değil, uyarının doğru kontrolü ne kadar erken başlattığı.",
+        "Sensör neyi ölçüyor?",
+        "Tahılın, böceklerin ve mikroorganizmaların solunumu gaz ortamını etkileyebilir. CO₂ sensörü bu ortamı izler; tek başına hangi etkenin bulunduğunu veya ürünün güvenli olduğunu söylemez. Özellikle mikotoksin miktarını ölçen bir laboratuvar cihazı değildir. Sıcaklık, bağıl nem, ürün nemi ve işletme kayıtlarıyla birlikte yorumlanması gerekir. Depo havasının bağıl nemi ile tanenin nem oranı da aynı ölçüm değildir.",
+        "Avrupa ve Kuzey Amerika'dan bulgular",
+        "Kiaitsi ve arkadaşlarının 2025 tarihli çalışmasında iki pilot silodaki buğday dokuz ay izlendi. Araştırmacılar, olumsuz depolama koşullarında CO₂ değişiminin sıcaklığa göre daha erken işaret verebildiğini bildirdi. Bu, belirli bir deney düzeninin sonucu; her depoda aynı erken uyarı süresini garanti etmiyor. Çalışmadaki mikotoksin değerlendirmesi ayrıca yapılan analizlere dayanıyor.",
+        "ABD Tarımsal Araştırma Servisinin 2009 tarihli Gonzales, Armstrong ve Maghirang araştırması önemli bir sınır gösteriyor. Havalandırma sırasında soğuyan tahılda CO₂ üretimi azaldığında sorunlu bölgenin algılanması zorlaşabiliyor. Sensörün konumu ve hava hareketi sonucu etkiliyor. Dolayısıyla düşük değer görmek, depodaki bütün ürünün sorunsuz olduğunu kanıtlamaz.",
+        "Diğer bölgeler ne gösteriyor?",
+        "Brezilya'dan Rodrigues ve arkadaşlarının 2024 makalesi, mısırın taşıma, kurutma ve depolama aşamalarındaki sensör verilerini makine öğrenmesiyle kalite tahmininde kullanıyor. Bu araştırma, ölçüm ile tahmin arasındaki bağı anlatıyor; Türkiye'deki ürünlerde doğrulanmış hazır bir kalite garantisi sunmuyor.",
+        "Çin'de Liu ve arkadaşlarının 2022 çalışması, lazer tabanlı CO₂ algılamasını sıcaklık ve nem ölçümüyle birleştiren cihaz geliştirilmesini ele alıyor. Cihazın ölçüm performansı ile işletmenin kaybını azaltma başarısı farklı sonuçlardır. Birincisi gösterildiğinde ikincisi kendiliğinden kanıtlanmış olmaz.",
+        "Güney Afrika'da ABC Hansen Africa'nın ürün sayfası, silo üst boşluğunda CO₂, sıcaklık ve bağıl nem izleyen ticari bir sistemi tanıtıyor. Bu bir satıcı kaynağıdır. Erken uyarı iddiası, bağımsız yerel deneme yerine kullanılmamalıdır. Beş bölgedeki örneklerin ortak dersi, cihazdan önce ölçümün yerini ve amacını tanımlamaktır.",
+        "Türkiye'de uygulanabilir mi?",
+        "Adana veya Tarsus'ta mevcut bir tahıl deposunda, yetkin bir teknik ekibin yürüteceği gözlemsel pilot düşünülebilir. Bu yerelde yapılmış bir çalışma değil, açık bir senaryodur. Ürün partisi, giriş nemi, sensör konumu, kalibrasyon tarihi ve havalandırma zamanları aynı kayıtta tutulmalıdır. İnternet kesildiğinde veri saklama, elektrik sürekliliği ve dışa aktarılabilir kayıt da önemlidir. Kurulum, tahıl tozu ve kapalı alan koşullarına uygun profesyonel mühendislik gerektirir.",
+        "İş gücü ve katma değer",
+        "Erken uyarı, sorumlu personelin hangi kaydı önce inceleyeceğini belirlemesine yardımcı olabilir. Buna karşılık yanlış alarmı değerlendirmek, sensör bakımını yapmak ve numune sonuçlarını eşleştirmek zaman ister. İzlenecek ölçüler; alarmın doğrulanma oranı, kontrol için harcanan süre, eksik veri ve kalite kaybıdır. Sadece alarm sayısının artması başarı değildir. Ürün serbest bırakma kararı, yetkili kalite prosedürleri ve gerekli analizlerle verilmelidir.",
+        "Yatırım ve resmî destek",
+        "Bir maliyet çalışması cihazın yanında kurulum, kalibrasyon, yazılım, bağlantı, bakım, eğitim ve laboratuvar doğrulamasını içermelidir. Yerel teklif ve ölçülmüş sonuç olmadan fiyat ya da geri ödeme süresi vermek anlamlı olmaz. Buradaki çerçeve yatırım tavsiyesi değil, teknoloji maliyetini anlamaya yönelik bir kontrol listesidir.",
+        "Tarım ve Orman Bakanlığının 2026 Kırsal Kalkınma Yatırım Programı tebliğinde (Tebliğ No: 2026/9; il müdürlüklerinin 6 Nisan 2026 duyurusu) çelik silo ve sensör tabanlı tarım yatırımları destek konuları arasında sayılıyor. Ancak 30 Haziran tarihli sonraki duyuru, ilgili başvuru süresinin 3 Temmuz 2026 saat 23.59'a uzatıldığını bildiriyor. O dönem kapandı. Yayın tarihinde (6 Aralık 2026) yapılan kontrolde bu pilot için açık ve uygun yeni çağrı doğrulanamadı; konu listesinde bulunmak tek başına gider uygunluğu değildir.",
+        "Pilot ve bilinçlendirme",
+        "Senaryoda mevcut kalite kontrolü korunur, yeni kayıtlar onun yanında değerlendirilir. Çiftçi parti bilgisini düzenli tutabilir; kooperatif ortak eğitim ve teknik hizmet organize edebilir. Üniversite, sensör uyarılarını bağımsız analizlerle karşılaştırabilir. Kamu için düşünülebilecek program yalnız cihaz alımını değil, kalibrasyonu, çalışan eğitimini ve anonim sonuç paylaşımını kapsayabilir. Bu öneri mevcut bir hibe değildir. Eğitimde ilk mesaj net olmalı: erken uyarı, kesin teşhis anlamına gelmez."
+      ],
+      "kaynaklar": [
+        {
+          "ad": "Kiaitsi ve arkadaşları, 2025, pilot silo araştırması",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12595400/"
+        },
+        {
+          "ad": "USDA ARS, Gonzales ve arkadaşları, 2009",
+          "url": "https://www.ars.usda.gov/research/publications/publication/?seqNo115=221383"
+        },
+        {
+          "ad": "Rodrigues ve arkadaşları, Scientific Reports, 2024",
+          "url": "https://www.nature.com/articles/s41598-024-56879-5"
+        },
+        {
+          "ad": "Liu ve arkadaşları, 2022, lazer tabanlı algılama",
+          "url": "https://www.aeeisp.com/nygcxb/en/article/doi/10.11975/j.issn.1002-6819.2022.20.028?viewType=citedby-info"
+        },
+        {
+          "ad": "ABC Hansen Africa, ticari ürün açıklaması",
+          "url": "https://abchansenafrica.co.za/wp/product/co2-sensor-prevision/"
+        },
+        {
+          "ad": "Kırsal Kalkınma Yatırım Programı duyurusu (Rize İl Tarım ve Orman Müdürlüğü sayfası), 6 Nisan 2026 destek konuları",
+          "url": "https://rize.tarimorman.gov.tr/Sayfalar/Detay.aspx?Liste=Duyuru&OgeId=339"
+        },
+        {
+          "ad": "Kırsal Kalkınma Yatırım Programı duyurusu (Rize İl Tarım ve Orman Müdürlüğü sayfası), 30 Haziran 2026 süre uzatımı",
+          "url": "https://rize.tarimorman.gov.tr/Duyuru/351/Acil-Duyuru"
+        }
+      ],
+      "seoBaslik": "Tahıl deposunda CO2 sensörü ne işe yarar"
+    },
+    {
+      "id": "2026-12-06-akilli-tarla-narenciyede-optik-ayirma",
+      "tur": "haber",
+      "tarih": "2026-12-06",
+      "yer": "Çukurova",
+      "etiket": "Akıllı Tarla",
+      "kategori": "teknoloji",
+      "baslik": "Portakalın kalitesini kamera seçebilir mi? Optik ayırmanın sınırları",
+      "ozet": "Optik ayırma, narenciye paketlemede dış kaliteyi sınıflandırıyor; iç kalite için farklı ölçüm ve doğrulama gerekiyor. Dünya örnekleri, Çukurova için altyapı ve gözlemsel pilot önerisi.",
+      "govde": [
+        "Bir portakalın kabuğu düzgün görünürken iç kalitesi farklı olabilir. Paketleme hattındaki kamera, bu farkların yalnız bir bölümünü görebilir. Çukurova'da optik ayırmayı değerlendirirken temel soru, makinenin kaç meyve geçirdiği kadar hangi hatayı yakaladığı ve hangi sağlam meyveyi yanlış ayırdığı olmalı. Aynı kasadan çıkan ürünün farklı pazarlara yönlendirilmesi, üreticiye açıklanabilir bir kalite kaydı da gerektirir.",
+        "Kamera neyi görüyor?",
+        "Optik ayırma sistemleri görüntü ve ölçüm verileriyle meyveleri belirlenen sınıflara yönlendirir. Boyut, renk ve yüzey kusuru değerlendirmesi ile iç kalite tahmini aynı işlem değildir. Yakın kızılötesi ölçüm, meyvenin ışıkla etkileşiminden bazı özellikleri tahmin eder. Bu tahminler uygun referans ölçümleriyle sınanmalıdır; sıradan bir renkli kamera bütün iç kusurları veya kimyasal kalıntıları göstermez.",
+        "Araştırma ile ticari iddiayı ayırmak",
+        "USDA ARS'nin yayımladığı Kim ve arkadaşlarının 2024 araştırma özetinde, tek narenciye çeşidinden 324 meyve inceleniyor. Görüntü sonuçları, meyve suyunda refraktometreyle ölçülen çözünür kuru madde değerleriyle karşılaştırılıyor. Araştırmacılar daha fazla çeşit ve hat üzerinde çalışan sistem için çalışma gereğini belirtiyor. Bu nedenle deney başarısı, Çukurova'nın bütün portakal ve mandalina çeşitlerinde doğrulanmış ticari başarı anlamına gelmiyor.",
+        "Dünyadan uygulamalar",
+        "Avrupa'da Aweta'nın İspanya proje kaydı, Rollerstar hattında UltraVision ve Inscan teknolojilerini gösteriyor. Kuzey Amerika'da TOMRA'nın California açıklaması, Visalia'da gösterim, eğitim ve yedek parça hizmetini anlatıyor. Buradaki ders yalnız cihaz değil, onu çalışır tutacak hizmet düzeni.",
+        "Güney Amerika'da Peru'daki Agricola Cerro Prieto, Asya'da Çin'in Hunan bölgesindeki Xiangjia Juyou, TOMRA'nın narenciye ayırma örnekleri arasında. Güney Afrika'daki Laeveld Sitrus için GREEFA boyut, ağırlık, renk ve dış kalite ölçümünü listeliyor. Bunlar üretici şirketlerin kendi uygulama kayıtlarıdır; bağımsız karşılaştırmalı verimlilik deneyleri değildir. Ülkeler arasında tek bir tasarruf yüzdesi çıkarmak doğru olmaz.",
+        "Türkiye'de uygulanabilir mi?",
+        "Türkiye'de kullanım örneği de var: TOMRA, Özler Tarım'ı müşterileri arasında anlatıyor. Ancak başka bir tesisin sonucu, küçük bir paketleme işletmesinin aynı sonucu alacağını göstermez. Mevcut hattın meyveyi düzenli beslemesi, aydınlatmanın kararlı olması, kamera temizliği, parti takibi ve yerel teknik hizmet birlikte değerlendirilmelidir.",
+        "Çukurova için çeşit, bahçe, hasat günü ve alıcı kalite sınıfı eşleştirilmiş kayıt gerekir. Sistemin neden ayırdığı anlaşılmalı, kalite sorumlusu kararı inceleyebilmelidir. Yazılımın veriyi dışa aktarabilmesi, internet kesintisinde kayıt tutabilmesi ve üreticiye ait parti bilgisini koruması da altyapının parçasıdır. Makine kurulumu ve hat değişiklikleri yetkin teknik ekiplerin işidir.",
+        "İş gücü ve katma değer",
+        "Otomasyon tekrarlanan gözle kontrolün bir bölümünü azaltabilir; buna karşılık örnek denetimi, bakım ve veri yorumlama işi doğurur. Çalışan eğitimini dışarıda bırakan değerlendirme eksik kalır. Kozmetik kusurlu fakat uygun başka bir pazarda değerlendirilebilecek meyvenin gereksiz kayba gitmemesi önemlidir. Bunun için ayırma gerekçesi ve ürünün sonraki kullanım yolu ayrı kaydedilmelidir.",
+        "Yatırım ve güncel destek",
+        "Maliyet çerçevesi yalnız kamera bedelinden oluşmaz. Hat uyarlaması, ölçüm modülleri, yazılım, bakım, enerji, eğitim ve referans analizleri birlikte hesaplanır. Yerel teklif ve sezonluk iş hacmi olmadan fiyat veya geri ödeme süresi vermek yanıltıcı olur. Bu, teknoloji maliyetini anlamaya yönelik bir çerçevedir.",
+        "TKDK'nın 103-5 belge sayfasında paketleme için uygun harcama listesi bulunuyor. Buna rağmen belirli bir optik cihazın, yazılımın ve işletmenin uygunluğu güncel çağrı belgeleriyle ayrıca doğrulanmalıdır. Ekim 2026'da açıklanan IPARD sonuçları yeni başvuru ilanı değildir. Kırsal Kalkınma Yatırım Programı'nın duyurulan 2026 başvuru süresi ise 3 Temmuz'da bitti. Yayın tarihinde (6 Aralık 2026) yapılan kontrolde bu pilot için açık ve uygun çağrı doğrulanamadı.",
+        "Pilot ve bilinçlendirme",
+        "Tarsus veya Adana'daki mevcut bir tesiste, üniversiteyle birlikte yürütülecek gözlemsel pilot düşünülebilir. Bu bir proje önerisidir, yapılmış çalışma değildir. Aynı partinin makine sınıfı ile bağımsız kalite değerlendirmesi karşılaştırılır; yanlış kabul, yanlış ret, yeniden ayırma süresi ve meyve zedelenmesi izlenir. Çiftçi parti kayıtlarını paylaşabilir; kooperatif ortak gösterim ve eğitim düzenleyebilir. Kamu için önerilen destek modeli cihaz yanında bağımsız doğrulama, çalışan eğitimi ve anonim sonuç paylaşımını kapsamalıdır. Bu öneri mevcut bir hibe programı değildir."
+      ],
+      "kaynaklar": [
+        {
+          "ad": "USDA ARS, Kim ve arkadaşları, 2024 araştırma özeti",
+          "url": "https://www.ars.usda.gov/research/publications/publication/?seqNo115=410795"
+        },
+        {
+          "ad": "Aweta, İspanya narenciye projesi (üretici kaynağı)",
+          "url": "https://www.aweta.com/projects/citrus-sorting-and-packing/"
+        },
+        {
+          "ad": "TOMRA, California hizmet ve eğitim örneği (2022)",
+          "url": "https://www.tomra.com/food/media-center/news/2022/tomra-food-appoints-new-sales-manager-for-citrus"
+        },
+        {
+          "ad": "TOMRA, Peru, Çin ve Türkiye uygulamaları (2023, üretici kaynağı)",
+          "url": "https://www.tomra.com/en-gb/food/media-center/news/2023/how-citrus-packhouses-can-improve-profitability"
+        },
+        {
+          "ad": "GREEFA, Laeveld Sitrus (üretici kaynağı)",
+          "url": "https://www.greefa.com/project/laeveld-sitrus-south-africa/"
+        },
+        {
+          "ad": "TKDK, 103-5 başvuru belgeleri",
+          "url": "https://tkdk.gov.tr/ProjeIslemleri/BasvuruPaketiHazirlamaDokumanlari/13"
+        },
+        {
+          "ad": "TKDK, 17 Ekim 2026 sonuç duyurusu",
+          "url": "https://www.tkdk.gov.tr/Haber/ipard-iii-programi-11-basvuru-sonuclari-aciklandi-13198"
+        },
+        {
+          "ad": "Kırsal Kalkınma Yatırım Programı duyurusu (Rize İl Tarım ve Orman Müdürlüğü sayfası), 30 Haziran 2026 süre duyurusu",
+          "url": "https://rize.tarimorman.gov.tr/Duyuru/351/Acil-Duyuru"
+        }
+      ],
+      "seoBaslik": "Narenciyede optik ayırma nasıl çalışır"
+    },
+    {
+      "id": "2026-12-06-akilli-tarla-kamerali-zararli-tuzaklari",
+      "tur": "haber",
+      "tarih": "2026-12-06",
+      "yer": "Çukurova",
+      "etiket": "Akıllı Tarla",
+      "kategori": "teknoloji",
+      "baslik": "Tuzak telefona görüntü gönderiyor: peki böceği doğru sayıyor mu?",
+      "ozet": "Kameralı zararlı tuzakları gözlemi hızlandırabilir; görüntü, otomatik sayım ve mücadele kararı ayrı değerlendirilmelidir. Dünya örnekleri ve Çukurova için doğrulama pilotu.",
+      "govde": [
+        "Tarladaki tuzağın fotoğrafı telefona geldiğinde üretici ne öğrenir? Öncelikle belirli bir noktada, belirli zamanda yakalanan böcekleri görür. Kameralı tuzaklar bu kaydı daha düzenli toplamayı amaçlıyor. Fakat bir görüntünün ulaşması, türün doğru tanındığı veya bahçenin tamamındaki zararın ölçüldüğü anlamına gelmiyor. Çukurova için yararlı başlangıç, cihazın verdiği sayıyı uzman kontrolüyle karşılaştırmak.",
+        "Fotoğraf, sayım ve karar farklı işler",
+        "Bir sistem yalnız görüntü gönderebilir; başka bir sistem böcekleri yazılımla sınıflandırıp sayabilir. Tahmin modeli eklenmiş ürünler ise sonraki döneme ilişkin öngörü de sunabilir. Bunlar ayrı doğrulama gerektirir. Hedef dışı böcekler, üst üste gelen bireyler veya kirlenmiş görüntü, sayımı etkileyebilir. Tuzaktaki hareketlilik ile üründeki zarar da aynı gösterge değildir.",
+        "Avrupa ve Kuzey Amerika ne gösteriyor?",
+        "Avrupa Komisyonunun CORDIS sistemindeki Trapview proje raporu, otomatik görüntü tanıma ve tuzak ağını birlikte ele alıyor. Raporda karışık böcek topluluklarında yanlış tanımayı azaltmanın geliştirme konusu olduğu belirtiliyor. Bu, proje yürütücüsünün raporudur; her ürün için bağımsız başarı belgesi sayılmamalı.",
+        "ABD Tarımsal Araştırma Servisinin 2026 tarihli çalışma özetinde, depolanmış ürün ortamındaki güveler için kameralı yapışkan tuzak ve görüntü sınıflandırması inceleniyor. Sonuçlar bu çalışma düzenine ait. Depodaki görüntülerle geliştirilen modelin narenciye bahçesinde aynı başarıyı sağlayacağı varsayılamaz. Kullanılacak tür ve ortamın ayrıca sınanması gerekir.",
+        "Diğer bölgelerden dersler",
+        "Brezilya'da Embrapa'nın Semear Digital yayını, Alto Alegre'deki şeker kamışı alanında denenmiş dijital tuzağı anlatıyor. Fotoğraf ve otomatik sayım birlikte kullanılmış; ticari ölçekte doğrulama ve başka ürünlerde deneme ihtiyacı açıkça belirtilmiş. Bu örnek, prototipin çalışmasıyla yaygın uygulamanın kanıtlanması arasındaki farkı gösteriyor.",
+        "Japonya'nın NARO kurumu, kamera ile feromon tuzağını birleştirerek yakalanan böcek görüntülerini günlük ileten bir teknoloji geliştirdiğini bildiriyor. Böyle bir düzen, gözlem aralığını kısaltabilir. Ancak uzaktan görüntü erişimi ile yapay zekânın tür tanıma başarısı aynı sonuç olarak anlatılmamalı.",
+        "Güney Afrika için AGRI-AI proje sayfası, AutoTrap saha uygulamaları arasında bu ülkeyi de sayıyor. Sayfada yerel karşılaştırmalı sonuç tablosu bulunmadığından yalnız proje beyanı düzeyinde ele alıyoruz. Türkiye'de ise İtmeç ve Zorlu'nun 2025 makalesi Mersin, Konya ve Manisa bahçelerinde kameralı tuzak kullanımını inceliyor. Bölgesel gözlem, bütün Çukurova için doğruluk garantisi değildir.",
+        "Türkiye'de uygulanabilir mi?",
+        "Narenciye veya tarla ürünlerinde önce izlenecek tür, gözlem amacı ve kayıt düzeni belirlenmeli. Tuzak seçimi ve yerleşimi ilgili uzmanların sorumluluğunda olmalı. Elektrik sürekliliği, bağlantı kapsaması, görüntünün tarih bilgisi ve kesintide yerel kayıt, sistemin temel ihtiyaçlarıdır. Üretici, eski görüntünün yeniymiş gibi gösterilmediğini anlayabilmeli.",
+        "Bağlantı kesildiğinde sıfır böcek yazmak yerine eksik veri uyarısı gerekir. Modelin tanıyamadığı görüntüler uzman incelemesine ayrılmalı. Yerel türlerle hazırlanmış doğrulama örnekleri ve yazılım sürüm kaydı, sonradan yapılan değerlendirmeyi anlaşılır kılar. Bu izleme aracı, bitki koruma uzmanının saha değerlendirmesinin veya mevzuata uygun uygulama kararının yerine geçmez.",
+        "İş gücü ve katma değer",
+        "Uzaktan izleme, yalnız sayım amacıyla yapılan bazı yolculukları azaltabilir. Buna karşılık temizlik, sarf malzemesi, cihaz bakımı ve şüpheli görüntü incelemesi devam eder. Toplam zaman hesabında bu işler de yer almalı. Kooperatifin ortak izleme hizmeti, tek işletmenin cihaz sahipliğinden farklı bir organizasyon modeli olabilir; başarısı yerel kayıtlarla ölçülmelidir.",
+        "Yatırım ve resmî destek",
+        "Maliyet dosyasında cihazın yanında bağlantı, yazılım, sarf, bakım, eğitim ve uzman doğrulaması bulunmalı. Güncel yerel teklif olmadan cihaz fiyatı veya geri ödeme süresi vermiyoruz. Bu çerçeve, teknolojinin toplam maliyetini anlamak içindir.",
+        "Tarım ve Orman Bakanlığının 2026 Kırsal Kalkınma Yatırım Programı tebliği (Tebliğ No: 2026/9; il müdürlüklerinin 6 Nisan 2026 duyurusu) dijitalleşme, sensör ve görüntü işleme yatırımlarını destek konuları arasında sayıyor. Sonraki resmî duyuru, ilgili başvuru süresini 3 Temmuz 2026 olarak belirliyor. O dönem kapandı. Yayın tarihinde (6 Aralık 2026) yapılan kontrolde bu pilot için açık ve uygun yeni çağrı doğrulanamadı; konu başlığına girmek, belirli cihazın destekleneceğini kanıtlamaz.",
+        "Pilot ve bilinçlendirme",
+        "Çukurova'da önerilen gözlemsel pilotta aynı görüntüler yazılım ve bağımsız uzman tarafından değerlendirilir. Sayım farkı, kaçırılan hedef böcek, yanlış tanıma, veri kesintisi ve bakım süresi kaydedilir. Çiftçi düzenli kayıt tutabilir; kooperatif ortak eğitim sağlayabilir. Kamu için önerilen program, cihaz alımıyla birlikte bağımsız doğrulamayı ve çalışan eğitimini kapsamalı. Bu bir program önerisidir, mevcut hibe değildir. Eğitimde ana mesaj açık olmalı: tuzak sayımı, tek başına ilaçlama talimatı değildir."
+      ],
+      "kaynaklar": [
+        {
+          "ad": "CORDIS, Trapview proje yürütücüsü raporu",
+          "url": "https://cordis.europa.eu/project/id/733979/reporting"
+        },
+        {
+          "ad": "USDA ARS, Serfa Juan ve arkadaşları, 2026",
+          "url": "https://www.ars.usda.gov/research/publications/publication/?seqNo115=423364"
+        },
+        {
+          "ad": "Embrapa Semear Digital, Alto Alegre denemesi, 26 Eylül 2025",
+          "url": "https://www.semear-digital.cnptia.embrapa.br/noticia/09/2025/armadilha-digital-com-inteligencia-artificial-monitora-praga-da-cana-em-alto-alegre/"
+        },
+        {
+          "ad": "NARO, uzaktan tuzak izleme, 5 Eylül 2023",
+          "url": "https://www.naro.go.jp/english/topics/laboratory/warc/160989.html"
+        },
+        {
+          "ad": "AGRI-AI, AutoTrap proje beyanı",
+          "url": "https://www.ai-volcani-agri.net/our-projects/fruit-flies-detection"
+        },
+        {
+          "ad": "İtmeç ve Zorlu, Türkiye bahçe araştırması, 2025",
+          "url": "https://dergipark.org.tr/en/pub/jaefs/article/1815207"
+        },
+        {
+          "ad": "Kırsal Kalkınma Yatırım Programı duyurusu (Rize İl Tarım ve Orman Müdürlüğü sayfası), destek konu başlıkları, 6 Nisan 2026",
+          "url": "https://rize.tarimorman.gov.tr/Sayfalar/Detay.aspx?Liste=Duyuru&OgeId=339"
+        },
+        {
+          "ad": "Kırsal Kalkınma Yatırım Programı duyurusu (Rize İl Tarım ve Orman Müdürlüğü sayfası), süre uzatımı, 30 Haziran 2026",
+          "url": "https://rize.tarimorman.gov.tr/Duyuru/351/Acil-Duyuru"
+        }
+      ],
+      "seoBaslik": "Kameralı feromon tuzağı nasıl çalışır"
+    },
+    {
+      "id": "2026-12-06-akilli-tarla-toprak-iletkenlik-haritasi",
+      "tur": "haber",
+      "tarih": "2026-12-06",
+      "yer": "Çukurova",
+      "etiket": "Akıllı Tarla",
+      "kategori": "teknoloji",
+      "baslik": "Toprak haritasındaki yüksek değer tuz mu, nem mi?",
+      "ozet": "Elektriksel iletkenlik haritası tarla içindeki farkları gösterebilir; nedenini anlamak için toprak analizi gerekir. Dünya araştırmaları ve Çukurova için doğrulama pilotu.",
+      "govde": [
+        "Tarlanın renkli haritasında bir bölge yüksek değer gösteriyor. Bu, orada kesinlikle tuz biriktiği anlamına mı gelir? Görünür elektriksel iletkenlik ölçümü, toprağın farklı bölgelerini karşılaştırmaya yardımcı olur; fakat tek başına nedenini söylemez. Çukurova'da bu teknolojinin değeri, haritayı toprak analiziyle birleştirerek hangi bölgenin daha ayrıntılı inceleneceğini göstermesinde.",
+        "Sensör neyi ölçüyor?",
+        "Toprak çalışmalarında ECa kısaltmasıyla gösterilen görünür elektriksel iletkenlik; tuzların yanında nem, kil içeriği ve sıcaklık gibi özelliklerden etkilenir. Laboratuvarda doygunluk çamuru ekstraktında ölçülen ECe ise farklı bir ölçümdür. İki değerin adında iletkenlik geçmesi, bunların doğrudan birbirinin yerine kullanılabileceği anlamına gelmez.",
+        "ABD Tarımsal Araştırma Servisinin Corwin tarafından hazırlanan yöntem özetinde, konumu bilinen iletkenlik ölçümleri toprak örneklemesini yönlendirmek için kullanılıyor. Bu yaklaşımın mantığı, bütün noktaların aynı olduğunu varsaymak yerine farklılıkları belirleyip numunelerle açıklamak. Harita, laboratuvara giden soruyu daha iyi kuruyor.",
+        "Avrupa ve Asya örnekleri",
+        "Portekiz'in Lezíria de Vila Franca bölgesindeki araştırmada elektromanyetik taramalar ile toprak örneklemesi zaman içinde tekrarlandı. Araştırmacılar sensör verisinden tuzluluk tahmini üretirken yerel kalibrasyon ilişkisini sınadı. Çalışma, tek seferlik renkli görüntüden daha fazlasına ihtiyaç olduğunu gösteriyor: ölçüm koşulları ve tahmin hatası birlikte bilinmeli.",
+        "Hindistan'ın Haryana eyaletindeki Nain araştırma çiftliğinde de elektromanyetik ölçüm, numune noktalarının seçimiyle birleştirildi. Farklı derinliklerden alınan toprak örnekleriyle tuzluluk haritaları geliştirildi. Bu örneklerde ölçüm cihazı laboratuvarı ortadan kaldırmıyor; laboratuvar sonucunun tarla içindeki dağılımını anlamaya yardımcı oluyor.",
+        "Güney Amerika ve Güney Afrika'dan uyarı",
+        "Brezilya'da Embrapa'nın elektriksel iletkenlik çalışması, ölçümün çok sayıda toprak özelliğinin birleşiminden etkilendiğini vurguluyor. Dolayısıyla yüksek değer, her yerde aynı yönetim sorununu temsil etmiyor. Verimle ilişki de her koşulda aynı güçte bulunmayabiliyor.",
+        "Güney Afrika'nın Vaalharts sulama alanındaki araştırmada iletkenlik değişimlerinin önemli açıklayıcısı toprak su içeriğiydi. Bu sonuç, haritadaki yüksek değeri doğrudan tuzluluk diye adlandırmanın sakıncasını gösteriyor. Sulama sonrasındaki ölçüm ile daha kuru dönemdeki ölçüm, nem koşulları bilinmeden karşılaştırılmamalı.",
+        "Türkiye'de uygulanabilir mi?",
+        "Çetin ve çalışma arkadaşlarının Çukurova araştırması, elektromanyetik sensör ve konum bilgisinin toprak örnekleriyle ilişkilendirilerek tuzluluk haritasına dönüştürülebildiğini gösteriyor. İncelenen alanın su ve toprak koşulları kendine özgü. Sonuç bütün bölgeye taşınamaz; aynı cihazın başka parselde kullanılması yeni doğrulamayı gerektirir.",
+        "Yerel uygulamada toprak uzmanı, ölçümün amacını ve örnekleme planını belirlemeli. Cihaz ayarı, konum doğruluğu, ölçüm günü, sulama geçmişi, nem durumu ve örnek derinliği birlikte kaydedilmeli. Laboratuvar raporunda yöntem ve birim açık olmalı. Metal altyapı gibi ölçümü etkileyebilecek koşullar teknik ekip tarafından değerlendirilmelidir.",
+        "İş gücü ve katma değer",
+        "Sensör, tarla içindeki değişimi daha sık noktada gösterebilir. Ancak veri temizleme, örnek alma, laboratuvar ve yorumlama zamanı devam eder. Kazanç yalnız daha az numune olarak tanımlanmamalı; yanlış bir genellemeyi önlemek de değerlidir. Kooperatifin ortak ölçüm ve uzmanlık hizmeti, küçük işletmeler için araştırılabilecek bir organizasyon biçimidir.",
+        "Yatırım ve güncel destek",
+        "Maliyet dosyası sensör, konumlama, ölçüm hizmeti, numune ve analiz, yazılım, uzman yorumlaması ve tekrar ölçümünü kapsamalı. Güncel yerel teklif olmadığı için cihaz fiyatı veya geri ödeme süresi vermiyoruz. Bu, teknolojinin maliyet bileşenlerini anlamaya yönelik bir çerçevedir.",
+        "Tarım ve Orman Bakanlığının 2026 Kırsal Kalkınma Yatırım Programı tebliğinde (Tebliğ No: 2026/9; il müdürlüklerinin 6 Nisan 2026 duyurusu) sensör ve dijital tarım yatırımları destek başlıkları arasında bulunuyor. Ancak sonraki resmî duyuru, ilgili başvuru süresinin 3 Temmuz 2026'da bittiğini gösteriyor. Yayın tarihinde (6 Aralık 2026) yapılan kontrolde bu pilot için açık ve uygun yeni çağrı doğrulanamadı. Genel bir başlığın bulunması, belirli cihazın veya analiz giderinin destekleneceğini kanıtlamaz.",
+        "Pilot ve bilinçlendirme",
+        "Önerilen Çukurova pilotunda bir gönüllü parselin sensör haritası çıkarılır; farklı değerleri temsil eden yerler uzman planıyla örneklenir. Tahmin ilişkisini kuran numuneler ile doğrulama numuneleri ayrılır. Rapor, ölçülmüş değerle tahmin edilmiş değeri farklı gösterir; belirsiz alanları saklamaz.",
+        "Çiftçi sulama ve parsel kayıtlarını sağlayabilir; kooperatif ortak eğitim düzenleyebilir. Kamu için önerilen destek modeli, cihazla birlikte bağımsız analiz ve yerel uzman yetiştirmeyi kapsamalı. Bu mevcut bir hibe değil, program önerisidir. Eğitimde temel mesaj şu olmalı: yüksek iletkenlik, tek başına tuzluluk teşhisi veya gübreleme talimatı değildir."
+      ],
+      "kaynaklar": [
+        {
+          "ad": "USDA ARS, Corwin yöntem özeti",
+          "url": "https://www.ars.usda.gov/research/publications/publication/?seqNo115=176282"
+        },
+        {
+          "ad": "Portekiz, SOIL 2020, zaman içinde iletkenlik görüntüleme",
+          "url": "https://soil.copernicus.org/articles/6/499/2020/"
+        },
+        {
+          "ad": "Embrapa, görünür elektriksel iletkenlik",
+          "url": "https://www.alice.cnptia.embrapa.br/alice/handle/doc/1003692"
+        },
+        {
+          "ad": "Güney Afrika, Vaalharts araştırması, Water 2023",
+          "url": "https://www.mdpi.com/2073-4441/15/10/1911"
+        },
+        {
+          "ad": "Hindistan, Nain araştırması, Soil Use and Management",
+          "url": "https://doi.org/10.1111/sum.12468"
+        },
+        {
+          "ad": "Çetin ve arkadaşları, Çukurova araştırması, CGIAR kaydı",
+          "url": "https://repo.mel.cgiar.org/items/565aac1e-cbdc-4681-9b1f-1e4be17e5786"
+        },
+        {
+          "ad": "Kırsal Kalkınma Yatırım Programı duyurusu (Rize İl Tarım ve Orman Müdürlüğü sayfası), 6 Nisan 2026 konu duyurusu",
+          "url": "https://rize.tarimorman.gov.tr/Sayfalar/Detay.aspx?Liste=Duyuru&OgeId=339"
+        },
+        {
+          "ad": "Kırsal Kalkınma Yatırım Programı duyurusu (Rize İl Tarım ve Orman Müdürlüğü sayfası), 30 Haziran 2026 süre duyurusu",
+          "url": "https://rize.tarimorman.gov.tr/Duyuru/351/Acil-Duyuru"
+        }
+      ],
+      "seoBaslik": "Toprak EC haritası nedir, nasıl okunur"
+    },
+    {
+      "id": "2026-12-06-akilli-tarla-bahcede-don-uyarisi",
+      "tur": "haber",
+      "tarih": "2026-12-06",
+      "yer": "Çukurova",
+      "etiket": "Akıllı Tarla",
+      "kategori": "teknoloji",
+      "baslik": "Telefona don uyarısı geldi: bahçenin hangi noktası ölçüldü?",
+      "ozet": "Don uyarısında bölgesel tahmin, bahçe ölçümü ve bitkinin gelişme dönemi birlikte değerlendirilmeli. Dünya örnekleri ve Çukurova için doğrulama pilotu.",
+      "govde": [
+        "Telefondaki hava tahmini ile bahçenin en alçak köşesindeki sıcaklık aynı olmayabilir. Don uyarısının değeri, yalnız bildirim göndermesinde değil, hangi noktayı ve hangi bitki koşulunu temsil ettiğinin bilinmesinde. Çukurova'da narenciye için düşünülecek bir erken uyarı sistemi, bölgesel tahmini yerel ölçümle tamamlayabilir. Ancak alarm, ürünün mutlaka zarar gördüğünü veya korunacağını tek başına göstermez.",
+        "Tahmin, ölçüm ve zarar farklı şeyler",
+        "Meteoroloji Genel Müdürlüğü beş günlük zirai don risk haritaları sunuyor; haritalardaki sıcaklık referansı iki metre yüksekliği. Zirai Don Uyarı Sistemi ise istasyon, bitki ve gelişme safhası seçimine yer veriyor. Bu ayrım önemli: genel hava sıcaklığı ile belirli bir bitki dokusunun maruz kaldığı koşul aynı bilgi değildir.",
+        "ABD'de Rutgers Üniversitesinin bahçe yayımı, yakın hava istasyonunun her parseli temsil etmeyebileceğini açıklıyor. Eğimi olan bahçelerde farklı noktaların izlenmesi, sıcaklığın düşüşüyle birlikte nem ve rüzgârın değerlendirilmesi üzerinde duruyor. Buradan alınacak ders belirli bir cihazı satın almak değil, ölçümün nerede yapıldığını sorgulamak.",
+        "Dünya örnekleri ne gösteriyor?",
+        "Avrupa'da INRAE'nin katıldığı LIFE FROSTDEFEND projesi, meteorolojik ve bitkinin gelişimine ilişkin göstergeleri bir uyarı aracında birleştirmeyi hedefliyor. Kurumun proje sayfası bir geliştirme hedefi anlatıyor; bunu her bahçede doğrulanmış başarı veya kayıp azaltma yüzdesi olarak okuyamayız.",
+        "Şili'nin AGROMET ağı, don izleme ve uyarı hizmetini üreticiye ulaştıran bir örnek. Kurumun sistem tanıtımında cep telefonuna veya e-postaya bildirim yer alıyor. Buradaki aktarılabilir fikir, gözlem ağı ile bildirim kanalının birlikte kurulması. Şili'deki istasyon verisi, Çukurova bahçesinin ölçümü yerine kullanılamaz.",
+        "Japonya'da Saitama ve NARO'nun 23 Mart 2026 duyurusu, çay bahçesine özgü minimum sıcaklık tahmininin LINE uygulamasından görülmesini anlatıyor. İlk uygulama Saitama'daki çay üreticileriyle sınırlı. Çay için geliştirilen modelin narenciyede aynı doğrulukla çalışacağı varsayılamaz; yerel ürün ve arazi koşullarıyla sınanması gerekir.",
+        "Güney Afrika Tarım Bakanlığının Temmuz 2025 değerlendirmesi, günlük aşırı hava uyarılarının izlenmesini ve üreticiler arasında bilgi paylaşımını vurguluyor. Bu, sensör doğruluğunu kanıtlayan bir deney değil; uyarının insanlar arasında nasıl dolaşacağına ilişkin kurumsal bir örnek. Teknoloji kadar sorumluluk ve iletişim düzeni de gerekli.",
+        "Türkiye'de uygulanabilir mi?",
+        "Çukurova için düşünülebilecek modelde MGM bilgisi, bahçedeki kayıt cihazları ve uzman değerlendirmesi aynı ekranda ayrı başlıklarla gösterilir. Ölçümün zamanı, konumu, yüksekliği ve cihaz durumu görünür kalır. Güncel veri gelmediğinde eski sıcaklık yeniymiş gibi sunulmaz; bağlantı kesintisi ayrıca bildirilir.",
+        "Teknik ekip sensörlerin karşılaştırmasını, uygun koruyucu yerleşimini, güç kaynağını ve haberleşmesini planlamalı. İnternet yokken yerel kayıt sürebilmeli; bağlantı geldiğinde zaman damgaları korunmalı. Bitki türü, çeşit ve gelişme dönemi kaydedilmeli. Alarm eşikleri yerel uzman tarafından değerlendirilmeli; bütün bahçelere tek sayı kopyalanmamalı.",
+        "İş gücü ve katma değer",
+        "Uzaktan izleme, ölçümleri görmek için yapılan bazı kontrol turlarını azaltabilir. Bunun karşılığında cihaz bakımı, veri kontrolü ve uyarıya cevap verecek görevli gerekir. Bildirim sayısı başarı ölçüsü değildir. Yanlış alarm, geç gelen mesaj ve hiç ulaşmayan bildirim ayrı izlenmeli; gerçekleşmiş tasarruf ölçülmeden kazanç yüzdesi verilmemeli.",
+        "Yatırım ve destek çerçevesi",
+        "Maliyet dosyasında sensör, kayıt ünitesi, haberleşme, güç, kurulum, kalibrasyon, bakım, yazılım ve eğitim ayrı gösterilmeli. Güncel yerel teklif bulunmadığından fiyat veya geri ödeme süresi vermiyoruz. Ortak hizmet modeli değerlendirilirken üyelerin veri erişimi ve bakım sorumluluğu da yazılı olmalı.",
+        "Tarım ve Orman Bakanlığının 2026 Kırsal Kalkınma Yatırım Programı tebliğinde (Tebliğ No: 2026/9; il müdürlüklerinin 6 Nisan 2026 duyurusu) dijital tarım ve sensörler destek başlıklarında bulunuyor. Ancak ilgili dönemin başvuru süresi, 30 Haziran duyurusuyla 3 Temmuz 2026'ya uzatılmıştı. Yayın tarihinde (6 Aralık 2026) yapılan kontrolde bu pilot için açık ve uygun yeni çağrı doğrulanamadı. Genel destek başlığı, belirli don sensörünün otomatik olarak uygun olduğu anlamına gelmez.",
+        "Pilot ve bilinçlendirme",
+        "Örnek pilot, gönüllü bir narenciye bahçesinde farklı konumları bir kış boyunca gözlemleyebilir. Bu bir uygulama önerisidir, yapılmış deney değildir. Önce yan yana cihaz karşılaştırması, ardından parsel içi ölçüm yapılır. Uyarının üretildiği ve ulaştığı saatler kaydedilir; olay olmayan geceler de değerlendirmeye katılır.",
+        "Çiftçi gelişme dönemi ve gözlem kayıtlarını paylaşabilir; kooperatif sorumlu kişileri ve iletişim zincirini belirleyebilir. Kamu için önerilen program cihazla birlikte kalibrasyon, bağımsız değerlendirme ve uygulamalı eğitim içermeli. Mevcut hibe olarak sunulmayan bu modelde temel mesaj açık: sensör uyarır, uzman değerlendirir; alarm kendi başına donu önlemez."
+      ],
+      "kaynaklar": [
+        {
+          "ad": "MGM, Zirai Don Risk Haritaları",
+          "url": "https://www.mgm.gov.tr/tarim/zirai-don-uyari-sistemi-harita.aspx?s=harita"
+        },
+        {
+          "ad": "MGM, Zirai Don Uyarı Sistemi",
+          "url": "https://zdus.mgm.gov.tr/"
+        },
+        {
+          "ad": "Rutgers, bahçede don izleme ve korunma yayımı",
+          "url": "https://extension.rutgers.edu/e363"
+        },
+        {
+          "ad": "INRAE, LIFE FROSTDEFEND proje tanıtımı",
+          "url": "https://eng-piaf.clermont.hub.inrae.fr/research/research-projects/frost-defend"
+        },
+        {
+          "ad": "AGROMET, yeni izleme ve uyarı sistemi",
+          "url": "https://www.agromet.cl/nuevo-sistema-de-monitoreo-y-alertas-agromet"
+        },
+        {
+          "ad": "Saitama ve NARO, 23 Mart 2026",
+          "url": "https://www.pref.saitama.lg.jp/b0914/news/page/news2026032301.html"
+        },
+        {
+          "ad": "Güney Afrika Tarım Bakanlığı, Temmuz 2025 değerlendirmesi",
+          "url": "https://www.nda.gov.za/images/Quick%20Links/weather-advisory/11ad24-for-july-2025.pdf"
+        },
+        {
+          "ad": "Kırsal Kalkınma Yatırım Programı duyurusu (Rize İl Tarım ve Orman Müdürlüğü sayfası), 6 Nisan 2026 destek kapsamı",
+          "url": "https://rize.tarimorman.gov.tr/Sayfalar/Detay.aspx?Liste=Duyuru&OgeId=339"
+        },
+        {
+          "ad": "Kırsal Kalkınma Yatırım Programı duyurusu (Rize İl Tarım ve Orman Müdürlüğü sayfası), 30 Haziran 2026 son tarih",
+          "url": "https://rize.tarimorman.gov.tr/Duyuru/351/Acil-Duyuru"
+        }
+      ],
+      "seoBaslik": "MGM zirai don uyarısı nasıl okunur"
+    },
+    {
       "id": "2026-12-06-taklit-tagsis-listesi-adana-peynir-mersin-kavurma",
       "tur": "haber",
       "tarih": "2026-12-06",
