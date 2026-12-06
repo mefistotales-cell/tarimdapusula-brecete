@@ -12,3 +12,9 @@ command = "node araclar/gorsel-yukle.mjs && node paketle.mjs"
 [[kv_namespaces]]
 binding = "GORSEL"
 id = "d649004bee034322b82287ce15b66335"
+
+# Yazıların veritabanı kopyası (D1). Bu blok silinirse deploy bağlantıyı kaldırır.
+[[d1_databases]]
+binding = "DB"
+database_name = "cukurovadefteri-db"
+database_id = "e73f990f-5240-462f-a561-0d65dc323986"
