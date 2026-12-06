@@ -23,7 +23,7 @@ Yazı bağlantısı biçimi: `https://www.cukurovadefteri.com/yazi/<id>.html` (e
    ```
    Fiyatlar: `haller.html`/`borsa.html` kartlarını resmî bültenden güncelle, ardından `python3 -I yayin/araclar/fiyat_guncelle.py yayin/site <mersin-hal.json>` ürün sayfalarını (`borsa/*.html`) kartlardan yeniler. Ulaşılamayan kaynakta eski veriyi tarihiyle bırak; tahmini fiyat yazma.
 4. **Kaydet:** `git add yayin/site && git commit -m "<Türkçe açıklama>"` ve `git push origin HEAD:main`. Reddedilirse `git fetch origin main && git rebase origin/main`. `icerik.json` çakışırsa iki tarafın yazılarının hepsini koruyarak birleştir (hiçbir yazı silinmez), 3. adımı yeniden çalıştır, yeniden push et. Push olmadan yayımlama: bir sonraki görev depodan yayımlayınca yazı kaybolur.
-5. **Yayımla** (push başarılı olduktan sonra, depodaki son hâlden):
+5. **Yayımla:** 6 Aralık 2026'dan beri Cloudflare Workers Builds bu depoya bağlı (worker `cukurovadefteri`, dal `main`, kök `/yayin`, komut `npx wrangler deploy`). `main`'e yapılan her push yaklaşık bir dakikada kendiliğinden yayına girer; durum: Cloudflare paneli > Workers > cukurovadefteri > Deployments. Elle yayın yalnızca Builds çalışmazsa, depodaki son hâlden:
    ```bash
    cd yayin && CLOUDFLARE_API_TOKEN=proxy-injected npx -y wrangler@4 deploy
    Yeni görseller (jpg, jpeg, webp) bu komut sırasında Workers KV'ye kendiliğinden yüklenir (`araclar/gorsel-yukle.mjs`) ve `yayin/gorsel-kv.json` güncellenir; bu dosyayı da commit et.
