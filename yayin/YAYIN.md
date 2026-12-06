@@ -43,3 +43,10 @@ Bir adım iki-üç denemede olmazsa dur ve bildir; yarım ya da bozuk JSON asla 
 
 ## Kısa başlık kuralı
 `<title>` en fazla 60 karakterdir. Üreteç kısaltır; yazının H1 başlığı ve `icerik.json` içindeki `baslik` olduğu gibi kalır. İstersen yazıya `seoBaslik` ekleyerek arama başlığını sen seç (bu alan da 60 karakteri aşarsa kelime sınırında kesilir). Site adı sığarsa sonda kalır.
+
+## Görsel paket ve etkileşimli birimler (6 Aralık 2026)
+
+- Görseller: `site/assets/img/webp/` (sayfa içi, 1200x675) ve `site/assets/img/og-jpg/` (paylaşım, 1200x630). KV'ye `wrangler deploy` sırasındaki `gorsel-yukle.mjs` yükler.
+- Stil ve kod: `site/assets/css/cd-birimler.css`, `site/assets/js/cd-birimler.js` (bağımlılıksız).
+- Veri: hava `/api/hava`; borsa ve hal `site/haber/piyasa.json`. Bu dosyayı `paketle.mjs` her yayında `icerik.json` ve `borsa-gecmis.json`'dan yeniden yazar. Uydurma veya örnek veri yok.
+- Yerleşim: ana sayfa hava kutusu (`<!-- hava-kutusu -->`), `borsa.html`, `haller.html`, `kategori/hava-ve-iklim.html`, `kategori/teknoloji.html`, `konu/hayvancilik.html`, `hakkimizda.html` ve TARSİM rehberi (`yazi/2026-11-26-tarsim-sigortasi-basvurusu-nasil-yapilir.html`, kapak ve 4 adım kutusu elle eklendi). TARSİM yazısı `yazi-ekle.mjs` ile yeniden üretilirse bu eklemeler yeniden yapılmalı.

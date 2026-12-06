@@ -1,0 +1,1073 @@
+/* ==========================================================================
+   Çukurova Defteri — Görsel Altyapı Bileşenleri (cd-* önekli, çakışmasız)
+   Renk paleti: Koyu Yeşil #1F4A38, Kiremit #C85A32, Altın #D49A3A, Krem #F6F1E7
+   ========================================================================== */
+
+:root {
+  --cd-green: #1F4A38;
+  --cd-green-light: #2E644D;
+  --cd-terracotta: #C85A32;
+  --cd-ochre: #D49A3A;
+  --cd-cream: #F6F1E7;
+  --cd-paper: #FBF9F4;
+  --cd-border: #DDD4C3;
+  --cd-ink: #1E1E1C;
+  --cd-muted: #5C5952;
+  --cd-radius: 6px;
+}
+
+/* 1. Yazı / Manşet / Rehber Kapak Görseli (16:9) */
+.cd-figure {
+  margin: 0 0 1.5rem 0;
+  background: var(--cd-cream);
+  border: 1px solid var(--cd-border);
+  border-radius: var(--cd-radius);
+  overflow: hidden;
+}
+
+.cd-figure-media {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: var(--cd-cream);
+  overflow: hidden;
+}
+
+.cd-figure-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.cd-figcaption {
+  padding: 0.65rem 0.9rem;
+  font-size: 0.875rem;
+  line-height: 1.45;
+  color: var(--cd-muted);
+  border-top: 1px solid var(--cd-border);
+  background: var(--cd-paper);
+}
+
+.cd-figcaption strong {
+  color: var(--cd-green);
+}
+
+/* 2. Kalıcı Rehberler İçin Adım Akışı (İnfografik Bileşeni) */
+.cd-steps-box {
+  margin: 1.75rem 0;
+  padding: 1.25rem;
+  background: var(--cd-cream);
+  border: 1px solid var(--cd-border);
+  border-left: 4px solid var(--cd-terracotta);
+  border-radius: var(--cd-radius);
+}
+
+.cd-steps-title {
+  margin: 0 0 1rem 0;
+  font-size: 1rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--cd-green);
+}
+
+.cd-steps-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 0.9rem;
+}
+
+.cd-step-card {
+  background: #FFFFFF;
+  border: 1px solid var(--cd-border);
+  border-radius: var(--cd-radius);
+  padding: 0.95rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.cd-step-num {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: var(--cd-green);
+  color: #FFFFFF;
+  font-weight: 700;
+  font-size: 0.875rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cd-step-card h4 {
+  margin: 0.2rem 0 0 0;
+  font-size: 0.98rem;
+  color: var(--cd-ink);
+}
+
+.cd-step-card p {
+  margin: 0;
+  font-size: 0.88rem;
+  line-height: 1.45;
+  color: var(--cd-muted);
+}
+
+/* 3. Borsa & Hal Sparkline ve Trend Grafiği */
+.cd-chart-card {
+  margin: 1.5rem 0;
+  padding: 1.15rem;
+  background: var(--cd-paper);
+  border: 1px solid var(--cd-border);
+  border-radius: var(--cd-radius);
+}
+
+.cd-chart-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.cd-chart-title {
+  margin: 0;
+  font-size: 1.05rem;
+  color: var(--cd-green);
+}
+
+.cd-chart-note {
+  font-size: 0.82rem;
+  color: var(--cd-muted);
+}
+
+.cd-sparkline-cell {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  vertical-align: middle;
+}
+
+.cd-delta-up {
+  color: var(--cd-green);
+  font-weight: 600;
+  font-size: 0.82rem;
+}
+
+.cd-delta-down {
+  color: var(--cd-terracotta);
+  font-weight: 600;
+  font-size: 0.82rem;
+}
+
+.cd-trend-svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* 4. Hakkımızda & YouTube Video Kartları (Iframe'siz Hızlı Yükleme) */
+.cd-video-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1rem;
+  margin: 1.5rem 0;
+}
+
+.cd-video-card {
+  display: flex;
+  flex-direction: column;
+  text-decoration: none;
+  color: inherit;
+  background: #FFFFFF;
+  border: 1px solid var(--cd-border);
+  border-radius: var(--cd-radius);
+  overflow: hidden;
+  transition: transform 0.15s ease, border-color 0.15s ease;
+}
+
+.cd-video-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--cd-terracotta);
+}
+
+.cd-video-thumb {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  background: var(--cd-green);
+  overflow: hidden;
+}
+
+.cd-video-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.cd-play-badge {
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: rgba(31, 74, 56, 0.88);
+  color: #FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.15rem;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.25);
+}
+
+.cd-video-body {
+  padding: 0.85rem;
+}
+
+.cd-video-kicker {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--cd-terracotta);
+  margin-bottom: 0.25rem;
+}
+
+.cd-video-title {
+  margin: 0 0 0.35rem 0;
+  font-size: 0.96rem;
+  line-height: 1.35;
+  color: var(--cd-ink);
+}
+
+.cd-video-desc {
+  margin: 0;
+  font-size: 0.84rem;
+  line-height: 1.4;
+  color: var(--cd-muted);
+}
+/* ==========================================================================
+   Çukurova Defteri — Profesyonel Hava Durumu, Borsa ve Hal Birimleri
+   Tüm sınıflar cdu-* önekiyle yalıtılmıştır; mevcut site CSS'iyle çakışmaz.
+   ========================================================================== */
+
+:root {
+  --cdu-green: #183E2F;
+  --cdu-green-mid: #245743;
+  --cdu-green-soft: #EAF1ED;
+  --cdu-terra: #C6532D;
+  --cdu-terra-soft: #FDF0EB;
+  --cdu-ochre: #C98B2B;
+  --cdu-ochre-soft: #FCF6E8;
+  --cdu-cream: #F5EFE4;
+  --cdu-paper: #FBF9F4;
+  --cdu-surface: #FFFFFF;
+  --cdu-border: #DFD6C5;
+  --cdu-border-light: #EDE6D9;
+  --cdu-ink: #1C1B18;
+  --cdu-muted: #5F5B52;
+  --cdu-serif: Georgia, "Times New Roman", serif;
+  --cdu-sans: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --cdu-radius: 10px;
+  --cdu-shadow: 0 2px 10px rgba(24, 62, 47, 0.05);
+}
+
+.cdu-module {
+  font-family: var(--cdu-sans);
+  color: var(--cdu-ink);
+  background: var(--cdu-surface);
+  border: 1px solid var(--cdu-border);
+  border-radius: var(--cdu-radius);
+  box-shadow: var(--cdu-shadow);
+  overflow: hidden;
+}
+
+.cdu-num {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Ortak Üst Başlık ve Sekmeler */
+.cdu-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 1rem 1.25rem;
+  background: var(--cdu-cream);
+  border-bottom: 1px solid var(--cdu-border);
+}
+
+.cdu-head-title {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+.cdu-kicker {
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--cdu-terra);
+}
+
+.cdu-title {
+  margin: 0;
+  font-family: var(--cdu-serif);
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--cdu-green);
+}
+
+.cdu-meta {
+  font-size: 0.78rem;
+  color: var(--cdu-muted);
+}
+
+.cdu-tabs {
+  display: inline-flex;
+  background: rgba(24, 62, 47, 0.07);
+  padding: 3px;
+  border-radius: 8px;
+  gap: 2px;
+  flex-wrap: wrap;
+}
+
+.cdu-tab {
+  border: none;
+  background: transparent;
+  color: var(--cdu-green);
+  font-family: var(--cdu-sans);
+  font-size: 0.82rem;
+  font-weight: 600;
+  padding: 0.4rem 0.75rem;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.cdu-tab:hover {
+  background: rgba(24, 62, 47, 0.08);
+}
+
+.cdu-tab[aria-selected="true"] {
+  background: var(--cdu-green);
+  color: #FFFFFF;
+}
+
+/* ==========================================================================
+   1. HAVA DURUMU & TARIMSAL RİSK BİRİMİ
+   ========================================================================== */
+.cdu-weather-body {
+  padding: 1.25rem;
+}
+
+.cdu-weather-hero {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  gap: 1.15rem;
+  align-items: center;
+  padding-bottom: 1.15rem;
+  border-bottom: 1px solid var(--cdu-border-light);
+}
+
+.cdu-weather-icon {
+  width: 64px;
+  height: 64px;
+  border-radius: 14px;
+  background: var(--cdu-cream);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--cdu-border);
+}
+
+.cdu-temp-main {
+  font-size: 2.35rem;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--cdu-green);
+  letter-spacing: -0.02em;
+}
+
+.cdu-weather-cond {
+  font-size: 0.96rem;
+  font-weight: 600;
+  color: var(--cdu-ink);
+  margin-top: 0.2rem;
+}
+
+.cdu-weather-sub {
+  font-size: 0.82rem;
+  color: var(--cdu-muted);
+}
+
+.cdu-weather-stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(76px, 1fr));
+  gap: 0.5rem;
+}
+
+.cdu-stat-pill {
+  background: var(--cdu-paper);
+  border: 1px solid var(--cdu-border-light);
+  border-radius: 8px;
+  padding: 0.5rem 0.65rem;
+  text-align: center;
+}
+
+.cdu-stat-label {
+  display: block;
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--cdu-muted);
+}
+
+.cdu-stat-val {
+  display: block;
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: var(--cdu-ink);
+  margin-top: 0.15rem;
+}
+
+/* Tarımsal Risk Şeridi */
+.cdu-agro-alerts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 0.7rem;
+  margin: 1rem 0;
+}
+
+.cdu-alert-card {
+  border-radius: 8px;
+  padding: 0.7rem 0.85rem;
+  border: 1px solid var(--cdu-border-light);
+  border-left: 4px solid var(--cdu-green);
+  background: var(--cdu-green-soft);
+}
+
+.cdu-alert-card.is-warn {
+  border-left-color: var(--cdu-ochre);
+  background: var(--cdu-ochre-soft);
+}
+
+.cdu-alert-card.is-danger {
+  border-left-color: var(--cdu-terra);
+  background: var(--cdu-terra-soft);
+}
+
+.cdu-alert-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.cdu-alert-name {
+  font-size: 0.76rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--cdu-ink);
+}
+
+.cdu-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.15rem 0.5rem;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 700;
+}
+
+.cdu-badge-ok { background: #D7E8DF; color: #153B2B; }
+.cdu-badge-warn { background: #F5E1B8; color: #7C510B; }
+.cdu-badge-danger { background: #F7D4C8; color: #9A3313; }
+
+.cdu-alert-desc {
+  margin: 0.3rem 0 0 0;
+  font-size: 0.81rem;
+  line-height: 1.4;
+  color: var(--cdu-muted);
+}
+
+/* 5 Günlük Tahmin Şeridi */
+.cdu-forecast-row {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 0.55rem;
+  margin-top: 0.9rem;
+}
+
+.cdu-day-cell {
+  background: var(--cdu-paper);
+  border: 1px solid var(--cdu-border-light);
+  border-radius: 8px;
+  padding: 0.65rem 0.45rem;
+  text-align: center;
+}
+
+.cdu-day-name {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--cdu-green);
+}
+
+.cdu-day-icon {
+  margin: 0.35rem auto;
+  display: flex;
+  justify-content: center;
+}
+
+.cdu-day-temps {
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: var(--cdu-ink);
+}
+
+.cdu-day-temps span {
+  font-weight: 500;
+  color: var(--cdu-muted);
+  margin-left: 0.25rem;
+}
+
+.cdu-day-rain {
+  font-size: 0.72rem;
+  color: var(--cdu-muted);
+  margin-top: 0.15rem;
+}
+
+/* ==========================================================================
+   2. TİCARET BORSASI FİYAT BİRİMİ
+   ========================================================================== */
+.cdu-ticker {
+  background: var(--cdu-green);
+  color: #F6F1E7;
+  padding: 0.55rem 1.25rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.15rem;
+  align-items: center;
+  font-size: 0.82rem;
+}
+
+.cdu-ticker-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.cdu-ticker-item strong {
+  color: #FFFFFF;
+}
+
+.cdu-up { color: #1A6B4A; font-weight: 700; }
+.cdu-down { color: var(--cdu-terra); font-weight: 700; }
+.cdu-flat { color: var(--cdu-muted); font-weight: 600; }
+
+.cdu-ticker .cdu-up { color: #8EE0B6; }
+.cdu-ticker .cdu-down { color: #FFAC91; }
+
+.cdu-table-wrap {
+  overflow-x: auto;
+}
+
+.cdu-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.89rem;
+}
+
+.cdu-table th {
+  text-align: left;
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--cdu-muted);
+  background: var(--cdu-paper);
+  padding: 0.7rem 1rem;
+  border-bottom: 1px solid var(--cdu-border);
+  white-space: nowrap;
+}
+
+.cdu-table th.is-right,
+.cdu-table td.is-right {
+  text-align: right;
+}
+
+.cdu-table td {
+  padding: 0.8rem 1rem;
+  border-bottom: 1px solid var(--cdu-border-light);
+  vertical-align: middle;
+}
+
+.cdu-table tbody tr:hover {
+  background: #FCFBF8;
+}
+
+.cdu-prod-name {
+  font-weight: 700;
+  color: var(--cdu-ink);
+  display: block;
+}
+
+.cdu-prod-sub {
+  font-size: 0.76rem;
+  color: var(--cdu-muted);
+}
+
+.cdu-price-avg {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--cdu-green);
+}
+
+/* Min - Max Görsel Aralık Çubuğu */
+.cdu-range-wrap {
+  min-width: 130px;
+}
+
+.cdu-range-labels {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.74rem;
+  color: var(--cdu-muted);
+  margin-bottom: 4px;
+}
+
+.cdu-range-track {
+  position: relative;
+  height: 6px;
+  border-radius: 999px;
+  background: #EAE2D3;
+}
+
+.cdu-range-fill {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #D49A3A, #183E2F);
+}
+
+.cdu-range-dot {
+  position: absolute;
+  top: 50%;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--cdu-terra);
+  border: 2px solid #FFFFFF;
+  transform: translate(-50%, -50%);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.25);
+}
+
+.cdu-chart-panel {
+  padding: 1.1rem 1.25rem 1.25rem;
+  background: var(--cdu-paper);
+  border-top: 1px solid var(--cdu-border);
+}
+
+.cdu-chart-top {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.6rem;
+  margin-bottom: 0.75rem;
+}
+
+/* ==========================================================================
+   3. HAL FİYATLARI BİRİMİ
+   ========================================================================== */
+.cdu-hal-controls {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.85rem 1.25rem;
+  background: var(--cdu-paper);
+  border-bottom: 1px solid var(--cdu-border-light);
+}
+
+.cdu-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.cdu-pill {
+  border: 1px solid var(--cdu-border);
+  background: #FFFFFF;
+  color: var(--cdu-ink);
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 0.34rem 0.72rem;
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+.cdu-pill[aria-pressed="true"] {
+  background: var(--cdu-terra);
+  border-color: var(--cdu-terra);
+  color: #FFFFFF;
+}
+
+.cdu-search {
+  border: 1px solid var(--cdu-border);
+  border-radius: 8px;
+  padding: 0.42rem 0.75rem;
+  font-size: 0.84rem;
+  font-family: var(--cdu-sans);
+  min-width: 210px;
+  background: #FFFFFF;
+  color: var(--cdu-ink);
+}
+
+.cdu-search:focus {
+  outline: 2px solid rgba(24, 62, 47, 0.25);
+  border-color: var(--cdu-green);
+}
+
+.cdu-hal-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(225px, 1fr));
+  gap: 0.8rem;
+  padding: 1.15rem 1.25rem;
+}
+
+.cdu-hal-card {
+  border: 1px solid var(--cdu-border-light);
+  border-radius: 8px;
+  padding: 0.85rem 0.95rem;
+  background: #FFFFFF;
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  transition: border-color 0.15s ease;
+}
+
+.cdu-hal-card:hover {
+  border-color: var(--cdu-ochre);
+}
+
+.cdu-hal-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 0.5rem;
+}
+
+.cdu-unit-tag {
+  font-size: 0.7rem;
+  font-weight: 700;
+  padding: 0.14rem 0.45rem;
+  border-radius: 4px;
+  background: var(--cdu-cream);
+  color: var(--cdu-green);
+  white-space: nowrap;
+}
+
+.cdu-hal-price-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+
+.cdu-hal-mid {
+  font-size: 1.18rem;
+  font-weight: 700;
+  color: var(--cdu-green);
+}
+
+.cdu-hal-minmax {
+  font-size: 0.78rem;
+  color: var(--cdu-muted);
+}
+
+.cdu-foot {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.8rem 1.25rem;
+  background: var(--cdu-paper);
+  border-top: 1px solid var(--cdu-border-light);
+  font-size: 0.78rem;
+  color: var(--cdu-muted);
+}
+
+.cdu-btn-more {
+  border: 1px solid var(--cdu-green);
+  background: transparent;
+  color: var(--cdu-green);
+  font-family: var(--cdu-sans);
+  font-size: 0.8rem;
+  font-weight: 700;
+  padding: 0.38rem 0.85rem;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.cdu-btn-more:hover {
+  background: var(--cdu-green);
+  color: #FFFFFF;
+}
+
+@media (max-width: 680px) {
+  .cdu-weather-hero {
+    grid-template-columns: auto 1fr;
+  }
+  .cdu-weather-stats {
+    grid-column: 1 / -1;
+  }
+  .cdu-forecast-row {
+    grid-template-columns: repeat(5, minmax(56px, 1fr));
+    overflow-x: auto;
+  }
+}
+
+
+/* ==========================================================================
+   1B. SAĞ SÜTUN (SIDEBAR) DAR HAVA DURUMU BİRİMİ (280px – 340px)
+   ========================================================================== */
+.cdu-weather-sidebar {
+  width: 100%;
+  max-width: 340px;
+  font-family: var(--cdu-sans);
+  color: var(--cdu-ink);
+  background: var(--cdu-surface);
+  border: 1px solid var(--cdu-border);
+  border-radius: var(--cdu-radius);
+  box-shadow: var(--cdu-shadow);
+  overflow: hidden;
+}
+
+.cdu-ws-head {
+  padding: 0.75rem 0.9rem 0.65rem;
+  background: var(--cdu-cream);
+  border-bottom: 1px solid var(--cdu-border);
+}
+
+.cdu-ws-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.5rem;
+}
+
+.cdu-ws-title {
+  margin: 0;
+  font-family: var(--cdu-serif);
+  font-size: 0.98rem;
+  font-weight: 700;
+  color: var(--cdu-green);
+}
+
+.cdu-ws-tabs {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  background: rgba(24, 62, 47, 0.08);
+  padding: 2px;
+  border-radius: 7px;
+  gap: 2px;
+}
+
+.cdu-ws-tabs .cdu-tab {
+  padding: 0.32rem 0.4rem;
+  font-size: 0.78rem;
+  text-align: center;
+}
+
+.cdu-ws-body {
+  padding: 0.85rem 0.9rem 0.9rem;
+}
+
+.cdu-ws-now {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid var(--cdu-border-light);
+}
+
+.cdu-ws-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 10px;
+  background: var(--cdu-cream);
+  border: 1px solid var(--cdu-border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.cdu-ws-temp {
+  font-size: 1.85rem;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--cdu-green);
+}
+
+.cdu-ws-cond {
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: var(--cdu-ink);
+  margin-top: 0.18rem;
+}
+
+.cdu-ws-metrics {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.4rem;
+  margin: 0.7rem 0;
+}
+
+.cdu-ws-metric {
+  background: var(--cdu-paper);
+  border: 1px solid var(--cdu-border-light);
+  border-radius: 6px;
+  padding: 0.38rem 0.3rem;
+  text-align: center;
+}
+
+.cdu-ws-metric span {
+  display: block;
+  font-size: 0.66rem;
+  text-transform: uppercase;
+  color: var(--cdu-muted);
+}
+
+.cdu-ws-metric strong {
+  display: block;
+  font-size: 0.82rem;
+  color: var(--cdu-ink);
+  margin-top: 0.1rem;
+}
+
+.cdu-ws-alerts {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  margin: 0.65rem 0 0.75rem;
+}
+
+.cdu-ws-alert {
+  border-radius: 6px;
+  padding: 0.5rem 0.65rem;
+  border: 1px solid var(--cdu-border-light);
+  border-left: 3px solid var(--cdu-green);
+  background: var(--cdu-green-soft);
+}
+
+.cdu-ws-alert.is-warn {
+  border-left-color: var(--cdu-ochre);
+  background: var(--cdu-ochre-soft);
+}
+
+.cdu-ws-alert.is-danger {
+  border-left-color: var(--cdu-terra);
+  background: var(--cdu-terra-soft);
+}
+
+.cdu-ws-alert-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.cdu-ws-alert-name {
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  color: var(--cdu-ink);
+}
+
+.cdu-ws-alert p {
+  margin: 0.2rem 0 0;
+  font-size: 0.76rem;
+  line-height: 1.35;
+  color: var(--cdu-muted);
+}
+
+.cdu-ws-days {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 0.25rem;
+  padding-top: 0.65rem;
+  border-top: 1px solid var(--cdu-border-light);
+}
+
+.cdu-ws-day {
+  text-align: center;
+  padding: 0.35rem 0.15rem;
+  background: var(--cdu-paper);
+  border-radius: 6px;
+  border: 1px solid var(--cdu-border-light);
+}
+
+.cdu-ws-day-name {
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: var(--cdu-green);
+}
+
+.cdu-ws-day-ic svg {
+  width: 22px;
+  height: 22px;
+  display: block;
+  margin: 0.2rem auto;
+}
+
+.cdu-ws-day-t {
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--cdu-ink);
+}
+
+.cdu-ws-day-t span {
+  display: block;
+  font-size: 0.68rem;
+  font-weight: 500;
+  color: var(--cdu-muted);
+}
+
+/* ---- Site uyarlaması (Çukurova Defteri) ---- */
+.cdu-module, .cdu-weather-sidebar, .cd-figure, .cd-video-grid, .cd-steps-box { --cdu-sans: var(--f-arayuz, system-ui, sans-serif); --cdu-serif: var(--f-baslik, Georgia, serif); }
+.cdu-module { margin: 0 0 1.6rem; }
+.cdu-module a, .cdu-weather-sidebar a { color: var(--cdu-terra); }
+.cdu-kaynak { padding: .2rem 1.25rem 1rem; margin: 0; font-size: .78rem; line-height: 1.45; }
+.cdu-ws-kaynak { margin: .6rem 0 0; font-size: .72rem; line-height: 1.4; color: var(--cdu-muted); }
+.cdu-not { font-size: .8rem; color: var(--cdu-muted); white-space: normal; }
+.cdu-flat { color: var(--cdu-muted); }
+.cdu-prod-sub { display: block; font-size: .7rem; color: var(--cdu-muted); }
+.manset-izgara > .hava.cdu-hava-kap { padding: 0; border: 0; }
+.cdu-hava-kap .cdu-weather-sidebar { max-width: none; }
+@media (max-width: 699px) {
+  .cdu-hava-kap .cdu-ws-alerts, .cdu-hava-kap .cdu-ws-days, .cdu-hava-kap .cdu-ws-kaynak { display: none; }
+}
+.cd-figure img { background: var(--cd-cream); }
+.cd-video-grid { margin: 1rem 0 1.6rem; }
+.cd-figure--serit .cd-figure-media { aspect-ratio: 32 / 9; }
+.cd-figure--serit .cd-figure-media img { object-position: center 60%; }
+.cdu-forecast-row { grid-template-columns: repeat(auto-fit, minmax(110px, 1fr)); }
+@media (max-width: 599px) {
+  .cdu-ticker { flex-direction: row !important; flex-wrap: nowrap !important; overflow-x: auto; white-space: nowrap; gap: 1.2rem; }
+  #cdu-borsa .cdu-table { min-width: 0 !important; }
+  #cdu-borsa .cdu-table thead { display: none; }
+  #cdu-borsa .cdu-table tr { display: grid; grid-template-columns: 1fr auto; gap: .35rem .8rem; padding: .75rem 1rem; border-bottom: 1px solid var(--cdu-border-light); }
+  #cdu-borsa .cdu-table td { display: block; padding: 0 !important; border: 0 !important; }
+  #cdu-borsa .cdu-table td:nth-child(2) { grid-column: 1 / -1; grid-row: 2; }
+  #cdu-borsa .cdu-table td[colspan] { grid-column: 1 / -1; }
+}

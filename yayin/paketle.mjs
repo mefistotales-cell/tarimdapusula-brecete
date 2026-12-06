@@ -9,6 +9,13 @@ import { KV_UZANTI, kvAnahtari, yukluAnahtarlar } from './araclar/gorsel-kv.mjs'
 import { fileURLToPath } from 'node:url';
 
 const kok = join(dirname(fileURLToPath(import.meta.url)), 'site');
+/* Borsa, hal ve fiyat geçmişini küçük bir dosyaya ayır: sayfadaki etkileşimli birimler (assets/js/cd-birimler.js)
+   1 MB'lık icerik.json yerine bunu okur. Her yayında icerik.json'dan yeniden üretilir, elle düzenleme. */
+{
+  const ic = JSON.parse(readFileSync(join(kok, 'haber', 'icerik.json'), 'utf8'));
+  const gecmis = JSON.parse(readFileSync(join(kok, 'haber', 'borsa-gecmis.json'), 'utf8'));
+  writeFileSync(join(kok, 'haber', 'piyasa.json'), JSON.stringify({ aciklama: 'paketle.mjs icerik.json ve borsa-gecmis.json dosyalarından üretir; elle düzenleme.', borsa: ic.borsa || null, hal: ic.hal || null, gecmis: gecmis.kayitlar || [] }));
+}
 const { denetle } = await import('./denetim.mjs');
 const sorunlar = denetle(kok);
 if (sorunlar.length && process.env.DENETIM_ATLA !== '1') {
