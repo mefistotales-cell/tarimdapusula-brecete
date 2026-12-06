@@ -2,6 +2,110 @@
   "guncelleme": "2026-12-06",
   "yazilar": [
     {
+      "id": "2026-12-06-taklit-tagsis-listesi-adana-peynir-mersin-kavurma",
+      "tur": "haber",
+      "tarih": "2026-12-06",
+      "yer": "Adana, Mersin",
+      "etiket": "Sorunlar",
+      "kategori": "sorunlar",
+      "baslik": "Taklit ve tağşiş listesi 4 Aralık 2026: Adana'da peynir, cağ kebabı ve sucuk, Mersin'de dana kavurma listede",
+      "seoBaslik": "Taklit tağşiş listesi: Adana peyniri",
+      "ozet": "Tarım ve Orman Bakanlığı'nın 4 Aralık 2026'da güncellediği taklit ve tağşiş yapılan gıdalar listesine Adana'dan üç peynir girdi: Seyhan'da bir tam yağlı kaşar, Kozan'da bir tam yağlı beyaz peynir ve bir taze kaşar. Üçünde de yağ oranı düşük çıktı. Mersin Toroslar'da satılan bir dana kavurmada ise tek tırnaklı hayvan eti bulundu.",
+      "govde": [
+        "Tarım ve Orman Bakanlığı, denetimlerde mevzuata aykırı bulunan gıdaları kamuoyuna duyurduğu 'Taklit veya Tağşiş Yapılan Gıdalar' listesini 4 Aralık 2026'da güncelledi. Bakanlık bu bilgiyi 5996 sayılı Veteriner Hizmetleri, Bitki Sağlığı, Gıda ve Yem Kanunu'nun 31. maddesine dayanarak yayımlıyor.",
+        "Listede Çukurova'dan dört ürün var. Adana'da Seyhan'daki Gastro Çiftlik markalı tam yağlı kaşar, Kozan'daki Güneydoğu markalı tam yağlı beyaz peynir ve yine Kozan'daki Ali Ağa markalı taze kaşar peynirinde yağ oranı düşük çıktı. Yani etikette 'tam yağlı' yazan ürün, tam yağlı peynir için aranan yağ oranını tutturmuyor.",
+        "Mersin'de ise Toroslar ilçesinde satışa sunulan Ehli-Et markalı 1.785 gramlık dana kavurmada tek tırnaklı hayvan eti tespit edildi. Tek tırnaklı hayvan eti, at ve eşek gibi hayvanların etidir; dana ürünü diye satılan üründe bulunması tağşiş sayılıyor.",
+        "Gıda Bülteni'nin Bakanlık kayıtlarından et ürünleri için yaptığı derlemede Adana'dan iki kayıt daha var. TÜYAP Fuar ve Kongre Merkezi'ndeki bir yemek standında 'kuzu cağ kebabı' diye satılan üründe kanatlı (tavuk) eti bulundu. Soylu markalı dana sucukta ise kanatlı eti ile birlikte sığır baş ve dil eti tespit edildi. Derlemeye göre listedeki 44 et ve et ürünü kaydının 35'inde kanatlı eti ya da mekanik ayrılmış kanatlı eti var. Bakanlık, Mersin'deki kavurmada çıkan tek tırnaklı etin at mı eşek mi olduğunu açıklamadı.",
+        "Aynı listede Kars'tan beş kaşar peynirinde yasak olan eritme tuzu (fosfat ve sitrat tuzları) bulundu. Uşak, Balıkesir ve Bartın'daki bazı sucuk baharatlarında yasaklı boya, İstanbul'da ginsengli bazı ürünlerde ilaç etken maddesi, bir poşet çayda da yasaklı boya tespit edildi.",
+        "Süt üreticisi açısından mesele yalnızca tüketici aldatılması değil. Yağı düşürülmüş peynir 'tam yağlı' etiketiyle rafta durdukça, sütü kurallara uygun işleyen mandıranın maliyetiyle rekabet ediyor ve dürüst işletmenin çiğ süte verebileceği fiyatı aşağı çekiyor.",
+        "Listedeki ürünlerin parti numaraları ve ayrıntıları Bakanlığın gıda güvenilirliği sayfasında yer alıyor. Tüketiciler şüpheli bir ürünü ALO 174 Gıda Hattı'na bildirebilir."
+      ],
+      "kaynaklar": [
+        {
+          "ad": "Diken: Tarım Bakanlığı taklit-tağşiş listesine 10 peynir ekledi (5 Aralık 2026)",
+          "url": "https://www.diken.com.tr/tarim-bakanligi-bes-peynir-markasindan-eritme-tuzu-cikti/"
+        },
+        {
+          "ad": "CNN Türk: Taklit ve tağşiş listesi güncellendi, Mersin'de dana kavurmada tek tırnaklı eti (5 Aralık 2026)",
+          "url": "https://www.cnnturk.com/video/turkiye/gida-dolandiricilari-yine-sahnede-sosiste-poset-cayda-tehlikeli-yasak-boya-bulundu-3502186"
+        },
+        {
+          "ad": "Gıda Bülteni: Ette tağşişin bilançosu (5 Aralık 2026)",
+          "url": "https://www.gidabulteni.com/gida/ette-tagsisin-bilancosu-donerde-esek-eti-lahmacunda-kalp-cag-kebabinda-tavuk/4581"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-06-rehber-tmo-randevu-nasil-alinir",
+      "tur": "haber",
+      "tarih": "2026-12-06",
+      "yer": "Türkiye",
+      "etiket": "Rehber",
+      "kategori": "destekler-ve-mevzuat",
+      "baslik": "TMO randevusu nasıl alınır? Randevu ekranında yer yoksa ne yapılır?",
+      "ozet": "TMO'ya buğday, arpa, mısır, çeltik veya fındık teslim etmek için randevu zorunlu. Randevu randevu.tmo.gov.tr, e-Devlet ya da TMO iş yerlerinden alınıyor. ÇKS kaydı güncel değilse sistem sizi almıyor. Takvimde boş gün yoksa ne yapılacağını, teslimde istenen belgeleri ve paranın ne zaman yattığını adım adım anlattık.",
+      "govde": [
+        "Toprak Mahsulleri Ofisi (TMO) ürün alımlarını yalnızca randevuyla yapıyor. Amaç, hasat döneminde alım noktalarının önünde günlerce bekleyen traktör kuyruklarını önlemek. Randevu yoksa ürün kabul edilmiyor. Bu yüzden ürünü satmaya karar veren çiftçinin ilk işi randevuyu almak.",
+        "Randevu nereden alınır?",
+        "Üç kapı var: TMO'nun randevu.tmo.gov.tr adresi, e-Devlet'teki 'Randevu Sistemi - Toprak Mahsulleri Ofisi' hizmeti ve TMO'nun başmüdürlük, şube müdürlüğü ve ajans amirlikleri. İnternetten giremeyen üretici, alım noktasına bizzat gidip randevusunu orada aldırabilir. TMO bu yıl fındıkta, çeltikte, mercimekte ve ilk kez aldığı haşhaş tohumunda da aynı üç kapıyı duyurdu.",
+        "Adım adım randevu",
+        "Sisteme T.C. kimlik numaranızla, şirket adına işlem yapıyorsanız vergi numarasıyla girersiniz. Satacağınız ürünü, il ve ilçeyi, teslim edeceğiniz alım noktasını seçersiniz. Teslim edeceğiniz miktarı yazarsınız. Takvimde açık olan günlerden birini ve saati seçip kaydedersiniz. Sistem size bir randevu numarası verir; bu numarayı ve randevu çıktısını teslim günü yanınızda götürün.",
+        "ÇKS kaydı güncel değilse randevu çıkmaz",
+        "TMO her alım duyurusunda aynı uyarıyı yapıyor: üreticilerin ÇKS bilgilerini güncellemeleri gerekiyor. Satacağınız ürün o yılın ÇKS kaydınızda görünmüyorsa ya da beyan ettiğiniz miktar kayıtlı arazinizle uyuşmuyorsa sistem randevu vermeyebilir. Bu durumda önce il veya ilçe tarım ve orman müdürlüğünde kaydınızı düzeltin, sonra randevuya dönün. 2027 üretim yılı ÇKS kaydı için son gün 31 Aralık 2026.",
+        "Takvimde boş gün yoksa ne yapılır?",
+        "Bu sezon şikâyet sitelerinde en çok görülen sorun bu. Bir fındık üreticisi, iki haftadır denediği halde bağlı olduğu deponun kasım ve aralık takviminin tamamen dolu göründüğünü yazdı. Böyle bir durumda şunlar denenebilir. Aynı ildeki başka bir alım noktasını seçin; bazı noktalar diğerlerinden daha boş olabiliyor. Takvime farklı saatlerde, özellikle sabah erken saatte tekrar bakın; iptal edilen randevular takvime geri düşüyor. Ürün lisanslı depoya teslim edilebiliyorsa, anlaşmalı lisanslı depoların randevularına bakın. Hiçbiri olmuyorsa şube müdürlüğüne bizzat gidin ve durumu yazılı olarak bildirin; dilekçenin bir örneğini saklayın.",
+        "Teslim günü yanınızda ne olmalı?",
+        "Kimlik belgesi, randevu numarası veya çıktısı ve anlaşmalı bankalardan birinden alınmış banka kartı ya da hesap numarası. Ürünü ürün sahibi getirir; başkası getirecekse noter onaylı vekâletname gerekir. Lisanslı depo üzerinden satış yapacaksanız bankadan ELÜS işlemlerine izin veren yatırım hesabı açtırmanız ve Türkiye Ürün İhtisas Borsası'na (TÜRİB) üye olmanız gerekir. Randevu günü gelmezseniz randevu boşa düşer, yenisini almanız gerekir.",
+        "Para ne zaman yatar?",
+        "TMO bu yıl çeltik, fındık ve haşhaş tohumu duyurularında ürün bedelinin teslimden sonraki 21. günden itibaren hesaplara aktarılacağını bildirdi. Hububatta ödeme süreleri, ürün bedeli ne zaman yatar rehberimizde ayrıntılı duruyor.",
+        "Çukurova için not",
+        "TMO bu yıl mısırda alım fiyatı açıklamadı; eylül ayındaki açıklamasına göre piyasa fiyatları üretici lehine oluştuğu için buna gerek görülmedi. Yani Çukurova'daki mısır üreticisi için TMO randevusu bu sezon gündemde değil; buğday ve arpada ise TMO alımları sürdü. Bakanlık, hububat alımlarında randevuların yüzde 87'sinin gerçekleştiğini açıkladı.",
+        "Sık sorulanlar",
+        "TMO'ya randevusuz ürün verilebilir mi? Hayır. TMO alımları randevu sistemiyle yapıyor; randevusuz gelen ürün teslim alınmıyor.",
+        "TMO randevusu nereden alınır? randevu.tmo.gov.tr adresinden, e-Devlet'teki Toprak Mahsulleri Ofisi randevu hizmetinden ya da TMO'nun şube müdürlükleri ve ajans amirliklerinden.",
+        "Randevu ekranında hiç boş gün yok, ne yapmalıyım? Aynı ildeki başka alım noktalarına ve lisanslı depolara bakın, iptallerin düşmesi için takvimi farklı saatlerde tekrar kontrol edin. Sonuç alamazsanız şube müdürlüğüne yazılı başvurun.",
+        "Randevu almak için ÇKS kaydı şart mı? Evet. TMO, randevu ve alım için ÇKS bilgilerinin güncel olmasını istiyor. Kaydı eksik olan önce il veya ilçe müdürlüğünde düzeltmeli."
+      ],
+      "kaynaklar": [
+        {
+          "ad": "TMO: 2024 hububat alım politikaları ve randevu sistemi",
+          "url": "https://www.tmo.gov.tr/kurum-haber/919/2024-donemi-hububat-alim-fiyat-ve-politikalari"
+        },
+        {
+          "ad": "Bigpara: 2026 çeltik alım fiyatları, randevu ve 21 gün ödeme",
+          "url": "https://bigpara.hurriyet.com.tr/haberler/genel-haberler/2026-yili-celtik-alim-fiyatlarini-aciklandi_ID102267790/"
+        },
+        {
+          "ad": "Haber61: TMO 2026 fındık alım kriterleri ve randevu",
+          "url": "https://www.haber61.net/trabzon/tmo-findik-alim-kriterlerini-acikladi-6-onemli-kriter/640280"
+        },
+        {
+          "ad": "CNBC-e: TMO ilk kez haşhaş tohumu alacak",
+          "url": "https://www.cnbce.com/haberler/tmo-ilk-kez-hashas-tohumu-alacak-tmodan-hashas-tohumu-icin-ilk-kez-alim-karari-h35417"
+        },
+        {
+          "ad": "CNN Türk Finans: Hububat alımları, banka kartı ve ELÜS",
+          "url": "https://finans.cnnturk.com/finans-haberler/tmo-hububat-alimlarina-basliyor-bugday-ve-arpa-icin-yeni-donem-3-haziranda-basliyor-3426453"
+        },
+        {
+          "ad": "Erzincan Net: Teslim şartları, TÜRİB üyeliği ve vekâlet",
+          "url": "https://www.erzincannet.com/tmodan-randevu-nasil-alinir"
+        },
+        {
+          "ad": "Bloomberg HT: TMO'nun mısır alım fiyatı açıklamaması",
+          "url": "https://www.bloomberght.com/tmo-dan-hububat-arzina-iliskin-kritik-aciklama-3788042"
+        },
+        {
+          "ad": "Tarım ve Orman Bakanlığı: Hububat alım rekoru, randevuların yüzde 87'si",
+          "url": "https://www.tarimorman.gov.tr/Haber/7178/Tmodan-Hububat-Alim-Rekoru"
+        },
+        {
+          "ad": "Şikayetvar: TMO randevu şikâyetleri",
+          "url": "https://www.sikayetvar.com/toprak-mahsulleri-ofisi-tmo"
+        }
+      ]
+    },
+    {
       "id": "2026-12-06-dunyadan-dunya-bugday-fiyatlari-arjantin-brezilya-rekor-hasat",
       "tur": "haber",
       "tarih": "2026-12-06",
@@ -876,35 +980,6 @@
         }
       ],
       "seoBaslik": "MGM zirai don uyarısı nasıl okunur"
-    },
-    {
-      "id": "2026-12-06-taklit-tagsis-listesi-adana-peynir-mersin-kavurma",
-      "tur": "haber",
-      "tarih": "2026-12-06",
-      "yer": "Adana, Mersin",
-      "etiket": "Sorunlar",
-      "kategori": "sorunlar",
-      "baslik": "Taklit ve tağşiş listesi 4 Aralık 2026: Adana'dan üç peynir, Mersin'den dana kavurma listede",
-      "seoBaslik": "Taklit tağşiş listesi: Adana peyniri",
-      "ozet": "Tarım ve Orman Bakanlığı'nın 4 Aralık 2026'da güncellediği taklit ve tağşiş yapılan gıdalar listesine Adana'dan üç peynir girdi: Seyhan'da bir tam yağlı kaşar, Kozan'da bir tam yağlı beyaz peynir ve bir taze kaşar. Üçünde de yağ oranı düşük çıktı. Mersin Toroslar'da satılan bir dana kavurmada ise tek tırnaklı hayvan eti bulundu.",
-      "govde": [
-        "Tarım ve Orman Bakanlığı, denetimlerde mevzuata aykırı bulunan gıdaları kamuoyuna duyurduğu 'Taklit veya Tağşiş Yapılan Gıdalar' listesini 4 Aralık 2026'da güncelledi. Bakanlık bu bilgiyi 5996 sayılı Veteriner Hizmetleri, Bitki Sağlığı, Gıda ve Yem Kanunu'nun 31. maddesine dayanarak yayımlıyor.",
-        "Listede Çukurova'dan dört ürün var. Adana'da Seyhan'daki Gastro Çiftlik markalı tam yağlı kaşar, Kozan'daki Güneydoğu markalı tam yağlı beyaz peynir ve yine Kozan'daki Ali Ağa markalı taze kaşar peynirinde yağ oranı düşük çıktı. Yani etikette 'tam yağlı' yazan ürün, tam yağlı peynir için aranan yağ oranını tutturmuyor.",
-        "Mersin'de ise Toroslar ilçesinde satışa sunulan Ehli-Et markalı 1.785 gramlık dana kavurmada tek tırnaklı hayvan eti tespit edildi. Tek tırnaklı hayvan eti, at ve eşek gibi hayvanların etidir; dana ürünü diye satılan üründe bulunması tağşiş sayılıyor.",
-        "Aynı listede Kars'tan beş kaşar peynirinde yasak olan eritme tuzu (fosfat ve sitrat tuzları) bulundu. Uşak, Balıkesir ve Bartın'daki bazı sucuk baharatlarında yasaklı boya, İstanbul'da ginsengli bazı ürünlerde ilaç etken maddesi, bir poşet çayda da yasaklı boya tespit edildi.",
-        "Süt üreticisi açısından mesele yalnızca tüketici aldatılması değil. Yağı düşürülmüş peynir 'tam yağlı' etiketiyle rafta durdukça, sütü kurallara uygun işleyen mandıranın maliyetiyle rekabet ediyor ve dürüst işletmenin çiğ süte verebileceği fiyatı aşağı çekiyor.",
-        "Listedeki ürünlerin parti numaraları ve ayrıntıları Bakanlığın gıda güvenilirliği sayfasında yer alıyor. Tüketiciler şüpheli bir ürünü ALO 174 Gıda Hattı'na bildirebilir."
-      ],
-      "kaynaklar": [
-        {
-          "ad": "Diken: Tarım Bakanlığı taklit-tağşiş listesine 10 peynir ekledi (5 Aralık 2026)",
-          "url": "https://www.diken.com.tr/tarim-bakanligi-bes-peynir-markasindan-eritme-tuzu-cikti/"
-        },
-        {
-          "ad": "CNN Türk: Taklit ve tağşiş listesi güncellendi, Mersin'de dana kavurmada tek tırnaklı eti (5 Aralık 2026)",
-          "url": "https://www.cnnturk.com/video/turkiye/gida-dolandiricilari-yine-sahnede-sosiste-poset-cayda-tehlikeli-yasak-boya-bulundu-3502186"
-        }
-      ]
     },
     {
       "id": "2026-12-06-2027-kirsal-kalkinma-hibesi-genc-kadin-30-milyon",
@@ -1905,6 +1980,89 @@
       ]
     },
     {
+      "id": "2026-12-01-rehber-tarimsal-destek-odemeleri-e-devlet-sorgulama",
+      "tur": "haber",
+      "tarih": "2026-12-01",
+      "yer": "Türkiye",
+      "etiket": "Rehber",
+      "kategori": "destekler-ve-mevzuat",
+      "baslik": "Tarımsal destek ödemeleri e-Devlet'ten nasıl sorgulanır?",
+      "ozet": "Tarımsal destek ödemelerinin hepsine bakan tek bir e-Devlet düğmesi yoktur. Ödeme türüne göre ayrı resmi hizmetler durur. ÇKS belgesi ayrı sorulur. Temel destek gibi kalemlerin yatış günü de kararda yazmaz, Tarım ve...",
+      "govde": [
+        "Tarımsal destek ödemelerinin hepsine bakan tek bir e-Devlet düğmesi yoktur. Ödeme türüne göre ayrı resmi hizmetler durur. ÇKS belgesi ayrı sorulur. Temel destek gibi kalemlerin yatış günü de kararda yazmaz, Tarım ve Orman Bakanlığı her turu ayrıca duyurur. Pratik yol, e-Devlet'e girip Bakanlığın hizmet listesinden işinize uyan sorguyu açmak, ÇKS belgenizin o üretim yılı için durduğunu kontrol etmek ve paranın hesapta görünüp görünmediğine bakmaktır. Çukurova'da pamuk, mısır veya narenciye için temel destek bekleyen üretici de, küpeli hayvanı için yavru desteği bekleyen yetiştirici de aynı kapıdan yürür, ama açacağı hizmet farklıdır.",
+        "e-Devlet Kapısı'na e-Devlet şifresi, mobil imza, elektronik imza, T.C. kimlik kartı veya internet bankacılığı ile girilir. Tarım ve Orman Bakanlığı sayfasında Bakanlığın sunduğu hizmetlerin listesi bulunur. Listede her destek türünün adı ayrı geçer. Arama kutusuna 'destek' veya 'ÇKS' yazarak da ilgili hizmeti bulabilirsiniz. Kendi adınıza görünmeyen bir ödeme, başka bir hizmetin veya henüz yayımlanmamış bir duyurunun konusu olabilir.",
+        "İlk bakılacak iş çoğu zaman Çiftçi Kayıt Sistemi belgesidir. e-Devlet'te Çiftçi Kayıt Sistemi (ÇKS) Belgesi Sorgulama hizmeti gerçek kişi ve tüzel kişi için ayrı durur. Belge, o üretim yılı kaydınızın sistemde görünür olduğunu gösterir. 2027 yılı ÇKS kaydı nasıl yapılır rehberimizde anlattığımız gibi, kayıt her üretim yılı için yenilenir. Eski yılın belgesi yeni yılın destek kapısını tek başına açmaz. Kayıt yoksa veya yıl uyumsuzsa, sorgu ekranında ödeme görünmemesi şaşırtıcı değildir. Yol o zaman il veya ilçe tarım ve orman müdürlüğünden geçer.",
+        "Hayvancılık kalemlerinin bir kısmı e-Devlet'te kendi adıyla sorulur. Doğruladığımız hizmetler arasında Çiğ Süt Desteği Ödeme Bilgisi Sorgulama, Anaç Koyun/Keçi Destek Bilgisi Sorgulama, Köy / Mahalle Sürüsü Çoban Destek Bilgisi Sorgulama ve tüzel kişiler için Çoban İstihdamı Destek Bilgisi Sorgulama vardır. Bu listede olmayan bir kalem, örneğin buzağı, malak, kuzu veya oğlak desteği, aynı adda bir e-Devlet hizmeti yayımlanmamış olabilir. O zaman başvuru ve ödeme takibi için hayvancılık destekleri 2026 rehberimize ve bağlı olunan müdürlüğe bakılır.",
+        "Çiftçinin 'mazot ve gübre desteği' diye aradığı ödeme, 2025-2027 modelinde temel destek adıyla yatıyor. Ne kadar olduğu, ürün kategorisi ve katsayı değeri, mazot ve gübre desteği nasıl alınır rehberimizde ve temel destek yazımızda kaynaklarıyla durur. Cumhurbaşkanı kararının metni ödeme gününü yazmaz. Bakanlık her ödeme turunu ayrıca duyurur, çoğu kez T.C. kimlik numarasının son hanesine göre gruplar. e-Devlet'te bu kalem için ayrı, herkese açık tek bir 'temel destek sorgula' hizmetini bu yazı hazırlanırken doğrulayamadık. Duyuru yayımlandıysa hesap hareketinize ve il müdürlüğünün bildirimlerine bakın.",
+        "Sorgu boş geliyorsa sırayla şunlara bakılır. ÇKS kaydı, bakılan üretim yılına ait mi? Hayvancılıkta küpe ve TÜRKVET kaydı, ilgili tebliğdeki süre ve aşı şartını tutuyor mu? Destek başvurusu, birlik veya kooperatif üzerinden yapılması gerekiyorsa örgütten geçmiş mi? Bakanlığın o tur için yayımladığı ödeme takvimi çıktı mı? Bankaya bildirilen IBAN güncel mi? Bunların birinde kopukluk varsa e-Devlet ekranı sessiz kalabilir. Cevap yine bağlı olunan il veya ilçe müdürlüğündedir. Bir komşunun hesabına yatan para, sizin ödeme gününüzün geldiği anlamına gelmez.",
+        "e-Devlet'te 'yattı' görünüyor ama hesapta yoksa ne yapılır? Önce duyurudaki saate bakın. Bakanlık ödemeleri genellikle belli bir günün saat 18.00'inden sonra hesaplara aktarır; aynı gün öğlen bakılan hesapta para görünmeyebilir. Ertesi iş günü hâlâ yoksa, paranın hangi hesaba gönderildiğini Ziraat Bankası şubesinde kimlik numaranızla sorun; eski veya kapalı bir hesaba gönderilmiş olabilir. Hesap doğru ama para yoksa, ödeme listesinde adınızın olup olmadığını bağlı olduğunuz ilçe tarım ve orman müdürlüğüne yazılı olarak sorun. Şikâyet sitelerinde bu yıl mazot ve gübre (temel destek) ödemesinin söylenen tarihte yatmadığına dair çok sayıda bildirim var; çoğunda sebep kayıt yılı, hesap bilgisi veya ödeme turunun henüz gelmemiş olması çıkıyor.",
+        "Son ödeme turu 4 Aralık'ta yapıldı. Tarım ve Orman Bakanı İbrahim Yumaklı, 781 milyon 21 bin liralık destek ödemesinin çiftçilerin hesaplarına aktarıldığını açıkladı. Ödeme dört kalemden oluşuyor; en büyük pay 511 milyon 461 bin lirayla hayvan gen kaynakları desteğine ayrıldı. Biyolojik ve biyoteknik mücadele desteğine 167 milyon 200 bin lira, tiftik üretimi desteğine 96 milyon 74 bin lira ödendi. Bu turda temel destek (mazot-gübre) ödemesi yok.",
+        "Sık sorulanlar",
+        "TC kimlik numaramı yazınca bütün destekler tek listede çıkar mı? Hayır. e-Devlet'te her kalemin hizmeti ayrıdır. ÇKS belgesi, süt desteği veya anaç koyun-keçi desteği gibi doğrulanmış hizmetler kendi sayfasında açılır.",
+        "2026 üretiminin temel desteği ne zaman yatar? Kararda gün yazılmaz. Bakanlık turu duyurunca, çoğu kez kimlik numarasının son hanesine göre kademeli yatar. Güncel duyuru ve tutar hesabı için mazot ve gübre desteği rehberimize bakın.",
+        "e-Devlet'te hizmeti bulamıyorum, kaydım yok mu demektir? Değil. O kalem için hizmet yayımlanmamış olabilir veya adını farklı yazıyor olabilir. Bakanlık sayfasındaki listeden ve il veya ilçe müdürlüğünden teyit edin.",
+        "e-Devlet'te ödeme yattı görünüyor ama hesabımda yok, ne yapmalıyım? Duyurudaki saatten sonra ertesi iş gününe kadar bekleyin. Hâlâ yoksa Ziraat Bankası şubesinde paranın hangi hesaba gönderildiğini sorun, hesap doğruysa ilçe tarım ve orman müdürlüğüne yazılı başvurun."
+      ],
+      "kaynaklar": [
+        {
+          "ad": "e-Devlet, Tarım ve Orman Bakanlığı kurum sayfası",
+          "url": "https://www.turkiye.gov.tr/tarim-ve-orman-bakanligi"
+        },
+        {
+          "ad": "e-Devlet, Çiftçi Kayıt Sistemi (ÇKS) Belgesi Sorgulama (Gerçek Kişi)",
+          "url": "https://www.turkiye.gov.tr/tarim-ve-orman-ciftci-kayit-sistemi-cks-belgesi-sorgulama-gercek-kisi"
+        },
+        {
+          "ad": "e-Devlet, Çiftçi Kayıt Sistemi (ÇKS) Belgesi Sorgulama (Tüzel Kişi)",
+          "url": "https://www.turkiye.gov.tr/tarim-ve-orman-ciftci-kayit-sistemi-cks-belgesi-sorgulama-tuzel-kisi"
+        },
+        {
+          "ad": "e-Devlet, Çiğ Süt Desteği Ödeme Bilgisi Sorgulama",
+          "url": "https://www.turkiye.gov.tr/gtvh-onayli-sut-ciftligi-cig-sut-destegi-sorgulama"
+        },
+        {
+          "ad": "e-Devlet, Anaç Koyun/Keçi Destek Bilgisi Sorgulama",
+          "url": "https://www.turkiye.gov.tr/anac-koyun-keci-destek-bilgisi-sorgulama"
+        },
+        {
+          "ad": "e-Devlet, Köy / Mahalle Sürüsü Çoban Destek Bilgisi Sorgulama",
+          "url": "https://www.turkiye.gov.tr/tarim-ve-orman-koy-mahalle-surusu-coban-destek-bilgisi-sorgulama"
+        },
+        {
+          "ad": "e-Devlet, Çoban İstihdamı Destek Bilgisi Sorgulama (Tüzel Kişi)",
+          "url": "https://www.turkiye.gov.tr/tarim-ve-orman-coban-istihdami-destek-bilgisi-sorgulama-tuzel-kisi"
+        },
+        {
+          "ad": "Çukurova Defteri, ÇKS kaydı nasıl yapılır? 2027 başvurusu 31 Aralık'ta bitiyor (26 Kasım 2026)",
+          "url": "https://www.cukurovadefteri.com/yazi/2026-11-26-cks-kaydi-2027-son-basvuru.html"
+        },
+        {
+          "ad": "Çukurova Defteri, Mazot ve gübre desteği nasıl alınır, ödeme ne zaman yatar? (26 Kasım 2026)",
+          "url": "https://www.cukurovadefteri.com/yazi/2026-11-26-mazot-gubre-temel-destek-odeme.html"
+        },
+        {
+          "ad": "Çukurova Defteri, Hayvancılık destekleri 2026 (30 Kasım 2026)",
+          "url": "https://www.cukurovadefteri.com/yazi/2026-11-30-rehber-hayvancilik-destekleri-2026.html"
+        },
+        {
+          "ad": "Foreks: Çiftçilere 781 milyon TL tarımsal destek ödemesi (4 Aralık 2026)",
+          "url": "https://www.foreks.com/haber/detay/6b12d6d95623134edb2d67f9/PICNEWS/tr/ciftcilere-781-milyon-tl-tarimsal-destek-odemesi-04-12-26/"
+        },
+        {
+          "ad": "Endeks24: 781 milyon liralık ödemenin kalemleri",
+          "url": "https://www.endeks24.com/ciftcilere-781-milyon-liralik-tarimsal-destek-4-aralik-ta-odenecek"
+        },
+        {
+          "ad": "Politikam: Ödeme kalemleri",
+          "url": "https://www.politikam.com/ciftcilere-781-milyon-liralik-tarimsal-destek-odemesi-bugun-hesaplara-yatiyor"
+        },
+        {
+          "ad": "Tarım ve Orman Bakanlığı: Ödemelerin saat 18.00'den sonra aktarılması (örnek duyuru)",
+          "url": "https://www.tarimorman.gov.tr/Haber/7074/3-7-Milyar-Liralik-Destekleme-Odemesi-Hesaplara-Aktariliyor"
+        }
+      ]
+    },
+    {
       "id": "2026-12-01-akilli-tarla-narenciye-soguk-zincir",
       "tur": "haber",
       "tarih": "2026-12-01",
@@ -2318,70 +2476,6 @@
         },
         {
           "ad": "Çukurova Defteri, Hayvancılık destekleri 2026: buzağı, malak, kuzu ve oğlak desteği için şartlar, başvuru yeri ve son gün (30 Kasım 2026)",
-          "url": "https://www.cukurovadefteri.com/yazi/2026-11-30-rehber-hayvancilik-destekleri-2026.html"
-        }
-      ]
-    },
-    {
-      "id": "2026-12-01-rehber-tarimsal-destek-odemeleri-e-devlet-sorgulama",
-      "tur": "haber",
-      "tarih": "2026-12-01",
-      "yer": "Türkiye",
-      "etiket": "Rehber",
-      "kategori": "destekler-ve-mevzuat",
-      "baslik": "Tarımsal destek ödemeleri e-Devlet'ten nasıl sorgulanır?",
-      "ozet": "Tarımsal destek ödemelerinin hepsine bakan tek bir e-Devlet düğmesi yoktur. Ödeme türüne göre ayrı resmi hizmetler durur. ÇKS belgesi ayrı sorulur. Temel destek gibi kalemlerin yatış günü de kararda yazmaz, Tarım ve...",
-      "govde": [
-        "Tarımsal destek ödemelerinin hepsine bakan tek bir e-Devlet düğmesi yoktur. Ödeme türüne göre ayrı resmi hizmetler durur. ÇKS belgesi ayrı sorulur. Temel destek gibi kalemlerin yatış günü de kararda yazmaz, Tarım ve Orman Bakanlığı her turu ayrıca duyurur. Pratik yol, e-Devlet'e girip Bakanlığın hizmet listesinden işinize uyan sorguyu açmak, ÇKS belgenizin o üretim yılı için durduğunu kontrol etmek ve paranın hesapta görünüp görünmediğine bakmaktır. Çukurova'da pamuk, mısır veya narenciye için temel destek bekleyen üretici de, küpeli hayvanı için yavru desteği bekleyen yetiştirici de aynı kapıdan yürür, ama açacağı hizmet farklıdır.",
-        "e-Devlet Kapısı'na e-Devlet şifresi, mobil imza, elektronik imza, T.C. kimlik kartı veya internet bankacılığı ile girilir. Tarım ve Orman Bakanlığı sayfasında Bakanlığın sunduğu hizmetlerin listesi bulunur. Listede her destek türünün adı ayrı geçer. Arama kutusuna 'destek' veya 'ÇKS' yazarak da ilgili hizmeti bulabilirsiniz. Kendi adınıza görünmeyen bir ödeme, başka bir hizmetin veya henüz yayımlanmamış bir duyurunun konusu olabilir.",
-        "İlk bakılacak iş çoğu zaman Çiftçi Kayıt Sistemi belgesidir. e-Devlet'te Çiftçi Kayıt Sistemi (ÇKS) Belgesi Sorgulama hizmeti gerçek kişi ve tüzel kişi için ayrı durur. Belge, o üretim yılı kaydınızın sistemde görünür olduğunu gösterir. 2027 yılı ÇKS kaydı nasıl yapılır rehberimizde anlattığımız gibi, kayıt her üretim yılı için yenilenir. Eski yılın belgesi yeni yılın destek kapısını tek başına açmaz. Kayıt yoksa veya yıl uyumsuzsa, sorgu ekranında ödeme görünmemesi şaşırtıcı değildir. Yol o zaman il veya ilçe tarım ve orman müdürlüğünden geçer.",
-        "Hayvancılık kalemlerinin bir kısmı e-Devlet'te kendi adıyla sorulur. Doğruladığımız hizmetler arasında Çiğ Süt Desteği Ödeme Bilgisi Sorgulama, Anaç Koyun/Keçi Destek Bilgisi Sorgulama, Köy / Mahalle Sürüsü Çoban Destek Bilgisi Sorgulama ve tüzel kişiler için Çoban İstihdamı Destek Bilgisi Sorgulama vardır. Bu listede olmayan bir kalem, örneğin buzağı, malak, kuzu veya oğlak desteği, aynı adda bir e-Devlet hizmeti yayımlanmamış olabilir. O zaman başvuru ve ödeme takibi için hayvancılık destekleri 2026 rehberimize ve bağlı olunan müdürlüğe bakılır.",
-        "Çiftçinin 'mazot ve gübre desteği' diye aradığı ödeme, 2025-2027 modelinde temel destek adıyla yatıyor. Ne kadar olduğu, ürün kategorisi ve katsayı değeri, mazot ve gübre desteği nasıl alınır rehberimizde ve temel destek yazımızda kaynaklarıyla durur. Cumhurbaşkanı kararının metni ödeme gününü yazmaz. Bakanlık her ödeme turunu ayrıca duyurur, çoğu kez T.C. kimlik numarasının son hanesine göre gruplar. e-Devlet'te bu kalem için ayrı, herkese açık tek bir 'temel destek sorgula' hizmetini bu yazı hazırlanırken doğrulayamadık. Duyuru yayımlandıysa hesap hareketinize ve il müdürlüğünün bildirimlerine bakın.",
-        "Sorgu boş geliyorsa sırayla şunlara bakılır. ÇKS kaydı, bakılan üretim yılına ait mi? Hayvancılıkta küpe ve TÜRKVET kaydı, ilgili tebliğdeki süre ve aşı şartını tutuyor mu? Destek başvurusu, birlik veya kooperatif üzerinden yapılması gerekiyorsa örgütten geçmiş mi? Bakanlığın o tur için yayımladığı ödeme takvimi çıktı mı? Bankaya bildirilen IBAN güncel mi? Bunların birinde kopukluk varsa e-Devlet ekranı sessiz kalabilir. Cevap yine bağlı olunan il veya ilçe müdürlüğündedir. Bir komşunun hesabına yatan para, sizin ödeme gününüzün geldiği anlamına gelmez.",
-        "Sık sorulanlar",
-        "TC kimlik numaramı yazınca bütün destekler tek listede çıkar mı? Hayır. e-Devlet'te her kalemin hizmeti ayrıdır. ÇKS belgesi, süt desteği veya anaç koyun-keçi desteği gibi doğrulanmış hizmetler kendi sayfasında açılır.",
-        "2026 üretiminin temel desteği ne zaman yatar? Kararda gün yazılmaz. Bakanlık turu duyurunca, çoğu kez kimlik numarasının son hanesine göre kademeli yatar. Güncel duyuru ve tutar hesabı için mazot ve gübre desteği rehberimize bakın.",
-        "e-Devlet'te hizmeti bulamıyorum, kaydım yok mu demektir? Değil. O kalem için hizmet yayımlanmamış olabilir veya adını farklı yazıyor olabilir. Bakanlık sayfasındaki listeden ve il veya ilçe müdürlüğünden teyit edin."
-      ],
-      "kaynaklar": [
-        {
-          "ad": "e-Devlet, Tarım ve Orman Bakanlığı kurum sayfası",
-          "url": "https://www.turkiye.gov.tr/tarim-ve-orman-bakanligi"
-        },
-        {
-          "ad": "e-Devlet, Çiftçi Kayıt Sistemi (ÇKS) Belgesi Sorgulama (Gerçek Kişi)",
-          "url": "https://www.turkiye.gov.tr/tarim-ve-orman-ciftci-kayit-sistemi-cks-belgesi-sorgulama-gercek-kisi"
-        },
-        {
-          "ad": "e-Devlet, Çiftçi Kayıt Sistemi (ÇKS) Belgesi Sorgulama (Tüzel Kişi)",
-          "url": "https://www.turkiye.gov.tr/tarim-ve-orman-ciftci-kayit-sistemi-cks-belgesi-sorgulama-tuzel-kisi"
-        },
-        {
-          "ad": "e-Devlet, Çiğ Süt Desteği Ödeme Bilgisi Sorgulama",
-          "url": "https://www.turkiye.gov.tr/gtvh-onayli-sut-ciftligi-cig-sut-destegi-sorgulama"
-        },
-        {
-          "ad": "e-Devlet, Anaç Koyun/Keçi Destek Bilgisi Sorgulama",
-          "url": "https://www.turkiye.gov.tr/anac-koyun-keci-destek-bilgisi-sorgulama"
-        },
-        {
-          "ad": "e-Devlet, Köy / Mahalle Sürüsü Çoban Destek Bilgisi Sorgulama",
-          "url": "https://www.turkiye.gov.tr/tarim-ve-orman-koy-mahalle-surusu-coban-destek-bilgisi-sorgulama"
-        },
-        {
-          "ad": "e-Devlet, Çoban İstihdamı Destek Bilgisi Sorgulama (Tüzel Kişi)",
-          "url": "https://www.turkiye.gov.tr/tarim-ve-orman-coban-istihdami-destek-bilgisi-sorgulama-tuzel-kisi"
-        },
-        {
-          "ad": "Çukurova Defteri, ÇKS kaydı nasıl yapılır? 2027 başvurusu 31 Aralık'ta bitiyor (26 Kasım 2026)",
-          "url": "https://www.cukurovadefteri.com/yazi/2026-11-26-cks-kaydi-2027-son-basvuru.html"
-        },
-        {
-          "ad": "Çukurova Defteri, Mazot ve gübre desteği nasıl alınır, ödeme ne zaman yatar? (26 Kasım 2026)",
-          "url": "https://www.cukurovadefteri.com/yazi/2026-11-26-mazot-gubre-temel-destek-odeme.html"
-        },
-        {
-          "ad": "Çukurova Defteri, Hayvancılık destekleri 2026 (30 Kasım 2026)",
           "url": "https://www.cukurovadefteri.com/yazi/2026-11-30-rehber-hayvancilik-destekleri-2026.html"
         }
       ]
@@ -4067,6 +4161,7 @@
         "31 Aralık'tan sonra edinilen veya kiralanan arazi için kapı tamamen kapanmaz. Bu arazilerin kaydı, üretim yılının 30 Haziran'ına kadar, o gün dahil, alınır. O tarihten sonra sisteme yeni çiftçi veya yeni arazi girilmez. Kayıtlı arazideki üretim bilgisi 15 Mart ile 15 Nisan arasında güncellenebilir. Birinci ürün için kaydı olanlar, ikinci ve üçüncü ekim beyanını yine 30 Haziran'a kadar verebilir. 31 Ağustos 2025'te yönetmeliğe eklenen kurala göre, bu sürelerin dışında yapılacak ürün değişikliği, sizin talebiniz üzerine üretim yılı sonuna kadar tespit komisyonuyla yapılabilir. Beyanınızla Bakanlığın tespiti birbirini tutmazsa düzeltme re'sen de yapılabiliyor.",
         "Bu tarihler resmi tatile veya hafta sonuna denk gelirse süre ilk mesai gününün sonuna kadar uzar. 31 Aralık 2026 Perşembe olduğu için 2027 başvurusunda böyle bir uzama yok.",
         "Çukurova'daki narenciye ve pamuk üreticisi için bu kayıt, sonra çıkacak destek ve sigorta işlemlerinin kapısını açık tutar. Yüreğir Ziraat Odası daha 8 Kasım'da, zarar gören bahçelerin yerinde tespiti için güncel ÇKS kaydına bakılmasını istemişti. Kayıt güncel değilse tespit de dışarıda kalabiliyor.",
+        "Mersin'de 42 bin çiftçiyi ilgilendiriyor. Tarım ve Orman Bakanlığı verilerine göre Mersin'de 2025 üretim yılında 42 bin 156 ÇKS kayıtlı çiftçi vardı. 2027 destekleri için bu çiftçilerin her birinin kaydını 31 Aralık'a kadar yeniden yapması gerekiyor. Kasım sonunda başvurusunu yapmamış olanlar için müdürlüklerde son haftalarda yoğunluk beklenir; evrakı eksiksiz götürmek ve son haftayı beklememek işi kolaylaştırır.",
         "Sık sorulanlar",
         "2026 kaydım duruyor, bir daha başvurmam gerekir mi? Gerekir. Her üretim yılı ayrı başvurudur, 2027 için son gün 31 Aralık 2026 mesai bitimi.",
         "e-Devlet beni almıyor, ne yapayım? Arazi, kira veya ürün beyanında değişiklik varsa sistem zaten kabul etmeyebilir. İl veya ilçe müdürlüğüne gidin, kaydı orada tamamlayın.",
@@ -4088,6 +4183,10 @@
         {
           "ad": "Kırıkkale İl Tarım ve Orman Müdürlüğü, 2027 Yılı ÇKS Başvurusu Yapmayan Üreticilerin Dikkatine (17 Kasım 2026)",
           "url": "https://kirikkale.tarimorman.gov.tr/Duyuru/678/2027-Yili-Cks-Basvurusu-Yapmayan-Ureticilerin-Dikkatine"
+        },
+        {
+          "ad": "İş'te Mersin: Mersin'de 42 bin çiftçiyi ilgilendiriyor, son gün 31 Aralık",
+          "url": "https://www.istemersin.com/haber/29283682/mersinde-42-bin-ciftciyi-ilgilendiriyor-son-gun-31-aralik"
         }
       ],
       "sonYazilar": true

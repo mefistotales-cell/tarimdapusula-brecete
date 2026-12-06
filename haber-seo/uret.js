@@ -56,6 +56,7 @@
     { id: '2026-11-30-rehber-hayvancilik-destekleri-2026', soru: 'Buzağı, malak, kuzu ve oğlak desteği şartları neler, son gün ne zaman?' },
     { id: '2026-11-30-rehber-mustahsil-makbuzu-nasil-kesilir', soru: 'Müstahsil makbuzu nasıl kesilir, neler yazılır?' },
     { id: '2026-11-26-tmo-urun-bedeli-ne-zaman-odenir', soru: 'TMO ürün bedeli ne zaman yatar?', seoBaslik: 'TMO parası (ürün bedeli) ne zaman yatar? 21-45 gün' },
+    { id: '2026-12-06-rehber-tmo-randevu-nasil-alinir', soru: 'TMO randevusu nasıl alınır, randevu ekranında yer yoksa ne yapılır?', seoBaslik: 'TMO randevusu nasıl alınır, yer yoksa?' },
     { id: '2026-12-06-rehber-sap-hastaligi-belirtileri-ne-yapilmali', soru: 'Şap hastalığı belirtileri neler, insana bulaşır mı, şüphede ne yapılır?', seoBaslik: 'Şap hastalığı belirtileri ve ne yapılmalı' }
   ];
   var ISARET_SSS = 'sik-sorulanlar';
