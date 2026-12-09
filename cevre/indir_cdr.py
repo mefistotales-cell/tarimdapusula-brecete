@@ -6,6 +6,7 @@ Bakanlığın ÇED arşiv sayfalarındaki PDF bağlantılarını bulur, indirir,
 KURULUM (bir kez):   pip install truststore
 ÇALIŞTIRMA:          python indir_cdr.py
                      (yalnızca bir yıl için: python indir_cdr.py 2016)
+                     (deneme, ilk 40 yeni dosya: python indir_cdr.py --ilk 40)
 
 Çıktı, betiğin çalıştığı klasörde:
   il_cevre_durum_raporlari/2015/001_Adana.pdf ...
@@ -60,6 +61,10 @@ BEKLE = 1.5
 CIKTI = pathlib.Path("il_cevre_durum_raporlari")
 
 _robots = {}
+
+
+class Sinir(Exception):
+    pass
 
 
 class Dur(Exception):
@@ -139,7 +144,14 @@ def ad_yap(metin, url):
 
 
 def main():
-    yillar = sys.argv[1:] or list(SAYFALAR)
+    argv = sys.argv[1:]
+    ilk = None
+    if "--ilk" in argv:
+        i = argv.index("--ilk")
+        ilk = int(argv[i + 1])
+        del argv[i:i + 2]
+    yillar = argv or list(SAYFALAR)
+    indirilen = 0
     print(f"Sertifika doğrulaması: {DOGRULAMA}")
     CIKTI.mkdir(exist_ok=True)
     kayit = []
@@ -170,6 +182,9 @@ def main():
                 if not izinli(url):
                     kayit.append([yil, metin, url, "", 0, "robots_yasak"])
                     continue
+                if ilk is not None and indirilen >= ilk:
+                    raise Sinir
+                indirilen += 1
                 print(f"  [{i}/{len(pdfler)}] {hedef.name}", end="", flush=True)
                 try:
                     veri = getir(url)
@@ -186,6 +201,9 @@ def main():
                     kayit.append([yil, metin, url, "", 0, f"hata: {e}"])
                     print(f"  HATA: {e}")
                 time.sleep(BEKLE)
+    except Sinir:
+        print(f"\n{ilk} dosyalık deneme sınırına ulaşıldı. Devam için sınırı kaldırıp yeniden çalıştırın;"
+              " inmiş dosyalar atlanır.")
     except Dur as e:
         print(f"\nDURDU: {e}")
     except KeyboardInterrupt:
