@@ -135,9 +135,21 @@ def izinli(url):
         except Dur:
             raise
         except Exception as e:
-            raise Dur(f"{kok} sitesine bağlanılamadı ({e}). Hiçbir şey indirilmedi; sonra yeniden deneyin.")
+            raise Dur(f"{kok} sitesine bağlanılamadı ({e}). Durdu; yeniden çalıştırınca kaldığı yerden sürer.")
         _robots[kok] = rp
     return _robots[kok].can_fetch(AJAN, url)
+
+
+def guvenli(url):
+    """Bakanlık sayfasındaki http:// bağlantıları https:// yapar.
+
+    Sayfada bazı PDF'ler düz http ile verilmiş; sunucu düz http'ye yanıt vermiyor
+    (zaman aşımı), aynı dosyayı https ile veriyor.
+    """
+    p = urllib.parse.urlsplit(url)
+    if p.scheme == "http" and (p.hostname or "").endswith("csb.gov.tr"):
+        return urllib.parse.urlunsplit(("https",) + tuple(p[1:]))
+    return url
 
 
 class Baglantilar(html.parser.HTMLParser):
@@ -190,7 +202,7 @@ def main():
             time.sleep(BEKLE)
             pdfler, gorulen = [], set()
             for href, metin in b.liste:
-                url = urllib.parse.urljoin(sayfa, href.strip())
+                url = guvenli(urllib.parse.urljoin(sayfa, href.strip()))
                 if re.search(r"\.pdf($|[?#])", url, re.I) and url not in gorulen:
                     gorulen.add(url)
                     pdfler.append((url, metin))
