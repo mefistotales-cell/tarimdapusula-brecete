@@ -1,25 +1,37 @@
 #!/usr/bin/env python3
 """Çevre, Şehircilik ve İklim Değişikliği Bakanlığı: 2015–2018 İl Çevre Durum Raporları.
 
-Bakanlığın ÇED arşiv sayfalarındaki il il PDF bağlantılarını bulur, indirir ve
-tek bir zip yapar. Yalnızca Python 3 standart kütüphanesi gerekir.
+Bakanlığın ÇED arşiv sayfalarındaki PDF bağlantılarını bulur, indirir, tek zip yapar.
+
+KURULUM (bir kez):   pip install truststore
+ÇALIŞTIRMA:          python indir_cdr.py
+                     (yalnızca bir yıl için: python indir_cdr.py 2016)
+
+Çıktı, betiğin çalıştığı klasörde:
+  il_cevre_durum_raporlari/2015/001_Adana.pdf ...
+  il_cevre_durum_raporlari/liste.csv      her bağlantı ve durumu
+  il_cevre_durum_raporlari.zip
 
 Nasıl davranır:
-  * İstek atmadan önce her alan adının robots.txt dosyasını okur; yasaklanan
-    adrese gitmez, bunu listeye "robots_yasak" diye yazar.
-  * Kendini dürüstçe tanıtır ve istekler arasında bekler (varsayılan 1,5 sn).
-  * Dosyaları değiştirmez; adlarını yıl ve bağlantı metninden (il adı) verir.
-  * Yarıda kalırsa yeniden çalıştırıldığında indirilmiş dosyaları atlar.
+  * Önce robots.txt'yi okur. Okuyamazsa ya da kural yasaklıyorsa HİÇBİR ŞEY
+    indirmeden durur.
+  * Kendini dürüstçe tanıtır, istekler arasında 1,5 sn bekler, tek bağlantı kullanır.
+  * Dosyalara dokunmaz. Gelen yanıt PDF değilse (ör. hata sayfası) .pdf_degil
+    uzantısıyla ayrı saklar ve sonraki çalıştırmada yeniden dener.
+  * Yarıda kalırsa yeniden çalıştırın: inmiş dosyaları atlar, kaldığı yerden sürer.
+  * Bakanlık sunucusu (webdosya.csb.gov.tr) sertifika zincirini eksik gönderiyor.
+    "truststore" kuruluysa Windows/macOS'un kendi sertifika doğrulaması kullanılır;
+    bu doğrulama eksik ara sertifikayı kendisi tamamlar. Doğrulama hiçbir koşulda
+    kapatılmaz.
 
-Türkiye dışından ya da veri merkezlerinden gelen bağlantılar site tarafından
-kesilebilir; betiği Türkiye'deki bir bilgisayarda çalıştırın.
-
-Kullanım:  python3 indir_cdr.py            (çıktı: il_cevre_durum_raporlari/ ve .zip)
+Bakanlık, Türkiye dışından ve veri merkezlerinden gelen bağlantıları kesebiliyor;
+betiği Türkiye'deki bir bilgisayarda çalıştırın.
 """
 import csv
 import html.parser
 import pathlib
 import re
+import ssl
 import sys
 import time
 import unicodedata
@@ -29,17 +41,51 @@ import urllib.request
 import urllib.robotparser
 import zipfile
 
+try:
+    import truststore
+
+    truststore.inject_into_ssl()
+    DOGRULAMA = "işletim sistemi (truststore)"
+except ImportError:
+    DOGRULAMA = "Python varsayılanı"
+
 SAYFALAR = {
-    2015: "https://ced.csb.gov.tr/2015-yili-il-cevre-durum-raporlari-i-82527",
-    2016: "https://ced.csb.gov.tr/2016-yili-il-cevre-durum-raporlari-i-82529",
-    2017: "https://ced.csb.gov.tr/2017-yili-il-cevre-durum-raporlari-i-85928",
-    2018: "https://ced.csb.gov.tr/2018-yili-il-cevre-durum-raporlari-i-91886",
+    "2015": "https://ced.csb.gov.tr/2015-yili-il-cevre-durum-raporlari-i-82527",
+    "2016": "https://ced.csb.gov.tr/2016-yili-il-cevre-durum-raporlari-i-82529",
+    "2017": "https://ced.csb.gov.tr/2017-yili-il-cevre-durum-raporlari-i-85928",
+    "2018": "https://ced.csb.gov.tr/2018-yili-il-cevre-durum-raporlari-i-91886",
 }
-AJAN = "il-cevre-durum-raporu-arsivleyici/1.0 (python-urllib; kisisel arastirma arsivi)"
+AJAN = "il-cevre-durum-raporu-arsivleyici/2.0 (Python; kisisel arastirma arsivi)"
 BEKLE = 1.5
 CIKTI = pathlib.Path("il_cevre_durum_raporlari")
 
 _robots = {}
+
+
+class Dur(Exception):
+    pass
+
+
+def getir(url, zaman=180):
+    istek = urllib.request.Request(url, headers={"User-Agent": AJAN})
+    son = None
+    for deneme in range(4):
+        try:
+            with urllib.request.urlopen(istek, timeout=zaman) as y:
+                return y.read()
+        except urllib.error.HTTPError:
+            raise
+        except urllib.error.URLError as e:
+            if isinstance(e.reason, ssl.SSLCertVerificationError):
+                raise Dur(
+                    f"Sertifika doğrulanamadı: {url}\n"
+                    "  Çözüm: komut satırında  pip install truststore  çalıştırıp betiği yeniden başlatın."
+                ) from e
+            son = e
+        except (TimeoutError, ConnectionError) as e:
+            son = e
+        time.sleep(5 * (deneme + 1))
+    raise son
 
 
 def izinli(url):
@@ -48,30 +94,22 @@ def izinli(url):
     if kok not in _robots:
         rp = urllib.robotparser.RobotFileParser()
         try:
-            istek = urllib.request.Request(kok + "/robots.txt", headers={"User-Agent": AJAN})
-            with urllib.request.urlopen(istek, timeout=60) as y:
-                rp.parse(y.read().decode("utf-8", "replace").splitlines())
+            rp.parse(getir(kok + "/robots.txt", 60).decode("utf-8", "replace").splitlines())
             print(f"robots.txt okundu: {kok}")
         except urllib.error.HTTPError as e:
             if e.code in (401, 403):
                 rp.disallow_all = True
-            else:  # 404 vb.: robots.txt yok, kural yok
+            elif 400 <= e.code < 500:  # 404 vb.: robots.txt yok, kural yok
                 rp.allow_all = True
+            else:
+                raise Dur(f"{kok}/robots.txt okunamadı (HTTP {e.code}). Hiçbir şey indirilmedi.")
             print(f"robots.txt {kok}: HTTP {e.code}")
+        except Dur:
+            raise
+        except Exception as e:
+            raise Dur(f"{kok} sitesine bağlanılamadı ({e}). Hiçbir şey indirilmedi; sonra yeniden deneyin.")
         _robots[kok] = rp
     return _robots[kok].can_fetch(AJAN, url)
-
-
-def getir(url):
-    istek = urllib.request.Request(url, headers={"User-Agent": AJAN})
-    for i in range(4):
-        try:
-            with urllib.request.urlopen(istek, timeout=180) as y:
-                return y.read()
-        except (urllib.error.URLError, TimeoutError, ConnectionError):
-            if i == 3:
-                raise
-            time.sleep(5 * (i + 1))
 
 
 class Baglantilar(html.parser.HTMLParser):
@@ -93,74 +131,87 @@ class Baglantilar(html.parser.HTMLParser):
             self._href = None
 
 
-def dosya_adi(metin, url):
-    ad = metin or pathlib.PurePosixPath(urllib.parse.urlsplit(url).path).stem
-    ad = re.sub(r"(?i)\b(20\d\d|yılı|yili|il|çevre|cevre|durum|raporu|pdf|indir)\b", " ", ad)
+def ad_yap(metin, url):
+    ad = metin or urllib.parse.unquote(pathlib.PurePosixPath(urllib.parse.urlsplit(url).path).stem)
     ad = unicodedata.normalize("NFKD", ad.replace("ı", "i").replace("İ", "I"))
-    ad = re.sub(r"[^A-Za-z0-9]+", "-", ad.encode("ascii", "ignore").decode()).strip("-").lower()
-    return ad or "adsiz"
+    ad = re.sub(r"[^A-Za-z0-9]+", "_", ad.encode("ascii", "ignore").decode()).strip("_")
+    return (ad or "adsiz")[:60]
 
 
 def main():
+    yillar = sys.argv[1:] or list(SAYFALAR)
+    print(f"Sertifika doğrulaması: {DOGRULAMA}")
     CIKTI.mkdir(exist_ok=True)
     kayit = []
-    for yil, sayfa in SAYFALAR.items():
-        if not izinli(sayfa):
-            print(f"{yil}: robots.txt sayfaya izin vermiyor, atlandı")
-            kayit.append([yil, "", sayfa, "", 0, "robots_yasak"])
-            continue
-        b = Baglantilar()
-        b.feed(getir(sayfa).decode("utf-8", "replace"))
-        time.sleep(BEKLE)
-        pdfler, gorulen = [], set()
-        for href, metin in b.liste:
-            url = urllib.parse.urljoin(sayfa, href)
-            if re.search(r"\.pdf($|\?)", url, re.I) and url not in gorulen:
-                gorulen.add(url)
-                pdfler.append((url, metin))
-        print(f"{yil}: {len(pdfler)} PDF bağlantısı")
-        klasor = CIKTI / str(yil)
-        klasor.mkdir(exist_ok=True)
-        kullanilan = set()
-        for url, metin in pdfler:
-            ad = dosya_adi(metin, url)
-            while ad in kullanilan:
-                ad += "-2"
-            kullanilan.add(ad)
-            hedef = klasor / f"{ad}.pdf"
-            if hedef.exists() and hedef.stat().st_size > 0:
-                kayit.append([yil, metin, url, str(hedef), hedef.stat().st_size, "zaten_var"])
+    try:
+        for yil in yillar:
+            sayfa = SAYFALAR[yil]
+            if not izinli(sayfa):
+                print(f"{yil}: robots.txt bu sayfaya izin vermiyor, atlandı")
+                kayit.append([yil, "", sayfa, "", 0, "robots_yasak"])
                 continue
-            if not izinli(url):
-                kayit.append([yil, metin, url, "", 0, "robots_yasak"])
-                continue
-            try:
-                veri = getir(url)
-                durum = "tamam" if veri[:5] == b"%PDF-" else "pdf_degil"
-                hedef.write_bytes(veri)
-                kayit.append([yil, metin, url, str(hedef), len(veri), durum])
-                print(f"  {hedef.name}  {len(veri) // 1024} KB  {durum}")
-            except Exception as e:
-                kayit.append([yil, metin, url, "", 0, f"hata: {e}"])
-                print(f"  HATA {url}: {e}", file=sys.stderr)
+            b = Baglantilar()
+            b.feed(getir(sayfa).decode("utf-8", "replace"))
             time.sleep(BEKLE)
+            pdfler, gorulen = [], set()
+            for href, metin in b.liste:
+                url = urllib.parse.urljoin(sayfa, href.strip())
+                if re.search(r"\.pdf($|[?#])", url, re.I) and url not in gorulen:
+                    gorulen.add(url)
+                    pdfler.append((url, metin))
+            print(f"{yil}: {len(pdfler)} PDF bağlantısı")
+            klasor = CIKTI / yil
+            klasor.mkdir(exist_ok=True)
+            for i, (url, metin) in enumerate(pdfler, 1):
+                hedef = klasor / f"{i:03d}_{ad_yap(metin, url)}.pdf"
+                if hedef.exists() and hedef.read_bytes()[:5] == b"%PDF-":
+                    kayit.append([yil, metin, url, str(hedef), hedef.stat().st_size, "zaten_var"])
+                    continue
+                if not izinli(url):
+                    kayit.append([yil, metin, url, "", 0, "robots_yasak"])
+                    continue
+                print(f"  [{i}/{len(pdfler)}] {hedef.name}", end="", flush=True)
+                try:
+                    veri = getir(url)
+                    if veri[:5] == b"%PDF-":
+                        durum, yaz = "tamam", hedef
+                    else:  # hata sayfası vb.: .pdf sayılmasın, sonraki çalıştırmada yeniden denensin
+                        durum, yaz = "pdf_degil", hedef.with_suffix(".pdf_degil")
+                    yaz.write_bytes(veri)
+                    kayit.append([yil, metin, url, str(yaz), len(veri), durum])
+                    print(f"  {len(veri) // 1024} KB  {durum}")
+                except Dur:
+                    raise
+                except Exception as e:
+                    kayit.append([yil, metin, url, "", 0, f"hata: {e}"])
+                    print(f"  HATA: {e}")
+                time.sleep(BEKLE)
+    except Dur as e:
+        print(f"\nDURDU: {e}")
+    except KeyboardInterrupt:
+        print("\nKullanıcı durdurdu. Yeniden çalıştırınca kaldığı yerden sürer.")
 
-    with (CIKTI / "liste.csv").open("w", newline="", encoding="utf-8-sig") as f:
-        w = csv.writer(f)
-        w.writerow(["yil", "baglanti_metni", "url", "dosya", "bayt", "durum"])
-        w.writerows(kayit)
+    if kayit:
+        with (CIKTI / "liste.csv").open("w", newline="", encoding="utf-8-sig") as f:
+            w = csv.writer(f)
+            w.writerow(["yil", "baglanti_metni", "url", "dosya", "bayt", "durum"])
+            w.writerows(kayit)
 
     print("\nÖzet:")
     for yil in SAYFALAR:
-        tamam = sum(1 for r in kayit if r[0] == yil and r[5] in ("tamam", "zaten_var"))
-        print(f"  {yil}: {tamam} dosya" + ("" if tamam >= 81 else "  <- 81'den az, liste.csv'ye bakın"))
+        d = CIKTI / yil
+        n = len(list(d.glob("*.pdf"))) if d.exists() else 0
+        hata = sum(1 for r in kayit if r[0] == yil and r[5] not in ("tamam", "zaten_var"))
+        print(f"  {yil}: {n} PDF" + (f", {hata} sorunlu (liste.csv)" if hata else ""))
 
-    zipyol = CIKTI.with_suffix(".zip")
-    with zipfile.ZipFile(zipyol, "w", zipfile.ZIP_STORED) as z:  # PDF zaten sıkışık
-        for p in sorted(CIKTI.rglob("*")):
-            if p.is_file():
-                z.write(p, p.relative_to(CIKTI.parent))
-    print(f"\nZip: {zipyol.resolve()}")
+    pdfs = sorted(CIKTI.rglob("*.pdf"))
+    if pdfs:
+        zipyol = CIKTI.with_suffix(".zip")
+        with zipfile.ZipFile(zipyol, "w", zipfile.ZIP_STORED) as z:  # PDF zaten sıkışık
+            for p in pdfs + [CIKTI / "liste.csv"]:
+                if p.exists():
+                    z.write(p, p.relative_to(CIKTI.parent))
+        print(f"\nZip: {zipyol.resolve()}")
 
 
 if __name__ == "__main__":
