@@ -62,6 +62,27 @@ CIKTI = pathlib.Path("il_cevre_durum_raporlari")
 
 _robots = {}
 
+# webdosya.csb.gov.tr'nin sertifikasını imzalayan ara sertifika. Sunucu bunu göndermiyor;
+# sertifikanın kendi "Authority Information Access" alanındaki adres budur. Tarayıcılar
+# eksik zinciri aynı yoldan tamamlar. Kök sertifika doğrulaması değişmez: ara sertifika
+# ancak cihazın güvendiği bir köke bağlanıyorsa kabul edilir.
+ARA_SERTIFIKA = "http://crt.sectigo.com/SSL2BUYEMEARSAOrganizationValidationSecureServerCA.crt"
+_zincir_tamam = False
+
+
+def zinciri_tamamla():
+    global _zincir_tamam
+    if _zincir_tamam or DOGRULAMA.startswith("işletim"):
+        return False
+    with urllib.request.urlopen(ARA_SERTIFIKA, timeout=60) as y:
+        der = y.read()
+    ctx = ssl.create_default_context()
+    ctx.load_verify_locations(cadata=ssl.DER_cert_to_PEM_cert(der))
+    urllib.request.install_opener(urllib.request.build_opener(urllib.request.HTTPSHandler(context=ctx)))
+    _zincir_tamam = True
+    print("Eksik ara sertifika yayıncısından alındı (Sectigo); doğrulama sürüyor.")
+    return True
+
 
 class Sinir(Exception):
     pass
@@ -82,6 +103,8 @@ def getir(url, zaman=180):
             raise
         except urllib.error.URLError as e:
             if isinstance(e.reason, ssl.SSLCertVerificationError):
+                if zinciri_tamamla():
+                    continue
                 raise Dur(
                     f"Sertifika doğrulanamadı: {url}\n"
                     "  Çözüm: komut satırında  pip install truststore  çalıştırıp betiği yeniden başlatın."
