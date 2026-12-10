@@ -7,6 +7,7 @@ Bu depo cukurovadefteri.com sitesinin **tek** kaynağıdır. Siteyle ilgili her 
 | `yayin/` | Canlı sitenin dosyaları (`yayin/site`), Worker kodu, veri tabanı ve görsel araçları. **Yayın talimatı: [`yayin/YAYIN.md`](yayin/YAYIN.md)** |
 | `haber-seo/` | Yazı sayfası üreteci. Yalnızca `yayin/araclar/yazi-ekle.mjs` üzerinden çalıştırılır; bütün siteye uygulanmaz. |
 | `yonergeler/` | Yazım kuralları, haber araştırma yöntemi ve kaynak listeleri, SEO brifleri ve konu haritası, ön yüz yönergesi. |
+| `veri/kuraklik/` | İl bazında SPI/SPEI kuraklık göstergeleri: betikler, veri ve yöntem notu (`YONTEM.md`). |
 | `taslaklar/` | Henüz yayımlanmamış yazılar. |
 | `test/` | `node --test test/haber-seo.test.js test/yayin-yonlendirme.test.mjs test/yayin-ara.test.mjs test/sema-tamamla.test.mjs` |
 
