@@ -2,3 +2,4 @@
 onbellek/
 tr-iller.geojson
 __pycache__/
+*.zip
