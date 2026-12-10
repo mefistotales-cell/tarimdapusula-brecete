@@ -16,7 +16,8 @@ from rasterio.windows import from_bounds
 from rasterio.features import geometry_mask
 from rasterio.transform import Affine
 
-os.environ.setdefault("CURL_CA_BUNDLE", "/root/.ccr/ca-bundle.crt")
+if os.path.exists("/root/.ccr/ca-bundle.crt"):  # yalnızca bulut ortamındaki vekil sunucu için
+    os.environ.setdefault("CURL_CA_BUNDLE", "/root/.ccr/ca-bundle.crt")
 os.environ.setdefault("GDAL_HTTP_MAX_RETRY", "5")
 os.environ.setdefault("GDAL_HTTP_RETRY_DELAY", "3")
 

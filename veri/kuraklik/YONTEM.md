@@ -11,6 +11,7 @@
 | `ozet.json` | Satır sayısı, işaret sayıları, Türkiye 12 aylık Aralık değerleri |
 | `indir.py` | Ham veriyi indirip il ortalamalarını üretir |
 | `hesapla.py` | İndeksleri hesaplar |
+| `TALIMAT.md`, `calistir.bat`, `calistir.sh` | Kendi bilgisayarında çalıştırma adımları |
 
 Yeniden üretmek için:
 
