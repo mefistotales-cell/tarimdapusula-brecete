@@ -7859,12 +7859,12 @@
     }
   ],
   "borsa": {
-    "guncelleme": "2026-12-09",
+    "guncelleme": "2026-12-10",
     "borsalar": [
       {
         "ad": "Adana Ticaret Borsası",
-        "tarih": "Günlük işlem fiyatları, 9 Aralık 2026",
-        "kaynak": "https://adanatb.org.tr/bultenler/gunluk-islem/09-12-2026/",
+        "tarih": "Günlük işlem fiyatları, 10 Aralık 2026",
+        "kaynak": "https://adanatb.org.tr/bultenler/gunluk-islem/10-12-2026/",
         "satirlar": [
           {
             "urun": "Buğday (1–3. sınıf, serbest piyasa)",
@@ -7873,13 +7873,13 @@
           },
           {
             "urun": "Mısır (1. sınıf Serbest Piyasa Fiyatı)",
-            "enAz": "14,80",
-            "enCok": "15,10"
+            "enAz": "14,60",
+            "enCok": "15,40"
           },
           {
             "urun": "Mısır (1. sınıf TÜRİB Ort. Fiyatı)",
-            "enAz": "14,80",
-            "enCok": "15,10"
+            "enAz": "14,60",
+            "enCok": "15,40"
           },
           {
             "urun": "Soya Fasulyesi",
@@ -7887,7 +7887,7 @@
             "enCok": "28,00–29,00"
           }
         ],
-        "not": "Son yayımlanan bülten: 9 Aralık 2026. Bültende yer almayanlar: arpa, çavdar, yulaf."
+        "not": "Son yayımlanan bülten: 10 Aralık 2026. Bültende yer almayanlar: arpa, çavdar, yulaf."
       },
       {
         "ad": "Mersin Ticaret Borsası",
@@ -8223,23 +8223,23 @@
     ]
   },
   "hal": {
-    "guncelleme": "2026-12-09",
+    "guncelleme": "2026-12-10",
     "sehirler": [
       {
         "ad": "Mersin",
-        "tarih": "Günlük hal listesi, 9 Aralık 2026",
+        "tarih": "Günlük hal listesi, 10 Aralık 2026",
         "kaynak": "https://www.mersin.bel.tr/hal-fiyatlari",
         "kaynakAd": "Mersin Büyükşehir Belediyesi",
         "satirlar": [
           {
             "urun": "Domates",
-            "enAz": "6,00",
-            "enCok": "80,00"
+            "enAz": "5,00",
+            "enCok": "65,00"
           },
           {
             "urun": "Salatalık",
             "enAz": "10,00",
-            "enCok": "100,00"
+            "enCok": "120,00"
           },
           {
             "urun": "Biber Çarliston",
@@ -8249,22 +8249,22 @@
           {
             "urun": "Patlıcan",
             "enAz": "10,00",
-            "enCok": "80,00"
+            "enCok": "90,00"
           },
           {
             "urun": "Kabak",
-            "enAz": "12,00",
-            "enCok": "30,15"
+            "enAz": "13,00",
+            "enCok": "65,00"
           },
           {
-            "urun": "Limon (Lemas)",
-            "enAz": "3,00",
-            "enCok": "5,00"
+            "urun": "Limon (Enter)",
+            "enAz": "8,00",
+            "enCok": "8,00"
           },
           {
             "urun": "Portakal",
-            "enAz": "3,00",
-            "enCok": "23,00"
+            "enAz": "2,80",
+            "enCok": "27,01"
           },
           {
             "urun": "Mandalina",
@@ -8272,11 +8272,11 @@
             "enCok": "30,00"
           }
         ],
-        "not": "Son liste 9 Aralık 2026. Uç değerler bültendeki gibidir."
+        "not": "Son liste 10 Aralık 2026. Uç değerler bültendeki gibidir."
       },
       {
         "ad": "Adana",
-        "tarih": "Günlük hal listesi, 9 Aralık 2026",
+        "tarih": "Günlük hal listesi, 10 Aralık 2026",
         "kaynak": "https://www.adana.bel.tr/tr/hal-fiyat-listesi",
         "kaynakAd": "Adana Büyükşehir Belediyesi",
         "satirlar": [
@@ -8321,7 +8321,7 @@
             "enCok": "7,00"
           }
         ],
-        "not": "Son liste 9 Aralık 2026; fiyatlar 6 Aralık'tan beri aynı."
+        "not": "Son liste 10 Aralık 2026; fiyatlar 6 Aralık'tan beri aynı."
       },
       {
         "ad": "Antalya",
