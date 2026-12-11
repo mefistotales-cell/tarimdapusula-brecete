@@ -62,7 +62,17 @@
 @media (max-width: 699px) {
   .cd-kapak .isim { bottom: var(--b3); }
 }
-.cd-kapak .isim h1 { color: inherit; font-size: clamp(1.15rem, 3.8vw, 3rem); }
+.cd-kapak .cd-kapak-baslik {
+  position: absolute;
+  top: 45%;
+  inset-inline: 18px;
+  transform: translateY(-50%);
+  margin: 0;
+  text-align: center;
+  color: #fffaf0;
+  font: 700 clamp(1.65rem, 7vw, 6rem)/1.05 var(--f-baslik);
+  text-shadow: 0 2px 4px #30200d, 0 3px 16px #30200d;
+}
 .cd-kapak .isim .sure { color: inherit; margin-top: 3px; font-size: clamp(.75rem, 1.65vw, 1.125rem); }
 </style>
 </head>
@@ -92,11 +102,11 @@
         <source type="image/webp" srcset="/assets/kapak-tarla-640.webp 640w, /assets/kapak-tarla-1280.webp 1280w" sizes="(max-width: 640px) 100vw, min(76rem, calc(100vw - 32px))">
         <img src="/assets/kapak-tarla-1280.webp" srcset="/assets/kapak-tarla-640.webp 640w, /assets/kapak-tarla-1280.webp 1280w" sizes="(max-width: 640px) 100vw, min(76rem, calc(100vw - 32px))" width="1280" height="720" alt="Çukurova Defteri kanal kapağı: gün batımında Çukurova tarlaları, portakal ağacı, yaşlı bir çiftçi, ahır ve hayvanlar" decoding="async" fetchpriority="high" loading="eager">
       </picture>
-    <a class="isim" href="/">
-      <h1>Çukurova Defteri</h1>
+      <h1 class="cd-kapak-baslik">Çukurova Defteri</h1>
+    <div class="isim">
       <span class="sure">Bilgiden gerçeğe,<br>gerçekten çözüme,<br>çözümden tarımsal kalkınmaya.</span>
       <span class="sure" style="font-style:normal">Bilim • Teknoloji • Tarım • Gelecek</span>
-    </a>
+    </div>
     </div>
   </div>
 </header>
