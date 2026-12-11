@@ -1,6 +1,130 @@
 {
-  "guncelleme": "2026-12-08",
+  "guncelleme": "2026-12-11",
   "yazilar": [
+    {
+      "id": "2026-12-11-mgm-kuvvetli-kar-uyarisi",
+      "tur": "haber",
+      "tarih": "2026-12-11",
+      "yer": "Türkiye",
+      "etiket": "Hava ve iklim",
+      "kategori": "hava-ve-iklim",
+      "baslik": "MGM’den 11 Aralık için kuvvetli kar uyarısı",
+      "ozet": "Meteoroloji Genel Müdürlüğü, 10 Aralık tarihli iki uyarıda batı ve doğudaki bazı illerde 10–20 cm, yer yer 20 cm ve üzeri kar beklediğini açıkladı.",
+      "govde": [
+        "Batıdaki uyarı 10 Aralık 23.00 ile 11 Aralık 13.00 arasını kapsıyor. Bolu, Eskişehir, Kütahya, Afyonkarahisar ve Uşak çevreleri ile Bursa’nın güneydoğusu ve Bilecik’in güneyi uyarı kapsamında.",
+        "Doğudaki uyarı 11 Aralık 13.00 ile 12 Aralık 09.00 arasında geçerli. Tunceli ve Bingöl çevreleriyle Muş, Bitlis, Batman, Diyarbakır, Şırnak ve Siirt’in belirtilen kesimlerinde kuvvetli kar bekleniyor. MGM, buzlanma ve ulaşımda aksama ihtimaline dikkat çekiyor. Yem ve süt sevkiyatı planlanırken güzergâhın güncel durumuna bakılması yararlı olabilir."
+      ],
+      "kaynaklar": [
+        {
+          "ad": "MGM, 655 sayılı uyarı",
+          "url": "https://www.mgm.gov.tr/tahmin/uyari-goster.aspx?sN=26010655y"
+        },
+        {
+          "ad": "MGM, 656 sayılı uyarı",
+          "url": "https://www.mgm.gov.tr/tahmin/uyari-goster.aspx?sN=26010656y"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-11-turktohum-kayit-uzatma",
+      "tur": "haber",
+      "tarih": "2026-12-11",
+      "yer": "Türkiye",
+      "etiket": "Destekler ve Mevzuat",
+      "kategori": "destekler-ve-mevzuat",
+      "baslik": "Tohum çeşitlerinde kayıt uzatma için son gün 31 Aralık",
+      "ozet": "Tohumluk Tescil ve Sertifikasyon Merkez Müdürlüğü, yıl sonunda kayıt süresi dolacak çeşitler için başvuruların 31 Aralık 2026 saat 23.59’a kadar TÜRKTOHUM üzerinden yapılacağını duyurdu.",
+      "govde": [
+        "9 Aralık tarihli duyuru çeşit sahibi firmaları ilgilendiriyor. Kayıt süresi 31 Aralık’ta dolmayan çeşitler için bu işlem gerekmiyor.",
+        "Süresinde uzatılmayan çeşitler listeden çıkarılacak. Daha sonra yeniden başvuru yapılırsa çeşit tekrar Farklılık, Yeknesaklık ve Durulmuşluk denemelerine alınacak. Müdürlüğe göre teknik sorun yaşayan firmaların durumu başvuru süresi dolmadan bildirmesi gerekiyor."
+      ],
+      "kaynaklar": [
+        {
+          "ad": "Tohumluk Tescil ve Sertifikasyon Merkez Müdürlüğü",
+          "url": "https://www.tarimorman.gov.tr/BUGEM/TTSM/Duyuru/425/Turktohum-Programi-Uzerinden-Kayit-Uzatma-Basvurusu"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-11-ordu-koyun-kirkim-hibesi",
+      "tur": "haber",
+      "tarih": "2026-12-11",
+      "yer": "Ordu",
+      "etiket": "Destekler ve Mevzuat",
+      "kategori": "destekler-ve-mevzuat",
+      "baslik": "Ordu’da koyun kırkım makinesi hibe sonuçları açıklandı",
+      "ozet": "Ordu İl Tarım ve Orman Müdürlüğü 9 Aralık’ta, yüzde 70 hibeli şaftlı kırkım makinesi desteğinin başvuru sonuçlarını yayımladı.",
+      "govde": [
+        "Proje kapsamında 46 küçükbaş yetiştiricisine şaftlı koyun kırkım makinesi verilmesi öngörülüyor. Başvurular 4 Aralık mesai bitimine kadar ilçe müdürlükleri üzerinden alındı.",
+        "Bu duyuru Ordu’daki programın sonuçlarını kapsıyor. Başvuru yapan yetiştiriciler sonuç listesini İl Müdürlüğünün duyurusundan inceleyebilir."
+      ],
+      "kaynaklar": [
+        {
+          "ad": "Ordu İl Tarım ve Orman Müdürlüğü",
+          "url": "https://ordu.tarimorman.gov.tr/Sayfalar/Detay.aspx?Liste=Duyuru&OgeId=609"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-11-usda-bugday-misir-aralik",
+      "tur": "haber",
+      "tarih": "2026-12-11",
+      "yer": "Dünya",
+      "etiket": "Dünyadan",
+      "kategori": "dunyadan",
+      "baslik": "USDA dünya buğday stok tahminini yükseltti",
+      "ozet": "USDA, 10 Aralık raporunda 2026/27 dünya buğday sezon sonu stok tahminini 2,1 milyon ton artırarak 282,9 milyon tona çıkardı. Dünya mısır stok tahmini 0,6 milyon ton azaltılarak 281,4 milyon tona indirildi.",
+      "govde": [
+        "USDA, Hindistan, Arjantin, Kanada ve Avrupa Birliği’nin buğday üretim tahminlerini artırdı. Aynı raporda Rusya ve Ukrayna’nın buğday ihracatı tahminleri birer milyon ton düşürüldü.",
+        "ABD’de mısır ihracatı tahmini düşerken ülkenin sezon sonu mısır stoku yukarı çekildi. Dünya toplamındaki düşüş ile ABD’deki artış aynı anda görülebiliyor. Türkiye’de yemlik tahıl piyasasını izlerken Karadeniz sevkiyatı ve güncel teslim fiyatları da takip edilmeli."
+      ],
+      "kaynaklar": [
+        {
+          "ad": "USDA, 10 Aralık WASDE raporu",
+          "url": "https://esmis.nal.usda.gov/sites/default/release-files/796182/wasde1226.pdf"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-11-usda-et-kanatli-2027",
+      "tur": "haber",
+      "tarih": "2026-12-11",
+      "yer": "ABD",
+      "etiket": "Dünyadan",
+      "kategori": "dunyadan",
+      "baslik": "USDA 2027 ABD kanatlı üretim tahminini düşürdü",
+      "ozet": "USDA’nın 10 Aralık raporunda ABD’nin 2027 piliç ve hindi üretim tahminleri düşürüldü. Sığır eti ve yumurta üretimi tahminleri ise yükseltildi.",
+      "govde": [
+        "Kurum, piliç tahminindeki değişikliği son kuluçkahane verileri ve sınırlı büyüme beklentisiyle ilişkilendirdi. Hindi tahmininde kuluçkahane verileri ve yılın ilk yarısına taşınan daha düşük ağırlıklar etkili oldu.",
+        "Sığır etinde yılın ilk yarısında daha yüksek ağırlıklar bekleniyor. Yumurtada verimlilik ve yumurtacı sürüde büyüme, tahmin artışının gerekçeleri arasında. Rapor ABD üretimine ilişkin öngörüleri kapsıyor."
+      ],
+      "kaynaklar": [
+        {
+          "ad": "USDA, 10 Aralık WASDE raporu",
+          "url": "https://esmis.nal.usda.gov/sites/default/release-files/796182/wasde1226.pdf"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-11-noaa-abd-sonbahar-iklim",
+      "tur": "haber",
+      "tarih": "2026-12-11",
+      "yer": "ABD",
+      "etiket": "Dünyadan",
+      "kategori": "dunyadan",
+      "baslik": "NOAA: ABD’de sonbahar 132 yıllık serinin en sıcağı",
+      "ozet": "NOAA’ya göre bitişik 48 ABD eyaletinde Eylül–Kasım 2026 ortalama sıcaklığı, 132 yıllık gözlem serisinde sonbahar rekoru kırdı.",
+      "govde": [
+        "Güneybatıda Arizona, New Mexico, Utah ve Colorado kendi sonbahar yağış rekorlarına ulaştı. Aynı mevsimde Arkansas, Louisiana ve Mississippi en kurak on sonbaharları arasına girdi.",
+        "NOAA’nın aktardığı ABD Kuraklık İzleme verisine göre, bitişik eyaletlerde kuraklık alanı 3 Kasım’da yüzde 44 iken 1 Aralık’ta yüzde 38’in altına indi. Ülke ortalaması, kışlık ekim ve mera koşullarını değerlendirmek için bölgesel yağış verileriyle birlikte okunmalı."
+      ],
+      "kaynaklar": [
+        {
+          "ad": "NOAA NCEI, Kasım 2026 iklim raporu",
+          "url": "https://www.ncei.noaa.gov/news/national-climate-202611"
+        }
+      ]
+    },
     {
       "id": "2026-12-08-adana-mersin-zirai-don-uyarisi-8-11-aralik",
       "tur": "haber",
