@@ -45,6 +45,17 @@
 <!-- /statik-sayfa -->
 <link rel="stylesheet" href="/assets/css/cd-birimler.css?v=1">
 <script src="/assets/js/cd-birimler.js?v=1" defer></script>
+<style>
+.cd-kapak picture, .cd-kapak img { aspect-ratio: initial; }
+.cd-kapak .kap { display: grid; isolation: isolate; }
+.cd-kapak picture, .cd-kapak .isim { grid-area: 1 / 1; }
+.cd-kapak picture { position: relative; overflow: hidden; min-height: 148px; }
+.cd-kapak picture::after { content: ""; position: absolute; inset: 0; background: rgba(18,30,20,.68); }
+.cd-kapak picture img { position: absolute; inset: auto 0 0; width: 100%; height: 260%; object-fit: cover; object-position: center bottom; }
+.cd-kapak .isim { position: relative; z-index: 1; align-self: center; color: #fff; padding: 14px 8px; }
+.cd-kapak .isim h1 { color: inherit; font-size: clamp(1.75rem, 4vw, 3rem); }
+.cd-kapak .isim .sure { color: inherit; margin-top: 5px; font-size: clamp(.9375rem, 1.6vw, 1.125rem); }
+</style>
 </head>
 <body>
 <a class="atla" href="#icerik">İçeriğe geç</a>
@@ -64,19 +75,19 @@
         <a href="https://www.instagram.com/cukurova.defteri/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2.2c3.2 0 3.6 0 4.9.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.7.1 4.9s0 3.6-.1 4.9c-.1 3.2-1.6 4.8-4.9 4.9-1.3.1-1.7.1-4.9.1s-3.6 0-4.9-.1c-3.3-.1-4.8-1.7-4.9-4.9-.1-1.3-.1-1.7-.1-4.9s0-3.6.1-4.9C2.3 4 3.8 2.4 7.1 2.3 8.4 2.2 8.8 2.2 12 2.2zm0 1.8c-3.2 0-3.5 0-4.8.1-2.2.1-3.2 1.1-3.3 3.3-.1 1.2-.1 1.6-.1 4.8s0 3.5.1 4.8c.1 2.2 1.1 3.2 3.3 3.3 1.2.1 1.6.1 4.8.1s3.5 0 4.8-.1c2.2-.1 3.2-1.1 3.3-3.3.1-1.2.1-1.6.1-4.8s0-3.5-.1-4.8c-.1-2.2-1.1-3.2-3.3-3.3-1.3-.1-1.6-.1-4.8-.1zm0 3.1a4.9 4.9 0 0 1 0 9.8 4.9 4.9 0 0 1 0-9.8zm0 1.8a3.1 3.1 0 1 0 0 6.2 3.1 3.1 0 0 0 0-6.2zM17.7 6a1.2 1.2 0 1 1 0 2.3 1.2 1.2 0 0 1 0-2.3z"/></svg><span>Instagram</span></a>
       </nav>
     </div>
-    <a class="isim" href="/">
-      <h1>Çukurova Defteri</h1>
-      <span class="sure">Bilgiden gerçeğe,<br>gerçekten çözüme,<br>çözümden tarımsal kalkınmaya.</span>
-      <span class="sure" style="font-style:normal">Bilim • Teknoloji • Tarım • Gelecek</span>
-    </a>
   </div>
 <!-- kanal-afis -->
-  <div class="kanal-afis">
+  <div class="kanal-afis cd-kapak">
     <div class="kap">
       <picture>
         <source type="image/webp" srcset="/assets/kanal-afis-640.webp 640w, /assets/kanal-afis-1280.webp 1280w" sizes="(max-width: 640px) 100vw, min(76rem, calc(100vw - 32px))">
         <img src="/assets/kanal-afis-1280.jpg" srcset="/assets/kanal-afis-640.jpg 640w, /assets/kanal-afis-1280.jpg 1280w" sizes="(max-width: 640px) 100vw, min(76rem, calc(100vw - 32px))" width="1280" height="720" alt="Çukurova Defteri kanal kapağı: gün batımında Çukurova tarlaları, portakal ağacı, yaşlı bir çiftçi, ahır ve hayvanlar" decoding="async" fetchpriority="high" loading="eager">
       </picture>
+    <a class="isim" href="/">
+      <h1>Çukurova Defteri</h1>
+      <span class="sure">Bilgiden gerçeğe,<br>gerçekten çözüme,<br>çözümden tarımsal kalkınmaya.</span>
+      <span class="sure" style="font-style:normal">Bilim • Teknoloji • Tarım • Gelecek</span>
+    </a>
     </div>
   </div>
 </header>
