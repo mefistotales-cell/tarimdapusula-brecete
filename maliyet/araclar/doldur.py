@@ -1,6 +1,7 @@
 # -*- coding: utf-8 -*-
 import sys, json, copy, unicodedata
-sys.path.insert(0, '/tmp/claude-0/s/417018765521/scratchpad/scripts')
+import os
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import openpyxl
 from openpyxl.styles import Font, Alignment, PatternFill
 from openpyxl.comments import Comment
@@ -8,9 +9,10 @@ from urun_ref import U, KAYNAK
 from il import IL, URUN_IL, ORTUALTI_IL
 from hayvan_ref import H, H_IL
 
-IN = '/tmp/claude-0/s/417018765521/scratchpad/in/'
-OUT = '/home/user/tarimdapusula-brecete/maliyet/'
-REPO_HABER = '/home/user/tarimdapusula-brecete/yayin/site/haber/'
+IN = os.environ.get('SABLON_KLASORU', './')  # boş şablonların bulunduğu klasör
+KOK = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+OUT = os.path.join(KOK, 'maliyet') + '/'
+REPO_HABER = os.path.join(KOK, 'yayin', 'site', 'haber') + '/'
 
 TARLA = {"Tahıl","Baklagil","Endüstri ve yağ","Yem"}
 SULU_HUB = {"Buğday (ekmeklik)","Buğday (makarnalık)","Arpa","Tritikale","Yulaf"}
