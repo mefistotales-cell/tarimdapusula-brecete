@@ -70,5 +70,6 @@ Xinhua ve China Daily devlet yayın organıdır; plan ve hedef rakamları mümk�
 | Kurum | Adres | Ne için |
 |---|---|---|
 | Birleşmiş Milletler Gıda ve Tarım Örgütü (FAO) haber odası | https://www.fao.org/newsroom/en | Küresel tarım ve gıda |
+| FAO AQUASTAT su ve tarım veri tabanı | https://data.apps.fao.org/aquastat/?lang=en | Ülkelere göre su kaynakları, tarımsal su çekimi, sulanan alan; sulama ve su stresi yazılarında arka plan rakamı |
 
 Türkiye'ye yansıyan hayvan veya bitki sağlığı gelişmelerinde Türkçe resmi arka plan için Sağlık Bakanlığı Seyahat Sağlığı sayfası (https://seyahatsagligi.saglik.gov.tr) kullanılabilir; asıl olay kaynağının yerini tutmaz.
