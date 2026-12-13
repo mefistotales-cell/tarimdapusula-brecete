@@ -1,6 +1,130 @@
 {
-  "guncelleme": "2026-12-11",
+  "guncelleme": "2026-12-13",
   "yazilar": [
+    {
+      "id": "2026-12-09-akilli-tarla-narenciye-meyve-sayimi",
+      "tur": "arastirma",
+      "tarih": "2026-12-13",
+      "yer": "Çukurova",
+      "etiket": "Akıllı Tarla",
+      "kategori": "teknoloji",
+      "baslik": "Kamera ağaçtaki portakalı saydı: görünmeyen meyve ne olacak?",
+      "seoBaslik": "Narenciyede kamerayla rekolte tahmini",
+      "ozet": "Telefon kamerasıyla portakal sayımı rekolte tahminine nasıl yardımcı olur? Görünmeyen meyveleri hesaba katan 100 ağaçlık Çukurova pilotu.",
+      "govde": [
+        "Narenciye bahçesinde rekolte tahmini çoğu zaman birkaç ağacın elle sayılması, ortalama meyve ağırlığı ve üreticinin tecrübesine dayanıyor. Bu yöntem hızlıdır; fakat çeşit, taç yoğunluğu ve bahçenin farklı bölümleri hesaba yeterince katılmazsa işçilik, kasa, nakliye ve satış planı şaşabilir. Çözüm, “yapay zekâ her şeyi bilir” demek değil; standart çekilmiş görüntüyü hasat tartımıyla birlikte kullanan ölçülebilir bir sistem kurmaktır.",
+        "İspanya’da AB kırsal kalkınma desteğiyle yürütülen bir proje; cep telefonu fotoğrafı, traktöre takılan iki kamera, drone ve uydu verisini aynı rekolte zincirinde denedi. Ticari bahçelerde kamera sistemi görünür meyvenin yüzde 80–85’ini doğru belirledi; sistemin saptadığı meyveler gerçek toplamın yüzde 60–70’ine karşılık geldi. Bu fark, yaprak arkasındaki meyveyi telafi edecek yerel düzeltme katsayısının zorunlu olduğunu gösteriyor.",
+        "Florida’daki USDA-ARS çalışması 60 çeşidi, farklı ışık ve olgunluk koşullarını içeren 579 yüksek çözünürlüklü görüntü ve ağaçtaki ve yerdeki meyveler için 44.233 işaretlemeden oluşan CitDet veri setini yayımladı. Brezilya’daki Fundecitrus bağlantılı araştırma ise ticari bahçelerde sıraların iki yanından telefon videosu çekip meyveyi izledi; görünmeyen meyveyi 1.139 ağacın gerçek hasat sayımını kullanan bir modelle tahmin etti. Güney Afrika’nın Eastern Cape bölgesindeki çalışma, drone ve uydu görüntülerini girdi yönetimi ve ağaç sağlığı için sınadı. Çin’de 99 ağaçlık araştırmada RGB, çok bantlı görüntü ve ağaç yüksekliği birleştirildi; Güney Kore’de 21 ağaçtan 84 görüntüyle erken sayım denendi. Ortak ders aynı: model başka ülkeden alınabilir, fakat bahçe verisiyle yeniden kalibre edilmelidir.",
+        "İlk pilot için pahalı drone şart değil. Aynı çeşit ve yaştaki 10–20 dönümlük bir bahçede 100 örnek ağaç seçilir. Telefon sabit yükseklikte, güneşe karşı çekmeden, her ağacın iki yanından aynı hızla video kaydeder. Ağaç numarası, çeşit, çekim tarihi ve sıra bilgisi görüntüyle eşleştirilir. Sistem görünür meyveyi sayar; seçilen ağaçlarda hasat günü gerçek adet ve kilogram kaydedilir. “Gerçek/veriyle görünen” oranından çeşit ve dönem bazlı düzeltme katsayısı çıkarılır.",
+        "Pilotun asgari altyapısı iyi kameralı telefon, sabitleyici, konum kaydı, yedekleme alanı, etiketleme yazılımı ve görüntü işleyebilen bir bilgisayardır. İkinci aşamada traktöre iki kamera, aydınlatma ve kenar bilgisayarı eklenebilir. Yatırım kararı, cihaz satın almadan önce tahmin hatası, ağaç başı çekim süresi ve sağlanan planlama faydası ölçülerek verilmelidir. Ham görüntülerin mülkiyeti, saklama süresi ve kimlerin erişeceği sözleşmede açıkça yazılmalıdır.",
+        "Yatırım modeli de kademeli olmalıdır. Birinci sezon üniversite, ziraat odası veya kooperatif ortaklığında hizmet alımıyla veri toplanabilir; böylece her üreticinin ayrı cihaz satın alması gerekmez. İkinci sezon aynı parseller yeniden çekilerek modelin yıldan yıla dayanıklılığı sınanır. Ancak hata kabul edilen sınırın altına iner ve kasa, ekip, soğuk hava deposu ya da satış sözleşmesi planında ölçülebilir tasarruf sağlanırsa kalıcı donanıma geçilir. Pilot bütçesinde yalnız kamera değil; etiketleme işçiliği, saha doğrulaması, eğitim, bakım ve veri saklama da ayrı kalem olmalıdır.",
+        "2026 Kırsal Kalkınma Yatırım Programı dijitalleşme, yapay zekâlı karar desteği, üretim izleme ve görüntü işleme yatırımlarını kapsadı. Uzatma sonrası başvurular 3 Temmuz 2026’da sona erdi. Yeni çağrı ve gider uygunluğu için İl Tarım ve Orman Müdürlüğü duyuruları takip edilebilir. Kooperatif veya üretici birliği ortak kamera ve veri hizmeti modeli hazırlayabilir.",
+        "Bir günlük saha eğitiminde doğru çekim, veri etiketi, hata payı ve hasat doğrulaması gösterilebilir. Başarı ölçütü “kaç meyve buldu?” değil; toplam kilogram tahmininin hasat sonucuna göre yüzde hatasıdır. Pilot iki sezon tekrarlanır, sonuç üreticiye basit bir pano ile sunulur ve yalnız doğrulanmış model daha geniş alana yayılır. Böylece teknoloji bir gösteri değil, işçilik ve pazarlama planını iyileştiren kontrollü bir araç olur."
+      ],
+      "kaynaklar": [
+        {
+          "ad": "EU CAP Network: İspanya narenciye rekolte projesi (2022–2024)",
+          "url": "https://eu-cap-network.ec.europa.eu/projects/use-new-technologies-correct-estimation-capacity-citrus-fruits_en"
+        },
+        {
+          "ad": "USDA-ARS bağlantılı CitDet veri seti (arXiv:2309.05645)",
+          "url": "https://arxiv.org/abs/2309.05645"
+        },
+        {
+          "ad": "Fundecitrus bağlantılı ticari narenciye bahçesi çalışması (arXiv:2312.16724)",
+          "url": "https://arxiv.org/abs/2312.16724"
+        },
+        {
+          "ad": "Rhodes University: Eastern Cape narenciye bahçesinde jeo-uzamsal teknolojiler (2024)",
+          "url": "https://researchrepository.ru.ac.za/items/e142b247-046c-485d-954b-6e49eac332bf"
+        },
+        {
+          "ad": "Chinese Southern Fruit: UAV ile narenciye verim tahmini (2026)",
+          "url": "https://tsg.swu.edu.cn/zgnfgs/ch/reader/view_abstract.aspx?file_no=20250228&flag=1&journal_id=zgnfgs"
+        },
+        {
+          "ad": "Computers and Electronics in Agriculture: Jeju narenciye sayımı (2017)",
+          "url": "https://doi.org/10.1016/j.compag.2017.05.019"
+        },
+        {
+          "ad": "T.C. Tarım ve Orman Bakanlığı: Tebliğ 2026/9",
+          "url": "https://van.tarimorman.gov.tr/Belgeler/Formlar/TEBL%C4%B0%C4%9E.pdf"
+        },
+        {
+          "ad": "T.C. Tarım ve Orman Bakanlığı: 2026 çağrı tarihleri",
+          "url": "https://nigde.tarimorman.gov.tr/Duyuru/646/Kirsal-Kalkinma-Yatirim-Programi-Hibe-Basvuru-Suresi-Sona-Ermistir"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12-akilli-tarla-narenciye-dendrometre",
+      "tur": "arastirma",
+      "tarih": "2026-12-13",
+      "yer": "Çukurova",
+      "etiket": "Akıllı Tarla",
+      "kategori": "teknoloji",
+      "baslik": "Ağaç gövdesi öğlen daralıyor: narenciyede sulama alarmı olabilir mi?",
+      "seoBaslik": "Narenciyede dendrometreyle su stresi",
+      "ozet": "Dendrometre narenciyede su stresini nasıl izler? Gövde çapı, toprak nemi ve hava verilerini birleştiren 12 ağaçlık Çukurova pilotunu inceleyin.",
+      "govde": [
+        "Narenciye ağacının gövdesi sabit değildir. Gündüz terleme hızlandığında gövdedeki kullanılabilir su azalır ve çap mikrometre düzeyinde küçülebilir; gece su dengesi toparlandığında yeniden genişler. Gövdeye temas eden dendrometre bu değişimi sürekli kaydeder. Ancak sensör “şimdi şu kadar su ver” demez. Ölçtüğü şey toprak nemi değil, ağacın hava, su, büyüme ve beslenmeye birlikte verdiği tepkidir.",
+        "İspanya’nın Murcia bölgesinde 30 yaşındaki Fino limonlarında sulama 50 gün kesilip sonra 16 gün geri verildi. Gövdenin günlük en büyük daralması, araştırmada su stresini izlemeye uygun göstergelerden biri oldu. Fakat başka bir Murcia çalışması, yüzey altı damla sulamanın gövde dalgalanmasını ve göstergenin hassasiyetini değiştirdiğini buldu. Yani aynı alarm eşiği farklı sulama düzenlerine doğrudan taşınamaz.",
+        "Valencia’daki ticari bahçelerde toprak kapasitans sensörleriyle yapılan izleme, doğru uygulandığında sulama miktarını yaklaşık yüzde 25 azaltırken belirgin verim kaybı göstermedi. Aynı araştırmanın genç erik bahçesinde yürütülen ayrı bölümünde dendrometreyle sulama, referans değerler ağaç yaşlandıkça değiştiği için her zaman sürdürülemedi. Bu yüzde 25’lik sonuç dendrometrenin tek başına başarısı değil; toprak sensörü ve yönetim protokolünün sonucudur.",
+        "Florida’da üç ticari narenciye bahçesinde yürütülen üçer yıllık iki çalışmanın ilki, toprak nemi ve evapotranspirasyon temelli programların geleneksel uygulamaya göre aylık su kullanımını ortalama yüzde 14 azalttığını, verimi düşürmediğini bildirdi. Brezilya’da Tahiti laymı denemesinde farklı evapotranspirasyon oranları karşılaştırıldı; sulanan bütün gruplarda verim arttı, uygulanan su başına en yüksek ortalama verim yüzde 25 ETc grubunda görüldü. Bu çalışma gövde çapını aylık izledi; gerçek zamanlı alarm denemesi değildi.",
+        "Güney Afrika araştırması, sıcak ve kuru günlerde narenciyenin su kullanımını yalnız atmosfer talebinin değil, ağacın içindeki su hareketi direncinin de sınırladığını gösterdi. Çin’in kurak-sıcak vadilerinde 2020–2022 boyunca portakal gövde çapı, özsu akışı, yaprak ıslaklığı, hava ve toprak nemi birlikte izlendi; güçlü genişlemeler yağışın süresi ve yaprak ıslaklığıyla yakından ilişkiliydi. İsrail’de 2026’da yayımlanan kontrollü mandalina çalışması ise besin eksikliği ve fazlalığının da gövde çapı desenini değiştirebildiğini gösterdi. Dolayısıyla tek sensör, tek başına “susuzluk” tanısı koyamaz.",
+        "İlk pilot aynı çeşit, anaç ve yaştaki 12 ağaçla kurulabilir. Bahçenin kuru, orta ve nemli üç bölümünden dörder ağaç seçilir. Her bölüme iki derinlikte toprak nem sensörü; bahçeye sıcaklık, bağıl nem, yağış ve güneşlenme ölçen bir istasyon konur. Dendrometreler gövdede yara, aşı noktası ve doğrudan güneşten uzak, aynı yükseklikte sabitlenir.",
+        "Sekiz hafta boyunca veriler yalnız izlenir. Sulama süresi, verilen su, yağış, bakım ve gübreleme kaydedilir. Haftalık eğitimli ölçümle bitki su durumu ve damlatıcı debisi kontrol edilir. Model, gövdenin günlük en büyük daralmasını benzer hava koşullarındaki iyi sulanan referans ağaçlarla karşılaştırır. İlk sezon vana otomatik açılmaz; uyarı saha kontrolü ister. Başarı, yalnız su tasarrufuyla değil meyve iriliği, verim, alarm doğruluğu ve yanlış alarm sayısıyla ölçülür.",
+        "Sensör kayması, gevşeyen bağlantı ve veri kesintisi için haftalık bakım çizelgesi tutulur; eksik veri sıfır veya normal ölçüm kabul edilmez.",
+        "Başlangıç paketi dendrometre, iki derinlikli toprak nemi, mini hava istasyonu, sayaç, veri kaydedici, bağlantı ve bakım bütçesini birlikte içermelidir. Kooperatif veya sulama birliği ortak veri hizmeti kurarsa üretici başına maliyet düşebilir. Donanım ancak bir sezonluk kalibrasyon sonucunda karar kalitesini artırıyorsa büyütülmelidir.",
+        "2026 Kırsal Kalkınma Yatırım Programı sensör, nesnelerin interneti ve akıllı tarım yatırımlarını kapsadı. Başvurular 29 Nisan’da başladı ve uzatma sonrası 3 Temmuz 2026’da sona erdi. 13 Aralık 2026 itibarıyla 2027 için resmî başvuru tarihi doğrulanamadı. Proje dosyası İl Tarım ve Orman Müdürlüğüyle uygunluk kontrolüne hazırlanabilir."
+      ],
+      "kaynaklar": [
+        {
+          "ad": "Trees: Fino limonunda su stresi ve dendrometre göstergeleri",
+          "url": "https://doi.org/10.1007/s00468-005-0004-8"
+        },
+        {
+          "ad": "Agricultural Water Management: yüzey altı ve yüzey damla sulamada gövde dalgalanması",
+          "url": "https://doi.org/10.1016/j.agwat.2015.11.008"
+        },
+        {
+          "ad": "Spanish Journal of Agricultural Research: toprak sensörü ve dendrometreyle sulama",
+          "url": "https://doi.org/10.5424/sjar/201008S2-1348"
+        },
+        {
+          "ad": "University of Florida IFAS: narenciye sulama yönetimi",
+          "url": "https://ask.ifas.ufl.edu/publication/ss676"
+        },
+        {
+          "ad": "SciELO Brazil: Tahiti laymında sulama düzeyleri",
+          "url": "https://doi.org/10.1590/S0100-69162011000200010"
+        },
+        {
+          "ad": "CSIR South Africa: narenciye su kullanımı",
+          "url": "https://researchspace.csir.co.za/items/853f0f9f-18f5-4aed-b491-4807113b23d7"
+        },
+        {
+          "ad": "Journal of Hydrology: Güneybatı Çin’de portakal gövde büyümesi ve yağış",
+          "url": "https://doi.org/10.1016/j.jhydrol.2024.131856"
+        },
+        {
+          "ad": "Agriculture 2026: dendrometreyle mandalinada besin stresi sınıflandırması",
+          "url": "https://doi.org/10.3390/agriculture16060683"
+        },
+        {
+          "ad": "T.C. Tarım ve Orman Bakanlığı: 2026 KKYDP başvuru tarihleri",
+          "url": "https://www.tarimorman.gov.tr/Sayfalar/Detay.aspx?Liste=Duyuru&OgeId=2558"
+        },
+        {
+          "ad": "T.C. Tarım ve Orman Bakanlığı: KKYDP yatırım kategorileri",
+          "url": "https://kirsalkalkinma.tarimorman.gov.tr/destekler/kirsal-kalkinma-yatirim-programi"
+        },
+        {
+          "ad": "Niğde İl Tarım ve Orman Müdürlüğü: 2026 KKYP uzatma sonrası kapanış",
+          "url": "https://nigde.tarimorman.gov.tr/Duyuru/646/Kirsal-Kalkinma-Yatirim-Programi-Hibe-Basvuru-Suresi-Sona-Ermistir"
+        }
+      ]
+    },
     {
       "id": "2026-12-11-mgm-kuvvetli-kar-uyarisi",
       "tur": "haber",
