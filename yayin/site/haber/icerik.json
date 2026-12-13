@@ -2,6 +2,50 @@
   "guncelleme": "2026-12-13",
   "yazilar": [
     {
+      "id": "2026-12-13-922-milyon-tl-tarimsal-destek-odemesi",
+      "tur": "haber",
+      "tarih": "2026-12-13",
+      "yer": "Türkiye",
+      "etiket": "Destekler ve Mevzuat",
+      "kategori": "destekler-ve-mevzuat",
+      "baslik": "922 milyon TL tarımsal destek ödemesi açıklandı: Hayvancılık ve sulama öne çıktı",
+      "seoBaslik": "922 milyon TL tarım desteği ödemesi",
+      "ozet": "11 Aralık’ta açıklanan 922,2 milyon TL’lik tarım desteğinde hayvan gen kaynakları, hastalık tazminatı ve tasarruflu sulama öne çıktı.",
+      "govde": [
+        "Tarım ve Orman Bakanı İbrahim Yumaklı, 11 Aralık 2026’da yaklaşık 922,2 milyon liralık tarımsal destek ödemesinin üreticilerin hesaplarına aktarılacağını açıkladı. Açıklanan tutar altı ödeme kalemini kapsıyor.",
+        "Hayvan gen kaynakları desteği 306.990.400 TL, hayvan hastalıkları tazminatı desteği 215.687.112 TL. Tasarruflu tarımsal sulama sistemleri için 223.755.673 TL ayrıldı.",
+        "Tarımsal yayım ve danışmanlık desteği 116.934.825 TL, kırsal kalkınma yatırımları desteği 45.350.990 TL ve balon balığı avcılığı desteği 13.500.000 TL olarak bildirildi. Bu tutarlar, 11 Aralık açıklamasındaki ülke geneli ödeme toplamlarıdır."
+      ],
+      "kaynaklar": [
+        {
+          "ad": "Anadolu Ajansı, Bakan Yumaklı’nın 11 Aralık ödeme açıklaması",
+          "url": "https://www.aa.com.tr/tr/ekonomi/bakan-yumakli-922-milyon-lira-tarimsal-destek-odemesinin-bugun-yapilacagini-bildirdi/4156050"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-13-ingiltere-driffield-kus-gribi-altinci-isletme",
+      "tur": "haber",
+      "tarih": "2026-12-13",
+      "yer": "East Riding of Yorkshire, İngiltere",
+      "etiket": "Dünyadan",
+      "kategori": "dunyadan",
+      "baslik": "İngiltere’de Driffield yakınındaki altıncı ticari kanatlı işletmesinde H5N1 doğrulandı",
+      "seoBaslik": "Driffield’da altıncı kuş gribi vakası",
+      "ozet": "İngiltere, Driffield yakınındaki altıncı ticari kanatlı işletmesinde H5N1’i doğruladı. 3 km koruma ve 10 km gözetim bölgesi ilan edildi.",
+      "govde": [
+        "İngiltere Çevre, Gıda ve Kırsal İşler Bakanlığı ile Hayvan ve Bitki Sağlığı Ajansı, 12 Aralık 2026’da East Riding of Yorkshire’daki Driffield yakınında bir ticari kanatlı işletmesinde H5N1 kuş gribinin doğrulandığını duyurdu.",
+        "AIV2026/46 numaralı duyuru, Driffield yakınındaki altıncı işletmeyi kapsıyor. Yetkililer işletmenin çevresinde 3 kilometrelik koruma ve 10 kilometrelik gözetim bölgesi ilan etti. Duyuruda işletmedeki kanatlıların itlaf edileceği belirtildi.",
+        "Karar, işletme çevresindeki hastalık kontrol bölgelerini kapsıyor. İngiliz makamları bölge haritasını ve hangi hayvan veya ürün hareketlerinde izin gerektiğini vaka duyurusundan yayımlıyor."
+      ],
+      "kaynaklar": [
+        {
+          "ad": "GOV.UK, Driffield vaka duyurusu AIV2026/46",
+          "url": "https://www.gov.uk/animal-disease-cases-england/bird-flu-sixth-premises-near-driffield-east-riding-of-yorkshire-east-riding-of-yorkshire-aiv2026-slash-46"
+        }
+      ]
+    },
+    {
       "id": "2026-12-13-tarsim-2027-narenciye-don-prim-destegi",
       "tur": "haber",
       "tarih": "2026-12-13",
