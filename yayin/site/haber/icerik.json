@@ -2,6 +2,50 @@
   "guncelleme": "2026-12-13",
   "yazilar": [
     {
+      "id": "2026-12-13-tarsim-2027-narenciye-don-prim-destegi",
+      "tur": "haber",
+      "tarih": "2026-12-13",
+      "yer": "Adana, Mersin",
+      "etiket": "Destekler ve Mevzuat",
+      "kategori": "destekler-ve-mevzuat",
+      "baslik": "2027 TARSİM kararı yayımlandı: Narenciyede don riski primine yüzde 70 destek",
+      "seoBaslik": "2027 TARSİM narenciye don desteği",
+      "ozet": "2027 TARSİM kararında açık alanda yetiştirilen meyvelerin don riski primine yüzde 70 destek öngörülüyor. Karar 1 Ocak’ta yürürlüğe giriyor.",
+      "govde": [
+        "2027 yılında devlet destekli tarım sigortasının kapsamını ve devletin karşılayacağı prim oranlarını belirleyen karar 10 Aralık 2026 tarihli Resmî Gazete’de yayımlandı. Karar 1 Ocak 2027’de yürürlüğe girecek.",
+        "Karar kapsamında belirlenen riskler için genel prim desteği yüzde 50. Açık alanda yetiştirilen meyvelerde don riski primi için devlet desteği yüzde 70. Adana ve Mersin’de narenciye bahçesi için teklif alan üreticinin poliçede don teminatını ve bu teminata ait primi ayrı ayrı kontrol etmesi önemli. Yüzde 70 oranı don riski primine uygulanıyor.",
+        "Kararda ayrıca köy bazlı verim sigortası ve Temel Sigorta Paketi için yüzde 70, 20 ay ve üzeri dişi süt sığırlarına yönelik büyükbaş dar kapsamlı-2 sigorta tarifesi için yüzde 60 prim desteği öngörülüyor. Ürün ve işletme bazında teminat koşulları, ilgili tarife ve talimatlara göre belirleniyor."
+      ],
+      "kaynaklar": [
+        {
+          "ad": "Resmî Gazete, 10 Aralık 2026, sayı 33456, s. 61–63",
+          "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261210.pdf#page=63"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-13-bati-kap-sap-asisi-200-bin-ek-doz",
+      "tur": "haber",
+      "tarih": "2026-12-13",
+      "yer": "Batı Kap, Güney Afrika",
+      "etiket": "Dünyadan",
+      "kategori": "dunyadan",
+      "baslik": "Güney Afrika’nın Batı Kap bölgesi şapla mücadele için 200 bin ek doz temin etti",
+      "seoBaslik": "Batı Kap’ta 200 bin ek şap aşısı dozu",
+      "ozet": "Güney Afrika’da Batı Kap yönetimi 200 bin ek şap aşısı dozu temin etti. 9 Aralık verisinde aşılama kapsamı bölge sürüsünün yüzde 90’ına ulaştı.",
+      "govde": [
+        "Güney Afrika’nın Batı Kap bölgesi Tarım Dairesi, 11 Aralık 2026’da şapla mücadele programı için 200 bin ek doz aşı temin edildiğini duyurdu.",
+        "Bölge yönetiminin 9 Aralık verilerine göre toplam 417.030 doz uygulandı. Bu sayı 242.744 pekiştirme dozunu da içeriyor. Yönetim, aşılama kapsamının bölge sürüsünün yüzde 90’ına ulaştığını bildirdi. Doz toplamı ve aşılanan sürünün oranı açıklamada ayrı göstergeler olarak sunuldu.",
+        "Bölgede doğrulanan 56 salgının 46’sı kapanırken 10’u aktifti. Yönetim aktif salgınları Cape Town, Garden Route ve West Coast bölgelerinde bildirdi. Türkiye açısından karşılaştırmaya değer uygulama, aşılama kapsamı ile açık salgın sayısının birlikte açıklanması."
+      ],
+      "kaynaklar": [
+        {
+          "ad": "Batı Kap Hükûmeti Tarım Dairesi, 11 Aralık 2026 duyurusu",
+          "url": "https://www.westerncape.gov.za/agriculture/article/western-cape-fmd-war-room-reflects-collective-progress-additional-200000-vaccine-doses-are"
+        }
+      ]
+    },
+    {
       "id": "2026-12-09-akilli-tarla-narenciye-meyve-sayimi",
       "tur": "arastirma",
       "tarih": "2026-12-13",
