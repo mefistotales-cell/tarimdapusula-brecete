@@ -1,0 +1,33 @@
+1
+00:00:00,000 --> 00:00:02,000
+Kırmızı şerit gerçek mi?
+
+2
+00:00:02,000 --> 00:00:08,000
+Biçerdöver haritası, tane akışını
+hasat konumuyla eşleştirir.
+
+3
+00:00:08,000 --> 00:00:14,000
+İlk kontrol kantarda. Ekrandaki yükü,
+kantar fişiyle karşılaştır.
+
+4
+00:00:14,000 --> 00:00:20,000
+Tane nemi farklıysa iki ağırlığı
+da aynı nem esasına getir.
+
+5
+00:00:20,000 --> 00:00:26,000
+Dönüş ve yarım tabla geçişlerini
+haritada ayrı işaretle.
+
+6
+00:00:26,000 --> 00:00:33,000
+Kantar toplamı tutsa da şerit
+yanlış yerde olabilir.
+
+7
+00:00:33,000 --> 00:00:39,000
+Düşük görünen bölgeyi
+tarlada doğrula.
