@@ -2,6 +2,31 @@
   "guncelleme": "2026-12-13",
   "yazilar": [
     {
+      "id": "2026-12-13-turkiye-tariminda-veri-acigi",
+      "tur": "arastirma",
+      "tarih": "2026-12-13",
+      "yer": "Türkiye",
+      "etiket": "Araştırma",
+      "kategori": "arastirma",
+      "baslik": "Türkiye tarımında veri açığı: Üreticinin kararını ne güçlendirir?",
+      "seoBaslik": "Türkiye tarımında veri ve karar desteği",
+      "ozet": "Türkiye tarımında dağınık veriler üretici kararlarını nasıl etkiliyor? Çalışmamızın 81 il için araştırma, maliyet analizi ve çözüm geliştirme vizyonu.",
+      "govde": [
+        "Bir yıl patates üreticisi alıcı bulamaz, başka bir yıl süt işletmelerinin yem giderleri gelirlerini zorlar. Sorun gündeme geldiğinde fiyatlar açıklanır, üreticilerle konuşulur ve çeşitli öneriler ortaya çıkar. Asıl güçlük, bu bilgileri sonraki sezona taşıyabilmektir. Geçen yıl hangi nedenler araştırıldı? Önerilen çözüm nerede denendi? İşe yaradıysa hangi koşullarda yaradı? Bu sorulara cevap veren kayıtlar bir arada tutulmadığında her yeni araştırma, daha önce yapılmış işin bir bölümünü yeniden yapmak zorunda kalır.",
+        "Türkiye’nin tarım ve hayvancılık alanında kurum istatistikleri, bilimsel çalışmalar ve üreticilerin yıllara dayanan saha deneyimi var. Bu kaynakları birlikte kullanmak ise emek istiyor. Birinde il bazında üretim miktarı bulunuyor, diğerinde birkaç işletmenin üretim maliyeti ölçülüyor. Bir bilimsel çalışma sulamadan elde edilen sonucu açıklıyor, fakat o uygulamanın bugünkü maliyetini başka kaynaklardan araştırmak gerekiyor. Bizim üzerinde çalıştığımız boşluk, bu bilgileri ortak sorular etrafında birleştirmek ve araştırma sonuçlarını sonraki kararlar için kullanılabilir kılmak.",
+        "Örneğin bir bölgede patates fiyatı düştüğünde ilk görülen şey, üreticinin eline geçen tutardır. Fiyatın neden düştüğünü anlamak için ekim alanı, hasadın aynı döneme yığılması, depolama imkânı, alıcı sayısı ve sevkiyat giderleri ayrı ayrı incelenmelidir. Üretim fazlasıyla depolama yetersizliği farklı müdahaleler gerektirir.",
+        "Benzer bir ayrım süt üretiminde de geçerli. Yem fiyatları arttığında işletmenin marjının ne kadar değiştiğini anlamak için satın alınan yem, işletmenin kendi kaba yem üretimi, süt verimi ve satış fiyatı birlikte incelenmeli. Araştırmanın amacı, her olası nedeni eldeki kanıtla sınamak ve güvenilir bir sonuca ulaşmak için hangi verinin eksik olduğunu göstermek.",
+        "Geliştirdiğimiz çalışma, dünya tarımını ve hayvancılığını düzenli izleyerek Türkiye’deki sorunlarla karşılaştırmayı hedefliyor. Başka bir ülkede sulama suyu kullanımını azaltan bir yöntem incelendiğinde, denemenin hangi üründe ve iklimde yapıldığı, yatırım ve bakım giderleri, üreticinin kullandığı altyapı ve sonucun nasıl ölçüldüğü de araştırılacak. Türkiye’de benzer bir denemenin nerede yapılabileceği ve küçük bir işletmenin bu maliyeti karşılayıp karşılayamayacağı, çözümün parçası.",
+        "Bu yöntemle bir araştırmanın sonunda uygulanabilir bir proje ortaya çıkabilir. Proje, kimin ne yapacağını, denemenin kaç sezon süreceğini, bütçeyi ve başarının hangi verilerle ölçüleceğini açıkça ortaya koymalı. Örneğin bir sulama pilotunda kullanılan suyun yanında ürün verimi, enerji gideri ve bakım maliyeti de izlenirse, sonucun üreticiye gerçek katkısı değerlendirilebilir.",
+        "Vizyonun merkezinde kalıcı bir bilgi hazinesi var. Bir araştırmanın kaynağı, gözlem dönemi, bölgesi, yöntemi ve doğrulama durumu birlikte saklanmalı. Bir makalenin künyesini bulmak ile o makalenin yöntemini ve bulgularını incelemek ayrı aşamalar. Kaynaklar çeliştiğinde bu fark görünür tutulmalı. Sahada denenen bir öneri beklenen sonucu vermediyse o sonuç da kayda geçmeli ve sonraki araştırmanın yönünü değiştirebilmeli.",
+        "Yapay zekâ, bu birikim içinde arama yapmaya, belgeleri karşılaştırmaya ve alternatif açıklamaları değerlendirmeye yardımcı olabilir. Yayımlanacak bir sonucun dayanağı ise izlenebilir kaynaklar, bilimsel ölçüm ve uzman incelemesidir. Kanıtın sınırlı olduğu yerde araştırmanın vardığı sonuç da bunu açıkça söylemeli.",
+        "Uzun vadeli hedefimiz, Türkiye’nin 81 ili için bölgesel tarım profilleri ve bir tarımsal sorunlar atlası geliştirmek. Bir bölgede su ve ekim deseni, başka bir bölgede yem tedariki, don riski, depolama ya da pazara erişim öne çıkabilir. İl profilleri bu farkları görünür kılarken ortak araştırma yöntemi, benzer sorunlar yaşayan bölgelerin deneyimlerini karşılaştırmayı mümkün kılacak.",
+        "Bu altyapının zamanla bilimsel incelemeler, üretim maliyeti analizleri, yatırım fizibiliteleri, erken uyarılar ve tarım politikası önerileri üretmesini hedefliyoruz. Üretici kendi işletmesinin koşullarını değerlendirebilmeli. Kooperatif ortak bir yatırımın üyelerine ne kazandıracağını hesaplayabilmeli. Araştırmacı, hangi sorunun hâlâ yeterli veriye sahip olmadığını görebilmeli.",
+        "Çalışmanın değerini birkaç yıl sonra şu sorularla ölçmek istiyoruz: Hangi sorunun nedenini daha iyi anladık? Önerdiğimiz çözüm sahada ne sonuç verdi? Bu deneyim başka bir bölgeye hangi koşullarda aktarılabilir? Türkiye ölçeğindeki vizyonumuz, bu sorulara her sezon bir önceki sezondan daha iyi cevap verebilen bir araştırma altyapısı kurmak."
+      ],
+      "kaynaklar": []
+    },
+    {
       "id": "2026-12-13-su-urunleri-ihracati-2026-kasim-rekor",
       "tur": "haber",
       "tarih": "2026-12-13",
