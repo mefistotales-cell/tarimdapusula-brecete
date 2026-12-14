@@ -2,7 +2,7 @@
 
 > Tarımdaki sorunları ve hayata geçmesi gereken konuları kaynağıyla yazan bağımsız tarım yayını. Tarsus, Mersin merkezli; Çukurova ve Türkiye çiftçisinin destek, mevzuat, maliyet, vergi, B-Reçete, iklim ve teknoloji gündemini izler. Her haberin sonunda kaynak listesi vardır.
 
-Son güncelleme: 2026-12-14. Toplam 204 yazı. Yazıların tamamı https://www.cukurovadefteri.com/yazi/<kimlik>.html adreslerinde, düz HTML olarak durur.
+Son güncelleme: 2026-12-14. Toplam 205 yazı. Yazıların tamamı https://www.cukurovadefteri.com/yazi/<kimlik>.html adreslerinde, düz HTML olarak durur.
 
 ## Bölümler
 
@@ -43,6 +43,7 @@ Son güncelleme: 2026-12-14. Toplam 204 yazı. Yazıların tamamı https://www.c
 
 ## Son yazılar
 
+- [Muş’taki 13 bin tonluk buğday açığı ne gösteriyor? Lisanslı depoda ürünü olan üreticinin güvencesi ve sistemin zayıf noktası](https://www.cukurovadefteri.com/yazi/2026-12-14-lisansli-depo-bugday-acigi-uretici-guvencesi.html): Muş’taki lisanslı depoda TMO’ya ait 13.100 ton buğday aylarca ölçüme yakalanmadı. Sistem 15,4 milyon tona büyüdü; üreticinin yasal güvencesi ve denetimin açığı ne?
 - [TÜİK ekim verileri: Toplanan inek sütü yüzde 7,1 arttı, tavuk eti üretimi yüzde 3,9 azaldı, yumurta yüzde 13,4 arttı](https://www.cukurovadefteri.com/yazi/2026-12-14-tuik-ekim-sut-tavuk-yumurta.html): TÜİK’e göre ekimde ticari süt işletmelerinin topladığı inek sütü 959.603 tona çıktı. Tavuk eti üretimi yüzde 3,9 azalırken yumurta üretimi yüzde 13,4 arttı.
 - [Ticaret Bakanlığı: Muş’taki lisanslı depoda TMO’ya ait 13 bin 100 ton buğday eksik çıktı, ölçüm strafor düzenekle yanıltılmış](https://www.cukurovadefteri.com/yazi/2026-12-14-tmo-lisansli-depo-13-bin-ton-bugday-eksik.html): Ticaret Bakanlığı, Muş Bulanık’taki lisanslı depoda TMO’ya ait 13.100 ton buğdayın eksik çıktığını ve ölçümün buğdayın altına kurulan strafor düzenekle engellendiğini açıkladı.
 - [ABD Temsilciler Meclisi beş yıllık tarım yasasını 376’ya 43 oyla kabul etti: Son söz Senato’da](https://www.cukurovadefteri.com/yazi/2026-12-14-abd-tarim-yasasi-temsilciler-meclisi-376-43.html): ABD Temsilciler Meclisi 11 Aralık’ta beş yıllık tarım yasasını 376’ya karşı 43 oyla kabul etti. 2018’den beri ilk kapsamlı yasa, şimdi Senato oylamasını bekliyor.
@@ -67,7 +68,6 @@ Son güncelleme: 2026-12-14. Toplam 204 yazı. Yazıların tamamı https://www.c
 - [Rusya'ya narenciye taşıyan gemi Karadeniz'de vuruldu: ihracatçılara göre Samsun'daki yüklemeler durdu, 26 bin ton ürün sevkiyat bekliyor](https://www.cukurovadefteri.com/yazi/2026-12-08-rusya-narenciye-sevkiyati-gemi-saldirisi-samsun.html): Türkiye'den Rusya'ya mandalina ve portakal taşıyan Lider İlyas gemisi 6 Aralık'ta Tuapse açıklarında insansız hava aracı saldırısına uğradı, 15 mürettebat yara almadan kurtuldu.
 - [Çin'in kasım ayı soya ithalatı 6,1 milyon tona indi: son sekiz yılın en düşük kasım rakamı, gümrükte bekleme 20 güne uzadı](https://www.cukurovadefteri.com/yazi/2026-12-08-dunyadan-cin-kasim-soya-ithalati-sekiz-yilin-en-dusugu.html): Çin gümrük verilerine göre ülke 2026 kasımında 6 milyon 101 bin ton soya fasulyesi ithal etti. Bu, geçen yılın aynı ayına göre yüzde 24,8 düşüş ve 2018'den beri en düşük kasım rakamı.
 - [Çin'de çöl likeninden alınan gen kurak koşulda buğday verimini yüzde 19 ile 33 arasında artırdı: deneme Nature'da yayımlandı](https://www.cukurovadefteri.com/yazi/2026-12-08-dunyadan-cin-liken-geni-kuraklikta-tahil-verimi.html): Çinli araştırmacılar, kuraklığa dayanan bir liken mantarından aldıkları EpTFIIAγ genini buğday, pirinç ve mısıra aktardı.
-- [Taklit ve tağşiş listesi 4 Aralık 2026: Adana'da peynir, cağ kebabı ve sucuk, Mersin'de dana kavurma listede](https://www.cukurovadefteri.com/yazi/2026-12-06-taklit-tagsis-listesi-adana-peynir-mersin-kavurma.html): Tarım ve Orman Bakanlığı'nın 4 Aralık 2026'da güncellediği taklit ve tağşiş yapılan gıdalar listesine Adana'dan üç peynir girdi: Seyhan'da bir tam yağlı kaşar, Kozan'da bir tam yağlı beyaz peynir ve…
 
 ## Konu sayfaları
 
