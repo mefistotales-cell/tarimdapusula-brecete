@@ -1,100 +1,88 @@
 {
-  "guncelleme": "2026-12-02",
+  "guncelleme": "2026-12-14",
   "ad": "Adana Büyükşehir Belediyesi hal fiyatları",
   "kaynak": "https://www.adana.bel.tr/tr/hal-fiyat-listesi",
-  "bulten": "https://www.adana.bel.tr/tr/hal-detay/2794",
-  "bultenBaslik": "02/12/2026 Tarihli Günlük Raiç Bedeli",
+  "bulten": "https://www.adana.bel.tr/tr/hal-detay/2806",
+  "bultenBaslik": "14/12/2026 Tarihli Günlük Raiç Bedeli",
   "not": "Haldeki toptan rayiç bedeller, belediyenin günlük bülteninden alındı. Perakende fiyat değildir.",
   "satirlar": [
     {
       "urun": "BİBER(SİVRİ SERA)",
       "birim": "KG",
       "enAz": 40,
-      "enCok": 50
+      "enCok": 60
     },
     {
       "urun": "BİBER(ÜÇ BURUN KÖY)",
       "birim": "KG",
       "enAz": 40,
-      "enCok": 50
+      "enCok": 60
     },
     {
       "urun": "BİBER(ÇARLİSTON)",
       "birim": "KG",
-      "enAz": 40,
-      "enCok": 50
+      "enAz": 30,
+      "enCok": 35
     },
     {
       "urun": "BİBER KAPYA",
       "birim": "KG",
-      "enAz": 50,
-      "enCok": 60
+      "enAz": 35,
+      "enCok": 70
     },
     {
       "urun": "BİBER ( DOLMALIK )",
       "birim": "KG",
-      "enAz": 30,
-      "enCok": 40
+      "enAz": 35,
+      "enCok": 50
     },
     {
       "urun": "BİBER(JALAPENO)",
       "birim": "KG",
       "enAz": 25,
-      "enCok": 35
-    },
-    {
-      "urun": "BARBUNYA",
-      "birim": "KG",
-      "enAz": 0,
-      "enCok": 0
+      "enCok": 30
     },
     {
       "urun": "DOMATES(ANTALYA)",
       "birim": "KG",
-      "enAz": 35,
-      "enCok": 45
+      "enAz": 60,
+      "enCok": 70
     },
     {
       "urun": "DOMATES(CHERRY)",
       "birim": "KG",
-      "enAz": 50,
-      "enCok": 65
+      "enAz": 60,
+      "enCok": 75
     },
     {
       "urun": "DOMATES(SALKIM)",
       "birim": "KG",
-      "enAz": 40,
-      "enCok": 50
+      "enAz": 60,
+      "enCok": 70
     },
     {
       "urun": "DOMATES (YAYLA)",
       "birim": "KG",
-      "enAz": 25,
-      "enCok": 35
-    },
-    {
-      "urun": "DOMATES (BURSA)",
-      "birim": "KG",
-      "enAz": 0,
-      "enCok": 0
+      "enAz": 35,
+      "enCok": 55
     },
     {
       "urun": "HAVUÇ(SARI)",
       "birim": "KG",
-      "enAz": 14,
-      "enCok": 18
+      "enAz": 20,
+      "enCok": 30
     },
     {
       "urun": "HAVUÇ(SİYAH)",
       "birim": "KG",
-      "enAz": 18,
-      "enCok": 23
+      "enAz": 15,
+      "enCok": 20
     },
     {
-      "urun": "PATLICAN ( TOPAK )",
+      "urun": "PATLICAN ( KEMER)",
       "birim": "KG",
       "enAz": 20,
-      "enCok": 25
+      "enCok": 30
     },
     {
       "urun": "SARIMSAK(KURU)",
@@ -106,7 +94,7 @@
       "urun": "SOĞAN(BEYAZ)",
       "birim": "KG",
       "enAz": 18,
-      "enCok": 23
+      "enCok": 25
     },
     {
       "urun": "SOĞAN(KIRMIZI)",
@@ -123,38 +111,38 @@
     {
       "urun": "LAHANA(BEYAZ)",
       "birim": "KG",
-      "enAz": 10,
-      "enCok": 20
+      "enAz": 5,
+      "enCok": 15
     },
     {
       "urun": "LAHANA(KIRMIZI)",
       "birim": "KG",
-      "enAz": 20,
-      "enCok": 30
+      "enAz": 15,
+      "enCok": 20
     },
     {
       "urun": "MARUL(DÜZ)",
       "birim": "ADET",
-      "enAz": 8,
-      "enCok": 10
+      "enAz": 20,
+      "enCok": 30
     },
     {
       "urun": "MARUL(AYSBERG)",
       "birim": "ADET",
-      "enAz": 20,
-      "enCok": 25
+      "enAz": 35,
+      "enCok": 50
     },
     {
       "urun": "MARUL(KIVIRCIK)",
       "birim": "ADET",
-      "enAz": 20,
-      "enCok": 35
+      "enAz": 15,
+      "enCok": 25
     },
     {
       "urun": "MARUL(LOLOROSSO)",
       "birim": "ADET",
-      "enAz": 35,
-      "enCok": 50
+      "enAz": 20,
+      "enCok": 30
     },
     {
       "urun": "TURP (FINDIK)",
@@ -165,56 +153,50 @@
     {
       "urun": "TURP (KIRMIZI)",
       "birim": "KG",
-      "enAz": 8,
-      "enCok": 10
+      "enAz": 10,
+      "enCok": 20
     },
     {
       "urun": "TURP(BEYAZ)",
       "birim": "KG",
-      "enAz": 12,
-      "enCok": 15
+      "enAz": 10,
+      "enCok": 20
     },
     {
       "urun": "YEŞİL SOĞAN",
       "birim": "KG",
-      "enAz": 30,
-      "enCok": 40
-    },
-    {
-      "urun": "YEŞİL SARIMSAK",
-      "birim": "KG",
-      "enAz": 0,
-      "enCok": 0
+      "enAz": 40,
+      "enCok": 60
     },
     {
       "urun": "MAYDANOZ",
       "birim": "ADET",
-      "enAz": 4,
-      "enCok": 7
+      "enAz": 8,
+      "enCok": 10
     },
     {
       "urun": "NANE",
       "birim": "BAĞ",
-      "enAz": 3,
-      "enCok": 6
+      "enAz": 6,
+      "enCok": 8
     },
     {
       "urun": "ROKA",
       "birim": "BAĞ",
-      "enAz": 4,
-      "enCok": 7
+      "enAz": 6,
+      "enCok": 8
     },
     {
       "urun": "TERE",
       "birim": "BAĞ",
-      "enAz": 5,
-      "enCok": 7
+      "enAz": 6,
+      "enCok": 8
     },
     {
       "urun": "DEREOTU",
       "birim": "BAĞ",
-      "enAz": 4,
-      "enCok": 8
+      "enAz": 8,
+      "enCok": 10
     },
     {
       "urun": "SEMİZOTU",
@@ -225,20 +207,20 @@
     {
       "urun": "ISPANAK",
       "birim": "KG",
-      "enAz": 12,
-      "enCok": 20
+      "enAz": 20,
+      "enCok": 30
     },
     {
       "urun": "SALATALIK",
       "birim": "KG",
-      "enAz": 40,
-      "enCok": 65
+      "enAz": 60,
+      "enCok": 80
     },
     {
       "urun": "KABAK",
       "birim": "KG",
-      "enAz": 20,
-      "enCok": 30
+      "enAz": 40,
+      "enCok": 60
     },
     {
       "urun": "PANCAR",
@@ -259,22 +241,10 @@
       "enCok": 60
     },
     {
-      "urun": "BAKLA (TAZE)",
-      "birim": "KG",
-      "enAz": 0,
-      "enCok": 0
-    },
-    {
-      "urun": "BEZELYE",
-      "birim": "KG",
-      "enAz": 0,
-      "enCok": 0
-    },
-    {
       "urun": "BROKOLİ",
       "birim": "KG",
-      "enAz": 20,
-      "enCok": 25
+      "enAz": 45,
+      "enCok": 60
     },
     {
       "urun": "PIRASA",
@@ -283,28 +253,10 @@
       "enCok": 20
     },
     {
-      "urun": "ACUR",
-      "birim": "KG",
-      "enAz": 0,
-      "enCok": 0
-    },
-    {
-      "urun": "KORNİŞON",
-      "birim": "KG",
-      "enAz": 0,
-      "enCok": 0
-    },
-    {
       "urun": "SÜS BİBERİ (KIRMIZI)",
       "birim": "KG",
       "enAz": 30,
       "enCok": 40
-    },
-    {
-      "urun": "BAMYA",
-      "birim": "KG",
-      "enAz": 0,
-      "enCok": 0
     },
     {
       "urun": "KEREVİZ",
@@ -323,12 +275,6 @@
       "birim": "KG",
       "enAz": 10,
       "enCok": 15
-    },
-    {
-      "urun": "BİBER KAPYA(SALÇALIK)",
-      "birim": "KG",
-      "enAz": 0,
-      "enCok": 0
     },
     {
       "urun": "ELMA(GOLDEN)",
@@ -351,14 +297,14 @@
     {
       "urun": "ARMUT(DEVECİ)",
       "birim": "KG",
-      "enAz": 15,
-      "enCok": 40
+      "enAz": 40,
+      "enCok": 55
     },
     {
       "urun": "ARMUT ( SANTAMARİA)",
       "birim": "KG",
-      "enAz": 15,
-      "enCok": 40
+      "enAz": 40,
+      "enCok": 60
     },
     {
       "urun": "MUZ(ANAMUR)",
@@ -375,38 +321,20 @@
     {
       "urun": "ÜZÜM(SİYAH)",
       "birim": "KG",
-      "enAz": 30,
-      "enCok": 35
+      "enAz": 60,
+      "enCok": 80
     },
     {
       "urun": "ÜZÜM(BEYAZ)",
       "birim": "KG",
-      "enAz": 20,
-      "enCok": 35
-    },
-    {
-      "urun": "ERİK(BLACK SPLENDOR)",
-      "birim": "KG",
-      "enAz": 0,
-      "enCok": 0
-    },
-    {
-      "urun": "ERİK",
-      "birim": "KG",
-      "enAz": 0,
-      "enCok": 0
+      "enAz": 60,
+      "enCok": 80
     },
     {
       "urun": "LİMON(ENTER)",
       "birim": "KG",
-      "enAz": 3,
-      "enCok": 7
-    },
-    {
-      "urun": "LİMON (YATAK)",
-      "birim": "KG",
-      "enAz": 0,
-      "enCok": 0
+      "enAz": 5,
+      "enCok": 8
     },
     {
       "urun": "LİMON(MAYER)",
@@ -427,12 +355,6 @@
       "enCok": 7
     },
     {
-      "urun": "MANDALİNA(W WMOURKUT)",
-      "birim": "KG",
-      "enAz": 0,
-      "enCok": 0
-    },
-    {
       "urun": "MANDALİNA(MANDORA)",
       "birim": "KG",
       "enAz": 5,
@@ -443,12 +365,6 @@
       "birim": "KG",
       "enAz": 3,
       "enCok": 7
-    },
-    {
-      "urun": "PORTAKAL(YATAK)",
-      "birim": "KG",
-      "enAz": 0,
-      "enCok": 0
     },
     {
       "urun": "PORTAKAL(SIKMALIK)",
@@ -467,30 +383,6 @@
       "birim": "KG",
       "enAz": 5,
       "enCok": 8
-    },
-    {
-      "urun": "KARPUZ ( SİYAH)",
-      "birim": "KG",
-      "enAz": 30,
-      "enCok": 40
-    },
-    {
-      "urun": "KARPUZ",
-      "birim": "KG",
-      "enAz": 0,
-      "enCok": 0
-    },
-    {
-      "urun": "KAVUN",
-      "birim": "KG",
-      "enAz": 0,
-      "enCok": 0
-    },
-    {
-      "urun": "KAVUN KIRKAĞAÇ)",
-      "birim": "KG",
-      "enAz": 0,
-      "enCok": 0
     },
     {
       "urun": "ÇİLEK",
@@ -519,44 +411,14 @@
     {
       "urun": "AYVA",
       "birim": "KG",
-      "enAz": 15,
-      "enCok": 25
-    },
-    {
-      "urun": "KİRAZ",
-      "birim": "KG",
-      "enAz": 0,
-      "enCok": 0
-    },
-    {
-      "urun": "KAYSI",
-      "birim": "KG",
-      "enAz": 0,
-      "enCok": 0
-    },
-    {
-      "urun": "NEKTARİ",
-      "birim": "KG",
-      "enAz": 0,
-      "enCok": 0
-    },
-    {
-      "urun": "ŞEFTALİ",
-      "birim": "KG",
-      "enAz": 0,
-      "enCok": 0
-    },
-    {
-      "urun": "YENİ DÜNYA (MALTA)",
-      "birim": "KG",
-      "enAz": 0,
-      "enCok": 0
+      "enAz": 50,
+      "enCok": 70
     },
     {
       "urun": "KUMKUAT",
       "birim": "KG",
-      "enAz": 80,
-      "enCok": 100
+      "enAz": 40,
+      "enCok": 50
     },
     {
       "urun": "NAR",
@@ -567,26 +429,20 @@
     {
       "urun": "EJDER MEYVESİ(PİTAYA)",
       "birim": "KG",
-      "enAz": 250,
-      "enCok": 280
+      "enAz": 150,
+      "enCok": 200
     },
     {
       "urun": "HURMA SİYAH",
       "birim": "KG",
-      "enAz": 20,
-      "enCok": 30
+      "enAz": 30,
+      "enCok": 40
     },
     {
       "urun": "HURMA (TRABZON)",
       "birim": "KG",
-      "enAz": 30,
-      "enCok": 35
-    },
-    {
-      "urun": "FRİGO MISIR TAZE",
-      "birim": "ADET",
-      "enAz": 10,
-      "enCok": 15
+      "enAz": 40,
+      "enCok": 50
     },
     {
       "urun": "KESTANE",
