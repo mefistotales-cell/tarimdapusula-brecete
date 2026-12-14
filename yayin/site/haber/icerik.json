@@ -2,6 +2,89 @@
   "guncelleme": "2026-12-14",
   "yazilar": [
     {
+      "id": "2026-12-14-tuik-ekim-sut-tavuk-yumurta",
+      "tur": "haber",
+      "tarih": "2026-12-14",
+      "yer": "Türkiye",
+      "etiket": "Araştırma",
+      "kategori": "arastirma",
+      "baslik": "TÜİK ekim verileri: Toplanan inek sütü yüzde 7,1 arttı, tavuk eti üretimi yüzde 3,9 azaldı, yumurta yüzde 13,4 arttı",
+      "seoBaslik": "Ekimde süt arttı, tavuk eti azaldı",
+      "ozet": "TÜİK’e göre ekimde ticari süt işletmelerinin topladığı inek sütü 959.603 tona çıktı. Tavuk eti üretimi yüzde 3,9 azalırken yumurta üretimi yüzde 13,4 arttı.",
+      "govde": [
+        "Türkiye İstatistik Kurumu (TÜİK), ekim ayına ait süt ve süt ürünleri ile kümes hayvancılığı üretimi verilerini 14 Aralık 2026’da açıkladı. Ticari süt işletmelerinin topladığı inek sütü ekimde 959.603 ton oldu. Bu miktar bir önceki yılın aynı ayına göre yüzde 7,1 fazla, eylüle göre ise yüzde 0,2 az. Ocak-ekim döneminde toplanan süt geçen yılın aynı dönemine göre yüzde 3,7 arttı.",
+        "Süt ürünlerinde ekim ayında yıllık bazda içme sütü üretimi yüzde 13, tereyağı ve sadeyağ üretimi yüzde 13,4, inek peyniri üretimi yüzde 3, ayran ve kefir üretimi yüzde 0,7 arttı. Yoğurt üretimi yüzde 0,1 azaldı. İçme sütü üretimi eylüldeki 141.025 tondan ekimde 153.835 tona çıktı.",
+        "Kümes hayvancılığında tablo farklı. Ekimde tavuk eti üretimi bir önceki yılın aynı ayına göre yüzde 3,9 azalarak 237.741 tona indi; kesilen tavuk sayısı yüzde 4,3 azaldı. Tavuk yumurtası üretimi ise yüzde 13,4 arttı. Ocak-ekim döneminde yumurta üretimi yüzde 18,3, kesilen tavuk sayısı ve tavuk eti üretimi yüzde 1,2 arttı.",
+        "Aylık karşılaştırmada tavuk eti üretimi eylüldeki 240.723 tondan yüzde 1,2 azaldı. Yumurta üretimi de eylüldeki 2 milyar 69 milyon 990 bin adetten yüzde 1,2 azalarak 2 milyar 44 milyon 377 bin adede indi.",
+        "Bu rakamlar ticari süt işletmelerinin topladığı sütü kapsar; üreticinin kendi tükettiği ya da doğrudan sattığı süt bu verinin içinde değildir."
+      ],
+      "kaynaklar": [
+        {
+          "ad": "ANKA Haber Ajansı, TÜİK: Ekimde tavuk eti üretimi yüzde 3,9 azaldı, toplanan inek sütü yüzde 7,1 arttı, 14 Aralık 2026",
+          "url": "https://ankahaber.net/haber/tuik-ekimde-tavuk-eti-uretimi-yuzde-3-9-azaldi-toplanan-inek-sutu-yuzde-7-1-artti-e4d4343a"
+        },
+        {
+          "ad": "Kent Gazetesi, Ekimde tavuk eti üretimi azaldı, yumurta ve süt arttı, 14 Aralık 2026",
+          "url": "https://www.kentgazetesi.com/ekimde-tavuk-eti-uretimi-azaldi-yumurta-ve-sut-artti/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-tmo-lisansli-depo-13-bin-ton-bugday-eksik",
+      "tur": "haber",
+      "tarih": "2026-12-14",
+      "yer": "Muş, Türkiye",
+      "etiket": "Sorunlar",
+      "kategori": "sorunlar",
+      "baslik": "Ticaret Bakanlığı: Muş’taki lisanslı depoda TMO’ya ait 13 bin 100 ton buğday eksik çıktı, ölçüm strafor düzenekle yanıltılmış",
+      "seoBaslik": "Lisanslı depoda 13 bin ton buğday eksik",
+      "ozet": "Ticaret Bakanlığı, Muş Bulanık’taki lisanslı depoda TMO’ya ait 13.100 ton buğdayın eksik çıktığını ve ölçümün buğdayın altına kurulan strafor düzenekle engellendiğini açıkladı.",
+      "govde": [
+        "Ticaret Bakanlığı, Muş’un Bulanık ilçesindeki özel bir lisanslı depoda Toprak Mahsulleri Ofisi’ne (TMO) ait buğdayın eksik çıktığını 13 Aralık 2026’da açıkladı. Bakanlığa göre depo, Bakanlık müfettişleri ve TMO yetkilileri gözetiminde boşaltıldığında 13.100 ton ürünün eksik olduğu belirlendi.",
+        "Bakanlığın aktardığı sürece göre şirketin 43.300 ton kapasiteli yatay deposunda yapılan ortak denetimde ürünün tekniğine uygun saklanmadığı ve perde duvar seviyesinin üzerinde istiflendiği görüldü. Şirket eksikleri gidereceğini taahhüt edince lisans askısı 26 Mart’ta kaldırıldı, ancak depoya yeni ürün girişine izin verilmedi. Ölçümlerde 5.200 ton eksik çıkınca lisans 16 Temmuz’da yeniden askıya alındı; 7 Ağustos’ta TMO ürünlerinin tahliyesi için kısmi askıya geçildi.",
+        "Tahliye sırasında buğdayın altına strafor köpükle bir düzenek kurulduğu ortaya çıktı. Bakanlık, bu düzenek yüzünden sağlıklı ölçüm yapılamadığını ve gerçek eksikliğin temmuzda tespit edilen miktarın yaklaşık 2,5 katı olduğunu bildirdi.",
+        "Bakanlığın suç duyurusu üzerine başlatılan soruşturmada gözaltı ve tutuklamalar yapıldı. Zararın karşılanması için şirketin teminat mektuplarının nakde çevrilmesi ve kalan borcun şirket ortaklarının mal varlıklarından tahsili için işlem başlatıldı.",
+        "Bakanlık, lisanslı depolardaki ölçümlerin bugün lazer metrelerle yapıldığını; Türkiye Ürün İhtisas Borsası (TÜRİB) ve TMO ile birlikte merkezi radar seviye ölçüm ve takip sistemi geliştirildiğini ve sistemin uygulama aşamasına getirildiğini açıkladı. Ürününü lisanslı depoya koyan üretici için asıl güvence bu denetimin güvenilirliğidir."
+      ],
+      "kaynaklar": [
+        {
+          "ad": "Gıda Bülteni, Bakanlık açıkladı: 13 bin ton buğdayı strafor düzeneğiyle çalmışlar (Ticaret Bakanlığı açıklaması), 13 Aralık 2026",
+          "url": "https://www.gidabulteni.com/gundem/bakanlik-acikladi-13-bin-ton-bugdayi-strafor-duzenegiyle-calmislar/4662"
+        },
+        {
+          "ad": "BirGün (DHA), TMO’nun 13 bin ton kayıp buğdayı: Ticaret Bakanlığı strafor düzeneğini doğruladı, 13 Aralık 2026",
+          "url": "https://www.birgun.net/haber/tmo-nun-13-bin-ton-kayip-bugdayi-ticaret-bakanligi-strafor-duzenegini-dogruladi-sirket-yetkilileri-tutuklandi-751827"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-abd-tarim-yasasi-temsilciler-meclisi-376-43",
+      "tur": "haber",
+      "tarih": "2026-12-14",
+      "yer": "Washington, ABD",
+      "etiket": "Dünyadan",
+      "kategori": "dunyadan",
+      "baslik": "ABD Temsilciler Meclisi beş yıllık tarım yasasını 376’ya 43 oyla kabul etti: Son söz Senato’da",
+      "seoBaslik": "ABD tarım yasası Meclis’ten geçti",
+      "ozet": "ABD Temsilciler Meclisi 11 Aralık’ta beş yıllık tarım yasasını 376’ya karşı 43 oyla kabul etti. 2018’den beri ilk kapsamlı yasa, şimdi Senato oylamasını bekliyor.",
+      "govde": [
+        "ABD Temsilciler Meclisi, tarım, gıda ve kırsal kalkınmayı kapsayan beş yıllık tarım yasasını 11 Aralık 2026’da 376’ya karşı 43 oyla kabul etti. Karşı oyların hepsi Cumhuriyetçilerden geldi. Yasanın yürürlüğe girmesi için Senato’dan da geçmesi gerekiyor. ABD’de son kapsamlı tarım yasası 2018’de çıkmıştı; o tarihten beri programlar geçici uzatmalarla sürüyor.",
+        "Agri-Pulse’un aktardığına göre yasa çiftçi kredi limitlerini yükseltiyor, meyve sebze üreticileri için risk yönetimi araçlarını genişletiyor, ürün sigortası ve emtia programlarına ek kaynak ayırıyor. Yasa ayrıca yüzde 15 etanol katkılı benzinin (E15) yıl boyu satışına izin veriyor ve Barış İçin Gıda programını Tarım Bakanlığı’na devrediyor.",
+        "Senato’da yasanın önündeki engel, görüşmeyi uzatarak oylamayı engelleme girişimini aşmak için gereken 60 oy. Senato Çoğunluk Lideri John Thune, yasa Meclis’ten geçerse ele alacaklarını söyledi; Thune yasayı daha büyük bir yasa paketine eklemek istemiş, ancak bu girişim şimdilik ilerlememişti.",
+        "Türkiye açısından yasanın doğrudan bir etkisi yok. Ancak ABD’nin ürün sigortası ve emtia destekleri, dünya mısır ve soya fiyatlarını etkileyen üretim kararlarını belirliyor; bu nedenle yasanın son hâli yem ve yağlı tohum piyasalarını izleyenler için önemli."
+      ],
+      "kaynaklar": [
+        {
+          "ad": "Agri-Pulse, Farm bill passes House in vote of 376-43, now heads to Senate, 11 Aralık 2026",
+          "url": "https://www.agri-pulse.com/articles/25649-farm-bill-passes-house-in-vote-of-376-43-now-heads-to-senate"
+        },
+        {
+          "ad": "DTN Progressive Farmer, House Passes Farm Bill Deal, Senate Has Final Vote, 11 Aralık 2026",
+          "url": "https://www.dtnpf.com/agriculture/web/ag/news/article/2026/12/11/house-passes-farm-bill-deal-senate"
+        }
+      ]
+    },
+    {
       "id": "2026-12-14-limon-ihracati-geriledi-guney-afrika-rekor",
       "tur": "haber",
       "tarih": "2026-12-14",

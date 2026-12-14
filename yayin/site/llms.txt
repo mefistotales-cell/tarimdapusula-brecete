@@ -2,7 +2,7 @@
 
 > Tarımdaki sorunları ve hayata geçmesi gereken konuları kaynağıyla yazan bağımsız tarım yayını. Tarsus, Mersin merkezli; Çukurova ve Türkiye çiftçisinin destek, mevzuat, maliyet, vergi, B-Reçete, iklim ve teknoloji gündemini izler. Her haberin sonunda kaynak listesi vardır.
 
-Son güncelleme: 2026-12-14. Toplam 201 yazı. Yazıların tamamı https://www.cukurovadefteri.com/yazi/<kimlik>.html adreslerinde, düz HTML olarak durur.
+Son güncelleme: 2026-12-14. Toplam 204 yazı. Yazıların tamamı https://www.cukurovadefteri.com/yazi/<kimlik>.html adreslerinde, düz HTML olarak durur.
 
 ## Bölümler
 
@@ -43,6 +43,9 @@ Son güncelleme: 2026-12-14. Toplam 201 yazı. Yazıların tamamı https://www.c
 
 ## Son yazılar
 
+- [TÜİK ekim verileri: Toplanan inek sütü yüzde 7,1 arttı, tavuk eti üretimi yüzde 3,9 azaldı, yumurta yüzde 13,4 arttı](https://www.cukurovadefteri.com/yazi/2026-12-14-tuik-ekim-sut-tavuk-yumurta.html): TÜİK’e göre ekimde ticari süt işletmelerinin topladığı inek sütü 959.603 tona çıktı. Tavuk eti üretimi yüzde 3,9 azalırken yumurta üretimi yüzde 13,4 arttı.
+- [Ticaret Bakanlığı: Muş’taki lisanslı depoda TMO’ya ait 13 bin 100 ton buğday eksik çıktı, ölçüm strafor düzenekle yanıltılmış](https://www.cukurovadefteri.com/yazi/2026-12-14-tmo-lisansli-depo-13-bin-ton-bugday-eksik.html): Ticaret Bakanlığı, Muş Bulanık’taki lisanslı depoda TMO’ya ait 13.100 ton buğdayın eksik çıktığını ve ölçümün buğdayın altına kurulan strafor düzenekle engellendiğini açıkladı.
+- [ABD Temsilciler Meclisi beş yıllık tarım yasasını 376’ya 43 oyla kabul etti: Son söz Senato’da](https://www.cukurovadefteri.com/yazi/2026-12-14-abd-tarim-yasasi-temsilciler-meclisi-376-43.html): ABD Temsilciler Meclisi 11 Aralık’ta beş yıllık tarım yasasını 376’ya karşı 43 oyla kabul etti. 2018’den beri ilk kapsamlı yasa, şimdi Senato oylamasını bekliyor.
 - [Türkiye’nin limon ihracatı 11 ayda yüzde 7,2 geriledi, Güney Afrika rekor kırdı: Mersin halinde limon 3 ile 21 lira arasında](https://www.cukurovadefteri.com/yazi/2026-12-14-limon-ihracati-geriledi-guney-afrika-rekor.html): Türkiye 2026’nın ilk 11 ayında 287.548 ton limon ihraç etti, geçen yıldan yüzde 7,2 az. Güney Afrika ise 48,5 milyon koliyle rekor kırdı.
 - [Yaş meyve sebze ihracatçıları Bulgaristan sınırındaki analizleri AB Komisyonu’na taşıdı: Aynı araçtaki ürün için tek analiz istendi](https://www.cukurovadefteri.com/yazi/2026-12-14-yas-meyve-sebze-ihracatcilari-ab-sinir-kapisi.html): İhracatçılar Brüksel’de AB Komisyonu’na Kapitan Andreevo’da tekrarlanan analizleri ve TIR şoförlerinin vize sorununu anlattı. Navlunun yüzde 60 arttığı belirtildi.
 - [Türkiye tarımında veri açığı: Üreticinin kararını ne güçlendirir?](https://www.cukurovadefteri.com/yazi/2026-12-13-turkiye-tariminda-veri-acigi.html): Türkiye tarımında dağınık veriler üretici kararlarını nasıl etkiliyor? Çalışmamızın 81 il için araştırma, maliyet analizi ve çözüm geliştirme vizyonu.
@@ -65,9 +68,6 @@ Son güncelleme: 2026-12-14. Toplam 201 yazı. Yazıların tamamı https://www.c
 - [Çin'in kasım ayı soya ithalatı 6,1 milyon tona indi: son sekiz yılın en düşük kasım rakamı, gümrükte bekleme 20 güne uzadı](https://www.cukurovadefteri.com/yazi/2026-12-08-dunyadan-cin-kasim-soya-ithalati-sekiz-yilin-en-dusugu.html): Çin gümrük verilerine göre ülke 2026 kasımında 6 milyon 101 bin ton soya fasulyesi ithal etti. Bu, geçen yılın aynı ayına göre yüzde 24,8 düşüş ve 2018'den beri en düşük kasım rakamı.
 - [Çin'de çöl likeninden alınan gen kurak koşulda buğday verimini yüzde 19 ile 33 arasında artırdı: deneme Nature'da yayımlandı](https://www.cukurovadefteri.com/yazi/2026-12-08-dunyadan-cin-liken-geni-kuraklikta-tahil-verimi.html): Çinli araştırmacılar, kuraklığa dayanan bir liken mantarından aldıkları EpTFIIAγ genini buğday, pirinç ve mısıra aktardı.
 - [Taklit ve tağşiş listesi 4 Aralık 2026: Adana'da peynir, cağ kebabı ve sucuk, Mersin'de dana kavurma listede](https://www.cukurovadefteri.com/yazi/2026-12-06-taklit-tagsis-listesi-adana-peynir-mersin-kavurma.html): Tarım ve Orman Bakanlığı'nın 4 Aralık 2026'da güncellediği taklit ve tağşiş yapılan gıdalar listesine Adana'dan üç peynir girdi: Seyhan'da bir tam yağlı kaşar, Kozan'da bir tam yağlı beyaz peynir ve…
-- [TMO randevusu nasıl alınır? Randevu ekranında yer yoksa ne yapılır?](https://www.cukurovadefteri.com/yazi/2026-12-06-rehber-tmo-randevu-nasil-alinir.html): TMO'ya buğday, arpa, mısır, çeltik veya fındık teslim etmek için randevu zorunlu. Randevu randevu.tmo.gov.tr, e-Devlet ya da TMO iş yerlerinden alınıyor. ÇKS kaydı güncel değilse sistem sizi almıyor.
-- [Dünya buğday fiyatları düşüyor: Arjantin ve Brezilya'da rekor hasat, Türkiye'de buğday neden daha pahalı?](https://www.cukurovadefteri.com/yazi/2026-12-06-dunyadan-dunya-bugday-fiyatlari-arjantin-brezilya-rekor-hasat.html): Arjantin 2025/26'da 171 milyon tonla rekor ürün kaldırdı, 2026/27 buğday tahmini 25 milyon tona çıktı. Brezilya'da soya için 181,6 milyon ton rekor bekleniyor.
-- [Çiftçi kredi borcu: Brezilya'da gecikme rekorda, Çin taban fiyatla koruyor, Türkiye'de borçlu çiftçiye kredi şartı](https://www.cukurovadefteri.com/yazi/2026-12-06-dunyadan-ciftci-kredi-borcu-brezilya-cin-turkiye.html): Brezilya'da çiftçinin kredi gecikmesi ağustosta yüzde 9,7 ile rekor kırdı, 100 milyar reallik yapılandırma ise beklenenin çok altında kaldı.
 
 ## Konu sayfaları
 
