@@ -23,8 +23,6 @@
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600..700&family=Instrument+Sans:wght@500..700&family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..500&display=optional" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600..700&family=Instrument+Sans:wght@500..700&family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..500&display=optional"></noscript>
 <link rel="stylesheet" href="/haber/anasayfa.css?v=duzen12">
 <link rel="stylesheet" href="/haber/hava.css?v=4">
-<link rel="preload" as="image" type="image/webp" href="/assets/kapak-tarla-640.webp" media="(max-width: 699px)" fetchpriority="high">
-<link rel="preload" as="image" type="image/webp" href="/assets/kapak-tarla-1280.webp" media="(min-width: 700px)" fetchpriority="high">
 <script src="/haber/statik.js?v=statik-20261204" defer></script>
 <script src="/haber/arsiv-kural.js?v=arsiv1" defer></script>
 <script src="/haber/reklam.js?v=4" defer></script>
@@ -46,34 +44,51 @@
 <link rel="stylesheet" href="/assets/css/cd-birimler.css?v=1">
 <script src="/assets/js/cd-birimler.js?v=1" defer></script>
 <style>
-.cd-kapak .kap { position: relative; }
-.cd-kapak picture { position: relative; aspect-ratio: 16 / 9; }
-.cd-kapak picture img { width: 100%; height: 100%; object-fit: contain; aspect-ratio: 16 / 9; }
-.cd-kapak .isim {
-  position: absolute;
-  inset: auto 0 var(--b4);
-  margin-inline: 16px;
-  padding: 8px 6px;
-  color: #fff;
-  text-shadow: 0 1px 4px #111, 0 1px 9px #111;
-  background: linear-gradient(0deg, rgba(16,25,16,.70), rgba(16,25,16,.45) 68%, transparent);
-  border-radius: 0 0 2px 2px;
-}
-@media (max-width: 699px) {
-  .cd-kapak .isim { bottom: var(--b3); }
-}
-.cd-kapak .cd-kapak-baslik {
-  position: absolute;
-  top: 45%;
-  inset-inline: 18px;
-  transform: translateY(-50%);
-  margin: 0;
+.cd-kapak .kap {
+  position: relative;
   text-align: center;
-  color: #fffaf0;
-  font: 700 clamp(1.65rem, 7vw, 6rem)/1.05 var(--f-baslik);
-  text-shadow: 0 2px 4px #30200d, 0 3px 16px #30200d;
+  padding: clamp(2.25rem, 7vw, 5rem) 18px clamp(1.75rem, 5vw, 3.5rem);
+  background:
+    radial-gradient(120% 90% at 50% 0%, color-mix(in srgb, var(--hasat) 16%, transparent), transparent 62%),
+    linear-gradient(180deg, var(--kagit-2), var(--kagit));
+  border-block: 1px solid var(--cizgi);
 }
-.cd-kapak .isim .sure { color: inherit; margin-top: 3px; font-size: clamp(.75rem, 1.65vw, 1.125rem); }
+.cd-kapak .kap::before, .cd-kapak .kap::after {
+  content: ""; position: absolute; inset-inline: clamp(12px, 4vw, 48px); height: 1px; background: var(--cizgi);
+}
+.cd-kapak .kap::before { top: 8px; }
+.cd-kapak .kap::after { bottom: 8px; }
+.cd-kapak .cd-kapak-ust {
+  margin: 0 0 var(--b4);
+  font: 600 clamp(.68rem, 1.4vw, .82rem)/1.3 var(--f-arayuz);
+  letter-spacing: .22em; text-transform: uppercase; color: var(--soluk);
+}
+@media (max-width: 480px) { .cd-kapak .cd-kapak-ust { letter-spacing: .12em; font-size: .62rem; } }
+.cd-kapak .cd-kapak-baslik {
+  margin: 0;
+  font: 700 clamp(2.6rem, 10vw, 7rem)/.95 var(--f-baslik);
+  letter-spacing: -.02em;
+  color: var(--yesil-koyu);
+  font-variation-settings: "opsz" 144;
+}
+.cd-kapak .cd-kapak-defteri { font-style: italic; font-weight: 600; color: var(--hasat); }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .cd-kapak .cd-kapak-baslik { color: var(--murekkep); } }
+:root[data-theme="dark"] .cd-kapak .cd-kapak-baslik { color: var(--murekkep); }
+.cd-kapak .cd-kapak-sus {
+  display: flex; align-items: center; justify-content: center; gap: 12px;
+  margin: var(--b5) auto var(--b4); max-width: 22rem; color: var(--hasat);
+}
+.cd-kapak .cd-kapak-sus span { flex: 1; height: 1px; background: currentColor; opacity: .55; }
+.cd-kapak .cd-kapak-sus svg { width: 22px; height: 22px; fill: currentColor; }
+.cd-kapak .isim { position: static; margin: 0; padding: 0; background: none; text-shadow: none; color: var(--murekkep); }
+.cd-kapak .isim .sure {
+  display: block; margin: 0 auto; max-width: 36rem;
+  font: italic 400 clamp(1rem, 2.2vw, 1.3rem)/1.45 var(--f-metin); color: var(--murekkep);
+}
+.cd-kapak .isim .cd-kapak-etiket {
+  margin-top: var(--b3); font: 600 clamp(.7rem, 1.5vw, .85rem)/1.3 var(--f-arayuz);
+  font-style: normal; letter-spacing: .16em; text-transform: uppercase; color: var(--yesil);
+}
 </style>
 </head>
 <body>
@@ -98,14 +113,12 @@
 <!-- kanal-afis -->
   <div class="kanal-afis cd-kapak">
     <div class="kap">
-      <picture>
-        <source type="image/webp" srcset="/assets/kapak-tarla-640.webp 640w, /assets/kapak-tarla-1280.webp 1280w" sizes="(max-width: 640px) 100vw, min(76rem, calc(100vw - 32px))">
-        <img src="/assets/kapak-tarla-1280.webp" srcset="/assets/kapak-tarla-640.webp 640w, /assets/kapak-tarla-1280.webp 1280w" sizes="(max-width: 640px) 100vw, min(76rem, calc(100vw - 32px))" width="1280" height="720" alt="Çukurova Defteri kanal kapağı: gün batımında Çukurova tarlaları, portakal ağacı, yaşlı bir çiftçi, ahır ve hayvanlar" decoding="async" fetchpriority="high" loading="eager">
-      </picture>
-      <h1 class="cd-kapak-baslik">Çukurova Defteri</h1>
+      <p class="cd-kapak-ust">Tarsus · Mersin · Adana · Osmaniye · Hatay</p>
+      <h1 class="cd-kapak-baslik"><span class="cd-kapak-cukurova">Çukurova</span> <span class="cd-kapak-defteri">Defteri</span></h1>
+      <p class="cd-kapak-sus" aria-hidden="true"><span></span><svg viewBox="0 0 24 24" focusable="false"><path d="M12 2c2.6 3 3.6 6.2 3 9.6-.6-1.6-1.6-2.8-3-3.6-1.4.8-2.4 2-3 3.6C8.4 8.2 9.4 5 12 2zm0 7.4c2.4 1.6 3.6 3.9 3.6 6.8 0 2.4-1.3 4.4-3.6 5.8-2.3-1.4-3.6-3.4-3.6-5.8 0-2.9 1.2-5.2 3.6-6.8z"/></svg><span></span></p>
     <div class="isim">
-      <span class="sure">Bilgiden gerçeğe,<br>gerçekten çözüme,<br>çözümden tarımsal kalkınmaya.</span>
-      <span class="sure" style="font-style:normal">Bilim • Teknoloji • Tarım • Gelecek</span>
+      <span class="sure">Bilgiden gerçeğe, gerçekten çözüme, çözümden tarımsal kalkınmaya.</span>
+      <span class="sure cd-kapak-etiket">Bilim • Teknoloji • Tarım • Gelecek</span>
     </div>
     </div>
   </div>
