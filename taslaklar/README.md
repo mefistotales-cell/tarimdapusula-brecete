@@ -29,3 +29,11 @@ Durum: **taslak** — Zeynep kontrolü ve yayın kararı bekleniyor. MP4 üretil
 - [Reels kurgusu](./21-bicerdover-verim-haritasi-reels.md) · [Altyazı](./21-bicerdover-verim-haritasi-reels.srt) · [Kapak](./21-bicerdover-verim-haritasi-reels-kapak.webp) · [Sessiz MP4 önizleme](./21-bicerdover-verim-haritasi-reels-onizleme.mp4)
 
 Durum: **taslak**. Ayşegül incelemesi ve Zeynep’in son kontrolü bekleniyor. Türkçe ses kaydı bekleniyor.
+
+### 22 — Sütte plakalı ön soğutma (14 Aralık 2026)
+
+- [Site yazısı (510 kelime)](./22-sutte-plakali-on-sogutma.md) · [JSON](./22-sutte-plakali-on-sogutma.json)
+- [Araştırma ve Çukurova pilotu](./22-sutte-plakali-on-sogutma-arastirma-notu.md)
+- [Reels kurgusu](./22-sutte-plakali-on-sogutma-reels.md) · [Altyazı](./22-sutte-plakali-on-sogutma-reels.srt) · [Kapak](./22-sutte-plakali-on-sogutma-reels-kapak.webp) · [Sessiz MP4 önizleme](./22-sutte-plakali-on-sogutma-reels-onizleme.mp4)
+
+Durum: **taslak**. Türkçe ses kaydı, Ayşegül incelemesi ve Zeynep son kontrolü bekleniyor.

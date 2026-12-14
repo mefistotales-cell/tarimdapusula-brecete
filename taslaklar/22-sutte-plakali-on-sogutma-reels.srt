@@ -1,0 +1,28 @@
+1
+00:00:00,000 --> 00:00:02,000
+Süt tanka sıcak mı giriyor?
+
+2
+00:00:02,000 --> 00:00:08,000
+Plakalı eşanjörde süt ve su
+ayrı kanallardan geçer.
+
+3
+00:00:08,000 --> 00:00:14,000
+Su ısının bir kısmını alır.
+Son soğutmayı tank yapar.
+
+4
+00:00:14,000 --> 00:00:21,000
+Yazın giriş suyu ısınırsa
+ön soğutma zayıflayabilir.
+
+5
+00:00:21,000 --> 00:00:28,000
+Benzer iki sağımda elektriği,
+suyu ve tank sıcaklığını ölç.
+
+6
+00:00:28,000 --> 00:00:35,000
+Sonucu bin litre süt başına
+karşılaştır.
