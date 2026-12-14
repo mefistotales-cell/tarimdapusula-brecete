@@ -1,0 +1,383 @@
+#!/usr/bin/env python3
+"""Günlük hal ve borsa fiyatlarını resmî kaynaklardan çekip siteye işler (yerinde).
+
+Kullanım:  python3 -I yayin/araclar/gunluk_fiyat.py yayin/site [--tarih 2026-12-14] [--kuru]
+Sonra:     python3 -I yayin/araclar/fiyat_guncelle.py yayin/site yayin/site/haber/hal.json
+
+Kaynaklar (robots.txt izinli, saniyede en çok 1 istek):
+- Mersin Büyükşehir hal listesi (POST /hal-fiyatlari-day, MEYVE=3 ve SEBZE=4), kartta yalnız Merkez Hal şubesi
+- Adana Büyükşehir günlük rayiç bülteni (/tr/hal-fiyat-listesi içindeki en yeni /tr/hal-detay/<no>)
+- Antalya Büyükşehir günlük fiyat PDF'i (bağlantı sayfada betikle yüklenir; Playwright ile bulunur)
+- Adana Ticaret Borsası günlük işlem PDF'i (/wp-content/uploads/YYYY/MM/DDMMYYYY.pdf)
+- Mersin Ticaret Borsası Mersin teslimi fiyatlar
+- Gaziantep Ticaret Borsası salon satış fiyatları
+Kural: o günün listesi yoksa ya da okunamazsa o kaynağın eski verisi tarihiyle kalır; tahmini fiyat yazılmaz.
+Konya/Polatlı TR Hububat bülteni ile Et ve Süt Kurumu, Ulusal Süt Konseyi kartları bu betiğe dahil değildir.
+"""
+import argparse
+import datetime as dt
+import html as H
+import json
+import re
+import subprocess
+import sys
+import tempfile
+import time
+import urllib.parse
+import urllib.request
+
+UA = 'Mozilla/5.0 (compatible; CukurovaDefteri)'
+AY = ['Ocak', 'Şubat', 'Mart', 'Nisan', 'Mayıs', 'Haziran', 'Temmuz', 'Ağustos', 'Eylül', 'Ekim', 'Kasım', 'Aralık']
+_son = [0.0]
+
+
+def al(url, veri=None, ikili=False):
+    bekle = 1.0 - (time.time() - _son[0])
+    if bekle > 0:
+        time.sleep(bekle)
+    istek = urllib.request.Request(url, data=urllib.parse.urlencode(veri).encode() if veri else None, headers={'User-Agent': UA})
+    with urllib.request.urlopen(istek, timeout=40) as y:
+        b = y.read()
+    _son[0] = time.time()
+    return b if ikili else b.decode('utf-8', 'replace')
+
+
+def tarih_yaz(iso):
+    y, a, g = iso.split('-')
+    return '%d %s %s' % (int(g), AY[int(a) - 1], y)
+
+
+def tl(x):
+    return ('%.2f' % x).replace('.', ',')
+
+
+def bas(s):
+    k = s.replace('I', 'ı').replace('İ', 'i').lower()
+    return re.sub(r'(^|[ (])([a-zçğıöşü])', lambda m: m.group(1) + m.group(2).replace('i', 'İ').replace('ı', 'I').upper(), k)
+
+
+def hucreler(s):
+    return [[H.unescape(re.sub(r'<[^>]+>', '', x)).strip() for x in re.findall(r'<td.*?</td>', r, re.S)] for r in re.findall(r'<tr.*?</tr>', s, re.S)]
+
+
+def aralik(a, b):
+    return tl(a) if a == b else tl(a) + '–' + tl(b)
+
+
+# ------------------------------------------------------------------ Haller
+def mersin(gun):
+    def sayi(v):
+        v = v.replace('TL', '').strip()
+        return float(v.replace('.', '').replace(',', '.')) if ',' in v else float(v)
+    ham = []
+    for kat in (3, 4):
+        for h in hucreler(al('https://www.mersin.bel.tr/hal-fiyatlari-day', {'published': gun, 'product_category': kat})):
+            if len(h) == 8:
+                ham.append(dict(sube=h[0], urun=h[1], cins=h[2], tur=h[3], enAz=sayi(h[4]), enCok=sayi(h[5]), ort=sayi(h[6]), birim=h[7]))
+    if not ham:
+        return None
+
+    def ad(r):
+        a = bas(r['urun'])
+        if r['cins'] not in (r['urun'], 'DİĞER'):
+            a += ' (%s)' % bas(r['cins'])
+        if r['birim'] == 'ADET':
+            a += ' (adet)'
+        elif r['birim'] != 'KİLOGRAM':
+            a += ' (%s)' % r['birim'].lower()
+        if r['tur'] != 'GELENEKSEL(KONVANSİYONEL)':
+            a += ' (%s)' % bas(r['tur']).replace('Tarım', 'tarım')
+        return a
+    satir = [[ad(r), aralik(r['enAz'], r['enCok']), tl(r['ort'])] for r in ham if r['sube'] == 'MERKEZ']
+    nar = [dict(sube=r['sube'], urun=r['urun'], cins=r['cins'], tur=r['tur'], enAz=r['enAz'], enCok=r['enCok'], ort=r['ort'])
+           for r in ham if r['urun'] in ('LİMON', 'PORTAKAL', 'MANDALİNA', 'GREYFURT')]
+    return dict(tarih=gun, kaynak='https://www.mersin.bel.tr/hal-fiyatlari', satirlar=satir, narenciye=nar)
+
+
+def adana(gun):
+    liste = al('https://www.adana.bel.tr/tr/hal-fiyat-listesi')
+    nolar = sorted({int(x) for x in re.findall(r'hal-detay/(\d+)', liste)}, reverse=True)
+    hedef = dt.date.fromisoformat(gun).strftime('%d/%m/%Y')
+    for no in nolar[:3]:
+        s = al('https://www.adana.bel.tr/tr/hal-detay/%d' % no)
+        if hedef + ' Tarihli' not in H.unescape(re.sub(r'<[^>]+>', ' ', s)):
+            continue
+        ham = []
+        for h in hucreler(s):
+            if len(h) == 4 and re.match(r'^[\d.,]+$', h[2] or 'x'):
+                a, b = float(h[2].replace(',', '.')), float(h[3].replace(',', '.'))
+                if a == 0 and b == 0:
+                    continue
+                ham.append(dict(urun=h[0], birim=h[1], enAz=a, enCok=b))
+
+        def ad(r):
+            u = re.sub(r'\s+', ' ', r['urun']).strip()
+            m = re.match(r'^(.*?)\s*\(\s*(.*?)\s*\)$', u)
+            a = bas(m.group(1)) + ' (%s)' % bas(m.group(2)) if m else bas(u)
+            return a + ('' if r['birim'] in ('KG', 'KĞ') else ' (%s)' % r['birim'].lower())
+        return dict(tarih=gun, kaynak='https://www.adana.bel.tr/tr/hal-detay/%d' % no, bulten_baslik=hedef + ' Tarihli Günlük Raiç Bedeli',
+                    satirlar=[[ad(r), aralik(r['enAz'], r['enCok'])] for r in ham], ham=ham)
+    return None
+
+
+def antalya(gun):
+    hedef = dt.date.fromisoformat(gun).strftime('%d.%m.%Y')
+    js = r"""const { chromium } = require('playwright');
+(async () => { const b = await chromium.launch(); const p = await b.newPage({userAgent: '%s'}); const u = new Set();
+ p.on('request', r => { if (/GunlukFiyatlar\/.*\.pdf/i.test(r.url())) u.add(r.url()); });
+ await p.goto('https://www.antalya.bel.tr/tr/halden-gunluk-fiyatlar', { waitUntil: 'networkidle', timeout: 60000 });
+ console.log(JSON.stringify([...u])); await b.close(); })();""" % UA
+    with tempfile.NamedTemporaryFile('w', suffix='.js', delete=False) as f:
+        f.write(js)
+    try:
+        cikti = subprocess.run(['node', f.name], capture_output=True, text=True, timeout=120).stdout.strip().splitlines()
+        url = next((u for u in json.loads(cikti[-1]) if u.endswith('_%s.pdf' % hedef)), None) if cikti else None
+    except Exception:
+        url = None
+    if not url:
+        return None
+    import io
+    import pdfplumber
+
+    def sayi(v):
+        v = (v or '').strip()
+        return float(v.replace('.', '').replace(',', '.')) if ',' in v else float(v) if v else None
+    ham = []
+    with pdfplumber.open(io.BytesIO(al(url, ikili=True))) as pdf:
+        for pg in pdf.pages:
+            for t in pg.extract_tables():
+                for r in t:
+                    for k in (0, 6):
+                        seg = r[k:k + 5] if len(r) >= k + 5 else None
+                        if not seg or not seg[0] or not str(seg[0]).strip().isdigit():
+                            continue
+                        try:
+                            a, b = sayi(seg[3]), sayi(seg[4])
+                        except ValueError:
+                            continue
+                        if a is None or b is None:
+                            continue
+                        ham.append(dict(no=int(seg[0]), urun=' '.join(seg[1].split()), birim=(seg[2] or '').strip(), enAz=a, enCok=b))
+    ham.sort(key=lambda r: r['no'])
+
+    def ad(r):
+        u = re.sub(r'\s*\(\s*', ' (', r['urun']).replace(' )', ')')
+        return u + ('' if r['birim'].lower() in ('kg', '') else ' (%s)' % r['birim'].lower())
+    return dict(tarih=gun, kaynak=url, satirlar=[[ad(r), aralik(r['enAz'], r['enCok'])] for r in ham]) if ham else None
+
+
+SECILI = {'mersin': ['Domates', 'Salatalık', 'Biber Çarliston', 'Patlıcan', 'Kabak', 'Limon (Enter)', 'Portakal', 'Mandalina'],
+          'adana': ['Domates (Antalya)', 'Salatalık', 'Biber (Sivri Sera)', 'Patlıcan (Topak)', 'Kabak', 'Limon (Enter)', 'Portakal', 'Mandalina'],
+          'antalya': ['Domates', 'Biber (Dolma)', 'Patlıcan', 'Kabak (Bal)', 'Limon', 'Portakal (Sıkmalık)', 'Mandalina', 'Elma (Golden)']}
+
+
+def _tr(r):
+    return '<tr><td>%s</td><td class="sayi">%s</td>%s</tr>' % (H.escape(r[0], False), r[1], ('<td class="sayi"><b>%s</b></td>' % r[2]) if len(r) > 2 else '')
+
+
+def _kart(s, k):
+    i = s.index('<div class="borsa-kart hal-kart" id="%s">' % k)
+    return i, s.index('</p></div>', s.index('<p class="borsa-kaynak">', i)) + len('</p></div>')
+
+
+def haller_yaz(kok, veri):
+    ic = json.load(open(kok + '/haber/icerik.json', encoding='utf-8'))
+    hl = open(kok + '/haller.html', encoding='utf-8').read()
+    for k, v in veri.items():
+        i, j = _kart(hl, k)
+        eski = hl[i:j]
+        eski_t = re.search(r'hal-ozet">[^·]*· ([^·]*?) ·', eski).group(1).strip()
+        rows = v['satirlar']
+        adlar = {}
+        for r in rows:
+            adlar.setdefault(r[0], r)
+        sec = [adlar[a] for a in SECILI[k] if a in adlar]
+        tb = re.findall(r'<tbody>.*?</tbody>', eski, re.S)
+        yeni = eski.replace(tb[0], '<tbody>' + ''.join(_tr(r) for r in sec) + '</tbody>', 1)
+        yeni = yeni.replace(tb[1], '<tbody>' + ''.join(_tr(r) for r in rows) + '</tbody>', 1)
+        yeni = re.sub(r'(<p class="ara hal-ozet">[^·]*· )[^·]*· \d+ kayıt', lambda m: m.group(1) + tarih_yaz(v['tarih']) + ' · %d kayıt' % len(rows), yeni, count=1)
+        yeni = re.sub(r'<summary>Diğer ürünler \(\+\d+\)</summary>', '<summary>Diğer ürünler (+%d)</summary>' % len(rows), yeni, count=1)
+        yeni = re.sub(r'(<p class="borsa-kaynak">.*?<a href=")[^"]*', lambda m: m.group(1) + v['kaynak'], yeni, count=1, flags=re.S)
+        hl = hl[:i] + yeni + hl[j:]
+        p = kok + '/hal/%s.html' % k
+        s = open(p, encoding='utf-8').read()
+        a, b = _kart(s, k)
+        s = (s[:a] + yeni + s[b:]).replace(eski_t, tarih_yaz(v['tarih']))
+        s = re.sub(r'(Hal güncelleme: )[^<]*', lambda m: m.group(1) + tarih_yaz(v['tarih']), s)
+        s = re.sub(r'"dateModified":"[^"]*"', '"dateModified":"%s"' % v['tarih'], s)
+        open(p, 'w', encoding='utf-8').write(s)
+        for c in ic['hal']['sehirler']:
+            if c['ad'].lower() == k:
+                c['tarih'] = 'Günlük hal listesi, ' + tarih_yaz(v['tarih'])
+                c['kaynak'] = v['kaynak']
+                c['satirlar'] = [dict(urun=r[0], enAz=r[1].split('–')[0], enCok=r[1].split('–')[-1], **({'ort': r[2]} if len(r) > 2 else {}),
+                                      birim='adet' if '(adet)' in r[0] else 'bağ' if '(bağ)' in r[0] else 'kg') for r in sec]
+        print('hal', k, eski_t, '->', tarih_yaz(v['tarih']), len(rows), 'kayıt')
+    son = max(v['tarih'] for v in veri.values())
+    hl = re.sub(r'(Hal güncelleme: )[^<]*', lambda m: m.group(1) + tarih_yaz(son), hl)
+    hl = re.sub(r'"dateModified":"[^"]*"', '"dateModified":"%s"' % son, hl)
+    open(kok + '/haller.html', 'w', encoding='utf-8').write(hl)
+    ic['hal']['guncelleme'] = max(son, ic['hal'].get('guncelleme', ''))
+    open(kok + '/haber/icerik.json', 'w', encoding='utf-8').write(json.dumps(ic, ensure_ascii=False, indent=2) + '\n')
+
+    def n(x):
+        return int(x) if x == int(x) else round(x, 2)
+    if 'mersin' in veri:
+        p = kok + '/haber/hal.json'
+        h = json.load(open(p, encoding='utf-8'))
+        h['guncelleme'] = veri['mersin']['tarih']
+        h['satirlar'] = [{a: (n(b) if isinstance(b, float) else b) for a, b in r.items()} for r in veri['mersin']['narenciye']]
+        json.dump(h, open(p, 'w', encoding='utf-8'), ensure_ascii=False, indent=2)
+    if 'adana' in veri:
+        p = kok + '/haber/adana-hal.json'
+        a = json.load(open(p, encoding='utf-8'))
+        a.update(guncelleme=veri['adana']['tarih'], bulten=veri['adana']['kaynak'], bultenBaslik=veri['adana']['bulten_baslik'])
+        a['satirlar'] = [dict(urun=r['urun'], birim=r['birim'], enAz=n(r['enAz']), enCok=n(r['enCok'])) for r in veri['adana']['ham']]
+        json.dump(a, open(p, 'w', encoding='utf-8'), ensure_ascii=False, indent=2)
+
+
+# ------------------------------------------------------------------ Borsalar
+def b_adana(gun):
+    d = dt.date.fromisoformat(gun)
+    url = 'https://adanatb.org.tr/wp-content/uploads/%d/%02d/%s.pdf' % (d.year, d.month, d.strftime('%d%m%Y'))
+    try:
+        b = al(url, ikili=True)
+    except Exception:
+        return None
+    import io
+    import pdfplumber
+    t = pdfplumber.open(io.BytesIO(b)).pages[0].extract_text()
+    if d.strftime('%d') not in t[:40]:
+        return None
+    t = t[:t.index('TMO')] if 'TMO' in t else t
+    tanim = [('Buğday (1. sınıf Serbest Piyasa Fiyatı)', r'Buğday \(1\.\s*Sınıf'), ('Buğday (2. sınıf Serbest Piyasa Fiyatı)', r'Buğday \(2\.\s*Sınıf'),
+             ('Buğday (3. sınıf Serbest Piyasa Fiyatı)', r'Buğday \(3\.\s*Sınıf'), ('Mısır (1. sınıf Serbest Piyasa Fiyatı)', r'Mısır \(1\.\s*Sınıf Serbest'),
+             ('Mısır (1. sınıf TÜRİB Ort. Fiyatı)', r'Mısır \(1\.\s*Sınıf TÜRİB'), ('Soya Fasulyesi', r'Soya Fasulyesi'), ('Ayçiçeği (40 randıman)', r'Ayçiçeği'),
+             ('Çiğit (Roll.Mak.Top %5 Emp.)', r'Çiğit'), ('Kütlü Pamuk (40 randıman)', r'Kütlü Pamuk'), ('Roll. Çuk. Std. Eks. (41R)', r'Eks\.\s*\(41R\)'),
+             ('Roll. Çuk. Std. 1B (51–52R)', r'1B \(51-52R\)')]
+    out = []
+    for ad, rx in tanim:
+        m = re.search(rx, t)
+        if not m:
+            continue
+        sat = t[m.start():].split('\n')
+        seg = sat[0] if re.search(r'\d+,\d{3}|gerçekleşmemiş', sat[0]) else sat[0] + ' ' + (sat[1] if len(sat) > 1 else '')
+        if 'gerçekleşmemiş' in seg:
+            out.append((ad, 'İşlem yok', 'İşlem yok'))
+            continue
+        n = [float(x.replace(',', '.')) for x in re.findall(r'\d+,\d{3}', seg)]
+        if len(n) == 4:
+            out.append((ad, '%s–%s' % (tl(n[0]), tl(n[1])), '%s–%s' % (tl(n[2]), tl(n[3]))))
+        elif len(n) >= 2:
+            out.append((ad, tl(n[0]), tl(n[1])))
+    return ('Günlük işlem fiyatları, ' + tarih_yaz(gun), url, out) if out else None
+
+
+def b_mersin(gun):
+    url = 'https://mersintb.org.tr/gunlukFiyatlar/GUNLUK_FIYAT_LISTESI'
+    t = H.unescape(re.sub(r'<[^>]+>', '|', al(url)))
+    if dt.date.fromisoformat(gun).strftime('%d/%m/%Y') not in t:
+        return None
+
+    def f(rx):
+        m = re.search(rx + r'[^|\d]*([\d.,]+)', t)
+        if not m:
+            return None
+        # Borsa sayfası fiyatı TL/kg olarak üç ondalıkla yazar: "18.000" = 18,00 TL
+        return tl(float(m.group(1).replace(',', '.')))
+    out = []
+    for ad, rx in [('Buğday (Konya malları)', r'Konya malları'), ('Buğday (Doğu malları)', r'Doğu malları'),
+                   ('Kırmızı mercimek (%6 yabancı madde)', r'Kırmızı mercimek'), ('Nohut', r'Nohut'), ('Fasulye', r'Fas[üu]lye')]:
+        v = f(rx)
+        if v:
+            out.append((ad, v, v))
+    return ('Mersin teslimi fiyatlar, ' + tarih_yaz(gun), None, out) if out else None
+
+
+def b_gaziantep(gun, eski_adlar):
+    s = al('https://www.gtb.org.tr/salon-satis-fiyatlari')
+    if dt.date.fromisoformat(gun).strftime('%d.%m.%Y') not in s:
+        return None
+    rows = [r for r in hucreler(s) if len(r) >= 3 and re.match(r'^\d+,\d+$', r[1])]
+
+    def ad(u):
+        u = u[:1] + u[1:].replace('I', 'ı').replace('İ', 'i').lower()
+        return re.sub(r'\((güneydoğu|iç anadolu)', lambda m: '(' + bas(m.group(1)), u)
+    adlar = eski_adlar if len(eski_adlar) == len(rows) else [ad(r[0]) for r in rows]
+    out = [(a, tl(float(r[1].replace(',', '.'))), tl(float(r[2].replace(',', '.')))) for a, r in zip(adlar, rows)]
+    return ('Salon satış fiyatları, ' + tarih_yaz(gun), None, out) if out else None
+
+
+def borsa_yaz(kok, gun, yeni):
+    s = open(kok + '/borsa.html', encoding='utf-8').read()
+
+    def kart(k):
+        i = s.index('<div class="borsa-kart" id="%s">' % k)
+        return i, s.index('<div class="borsa-kart"', i + 10)
+    ic = json.load(open(kok + '/haber/icerik.json', encoding='utf-8'))
+    AD = {'adana': 'Adana Ticaret Borsası', 'mersin': 'Mersin Ticaret Borsası', 'gaziantep': 'Gaziantep Ticaret Borsası'}
+    for k, (baslik, url, rows) in yeni.items():
+        i, j = kart(k)
+        c = s[i:j]
+        tb = re.search(r'<tbody>.*?</tbody>', c, re.S).group(0)
+        c = c.replace(tb, '<tbody>' + ''.join('<tr><td>%s</td><td class="sayi">%s</td><td class="sayi">%s</td></tr>' % (H.escape(a, False), b, d) for a, b, d in rows) + '</tbody>', 1)
+        c = re.sub(r'<p class="ara">[^<]*</p>', '<p class="ara">%s</p>' % baslik, c, count=1)
+        if url:
+            c = re.sub(r'(<p class="borsa-kaynak">TL/kg · Kaynak: <a href=")[^"]*', lambda m: m.group(1) + url, c, count=1)
+        c = re.sub(r'<p class="yok-not">[^<]*henüz[^<]*</p>', '', c)
+        s = s[:i] + c + s[j:]
+        b = [x for x in ic['borsa']['borsalar'] if x['ad'] == AD[k]][0]
+        b['tarih'] = baslik
+        if url:
+            b['kaynak'] = url
+        b['satirlar'] = [dict(urun=a, enAz=x, enCok=y) for a, x, y in rows]
+        print('borsa', k, baslik, len(rows), 'satır')
+    s = re.sub(r'(Borsa güncelleme: )[^<]*', lambda m: m.group(1) + tarih_yaz(gun), s)
+    s = re.sub(r'"dateModified":"[^"]*"', '"dateModified":"%s"' % gun, s)
+    open(kok + '/borsa.html', 'w', encoding='utf-8').write(s)
+    ic['borsa']['guncelleme'] = gun
+    open(kok + '/haber/icerik.json', 'w', encoding='utf-8').write(json.dumps(ic, ensure_ascii=False, indent=2) + '\n')
+
+
+def main():
+    p = argparse.ArgumentParser()
+    p.add_argument('site')
+    p.add_argument('--tarih', default=dt.datetime.now(dt.timezone(dt.timedelta(hours=3))).date().isoformat())
+    p.add_argument('--kuru', action='store_true', help='yalnız oku ve özetle, dosya yazma')
+    a = p.parse_args()
+    hal, borsa = {}, {}
+    for ad, fn in [('mersin', mersin), ('adana', adana), ('antalya', antalya)]:
+        try:
+            v = fn(a.tarih)
+        except Exception as e:
+            v = None
+            print('hal', ad, 'okunamadı:', e)
+        if v and v['satirlar']:
+            hal[ad] = v
+        else:
+            print('hal', ad, a.tarih, 'listesi yok; eski veri kalır')
+    s = open(a.site + '/borsa.html', encoding='utf-8').read()
+    i = s.index('<div class="borsa-kart" id="gaziantep">')
+    eski_g = [H.unescape(x) for x in re.findall(r'<tr><td>(.*?)</td>', s[i:s.index('<div class="borsa-kart"', i + 10)])]
+    for ad, fn in [('adana', lambda g: b_adana(g)), ('mersin', lambda g: b_mersin(g)), ('gaziantep', lambda g: b_gaziantep(g, eski_g))]:
+        try:
+            v = fn(a.tarih)
+        except Exception as e:
+            v = None
+            print('borsa', ad, 'okunamadı:', e)
+        if v:
+            borsa[ad] = v
+        else:
+            print('borsa', ad, a.tarih, 'bülteni yok; eski veri kalır')
+    if a.kuru:
+        print(json.dumps({'hal': {k: len(v['satirlar']) for k, v in hal.items()}, 'borsa': {k: v[2][:3] for k, v in borsa.items()}}, ensure_ascii=False))
+        return 0
+    if hal:
+        haller_yaz(a.site, hal)
+    if borsa:
+        borsa_yaz(a.site, a.tarih, borsa)
+    return 0 if (hal or borsa) else 2
+
+
+if __name__ == '__main__':
+    sys.exit(main())
