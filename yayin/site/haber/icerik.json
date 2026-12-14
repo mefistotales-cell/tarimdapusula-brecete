@@ -1,6 +1,72 @@
 {
-  "guncelleme": "2026-12-13",
+  "guncelleme": "2026-12-14",
   "yazilar": [
+    {
+      "id": "2026-12-14-limon-ihracati-geriledi-guney-afrika-rekor",
+      "tur": "haber",
+      "tarih": "2026-12-14",
+      "yer": "Mersin, Adana, Türkiye",
+      "etiket": "Sorunlar",
+      "kategori": "sorunlar",
+      "baslik": "Türkiye’nin limon ihracatı 11 ayda yüzde 7,2 geriledi, Güney Afrika rekor kırdı: Mersin halinde limon 3 ile 21 lira arasında",
+      "seoBaslik": "Limon ihracatı yüzde 7,2 geriledi",
+      "ozet": "Türkiye 2026’nın ilk 11 ayında 287.548 ton limon ihraç etti, geçen yıldan yüzde 7,2 az. Güney Afrika ise 48,5 milyon koliyle rekor kırdı.",
+      "govde": [
+        "Türkiye İhracatçılar Meclisi verilerine göre Türkiye 2026’nın ilk 11 ayında 287.548 ton limon ihraç etti. Geçen yılın aynı döneminde bu miktar 309.891 tondu; düşüş yüzde 7,2. Limon ihracatından elde edilen gelir de 336,2 milyon dolardan 319,9 milyon dolara indi.",
+        "Aynı dönemde güney yarım kürenin büyük üreticisi Güney Afrika rekor kırdı. Güney Afrika Narenciye Üreticileri Birliği’nin (CGA) aralık bültenine göre ülke 2026 sezonunda 15 kilogramlık 48,5 milyon koli limon ihraç etti. Bu yaklaşık 727.500 tona karşılık geliyor ve 2025’e göre yüzde 18 fazla. Birlik, İspanya’da Verna limonu sezonunun erken bitmesinin Avrupa’da açtığı boşluğun sezon başında ihracatı hızlandırdığını belirtti.",
+        "Güney Afrika sezonu sorunsuz geçmedi. CGA’ya göre mayıs ayındaki seller kıyı bölgelerde ürünün yüzde 10 ile 30’unu kaybettirdi, Hürmüz Boğazı’ndaki aksaklık nedeniyle Orta Doğu’ya gidecek meyve Avrupa’ya yönlendirildi ve sezon ortasında Avrupa pazarı doydu. Birlik, rekora rağmen düşük kaliteli ve sanayilik limonda fiyatların baskı altında kaldığını yazdı.",
+        "Türkiye’de üretim artışı ihracata yansımadı. TÜİK’in 2026 ikinci bitkisel üretim tahmini limon üretiminde geçen yıla göre yüzde 65 artış öngörüyor. Türkiye Ziraat Odaları Birliği’nin kasım verisine göre limon üreticide kilosu 6,80 liradan, markette 41,99 liradan satıldı.",
+        "Mersin Büyükşehir Belediyesi’nin 14 Aralık 2026 tarihli hal listesinde Merkez Hal’de geleneksel üretim Mayer limon kilosu 3 ile 21 lira arasında, ortalama 9,18 liradan işlem gördü. Enter cinsinin ortalaması 12,63, Lemas cinsinin ortalaması 7,10 lira oldu. Tarsus Hali’nde Mayer limonun ortalaması 5,23 lira. Bunlar haldeki toptan fiyatlardır; market fiyatı değildir.",
+        "Türkiye 2026’nın ilk 11 ayında Irak’a 101 milyon dolarlık, Rusya’ya 73,6 milyon dolarlık limon sattı. Güney Afrika da Rusya’ya limon satan ülkeler arasında; ancak iki ülkenin hasat dönemleri büyük ölçüde farklı aylara denk geldiği için bu pazardaki rekabet sınırlı kalıyor."
+      ],
+      "kaynaklar": [
+        {
+          "ad": "Gıda Bülteni, Türkiye’de alıcı yok diye ağaçlar sökülüyor; Güney Afrika limonda ihracat rekoru kırdı (TİM, TZOB ve TÜİK verileri), 12 Aralık 2026",
+          "url": "https://www.gidabulteni.com/gida/turkiyede-alici-yok-diye-agaclar-sokuluyor-guney-afrika-limonda-ihracat-rekoru-kirdi/4650"
+        },
+        {
+          "ad": "FreshFruitPortal, South African lemon exports hit record 48.5 million cartons (CGA aralık bülteni), 10 Aralık 2026",
+          "url": "https://www.freshfruitportal.com/news/2026/12/10/sa-lemon-season/"
+        },
+        {
+          "ad": "Mersin Büyükşehir Belediyesi, günlük hal fiyatları, 14 Aralık 2026",
+          "url": "https://www.mersin.bel.tr/hal-fiyatlari"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-yas-meyve-sebze-ihracatcilari-ab-sinir-kapisi",
+      "tur": "haber",
+      "tarih": "2026-12-14",
+      "yer": "Brüksel, Türkiye",
+      "etiket": "Sorunlar",
+      "kategori": "sorunlar",
+      "baslik": "Yaş meyve sebze ihracatçıları Bulgaristan sınırındaki analizleri AB Komisyonu’na taşıdı: Aynı araçtaki ürün için tek analiz istendi",
+      "seoBaslik": "Sınırdaki analizler AB’ye taşındı",
+      "ozet": "İhracatçılar Brüksel’de AB Komisyonu’na Kapitan Andreevo’da tekrarlanan analizleri ve TIR şoförlerinin vize sorununu anlattı. Navlunun yüzde 60 arttığı belirtildi.",
+      "govde": [
+        "Türk yaş meyve ve sebze ihracatçıları, Avrupa Birliği pazarına girişte yaşadıkları sorunları Brüksel’de Avrupa Komisyonu yetkililerine anlattı. Toplantı, Türkiye’nin AB Daimi Temsilcisi Büyükelçi Yaprak Balkan ve Daimi Temsilci Yardımcısı Bahar Güçlü’nün ev sahipliğinde yapıldı. Komisyonu Tarım ve Kırsal Kalkınma, Sağlık ve Gıda Güvenliği ile Genişleme ve Doğu Komşuluğu genel müdürlüklerinden yetkililer temsil etti.",
+        "Toplantının ana konusu Bulgaristan’ın Kapitan Andreevo sınır kapısında yapılan analizlerdi. İhracatçılar, Nisan 2026’dan beri aynı araçtaki aynı çeşit ürünün alıcı sayısı kadar ayrı ayrı analiz edildiğini, bu yüzden analiz maliyetinin iki ila üç katına çıktığını söyledi. Fiziki kontrol alanlarının yoğun trafiği karşılayamadığı ve ürünlerin indirme bindirme sırasında zarar gördüğü de dile getirildi.",
+        "İhracatçıların talepleri şöyle sıralandı: aynı araçtaki aynı çeşit ürün için tek analize dönülmesi, bozulabilir ürünlerin öncelikli ve hızlı denetlenmesi, 2019/1793 sayılı AB Uygulama Tüzüğü’ndeki kontrol sıklıklarının bütün giriş noktalarında aynı uygulanması ve ilave zaman ile maliyet getiren model sertifika zorunluluğunun kaldırılması.",
+        "Narenciye için ayrı başlıklar konuşuldu. Türkiye’de yüzde 100 analiz edilip sertifikayla gönderilen narenciyenin AB girişinde yeniden analiz edilmesi, analiz sonuçlarına itiraz hakkı, şahit numune alınması ve yeniden analiz süresinin 24 saatle sınırlanması gündeme geldi.",
+        "Batı Akdeniz İhracatçılar Birliği Yönetim Kurulu Üyesi Akın Veziroğlu, TIR şoförlerinin Schengen vizesi almakta zorlandığını anlattı. Veziroğlu’na göre 1 Aralık’tan beri yeniden uygulanan Giriş-Çıkış Sistemi nedeniyle Kapıkule’de bekleyen 55 TIR’dan yalnızca üçü AB’ye geçebildi ve TIR başına navlun 5 bin avrodan 8 bin avroya çıktı. İhracatçılar şoförlere uzun süreli ve çok girişli vize verilmesini, kalış süresinin 180 günde 120 güne çıkarılmasını ve Bulgaristan’ın 30 Kasım’a kadar uyguladığı geçici kolaylığın en az altı ay daha sürdürülmesini istedi.",
+        "Sektörün sivil toplum kuruluşlarının 14 Aralık’ta GıdaTarım’da yayımlanan ortak bildirisinde de Karadeniz’de Türk ticaret gemilerine yönelik saldırılar, Samsun ile Rusya arasındaki gemi seferlerinin durması, Rusya güzergâhındaki kara yolu geçiş belgesi kısıtlaması ve AB ülkelerine yönelik şoför vizesi sorunu için acil adım istendi."
+      ],
+      "kaynaklar": [
+        {
+          "ad": "Ekonomi Gazetesi, Türk ihracatçılar sorunları AB’ye taşıdı, 11 Aralık 2026",
+          "url": "https://www.ekonomigazetesi.com/sehirler/turk-ihracatcilar-sorunlari-abye-tasidi-94312"
+        },
+        {
+          "ad": "GıdaTarım, Meyve-sebze ihracatçısı sorunlarını AB’ye taşıdı, 14 Aralık 2026",
+          "url": "https://gidatarim.com/meyve-sebze-ihracatcisi-sorunlarini-abye-tasidi/"
+        },
+        {
+          "ad": "GıdaTarım, Yaş meyve ve sebze sektöründeki sorunlar için sivil toplum kuruluşlarından ortak bildiri, 14 Aralık 2026",
+          "url": "https://gidatarim.com/yas-meyve-ve-sebze-sektorundeki-sorunlar-icin-sivil-toplum-kuruluslarindan-ortak-bildiri/"
+        }
+      ]
+    },
     {
       "id": "2026-12-13-turkiye-tariminda-veri-acigi",
       "tur": "arastirma",
