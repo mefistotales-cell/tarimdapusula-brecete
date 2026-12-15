@@ -202,7 +202,7 @@
         if (!a) return;
         say++;
         var don = a.sicaklik_c <= 2 ? (a.sicaklik_c <= 0 ? " yuksek" : " orta") : "";
-        td.innerHTML = '<span class="ayz-simdi ayz-canli' + don + '" title="' + e("Saat " + a.zaman + ": " + sayi(a.sicaklik_c) + " °C, nem %" + a.nem_yuzde +
+        td.innerHTML = '<span class="ayz-simdi ayz-canli' + don + '" title="' + e("Saat " + a.zaman + ": " + sayi(a.sicaklik_c) + " °C, nem %" + (a.nem_yuzde != null ? a.nem_yuzde : "–") +
           (a.ciy_noktasi_c != null ? ", çiy noktası " + sayi(a.ciy_noktasi_c) + " °C" : "") + (a.ruzgar_ms != null ? ", rüzgâr " + sayi(a.ruzgar_ms) + " m/s" : "") +
           (a.bu_gece ? ". Bu gece en düşük " + sayi(a.bu_gece.en_dusuk_c) + " °C (" + a.bu_gece.saat + ")" : "")) + '">' +
           sayi(a.sicaklik_c) + "°<small>nem %" + (a.nem_yuzde != null ? a.nem_yuzde : "–") + (a.ciy_noktasi_c != null ? " · çiy " + sayi(a.ciy_noktasi_c) + "°" : "") + "</small></span>";

@@ -29,6 +29,11 @@ export const ESKI_YOLLAR = {
   "/blog-posts-sitemap.xml": "/sitemap.xml",
   "/blog-categories-sitemap.xml": "/sitemap.xml"
 };
+/* Adres yolunu çözer. Bozuk yüzde kodlamasında (ör. /%E0%A4%A) decodeURIComponent URIError fırlatır ve Worker 500
+   (1101) döndürür; bu durumda null verilir, worker 404 gösterir. */
+export function yolCoz(yol) {
+  try { return decodeURIComponent(yol); } catch (e) { return null; }
+}
 export function eskiHedef(yol) {
   if (ESKI_YOLLAR[yol]) return ESKI_YOLLAR[yol];
   if (!yol.endsWith(".html") && ESKI_YOLLAR[yol + ".html"]) return ESKI_YOLLAR[yol + ".html"];

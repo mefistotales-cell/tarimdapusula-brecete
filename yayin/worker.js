@@ -14,7 +14,7 @@ import { onRequestPost } from './functions/api/sorun.js';
 import { havaIstek } from './functions/api/hava.js';
 import { araIstek } from './functions/api/ara.js';
 import { ayazAnlikIstek } from './functions/api/ayaz-anlik.js';
-import { eskiHedef, onbellek } from './yonlendirmeler.js';
+import { eskiHedef, onbellek, yolCoz } from './yonlendirmeler.js';
 
 var ASIL = "www.cukurovadefteri.com";
 var ikili = {};
@@ -74,7 +74,8 @@ async function isle(istek, env) {
     return araIstek(istek, env);
   }
   if (istek.method !== "GET" && istek.method !== "HEAD") return new Response("\u0130zin verilmeyen y\xF6ntem", { status: 405 });
-  let yol = decodeURIComponent(url.pathname);
+  let yol = yolCoz(url.pathname);
+  if (yol === null) return sun("/404.html", istek, 404);
   const id = url.searchParams.get("id") || (yol === "/kategori.html" ? url.searchParams.get("kategori") : null);
   if (id && /^[a-z0-9-]+$/.test(id) && (yol === "/yazi.html" || yol === "/kategori.html")) {
     const hedef = (yol === "/yazi.html" ? "/yazi/" : "/kategori/") + id + ".html";
