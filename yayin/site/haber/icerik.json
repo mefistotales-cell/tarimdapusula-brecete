@@ -8724,8 +8724,8 @@
     "borsalar": [
       {
         "ad": "Adana Ticaret Borsası",
-        "tarih": "Günlük işlem fiyatları, 14 Aralık 2026",
-        "kaynak": "https://adanatb.org.tr/wp-content/uploads/2026/12/14122026.pdf",
+        "tarih": "Günlük işlem fiyatları, 15 Aralık 2026",
+        "kaynak": "https://adanatb.org.tr/wp-content/uploads/2026/12/15122026.pdf",
         "satirlar": [
           {
             "urun": "Buğday (1. sınıf Serbest Piyasa Fiyatı)",
@@ -8743,14 +8743,9 @@
             "enCok": "İşlem yok"
           },
           {
-            "urun": "Mısır (1. sınıf Serbest Piyasa Fiyatı)",
-            "enAz": "15,40",
-            "enCok": "15,55"
-          },
-          {
             "urun": "Mısır (1. sınıf TÜRİB Ort. Fiyatı)",
-            "enAz": "15,40",
-            "enCok": "15,55"
+            "enAz": "15,00",
+            "enCok": "15,40"
           },
           {
             "urun": "Soya Fasulyesi",
@@ -8787,7 +8782,7 @@
       },
       {
         "ad": "Mersin Ticaret Borsası",
-        "tarih": "Mersin teslimi fiyatlar, 14 Aralık 2026",
+        "tarih": "Mersin teslimi fiyatlar, 15 Aralık 2026",
         "kaynak": "https://mersintb.org.tr/gunlukFiyatlar/GUNLUK_FIYAT_LISTESI",
         "satirlar": [
           {
@@ -8804,6 +8799,11 @@
             "urun": "Kırmızı mercimek (%6 yabancı madde)",
             "enAz": "41,00",
             "enCok": "41,00"
+          },
+          {
+            "urun": "Nohut",
+            "enAz": "36,00",
+            "enCok": "36,00"
           },
           {
             "urun": "Fasulye",
