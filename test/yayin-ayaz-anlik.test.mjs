@@ -32,15 +32,15 @@ test('sabah erken saatte içinde bulunulan gece dünün tarihini alır', () => {
   assert.strictEqual(o.bu_gece.gece, '2026-12-16');
   assert.strictEqual(o.bu_gece.en_dusuk_c, 0.2);
 });
-test('nokta listesi 32, kimlikler tekil', () => {
-  assert.strictEqual(AYAZ_NOKTALAR.length, 32);
-  assert.strictEqual(new Set(AYAZ_NOKTALAR.map((n) => n.id)).size, 32);
+test('nokta listesi 34, kimlikler tekil', () => {
+  assert.strictEqual(AYAZ_NOKTALAR.length, 34);
+  assert.strictEqual(new Set(AYAZ_NOKTALAR.map((n) => n.id)).size, 34);
 });
 test('yarıdan fazlası hatalıysa üretim yapılmaz; önbellek ve eski yedek çalışır', async () => {
   let cagri = 0;
   const iyi = async () => { cagri++; return met(bas, [5, 4, 3, 2, 1, 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10]); };
   const v = await ayazUret(iyi, simdi);
-  assert.strictEqual(Object.keys(v.noktalar).length, 32);
+  assert.strictEqual(Object.keys(v.noktalar).length, 34);
   assert.strictEqual(await ayazUret(async () => { throw new Error('x'); }, simdi), null);
   const depo = new Map();
   const onb = { match: async (r) => (depo.has(r.url) ? new Response(depo.get(r.url)) : undefined), put: async (r, y) => depo.set(r.url, await y.text()) };

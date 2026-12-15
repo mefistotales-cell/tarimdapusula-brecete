@@ -1,7 +1,7 @@
-/* /api/ayaz-anlik: Ayaz bülteninin 32 noktası için anlık sıcaklık, nem, çiy noktası ve bu gecenin en düşük
+/* /api/ayaz-anlik: Ayaz bülteninin 34 noktası için anlık sıcaklık, nem, çiy noktası ve bu gecenin en düşük
    sıcaklığı (MET Norway Locationforecast 2.0, CC BY 4.0). Yanıt 30 dakika önbellekte tutulur; MET'e en çok
    30 dakikada bir, aynı anda en çok 6 istekle gidilir. Nokta listesi sabittir (dışarıdan koordinat alınmaz).
-   Noktalar AgroEngine deposundaki ayaz/config/istasyonlar.json ile aynıdır. */
+   Noktalar ayasiz-erken-uyari deposundaki ayaz/config/istasyonlar.json ile aynıdır. */
 var AYAZ_UA = "cukurovadefteri.com bilgi@cukurovadefteri.com";
 var AYAZ_TTL = 1800;
 var AYAZ_ESKI_TTL = 21600;
@@ -29,6 +29,8 @@ export var AYAZ_NOKTALAR = [
   { id: "nemiroglu", lat: 36.9185, lon: 35.0126 },
   { id: "agzidelik", lat: 36.8000, lon: 34.9765 },
   { id: "kelahmet", lat: 36.8187, lon: 34.9791 },
+  { id: "saglikli", lat: 37.0333, lon: 34.9084 },
+  { id: "ballica", lat: 36.9004, lon: 35.0216 },
   { id: "erdemli", lat: 36.6026, lon: 34.3086 },
   { id: "silifke", lat: 36.3581, lon: 33.9216 },
   { id: "mut", lat: 36.6341, lon: 33.4492 },

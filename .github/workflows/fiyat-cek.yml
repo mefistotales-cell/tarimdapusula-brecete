@@ -21,7 +21,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: fiyat-cek
+  group: site-veri-yazimi
   cancel-in-progress: false
 
 jobs:
