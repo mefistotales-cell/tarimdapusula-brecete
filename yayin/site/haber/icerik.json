@@ -2,6 +2,44 @@
   "guncelleme": "2026-12-15",
   "yazilar": [
     {
+      "id": "2026-12-15-akilli-tarla-darpa-bitki-sensor-erken-uyari",
+      "tur": "haber",
+      "tarih": "2026-12-15",
+      "yer": "ABD, Türkiye",
+      "etiket": "Akıllı Tarla",
+      "kategori": "teknoloji",
+      "baslik": "ABD savunma ajansı DARPA bitkiyi sensöre çeviriyor: Belirti çıkmadan hastalığı ve stresi yakalama fikri Çukurova’da nasıl kullanılabilir?",
+      "seoBaslik": "DARPA bitkiyi sensöre çeviriyor",
+      "ozet": "DARPA’nın tarım programları, bitkideki hastalık ve stresi belirti çıkmadan yakalamayı hedefliyor. Aynı fikir narenciyede don, buğdayda pas için uyarlanabilir.",
+      "govde": [
+        "ABD Savunma Bakanlığı’na bağlı ileri araştırma ajansı DARPA, son yıllarda tarımı ulusal güvenlik konusu olarak ele alan birkaç program yürütüyor. Bu programların ortak fikri şu: Bir bitki hastalandığında ya da strese girdiğinde, gözle görülen belirtiler çıkmadan önce içinde ölçülebilir değişimler başlar. Bu ilk işaretleri yakalayan bir sistem, çiftçiye zarar büyümeden müdahale etme zamanı kazandırır.",
+        "Bunlardan ilki Gıda Sistemleri için Temel Güvenlik (FS2) programı. Ocak 2023’te duyurulan 18 aylık program, tahıllarda zararın hangi biyolojik yollar üzerinden ortaya çıktığını modelleyerek, zararın nedeni ne olursa olsun erken uyarı verebilen bir yaklaşımı denemek için kuruldu. Test vakası olarak pas hastalıkları seçildi; çalışma mısır ve pirinç üzerinde yürütüldü. Program yöneticisi Molly Jahn yaklaşımı şöyle anlatmıştı: Bir insan, ortak belirtiler ortaya çıkmadan çok önce binlerce virüsten birini taşıyabilir; amaç, tahıllarda belirtiler görünmeden o yolların devreye girdiğini gösteren en erken işaretleri bulmak. Programda genetiği değiştirilmiş organizma kullanılmadığı belirtildi. Programın sonuçlarına dair kamuya açık bir rapor bulamadık.",
+        "İkincisi eX Virentia, yani Latince “yeşillikten”. Bu programda bitkiler kimyasal sensör olarak düşünülüyor. Purdue Üniversitesi, teknoloji şirketi STR ile birlikte ön çalışma için fon alan dört ekipten biri. Ekip, örneğin bir mısır bitkisinin bir kimyasala maruz kaldığında verdiği tepkinin bir tarım ilacına verdiği tepkiye benzeyip benzemediğini inceliyor. Bunun için Purdue’nun elde taşınan yaprak görüntüleme cihazı LeafSpec ve bitki fenotipleme tesisi kullanılıyor. Araştırmacılar kuraklık ve hastalık gibi çevre streslerinin bu işaretleri nasıl etkilediğini de ölçmeyi planlıyor. Çalışma doğadaki ve tarladaki mevcut bitkilerle yapılıyor, sonuçların kamuya açık olacağı belirtiliyor.",
+        "Üçüncüsü DARPA’nın Biyoloji Teknolojileri Ofisi’nin tarım çağrısı (Ag x BTO). Çağrı, tarımı doğal ve insan kaynaklı tehditlere karşı korumayı amaçlıyor; öncelikler erken uyarı sistemleri, hızlı karşı önlemler, ürün koruma, tehdit tahmini ve kaynağın tespiti olarak sıralanıyor.",
+        "Bu programların askeri amacı bir yana, içindeki fikir doğrudan çiftçinin işine yarıyor. Çukurova Defteri olarak değerlendirmemiz şu: Türkiye’de aynı yaklaşımın en hızlı uygulanabileceği üç alan var. Birincisi narenciyede don ve su stresi. Sitede daha önce yazdığımız gövde çapı ölçen dendrometreler ve kamerayla meyve sayımı, bitkinin stresini belirti çıkmadan okumanın tarladaki örnekleri. Yaprak görüntüsü bu ölçümlere eklenirse, dondan ya da susuzluktan etkilenen bahçe daha erken ayırt edilebilir.",
+        "İkincisi buğdayda pas ve benzeri hastalıklar. FS2’nin test vakası olan pas hastalıkları buğdayda da görülüyor. Telefon kamerası ya da ucuz çok bantlı kameralarla çekilen yaprak görüntüleri, hava durumu verisiyle birleştirildiğinde, hastalık riskinin yüksek olduğu tarlaları ilaçlama kararından önce işaretleyebilir. Üçüncüsü bölgesel erken uyarı ağı. MGM’nin hava ve don uyarıları, il müdürlüklerinin hastalık ve zararlı duyuruları ve üreticiden gelen tarla görüntüleri tek bir yerde toplanırsa, Çukurova için ilçe düzeyinde bir uyarı sistemi kurulabilir.",
+        "Bunun için savunma bütçesi gerekmiyor. Gereken üç şey var: Tarladan düzenli ve aynı yöntemle toplanan görüntü ve ölçüm, bu ölçümleri hastalık ve verim kayıtlarıyla eşleştiren bir veri tabanı ve sonuçları sahada sınayan bir araştırma kurumu. Bölgedeki TAGEM enstitüleri ve ziraat fakülteleri bu tür denemeler için doğal ortaklar. Erken uyarı ancak sahada sınandığında güvenilir olur; bir modelin bilgisayarda iyi çalışması, tarlada doğru uyarı verdiği anlamına gelmez."
+      ],
+      "kaynaklar": [
+        {
+          "ad": "Global Biodefense, DARPA Pursues Advanced Threat-Detection for Crop Defense (FS2), 3 Ocak 2023",
+          "url": "https://globalbiodefense.com/2023/01/03/darpa-pursues-advanced-threat-detection-for-crop-defense/"
+        },
+        {
+          "ad": "DARPA, Foundational Security for Food Systems (FS2) program sayfası",
+          "url": "https://www.darpa.mil/research/programs/foundational-security-for-food-systems"
+        },
+        {
+          "ad": "Purdue University College of Agriculture, Purdue-DARPA project explores plants as sentinels for chemical activity (eX Virentia), Ekim 2025",
+          "url": "https://ag.purdue.edu/news/2025/10/purdue-darpa-project-explores-plants-as-sentinels-for-chemical-activity.html"
+        },
+        {
+          "ad": "DARPA, Ag x BTO program sayfası (Biyoloji Teknolojileri Ofisi tarım çağrısı)",
+          "url": "https://www.darpa.mil/research/programs/ag-bto"
+        }
+      ]
+    },
+    {
       "id": "2026-12-15-yumakli-tbmm-genel-kurul-butce-tarsim-16-urun",
       "tur": "haber",
       "tarih": "2026-12-15",
