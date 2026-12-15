@@ -5,6 +5,7 @@
    - Olmayan adres 404.html'i 404 koduyla gösterir.
    - /api/sorun: "Sorununu anlat" formu (functions/api/sorun.js).
    - /api/hava: Mersin, Adana, Tarsus hava durumu (functions/api/hava.js).
+   - /api/ayaz-anlik: Ayaz noktalarında anlık sıcaklık, nem ve bu gece (functions/api/ayaz-anlik.js).
    - /api/ara: yazılarda arama, D1 veritabanından (functions/api/ara.js, bağlama: DB).
    - *.workers.dev önizlemesi arama motorlarına kapalıdır. */
 import { WorkerEntrypoint } from 'cloudflare:workers';
@@ -12,6 +13,7 @@ import { VARLIKLAR } from './.derleme/varliklar.js';
 import { onRequestPost } from './functions/api/sorun.js';
 import { havaIstek } from './functions/api/hava.js';
 import { araIstek } from './functions/api/ara.js';
+import { ayazAnlikIstek } from './functions/api/ayaz-anlik.js';
 import { eskiHedef, onbellek } from './yonlendirmeler.js';
 
 var ASIL = "www.cukurovadefteri.com";
@@ -62,6 +64,10 @@ async function isle(istek, env) {
   if (url.pathname === "/api/hava") {
     if (istek.method !== "GET" && istek.method !== "HEAD") return new Response("Yaln\u0131zca GET", { status: 405 });
     return havaIstek(istek);
+  }
+  if (url.pathname === "/api/ayaz-anlik") {
+    if (istek.method !== "GET" && istek.method !== "HEAD") return new Response("Yaln\u0131zca GET", { status: 405 });
+    return ayazAnlikIstek(istek);
   }
   if (url.pathname === "/api/ara") {
     if (istek.method !== "GET" && istek.method !== "HEAD") return new Response("Yaln\u0131zca GET", { status: 405 });

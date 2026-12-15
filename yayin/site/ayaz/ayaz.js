@@ -69,7 +69,7 @@
     return '<tr class="' + (ek || "") + '" data-il="' + e(n.il) + '" data-seviye="' + e(enKotuSeviye(n)) + '">' +
       '<th scope="row"><span class="ayz-yer">' + e(n.ad) +
       (n.tur === "koy" ? "<small>" + e(n.ilce) + " köyü</small>" : "") + "</span>" + (n._koyDugme || "") + "</th>" +
-      '<td><span class="ayz-simdi">' + sayi(a.sicaklik_c) + "°<small>nem %" + (a.nem_yuzde != null ? Math.round(a.nem_yuzde) : "–") + "</small></span></td>" +
+      '<td data-simdi="' + e(n.id) + '"><span class="ayz-simdi">' + sayi(a.sicaklik_c) + "°<small>nem %" + (a.nem_yuzde != null ? Math.round(a.nem_yuzde) : "–") + "</small></span></td>" +
       geceler.map(function (d) { return hucre(gecemap[d]); }).join("") +
       '<td><span class="ayz-simdi">' + (yarin ? sayi(yarin.en_yuksek_c) + "°" : "–") + "<small>" +
       (yarin && yarin.nem_en_dusuk_yuzde != null ? "en az nem %" + yarin.nem_en_dusuk_yuzde : "") + "</small></span></td></tr>";
@@ -82,7 +82,7 @@
     tum.forEach(function (n) { ((n.don && n.don.geceler) || []).forEach(function (g) { if (geceler.indexOf(g.gece) < 0) geceler.push(g.gece); }); });
     geceler.sort();
     geceler = geceler.slice(0, 5);
-    var bas = '<thead><tr><th scope="col">Yer</th><th scope="col">Şimdi</th>' +
+    var bas = '<thead><tr><th scope="col">Yer</th><th scope="col">Şimdi<span id="ayz-canli-saat">bülten saati</span></th>' +
       geceler.map(function (d) { return '<th scope="col">' + (d === b.tarih ? "Bu gece" : "Gece") + "<span>" + e(kisaGun(d)) + "</span></th>"; }).join("") +
       '<th scope="col">Yarın<span>en yüksek</span></th></tr></thead>';
     var govde = b.iller.map(function (il) {
@@ -192,6 +192,27 @@
       " tarihlidir; güncel bülten henüz gelmedi. Tahminler eskimiş olabilir.</div></div>";
   }
 
+  /* /api/ayaz-anlik: 30 dakikada bir yenilenen anlık sıcaklık, nem ve çiy noktası ("Şimdi" sütunu). */
+  function canli() {
+    if (typeof fetch === "undefined") return;
+    fetch("/api/ayaz-anlik").then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }).then(function (v) {
+      var say = 0;
+      KOK.querySelectorAll("[data-simdi]").forEach(function (td) {
+        var a = v.noktalar && v.noktalar[td.getAttribute("data-simdi")];
+        if (!a) return;
+        say++;
+        var don = a.sicaklik_c <= 2 ? (a.sicaklik_c <= 0 ? " yuksek" : " orta") : "";
+        td.innerHTML = '<span class="ayz-simdi ayz-canli' + don + '" title="' + e("Saat " + a.zaman + ": " + sayi(a.sicaklik_c) + " °C, nem %" + a.nem_yuzde +
+          (a.ciy_noktasi_c != null ? ", çiy noktası " + sayi(a.ciy_noktasi_c) + " °C" : "") + (a.ruzgar_ms != null ? ", rüzgâr " + sayi(a.ruzgar_ms) + " m/s" : "") +
+          (a.bu_gece ? ". Bu gece en düşük " + sayi(a.bu_gece.en_dusuk_c) + " °C (" + a.bu_gece.saat + ")" : "")) + '">' +
+          sayi(a.sicaklik_c) + "°<small>nem %" + (a.nem_yuzde != null ? a.nem_yuzde : "–") + (a.ciy_noktasi_c != null ? " · çiy " + sayi(a.ciy_noktasi_c) + "°" : "") + "</small></span>";
+      });
+      var saat = document.getElementById("ayz-canli-saat");
+      var ilk = v.noktalar && Object.keys(v.noktalar)[0];
+      if (saat && say && ilk) saat.textContent = "canlı · " + v.noktalar[ilk].zaman + (v.eski ? " (gecikmeli)" : "");
+    }).catch(function () { /* bülten değerleri kalır */ });
+  }
+
   if (typeof module !== "undefined" && module.exports) { module.exports = { ciz: ciz }; return; }
   if (!KOK) return;
   var VERI = KOK.getAttribute("data-veri") || "/ayaz/gunluk.json";
@@ -202,8 +223,10 @@
     KOK.innerHTML = ciz(b);
     KOK.setAttribute("aria-busy", "false");
     baglan();
+    canli();
   }).catch(function () {
     /* Önceden işlenmiş bülten sayfada kalır; yalnız süzgeçler çalışmaz. */
     if (!KOK.querySelector(".ayz-tablo")) KOK.innerHTML = '<div class="kap ayz-yukleniyor">Bülten şu an yüklenemedi. Biraz sonra yeniden deneyin.</div>';
+    else canli();
   });
 })();
