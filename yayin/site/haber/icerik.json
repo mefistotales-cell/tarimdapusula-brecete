@@ -2,6 +2,85 @@
   "guncelleme": "2026-12-15",
   "yazilar": [
     {
+      "id": "2026-12-15-ciftcinin-makasi-alti-ulke-maliyet-fiyat",
+      "tur": "haber",
+      "tarih": "2026-12-15",
+      "yer": "Türkiye ve dünya",
+      "etiket": "Dünyadan",
+      "kategori": "dunyadan",
+      "baslik": "Çiftçinin makası her yerde açılıyor: Türkiye, ABD, AB, İngiltere, Brezilya ve Arjantin’de maliyet ile ürün fiyatı arasındaki fark",
+      "seoBaslik": "Altı ülkede çiftçinin maliyet makası",
+      "ozet": "Türkiye’de tarım girdi fiyatları bir yılda yüzde 32,36, ürün fiyatları yüzde 12,93 arttı. ABD’de maliyet rekorda; AB, İngiltere ve Brezilya’da gübre zorluyor.",
+      "govde": [
+        "Çiftçi forumlarında ve meslek örgütlerinin açıklamalarında bu yıl en çok konuşulan konu aynı: Gübre, yem ve mazot pahalanırken üreticinin eline geçen fiyat aynı hızda artmıyor, bazı ürünlerde düşüyor. Bu yazıda altı ülkenin resmî ve kurumsal verileriyle bu makasın nerede ne kadar açıldığını derledik. Ülkelerin verileri farklı aylara ve farklı yöntemlere ait olduğu için rakamlar birbirine eklenmemeli; her ülke kendi içinde okunmalı.",
+        "Türkiye: TÜİK verilerine göre tarımsal girdi fiyat endeksi (Tarım-GFE) eylül 2026’da bir yıl öncesine göre yüzde 32,36 arttı; en yüksek artış yüzde 53,38 ile enerji ve yağlayıcılarda. Aynı ayda çiftçinin sattığı ürünlerin fiyatını ölçen tarım ürünleri üretici fiyat endeksi (Tarım-ÜFE) ise yıllık yüzde 12,93 arttı. Ekimde Tarım-ÜFE’nin yıllık artışı yüzde 9,69’a indi. Hayvancılıkta da tablo benzer: TÜSEDAD’a göre bir litre çiğ sütün maliyeti kasımda 30,70 liraya çıktı, Ulusal Süt Konseyi’nin tavsiye fiyatı ise mayıstan beri 24,30 lirada.",
+        "ABD: Tarım Bakanlığı’nın (USDA) 2 Aralık’ta yayımladığı tahmine göre 2026’da ABD çiftliklerinin net geliri yüzde 11,8 azalarak 143,6 milyar dolara inecek. Toplam üretim gideri yüzde 5,6 artışla 498 milyar dolarla rekor kıracak. Amerikan Çiftçi Federasyonu’nun hesabına göre akaryakıt ve yağ gideri yüzde 37,5 artışla 23,1 milyar dolara, gübre ve toprak düzenleyici gideri yüzde 16,3 artışla 39,9 milyar dolara çıkıyor. Devlet destekleri yüzde 56 artışla yaklaşık 44 milyar dolara yükselse de geliri düşüşten kurtarmıyor; destek olmasa enflasyondan arındırılmış net gelir yaklaşık yüzde 28 düşecekti.",
+        "Avrupa Birliği: AB çiftçi örgütü Copa-Cogeca, ocak 2026’da gübre fiyatlarının 2024 ortalamasının yüzde 25 üzerinde olduğunu hesapladı. AB’nin ithalata karbon sınır vergisi (SKDM) uygulamaya başladığı ocak ayında azotlu gübre ithalatı bir önceki yıla göre yüzde 80 azalarak 200 bin tonun altına indi. Copa-Cogeca, azotlu gübrelerin AB gübre tüketiminin yaklaşık yüzde 46’sını oluşturduğunu ve bunun yüzde 30’undan fazlasının ithal edildiğini belirtiyor.",
+        "İngiltere: Tarım ve Bahçecilik Geliştirme Kurulu’nun (AHDB) haftalık verisine göre İngiltere’de üretilen amonyum nitratın tonu 4 Aralık 2026’da 491 sterlin. Bu fiyat Orta Doğu’daki çatışma öncesine göre 89 sterlin, yani yüzde 22,1 yüksek. İthal amonyum nitrat 498 sterlinle çatışma öncesinin yüzde 23,2 üzerinde. Farmers Weekly’nin aktardığına göre üretimin azalması ve sınırlı ithalat, 2027 ilkbaharı öncesinde arz endişesi yaratıyor.",
+        "Brezilya: Mato Grosso do Sul soya üreticileri derneği Aprosoja/MS’in 2026/27 sezonu hesabına göre bir hektar soyanın maliyeti ortalama 5.024,82 real. Ortalama 119,52 reallik saka fiyatıyla üreticinin masrafını çıkarmak için hektardan 42,04 saka (60 kiloluk çuval) soya alması gerekiyor. Maliyetin yüzde 61,27’si girdilerden, bunun içinde hektar başına 1.367,31 reali gübreden oluşuyor. Ulusal Tedarik Şirketi Conab’ın Goiás eyaletindeki Rio Verde için hesabında ise maliyet bir önceki sezona göre yüzde 9,4 artışla hektar başına yaklaşık 6,1 bin reale çıkıyor; gübrenin payı yüzde 23’e yakın.",
+        "Arjantin: Arjantin’de makasın bir ucunu ihracat vergisi belirliyor. Hükümet haziran 2026’dan itibaren buğday ve arpada ihracat vergisini yüzde 7,5’ten yüzde 5,5’e indirdi. Soyada ise ocak 2027’den itibaren, vergi gelirlerinin seyrine bağlı olarak her ay çeyrek ile yarım puan arasında kademeli indirim yapılacak. Vergi indirimi üreticinin eline geçen fiyatı artırıyor, ancak gübre fiyatlarındaki artış bu kazancın bir kısmını geri alıyor.",
+        "Türkiye için ders: Girdi fiyatındaki artış bütün ülkelerde ortak; farkı, devletin ve piyasanın bu yükü nasıl paylaştırdığı belirliyor. ABD bu yıl doğrudan ödemeleri yüzde 56 artırdı, Arjantin ihracat vergisini düşürdü, AB gübre ithalatındaki karbon vergisinin çiftçiye yükünü tartışıyor. Türkiye’de ise Tarım-GFE ile Tarım-ÜFE arasındaki fark ve çiğ süt maliyeti ile tavsiye fiyatı arasındaki 6,40 liralık açık, aynı sıkışmanın ölçülebilir göstergeleri."
+      ],
+      "kaynaklar": [
+        {
+          "ad": "Bloomberg HT, Tarımsal girdi enflasyonu Eylül’de sert yükseldi (TÜİK Tarım-GFE, eylül 2026), 20 Kasım 2026",
+          "url": "https://www.bloomberght.com/tarimsal-girdi-enflasyonu-eylul-de-sert-yukseldi-3795245"
+        },
+        {
+          "ad": "CNBC-e, Tarımda girdi maliyetleri eylülde aylık yüzde 3,78 arttı, 20 Kasım 2026",
+          "url": "https://www.cnbce.com/veriler/tarimda-girdi-maliyetleri-eylulde-aylik-yuzde-378-artti-h42251"
+        },
+        {
+          "ad": "Politikam, Tarım-ÜFE eylül 2026 verileri (TÜİK), 14 Ekim 2026",
+          "url": "https://www.politikam.com/tarim-ufe-eylul-2026-ciftci-enflasyonu"
+        },
+        {
+          "ad": "Yeni Bakış, Tarım ÜFE ekim ayında yükseldi (TÜİK), 17 Kasım 2026",
+          "url": "https://www.yenibakishaber.com/tuik-son-verileri-acikladi-tarim-ufe-ekim-ayinda-yukseldi"
+        },
+        {
+          "ad": "Net26, TÜSEDAD kasım ayı süt üretim maliyetini açıkladı, 8 Aralık 2026",
+          "url": "https://www.net26.com.tr/tusedad-kasim-ayi-sut-uretim-maliyetini-acikladi"
+        },
+        {
+          "ad": "High Plains Journal, USDA forecasts nearly 12% decline in net farm income, 11 Aralık 2026",
+          "url": "https://hpj.com/2026/12/11/usda-forecasts-nearly-12-decline-in-net-farm-income/"
+        },
+        {
+          "ad": "American Ag Network, Net farm income slides as record costs outrun $44 billion in aid, 4 Aralık 2026",
+          "url": "https://www.americanagnetwork.com/2026/12/04/net-farm-income-slides-as-record-costs-outrun-44-billion-in-aid/"
+        },
+        {
+          "ad": "Farmers Weekly, Sharp drop in EU fertiliser imports to shore up prices (Copa-Cogeca ve AB Komisyonu verileri), 16 Şubat 2026",
+          "url": "https://www.fwi.co.uk/business/markets-and-trends/input-prices/sharp-drop-in-eu-fertiliser-imports-to-shore-up-prices"
+        },
+        {
+          "ad": "AHDB, GB fertiliser prices (haftalık tablo, 4 Aralık 2026)",
+          "url": "https://ahdb.org.uk/GB-fertiliser-prices"
+        },
+        {
+          "ad": "Farmers Weekly, Fertiliser supply concerns grow ahead of spring, 9 Aralık 2026",
+          "url": "https://www.fwi.co.uk/business/markets-and-trends/input-prices/fertiliser-supply-concerns-grow-ahead-of-spring"
+        },
+        {
+          "ad": "Mais Soja, Produzir um hectare de soja na safra 2026/2027 custa mais de R$ 5 mil (Aprosoja/MS), 1 Eylül 2026",
+          "url": "https://maissoja.com.br/produzir-um-hectare-de-soja-na-safra-2026-2027-custa-mais-de-r-5-mil-aponta-estudo-da-aprosoja-ms/"
+        },
+        {
+          "ad": "Jornal O Goiás, Custo de produção da soja sobe 9,4% em Rio Verde (Conab), 21 Kasım 2026",
+          "url": "https://jornalogoias.com.br/agronegocio/agricultura/custo-de-producao-da-soja-sobe-9-4-em-rio-verde-para-a-safra-2026-27/"
+        },
+        {
+          "ad": "Infobae, Baja de retenciones al agro, 25 Mayıs 2026",
+          "url": "https://www.infobae.com/economia/2026/05/25/baja-de-retenciones-al-agro-cuanto-menos-recaudara-el-estado-y-cuanto-ganara-el-productor/"
+        },
+        {
+          "ad": "Mundo Agropecuario, Argentina bajará retenciones al trigo y la cebada desde junio, 25 Mayıs 2026",
+          "url": "https://mundoagropecuario.com/argentina-bajara-retenciones-al-trigo-y-la-cebada-desde-junio-y-promete-un-recorte-gradual-para-la-soja/"
+        }
+      ]
+    },
+    {
       "id": "2026-12-15-thiophanate-indoxacarb-phosmet-imalat-18-aralik",
       "tur": "haber",
       "tarih": "2026-12-15",

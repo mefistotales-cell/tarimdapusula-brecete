@@ -2,7 +2,7 @@
 
 > Tarımdaki sorunları ve hayata geçmesi gereken konuları kaynağıyla yazan bağımsız tarım yayını. Tarsus, Mersin merkezli; Çukurova ve Türkiye çiftçisinin destek, mevzuat, maliyet, vergi, B-Reçete, iklim ve teknoloji gündemini izler. Her haberin sonunda kaynak listesi vardır.
 
-Son güncelleme: 2026-12-15. Toplam 209 yazı. Yazıların tamamı https://www.cukurovadefteri.com/yazi/<kimlik>.html adreslerinde, düz HTML olarak durur.
+Son güncelleme: 2026-12-15. Toplam 210 yazı. Yazıların tamamı https://www.cukurovadefteri.com/yazi/<kimlik>.html adreslerinde, düz HTML olarak durur.
 
 ## Bölümler
 
@@ -43,6 +43,7 @@ Son güncelleme: 2026-12-15. Toplam 209 yazı. Yazıların tamamı https://www.c
 
 ## Son yazılar
 
+- [Çiftçinin makası her yerde açılıyor: Türkiye, ABD, AB, İngiltere, Brezilya ve Arjantin’de maliyet ile ürün fiyatı arasındaki fark](https://www.cukurovadefteri.com/yazi/2026-12-15-ciftcinin-makasi-alti-ulke-maliyet-fiyat.html): Türkiye’de tarım girdi fiyatları bir yılda yüzde 32,36, ürün fiyatları yüzde 12,93 arttı. ABD’de maliyet rekorda; AB, İngiltere ve Brezilya’da gübre zorluyor.
 - [Thiophanate methyl, indoxacarb ve phosmet içeren ilaçların imalatı 18 Aralık’ta bitiyor: Kullanım için son tarih 31 Aralık 2027](https://www.cukurovadefteri.com/yazi/2026-12-15-thiophanate-indoxacarb-phosmet-imalat-18-aralik.html): Thiophanate methyl, indoxacarb ve phosmet içeren bitki koruma ürünlerinin imalatı 18 Aralık’ta bitiyor. Eldeki ürünler 31 Aralık 2027’ye kadar kullanılabilecek.
 - [TÜSEDAD: Çiğ sütün litre maliyeti kasımda 30,70 liraya çıktı, tavsiye fiyatı 24,30 lirada kaldı](https://www.cukurovadefteri.com/yazi/2026-12-15-tusedad-kasim-cig-sut-maliyeti-30-70.html): TÜSEDAD’a göre bir litre çiğ sütün üretim maliyeti kasımda 30,70 liraya yükseldi. Ulusal Süt Konseyi’nin 24,30 liralık tavsiye fiyatıyla arasındaki fark 6,40 lira.
 - [Hal hakem heyeti sınırı 2027’de 1.422.886,56 lira: Bu tutarın altındaki sebze meyve uyuşmazlıklarında başvuru zorunlu](https://www.cukurovadefteri.com/yazi/2026-12-15-hal-hakem-heyeti-parasal-sinir-2027.html): Resmî Gazete’de 15 Aralık’ta yayımlanan tebliğle hal uyuşmazlıklarında zorunlu hakem heyeti sınırı yüzde 27,83 artırıldı ve 2027 için 1.422.886,56 lira oldu.
@@ -67,7 +68,6 @@ Son güncelleme: 2026-12-15. Toplam 209 yazı. Yazıların tamamı https://www.c
 - [Ordu’da koyun kırkım makinesi hibe sonuçları açıklandı](https://www.cukurovadefteri.com/yazi/2026-12-11-ordu-koyun-kirkim-hibesi.html): Ordu İl Tarım ve Orman Müdürlüğü 9 Aralık’ta, yüzde 70 hibeli şaftlı kırkım makinesi desteğinin başvuru sonuçlarını yayımladı.
 - [USDA dünya buğday stok tahminini yükseltti](https://www.cukurovadefteri.com/yazi/2026-12-11-usda-bugday-misir-aralik.html): USDA, 10 Aralık raporunda 2026/27 dünya buğday sezon sonu stok tahminini 2,1 milyon ton artırarak 282,9 milyon tona çıkardı.
 - [USDA 2027 ABD kanatlı üretim tahminini düşürdü](https://www.cukurovadefteri.com/yazi/2026-12-11-usda-et-kanatli-2027.html): USDA’nın 10 Aralık raporunda ABD’nin 2027 piliç ve hindi üretim tahminleri düşürüldü. Sığır eti ve yumurta üretimi tahminleri ise yükseltildi.
-- [NOAA: ABD’de sonbahar 132 yıllık serinin en sıcağı](https://www.cukurovadefteri.com/yazi/2026-12-11-noaa-abd-sonbahar-iklim.html): NOAA’ya göre bitişik 48 ABD eyaletinde Eylül–Kasım 2026 ortalama sıcaklığı, 132 yıllık gözlem serisinde sonbahar rekoru kırdı.
 
 ## Konu sayfaları
 
