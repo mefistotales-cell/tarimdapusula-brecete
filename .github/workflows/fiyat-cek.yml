@@ -1,0 +1,91 @@
+name: Günlük fiyatlar
+
+# Hal ve ticaret borsası fiyatlarını resmî kaynaklardan çeker (yayin/araclar/gunluk_fiyat.py),
+# ürün sayfalarını ve fiyat geçmişini yeniler; değişiklik varsa main'e işler (Cloudflare otomatik yayına alır).
+# O günün listesi yoksa kaynak eski tarihiyle kalır; tahmini fiyat yazılmaz.
+on:
+  schedule:
+    # TSİ 10:23, 13:23, 16:23, 19:23 (UTC+3), pazartesi–cumartesi
+    - cron: '23 7,10,13,16 * * 1-6'
+  workflow_dispatch:
+    inputs:
+      tarih:
+        description: 'Tarih (YYYY-AA-GG); boşsa bugün (TSİ)'
+        required: false
+      kuru:
+        description: 'Yalnız oku, dosya yazma'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fiyat-cek
+  cancel-in-progress: false
+
+jobs:
+  fiyat:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Bağımlılıklar
+        run: |
+          pip install --quiet pdfplumber
+          npm install -g --silent playwright
+          npx --yes playwright install --with-deps chromium
+          echo "NODE_PATH=$(npm root -g)" >> "$GITHUB_ENV"
+
+      - name: Fiyatları çek
+        id: cek
+        run: |
+          set +e
+          ARG=()
+          if [ -n "${{ inputs.tarih }}" ]; then ARG+=(--tarih "${{ inputs.tarih }}"); fi
+          if [ "${{ inputs.kuru }}" = "true" ]; then ARG+=(--kuru); fi
+          python3 -I yayin/araclar/gunluk_fiyat.py yayin/site "${ARG[@]}" | tee cek.log
+          kod=${PIPESTATUS[0]}
+          echo "kod=$kod" >> "$GITHUB_OUTPUT"
+          { echo '### Fiyat çekimi'; echo '```'; cat cek.log; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+          # 2: hiçbir kaynakta o günün listesi yok (hata değil)
+          if [ "$kod" != 0 ] && [ "$kod" != 2 ]; then exit "$kod"; fi
+          exit 0
+
+      - name: Ürün sayfaları ve fiyat geçmişi
+        if: steps.cek.outputs.kod == '0' && inputs.kuru != true
+        run: |
+          python3 -I yayin/araclar/fiyat_guncelle.py yayin/site yayin/site/haber/hal.json
+          node yayin/araclar/borsa-gecmis.mjs yayin/site
+          find yayin -name __pycache__ -type d -prune -exec rm -rf {} +
+
+      - name: Testler
+        if: steps.cek.outputs.kod == '0' && inputs.kuru != true
+        run: |
+          for f in test/*.test.mjs test/*.test.js; do node --test "$f" || exit 1; done
+          (cd yayin && node denetim.mjs)
+
+      - name: İşle ve gönder
+        if: steps.cek.outputs.kod == '0' && inputs.kuru != true
+        run: |
+          if git diff --quiet; then echo "Değişiklik yok."; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A yayin/site
+          git commit -q -m "Fiyatlar $(TZ=Europe/Istanbul date +%F) (otomatik)"
+          for i in 1 2 3; do
+            git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0
+            sleep $((i * 10))
+          done
+          exit 1

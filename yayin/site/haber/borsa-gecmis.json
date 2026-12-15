@@ -1,5 +1,5 @@
 {
-  "aciklama": "Ürün başına borsa fiyat aralığı (TL/kg), borsa güncelleme tarihine göre. haber-seo/uret.js yazar.",
+  "aciklama": "Ürün başına borsa fiyat aralığı (TL/kg), borsa güncelleme tarihine göre. yayin/araclar/borsa-gecmis.mjs yazar.",
   "kayitlar": [
     {
       "tarih": "2026-11-28",
@@ -94,6 +94,43 @@
         "bugday": {
           "en": 18,
           "ust": 19.5
+        }
+      }
+    },
+    {
+      "tarih": "2026-12-15",
+      "urunler": {
+        "misir": {
+          "en": 9.1,
+          "ust": 16.51
+        },
+        "pamuk": {
+          "en": 38,
+          "ust": 39.5
+        },
+        "bugday": {
+          "en": 16.3,
+          "ust": 22.8
+        },
+        "arpa": {
+          "en": 15.16,
+          "ust": 16.11
+        },
+        "limon": {
+          "en": 3,
+          "ust": 15.15
+        },
+        "mandalina": {
+          "en": 2.98,
+          "ust": 20
+        },
+        "portakal": {
+          "en": 6.33,
+          "ust": 72
+        },
+        "greyfurt": {
+          "en": 10.54,
+          "ust": 11.55
         }
       }
     }
