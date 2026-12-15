@@ -79,6 +79,10 @@
     var kose = ana.filter(function (y) { return y.tur === 'kose'; });
 
     var mansetAdaylari = haber.filter(function (y) { return !y.sonYazilar; });
+    /* "manset": "YYYY-AA-GG" alanı olan yazı o tarihe kadar (dahil) manşette kalır. */
+    var bugunIso = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Istanbul' }).format(new Date());
+    var pin = function (y) { return y.manset && y.manset >= bugunIso ? 1 : 0; };
+    mansetAdaylari = mansetAdaylari.map(function (y, i) { return [y, i]; }).sort(function (a, b) { return pin(b[0]) - pin(a[0]) || a[1] - b[1]; }).map(function (x) { return x[0]; });
     var bas = mansetAdaylari[0];
     /* Manşet sayfanın ham HTML'inde (haber-seo/uret.js) zaten hazırsa yeniden çizme: aynı içeriği
        ikinci kez çizmek, Google'ın ölçtüğü "en büyük içerik görünme" süresini saniyelerce geciktiriyordu. */

@@ -458,6 +458,9 @@
     var haber = ana.filter(function (y) { return y.tur === 'haber'; });
     var kose = ana.filter(function (y) { return y.tur === 'kose'; });
     var mansetAdaylari = haber.filter(function (y) { return !y.sonYazilar; });
+    /* "manset": "YYYY-AA-GG" alanı olan yazı o tarihe kadar (dahil) manşette kalır. */
+    var pin = function (y) { return y.manset && y.manset >= bugun ? 1 : 0; };
+    mansetAdaylari = mansetAdaylari.map(function (y, i) { return [y, i]; }).sort(function (a, b) { return pin(b[0]) - pin(a[0]) || a[1] - b[1]; }).map(function (x) { return x[0]; });
     var bas = mansetAdaylari[0];
     var kalan = haber.filter(function (y) { return y.sonYazilar; }).concat(mansetAdaylari.slice(3));
     var tazeDunya = dunya.filter(function (y) { return !arsivdeMi(y, bugun); });

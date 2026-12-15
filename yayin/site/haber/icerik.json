@@ -1,6 +1,63 @@
 {
-  "guncelleme": "2026-12-14",
+  "guncelleme": "2026-12-15",
   "yazilar": [
+    {
+      "id": "2026-12-15-hal-hakem-heyeti-parasal-sinir-2027",
+      "tur": "haber",
+      "tarih": "2026-12-15",
+      "yer": "Türkiye",
+      "etiket": "Destekler ve Mevzuat",
+      "kategori": "destekler-ve-mevzuat",
+      "baslik": "Hal hakem heyeti sınırı 2027’de 1.422.886,56 lira: Bu tutarın altındaki sebze meyve uyuşmazlıklarında başvuru zorunlu",
+      "seoBaslik": "Hal hakem heyeti sınırı yükseldi",
+      "ozet": "Resmî Gazete’de 15 Aralık’ta yayımlanan tebliğle hal uyuşmazlıklarında zorunlu hakem heyeti sınırı yüzde 27,83 artırıldı ve 2027 için 1.422.886,56 lira oldu.",
+      "govde": [
+        "Ticaret Bakanlığı’nın hal uyuşmazlıklarına ilişkin parasal sınırları artıran tebliği 15 Aralık 2026 tarihli ve 33461 sayılı Resmî Gazete’de yayımlandı. Buna göre 5957 sayılı Hal Kanunu’nun 10. maddesindeki sınırlar, 2026 yılı yeniden değerleme oranı olan yüzde 27,83 oranında artırıldı. Tebliğ 1 Ocak 2027’de yürürlüğe girecek.",
+        "2027 yılında değeri 1.422.886,56 liranın altında kalan uyuşmazlıklarda hal hakem heyetine başvurmak zorunlu olacak. Heyetin bu uyuşmazlıklarda verdiği kararlar ilam hükmünde sayılıyor ve İcra ve İflas Kanunu’nun ilamların yerine getirilmesine ilişkin hükümlerine göre uygulanıyor. Değeri 1.422.886,56 lira ve üzerindeki uyuşmazlıklarda ise hal hakem heyetinin kararları asliye ticaret mahkemesinde delil olarak sunulabiliyor.",
+        "2026 için bu sınır 1.113.108,48 liraydı; 17 Aralık 2025 tarihli tebliğle o yılın yeniden değerleme oranı olan yüzde 25,49 kadar artırılmıştı.",
+        "Hal hakem heyetleri, sebze ve meyve ticaretinde üretici, komisyoncu ve tüccar arasındaki ödeme ve teslim anlaşmazlıklarına bakıyor. Ürününü hale komisyoncu aracılığıyla gönderen bir üretici, alacağının bu sınırın altında kaldığı durumda önce hal hakem heyetine başvurmak zorunda. Heyetin bu sınırın altındaki kararları mahkeme ilamı gibi icraya konulabiliyor."
+      ],
+      "kaynaklar": [
+        {
+          "ad": "Alomaliye, 5957 sayılı Hal Kanunu’nda parasal sınırların artırılmasına ilişkin tebliğ (15 Aralık 2026 tarihli ve 33461 sayılı Resmî Gazete metni)",
+          "url": "https://www.alomaliye.com/2026/12/15/5957-sayili-hal-kanununda-parasal-sinirlarin-artirilmasina-iliskin-teblig/"
+        },
+        {
+          "ad": "Bloomberg HT, Hal uyuşmazlıklarında parasal sınır artırıldı, 15 Aralık 2026",
+          "url": "https://www.bloomberght.com/hal-uyusmazliklarinda-parasal-sinir-artirildi-3797696"
+        },
+        {
+          "ad": "Alomaliye, 2026 yılı parasal sınırlar tebliği (17 Aralık 2025 tarihli ve 33110 sayılı Resmî Gazete metni)",
+          "url": "https://www.alomaliye.com/2025/12/17/sebze-ve-meyveler-ile-yeterli-arz-ve-talep-derinligi-bulunan-diger-mallar-2026-parasal-sinirlar/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-abd-senatosu-tarim-yasasi-83-6",
+      "tur": "haber",
+      "tarih": "2026-12-15",
+      "yer": "Washington, ABD",
+      "etiket": "Dünyadan",
+      "kategori": "dunyadan",
+      "baslik": "ABD Senatosu tarım yasasında ilk engeli 83’e 6 oyla aştı: Nihai oylama bu hafta bekleniyor",
+      "seoBaslik": "ABD Senatosu tarım yasasını ilerletti",
+      "ozet": "ABD Senatosu 14 Aralık’ta beş yıllık tarım yasasının görüşülmesine geçilmesi için gereken oylamayı 83’e karşı 6 oyla kabul etti. Yasanın son oylaması bekleniyor.",
+      "govde": [
+        "ABD Senatosu, Temsilciler Meclisi’nin 11 Aralık’ta 376’ya karşı 43 oyla kabul ettiği beş yıllık tarım yasası (Farm, Food, and National Security Act of 2026) için ilk usul oylamasını 14 Aralık 2026’da yaptı. Senato’nun resmi günlük kayıtlarına göre yasanın görüşülmesine geçilmesi önergesinde tartışmayı sınırlayan oylama 83’e karşı 6 oyla kabul edildi.",
+        "Bu oylama, yasanın Senato’da uzun görüşmeyle engellenmesi ihtimalini büyük ölçüde ortadan kaldırıyor; bunun için 60 oy gerekiyordu. Farm Policy News’in aktardığına göre Senato Çoğunluk Lideri John Thune, tarım yasasını önceliklerinin başına koymuştu ve usul oylaması geçerse nihai oylamanın haftanın ortasında ya da sonunda yapılabileceği belirtiliyor.",
+        "Senato yasayı değiştirmeden kabul ederse metin imza için Başkan’a gidecek; değişiklik yapılırsa yeniden Temsilciler Meclisi’ne dönecek. ABD’de son kapsamlı tarım yasası 2018’de çıkmıştı. Yasa, ürün sigortası ve emtia programları, çiftçi kredi limitleri ve yüzde 15 etanol katkılı benzinin yıl boyu satışı gibi düzenlemeler içeriyor. Bu düzenlemeler ABD’nin mısır ve soya üretim kararlarını, dolayısıyla dünya yem fiyatlarını etkiliyor."
+      ],
+      "kaynaklar": [
+        {
+          "ad": "ABD Senatosu Daily Press, Senato oturum kaydı, 14 Aralık 2026",
+          "url": "https://www.dailypress.senate.gov/monday-december-14-2026/"
+        },
+        {
+          "ad": "Farm Policy News (Illinois Üniversitesi), Senate to Begin Farm Bill Consideration Monday, 14 Aralık 2026",
+          "url": "https://farmpolicynews.illinois.edu/2026/12/senate-to-begin-farm-bill-consideration-monday-after-house-passed-long-awaited-legislation-last-week/"
+        }
+      ]
+    },
     {
       "id": "2026-12-14-lisansli-depo-bugday-acigi-uretici-guvencesi",
       "tur": "haber",
@@ -46,7 +103,8 @@
           "ad": "MuhasebeTR, Lisanslı Depoculuk Tazmin Fonu nedir, nasıl çalışır? Teminat ve ödeme sistemi",
           "url": "https://www.muhasebetr.com/yazarlarimiz/huseyinergut/127/"
         }
-      ]
+      ],
+      "manset": "2026-12-16"
     },
     {
       "id": "2026-12-14-tuik-ekim-sut-tavuk-yumurta",
