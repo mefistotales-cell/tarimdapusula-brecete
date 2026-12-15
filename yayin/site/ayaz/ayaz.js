@@ -51,12 +51,16 @@
 
   function hucre(g) {
     if (!g) return '<td class="ayz-hucre">–</td>';
-    var alt = g.acik_sakin ? '<small>☾ açık, sakin</small>' : (g.nem_yuzde != null ? "<small>nem %" + Math.round(g.nem_yuzde) + "</small>" : "");
+    var en = g.ens;
+    var alt = en && en.don_olasilik_yuzde >= 10 ? "<small>don %" + en.don_olasilik_yuzde + "</small>" :
+      g.acik_sakin ? '<small>☾ açık, sakin</small>' : (g.nem_yuzde != null ? "<small>nem %" + Math.round(g.nem_yuzde) + "</small>" : "");
     var baslik = "En düşük " + sayi(g.en_dusuk_c) + " °C, saat " + g.saat +
       (g.nem_yuzde != null ? ", nem %" + Math.round(g.nem_yuzde) : "") +
       (g.ciy_noktasi_c != null ? ", çiy noktası " + sayi(g.ciy_noktasi_c) + " °C" : "") +
       (g.bulut_yuzde != null ? ", bulut %" + Math.round(g.bulut_yuzde) : "") +
-      (g.ruzgar_ms != null ? ", rüzgâr " + sayi(g.ruzgar_ms) + " m/s" : "");
+      (g.ruzgar_ms != null ? ", rüzgâr " + sayi(g.ruzgar_ms) + " m/s" : "") +
+      (en ? ". 50 senaryolu tahmin: don (0 °C altı) ihtimali %" + en.don_olasilik_yuzde + ", 2 °C altı %" + en.ayaz_olasilik_yuzde +
+        "; büyük olasılıkla " + sayi(en.p10_c) + " ile " + sayi(en.p90_c) + " °C arası" : "");
     return '<td class="ayz-hucre"><span class="ayz-sic ' + e(g.seviye) + '" title="' + e(baslik) + '">' +
       sayi(g.en_dusuk_c) + "°" + alt + "</span></td>";
   }
@@ -104,7 +108,7 @@
       return html;
     }).join("");
     return '<section class="ayz-bolum"><div class="kap"><div class="ayz-bolum-bas"><div><h2>Önümüzdeki 5 gece</h2>' +
-      '<p class="ayz-bolum-alt">Her kutu o gecenin 18.00 ile ertesi sabah 09.00 arasındaki en düşük hava sıcaklığıdır. Renk don riskini gösterir. ' +
+      '<p class="ayz-bolum-alt">Her kutu o gecenin 18.00 ile ertesi sabah 09.00 arasındaki en düşük hava sıcaklığıdır (MET Norway). Renk don riskini gösterir: ' + (b.topluluk ? "ECMWF’nin 50 senaryolu tahmininden, iki kışlık ölçümle ayarlanmış don ihtimali; ihtimal %10’u geçince kutuda yazar. " : "sıcaklığa göre. ") + '' +
       "Ayrıntı için kutunun üstüne gelin.</p></div>" +
       '<div class="ayz-suz" role="group" aria-label="İl seçimi">' +
       ["Tümü"].concat(b.iller.map(function (il) { return il.il; })).map(function (x, i) {
@@ -157,9 +161,9 @@
 
   function anahtar(b) {
     return '<section class="ayz-bolum"><div class="kap"><div class="ayz-bolum-bas"><h2>Nasıl okunur?</h2></div><div class="ayz-anahtar">' +
-      "<div>" + rozet("yuksek") + "<p>Gece en düşük sıcaklık 0 °C veya altında. Don bekleniyor.</p></div>" +
-      "<div>" + rozet("orta") + "<p>0 ile 2 °C arası. Özellikle açık ve rüzgârsız gecede bitki seviyesinde don olabilir.</p></div>" +
-      "<div>" + rozet("dusuk") + "<p>2 °C üstü. Don beklenmiyor.</p></div>" +
+      "<div>" + rozet("yuksek") + "<p>Don ihtimali %30 veya üstü (0 °C altı). Önlem alın.</p></div>" +
+      "<div>" + rozet("orta") + "<p>2 °C altına düşme ihtimali %30 veya üstü. Açık ve rüzgârsız gecede bitki üstünde don olabilir.</p></div>" +
+      "<div>" + rozet("dusuk") + "<p>Don beklenmiyor. Kutudaki sayı en olası gece en düşük sıcaklığıdır.</p></div>" +
       "</div></div></section>" +
       '<section class="ayz-bolum"><div class="kap ayz-kaynak"><div><h3>Kaynaklar ve yöntem</h3><ul>' +
       b.kaynaklar.map(function (k) { return '<li><a href="' + e(k.url) + '" rel="noopener" target="_blank">' + e(k.ad) + "</a> (" + e(k.lisans) + "): " + e(k.kullanim) + "</li>"; }).join("") +

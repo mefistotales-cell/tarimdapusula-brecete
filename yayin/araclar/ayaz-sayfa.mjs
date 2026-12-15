@@ -41,10 +41,16 @@ const ilce = {};
 for (const il of b.iller) for (const n of il.noktalar) {
   const k = n.don && n.don.en_kotu; if (!k) continue;
   const ad = n.ilce || n.ad;
-  if (!ilce[ad] || k.en_dusuk_c < ilce[ad].don.en_kotu.en_dusuk_c) ilce[ad] = n;
+  const r = (m) => [{ yuksek: 3, orta: 2, dusuk: 1 }[m.don.en_kotu.seviye] || 0, m.don.en_kotu.ens ? m.don.en_kotu.ens.don_olasilik_yuzde : -1, -m.don.en_kotu.en_dusuk_c];
+  const buyuk = (x, y) => x[0] - y[0] || x[1] - y[1] || x[2] - y[2];
+  if (!ilce[ad] || buyuk(r(n), r(ilce[ad])) > 0) ilce[ad] = n;
 }
-const risk = Object.values(ilce).filter((n) => n.don.en_kotu.seviye !== 'dusuk').sort((x, y) => x.don.en_kotu.en_dusuk_c - y.don.en_kotu.en_dusuk_c);
-const kisa = risk.length ? 'Don riski: ' + risk.slice(0, 3).map((n) => (n.tur === 'koy' ? n.ilce : n.ad) + ' ' + c(n.don.en_kotu.en_dusuk_c) + ' °C').join(', ') + '.' : 'Önümüzdeki 5 gecede don beklenmiyor.';
+const SIRA = { yuksek: 3, orta: 2, dusuk: 1 };
+const pd = (n) => (n.don.en_kotu.ens ? n.don.en_kotu.ens.don_olasilik_yuzde : -1);
+const risk = Object.values(ilce).filter((n) => n.don.en_kotu.seviye !== 'dusuk')
+  .sort((x, y) => (SIRA[y.don.en_kotu.seviye] - SIRA[x.don.en_kotu.seviye]) || (pd(y) - pd(x)) || (x.don.en_kotu.en_dusuk_c - y.don.en_kotu.en_dusuk_c));
+const yaz = (n) => (n.tur === 'koy' ? n.ilce : n.ad) + (n.don.en_kotu.ens ? ' %' + pd(n) : ' ' + c(n.don.en_kotu.en_dusuk_c) + ' °C');
+const kisa = risk.length ? (risk[0].don.en_kotu.ens ? 'Don ihtimali: ' : 'Don riski: ') + risk.slice(0, 3).map(yaz).join(', ') + '.' : 'Önümüzdeki 5 gecede don beklenmiyor.';
 const esc = (t) => t.replace(/&/g, '&amp;').replace(/</g, '&lt;');
 const anaYol = join(kok, 'index.html');
 const ana = readFileSync(anaYol, 'utf8');

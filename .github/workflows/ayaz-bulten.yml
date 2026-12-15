@@ -31,6 +31,15 @@ jobs:
           path: .ayaz-kod
           persist-credentials: false
 
+      # Topluluk tahmini (ECMWF ENS) ve gözlem kayıtları: ayasiz-erken-uyari veri dalı (günde iki kez toplanır)
+      - uses: actions/checkout@v4
+        continue-on-error: true
+        with:
+          repository: mefistotales-cell/ayasiz-erken-uyari
+          ref: veri
+          path: .ayaz-veri
+          persist-credentials: false
+
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -42,7 +51,7 @@ jobs:
       - name: Bülteni üret ve denetle
         run: |
           cd .ayaz-kod
-          python3 -E -s -B -m ayaz.calistir --veri "$RUNNER_TEMP/ayaz" | tee "$RUNNER_TEMP/ayaz.log"
+          python3 -E -s -B -m ayaz.calistir --veri "$RUNNER_TEMP/ayaz" --topluluk "$GITHUB_WORKSPACE/.ayaz-veri" | tee "$RUNNER_TEMP/ayaz.log"
           python3 -E -s -B -m ayaz.dogrula "$RUNNER_TEMP/ayaz/cikti/gunluk.json"
           { echo '### Ayaz bülteni'; echo '```'; cat "$RUNNER_TEMP/ayaz.log"; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
 
