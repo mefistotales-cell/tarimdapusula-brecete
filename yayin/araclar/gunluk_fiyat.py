@@ -196,7 +196,8 @@ def haller_yaz(kok, veri):
         yeni = eski.replace(tb[0], '<tbody>' + ''.join(_tr(r) for r in sec) + '</tbody>', 1)
         yeni = yeni.replace(tb[1], '<tbody>' + ''.join(_tr(r) for r in rows) + '</tbody>', 1)
         yeni = re.sub(r'(<p class="ara hal-ozet">[^·]*· )[^·]*· \d+ kayıt', lambda m: m.group(1) + tarih_yaz(v['tarih']) + ' · %d kayıt' % len(rows), yeni, count=1)
-        yeni = re.sub(r'<summary>Diğer ürünler \(\+\d+\)</summary>', '<summary>Diğer ürünler (+%d)</summary>' % len(rows), yeni, count=1)
+        # Açılır liste kısa tablodakiler dahil bütün kayıtları içerir: sayı "diğer" değil, toplamdır.
+        yeni = re.sub(r'<summary>(?:Diğer ürünler \(\+\d+\)|Tüm liste \(\d+ ürün\))</summary>', '<summary>Tüm liste (%d ürün)</summary>' % len(rows), yeni, count=1)
         yeni = re.sub(r'(<p class="borsa-kaynak">.*?<a href=")[^"]*', lambda m: m.group(1) + v['kaynak'], yeni, count=1, flags=re.S)
         hl = hl[:i] + yeni + hl[j:]
         p = kok + '/hal/%s.html' % k

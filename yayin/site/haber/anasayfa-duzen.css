@@ -46,21 +46,47 @@
 .uc-bolum .haber .ara { margin-top: .4rem; }
 .uc-bolum .haber:nth-child(n+5) { display: none; }
 
-/* Piyasa: kartlar ve açılır tablolar */
-.piyasa-kartlar { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-bottom: 1rem; }
-.piyasa-kart { padding: 16px 18px; border: 1px solid var(--cizgi); border-radius: 10px; background: var(--kagit); }
-.piyasa-kart h3 { font: 700 1.125rem/1.25 var(--f-baslik); margin: 0 0 6px; }
-.piyasa-kart h3 a { color: inherit; text-decoration: none; }
-.piyasa-kart h3 a:hover { text-decoration: underline; }
-.piyasa-kart p { font: 400 .9375rem/1.5 var(--f-metin); color: var(--soluk); margin: 0 0 8px; }
-.piyasa-kart .baglar { font: 600 .875rem/1.6 var(--f-arayuz); }
-.piyasa-detay { border-top: 1px solid var(--cizgi); padding-top: .75rem; margin-top: .75rem; }
-.piyasa-detay > summary { cursor: pointer; font: 700 .9375rem/1.2 var(--f-arayuz); color: var(--yesil); padding: .5rem 0; list-style: none; }
-.piyasa-detay > summary::-webkit-details-marker { display: none; }
-.piyasa-detay > summary::before { content: "＋ "; }
-.piyasa-detay[open] > summary::before { content: "－ "; }
-.piyasa-detay .borsa-izgara { margin-top: .75rem; }
-.piyasa-not { font: 500 .8125rem/1.4 var(--f-arayuz); color: var(--soluk); margin: 0; }
+/* Piyasa: tek panel. Üstte Borsa | Hal seçimi ve borsa/hal sekmeleri, altta seçili tablo.
+   JavaScript yoksa (panel .hazir değilken) bütün tablolar başlıklarıyla alt alta görünür. */
+.piyasa-panel { border: 1px solid var(--cizgi); border-radius: 12px; background: var(--kagit); overflow: hidden; }
+.piyasa-ust { display: flex; flex-wrap: wrap; gap: .6rem 1rem; align-items: center; padding: .7rem 1rem; border-bottom: 1px solid var(--cizgi); background: var(--kagit-2); }
+.piyasa-tur { display: inline-flex; flex: none; padding: 3px; border: 1px solid var(--cizgi); border-radius: 999px; background: var(--kagit); }
+.piyasa-tur button { min-height: 36px; padding: .5rem 1.05rem; border: 0; border-radius: 999px; background: transparent; color: var(--yesil); font: 700 .875rem/1 var(--f-arayuz); cursor: pointer; }
+.piyasa-tur button[aria-selected="true"] { background: var(--yesil); color: var(--kagit); }
+.piyasa-tur button:disabled { opacity: .45; cursor: default; }
+.piyasa-tur[hidden], .piyasa-sekmeler[hidden] { display: none; }
+.piyasa-sekmeler { display: flex; flex: 1 1 0; gap: .25rem; min-width: 0; overflow-x: auto; scrollbar-width: none; }
+.piyasa-sekmeler::-webkit-scrollbar { display: none; }
+.piyasa-sekmeler button { flex: none; min-height: 36px; padding: .5rem .8rem; border: 1px solid transparent; border-radius: 8px; background: transparent; color: var(--murekkep); font: 600 .875rem/1 var(--f-arayuz); white-space: nowrap; cursor: pointer; }
+.piyasa-sekmeler button:hover { background: color-mix(in srgb, var(--yesil) 8%, transparent); }
+.piyasa-sekmeler button[aria-selected="true"] { border-color: var(--yesil); background: var(--kagit); color: var(--yesil); }
+.piyasa-tur button:focus-visible, .piyasa-sekmeler button:focus-visible { outline: 2px solid var(--hasat); outline-offset: 2px; }
+.piyasa-govde { padding: 1rem 1.25rem 1.25rem; }
+.piyasa-grup-baslik { margin: 1.5rem 0 .25rem; font: 700 1.25rem/1.2 var(--f-baslik); }
+.piyasa-govde > .piyasa-grup-baslik:first-child { margin-top: 0; }
+.piyasa-not { margin: 0 0 .75rem; font: 500 .8125rem/1.4 var(--f-arayuz); color: var(--soluk); }
+.piyasa-govde .borsa-izgara { margin: 0; }
+.piyasa-panel.hazir .piyasa-grup-baslik,
+.piyasa-panel.hazir .borsa-kart:not(.secili),
+.piyasa-panel.hazir[data-tur="borsa"] .hal-not,
+.piyasa-panel.hazir[data-tur="borsa"] #hal-tablolar,
+.piyasa-panel.hazir[data-tur="hal"] #borsa-guncel,
+.piyasa-panel.hazir[data-tur="hal"] #borsa-tablolar { display: none; }
+.piyasa-panel.hazir .borsa-izgara { display: block; }
+.piyasa-panel.hazir .borsa-kart { border-top: 0; padding-top: 0; }
+.piyasa-panel .borsa-kart h3 { font-size: 1.25rem; }
+.piyasa-baglar { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .75rem 1.5rem; margin-top: 1rem; }
+.piyasa-baglar p { display: flex; flex-wrap: wrap; align-items: baseline; gap: .1rem .7rem; margin: 0; font: 500 .9rem/1.7 var(--f-arayuz); }
+.piyasa-baglar b { width: 100%; font-size: .75rem; letter-spacing: .06em; text-transform: uppercase; color: var(--soluk); }
+.piyasa-baglar a { color: var(--yesil); }
+.piyasa-baglar a:first-of-type { font-weight: 700; }
+.piyasa-baglar span { color: var(--soluk); }
+@media (max-width: 760px) {
+  .piyasa-ust { padding: .6rem; }
+  .piyasa-sekmeler { flex-basis: 100%; }
+  .piyasa-govde { padding: .85rem .85rem 1rem; }
+  .piyasa-baglar { grid-template-columns: 1fr; }
+}
 
 /* Çiftçinin Sesi formu: tek çağrı */
 .sorun .ses-cagri { font: 400 1.0625rem/1.55 var(--f-metin); color: var(--soluk); max-width: 52ch; margin: .5rem 0 0; }

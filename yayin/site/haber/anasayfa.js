@@ -308,7 +308,55 @@
   function anaSayfaKisalt() {
     sinirla(document.querySelector('#sik-sorulanlar .haber-izgara'), 'article.haber', 4, 'Tüm soruları göster');
     [].slice.call(document.querySelectorAll('#borsa-tablolar .borsa-kart')).forEach(function (k) { tabloSinirla(k, 6, 'Tüm satırları göster'); });
-    [].slice.call(document.querySelectorAll('#hal-tablolar .borsa-kart')).forEach(function (k) { tabloSinirla(k, 4, 'Tüm satırları göster'); });
+    [].slice.call(document.querySelectorAll('#hal-tablolar .borsa-kart')).forEach(function (k) { tabloSinirla(k, 6, 'Tüm satırları göster'); });
+    piyasaPanel();
+  }
+
+  /* Piyasa paneli: bütün borsa ve hal tabloları sayfada kalır, aynı anda biri görünür.
+     Borsa | Hal düğmesi grubu, sekmeler borsayı ya da hali seçer. JavaScript yoksa hepsi alt alta görünür. */
+  var PY = { tur: null, secim: { borsa: 0, hal: 0 }, bagli: false };
+  function piyasaKartlari(g) { return [].slice.call(document.querySelectorAll('#' + g + '-tablolar > .borsa-kart')); }
+  function piyasaKisaAd(k) { var h = k.querySelector('h3'); return (h ? h.textContent : '').replace(/ Ticaret Borsası$/, '').replace(/ hali$/i, '').trim(); }
+  function piyasaCiz(odak) {
+    var panel = $('piyasa-panel'), sek = $('piyasa-sekmeler'), tur = PY.tur;
+    var l = piyasaKartlari(tur);
+    if (PY.secim[tur] >= l.length) PY.secim[tur] = 0;
+    var s = PY.secim[tur];
+    panel.setAttribute('data-tur', tur);
+    [].forEach.call(panel.querySelectorAll('.piyasa-tur [data-tur]'), function (b) {
+      var g = b.getAttribute('data-tur'), on = g === tur;
+      b.setAttribute('aria-selected', on ? 'true' : 'false'); b.tabIndex = on ? 0 : -1; b.disabled = !piyasaKartlari(g).length;
+    });
+    sek.innerHTML = l.map(function (k, i) {
+      return '<button type="button" role="tab" data-i="' + i + '" aria-selected="' + (i === s) + '" tabindex="' + (i === s ? 0 : -1) + '">' + esc(piyasaKisaAd(k)) + '</button>';
+    }).join('');
+    ['borsa', 'hal'].forEach(function (g) { piyasaKartlari(g).forEach(function (k, i) { k.classList.toggle('secili', g === tur && i === PY.secim[g]); }); });
+    var b = sek.querySelector('[aria-selected="true"]');
+    if (b) { if (odak) b.focus(); if (b.offsetLeft < sek.scrollLeft || b.offsetLeft + b.offsetWidth > sek.scrollLeft + sek.clientWidth) sek.scrollLeft = b.offsetLeft - 8; }
+  }
+  function piyasaPanel() {
+    var panel = $('piyasa-panel'); if (!panel) return;
+    if (!piyasaKartlari('borsa').length && !piyasaKartlari('hal').length) return;
+    if (!PY.tur) PY.tur = location.hash === '#hal' || !piyasaKartlari('borsa').length ? 'hal' : 'borsa';
+    var tk = panel.querySelector('.piyasa-tur'), sek = $('piyasa-sekmeler');
+    tk.hidden = false; sek.hidden = false;
+    panel.classList.add('hazir');
+    if (!PY.bagli) {
+      PY.bagli = true;
+      tk.addEventListener('click', function (ev) { var b = ev.target.closest('[data-tur]'); if (!b || b.disabled) return; PY.tur = b.getAttribute('data-tur'); piyasaCiz(); });
+      tk.addEventListener('keydown', function (ev) {
+        if (ev.key !== 'ArrowRight' && ev.key !== 'ArrowLeft') return;
+        var d = PY.tur === 'borsa' ? 'hal' : 'borsa'; if (!piyasaKartlari(d).length) return;
+        ev.preventDefault(); PY.tur = d; piyasaCiz(); var b = tk.querySelector('[data-tur="' + d + '"]'); if (b) b.focus();
+      });
+      sek.addEventListener('click', function (ev) { var b = ev.target.closest('[data-i]'); if (!b) return; PY.secim[PY.tur] = +b.getAttribute('data-i'); piyasaCiz(); });
+      sek.addEventListener('keydown', function (ev) {
+        var n = piyasaKartlari(PY.tur).length, i = PY.secim[PY.tur];
+        var y = ev.key === 'ArrowRight' ? (i + 1) % n : ev.key === 'ArrowLeft' ? (i - 1 + n) % n : ev.key === 'Home' ? 0 : ev.key === 'End' ? n - 1 : -1;
+        if (y < 0) return; ev.preventDefault(); PY.secim[PY.tur] = y; piyasaCiz(true);
+      });
+    }
+    piyasaCiz();
   }
 
   /* Bölümler ekrana girerken bir kez belirir */
@@ -353,6 +401,6 @@
     fetch('/haber/icerik.json', { cache: 'no-cache' })
       .then(function (r) { if (!r.ok) throw new Error(); return r.json(); })
       .then(anaSayfa)
-      .catch(function () { var e = $('manset'); if (e) e.innerHTML = '<p class="yer-tutucu">İçerik şu an yüklenemedi. Sayfayı yenileyin.</p>'; });
+      .catch(function () { var e = $('manset'); if (e) e.innerHTML = '<p class="yer-tutucu">İçerik şu an yüklenemedi. Sayfayı yenileyin.</p>'; piyasaPanel(); });
   });
 })();
