@@ -117,23 +117,42 @@
   }
 
   function kuraklik(b) {
-    var kartlar = b.iller.map(function (il) {
-      var satirlar = il.noktalar.filter(function (n) { return n.tur !== "koy" && n.kuraklik && n.kuraklik.seviye !== "veri_yok"; }).map(function (n) {
-        var k = n.kuraklik;
-        var yz = Math.max(0, Math.min(100, k.yuzdelik));
-        return '<div class="ayz-kur-satir"><div class="ayz-kur-ust">' + e(n.ad) + "<span>" + Math.round(k.yuzdelik) + ". yüzdelik</span></div>" +
-          '<div class="ayz-cubuk" role="img" aria-label="' + e(n.ad + ": " + Math.round(k.yuzdelik) + ". yüzdelik, " + SEVIYE_AD[k.seviye]) + '"><i style="left:' + yz + '%"></i></div>' +
-          '<div class="ayz-kur-alt">30 günde yağış <b>' + sayi(k.yagis_mm, 0) + " mm</b> (olağan " + sayi(k.iklim_yagis_medyan_mm, 0) + " mm) · " +
-          "su ihtiyacı " + sayi(k.et0_mm, 0) + " mm · 7 günde beklenen yağış <b>" + sayi(n.yagis_7g_mm) + " mm</b></div></div>";
-      }).join("");
-      return '<div class="ayz-kur-il"><h3>' + e(il.il) + rozet(il.kuraklik_seviye) + "</h3>" + satirlar + "</div>";
-    }).join("");
+    /* İklim köşesi: son 30 günün yağışı ve su açığı, 2001–2025 aynı dönemine göre. İl başına kısa özet, ilçe başına tek satır. */
     var son = null;
     b.iller.forEach(function (il) { il.noktalar.forEach(function (n) { if (n.kuraklik && n.kuraklik.son_veri_gunu) son = n.kuraklik.son_veri_gunu; }); });
-    return '<section class="ayz-bolum"><div class="kap"><div class="ayz-bolum-bas"><div><h2>Kuraklık: son 30 gün</h2>' +
-      '<p class="ayz-bolum-alt">Son 30 günün su açığı (bitkinin su ihtiyacı eksi yağış), 2001–2025 arasındaki aynı dönemle karşılaştırılır. ' +
-      "Nokta sağa gittikçe dönem olağandan kuraktır." + (son ? " Veri " + e(uzunTarih(son)) + " tarihine kadardır." : "") + "</p></div></div>" +
-      '<div class="ayz-kur">' + kartlar + "</div></div></section>";
+    function oran(y, o) { return o > 0 ? Math.round(100 * y / o) : null; }
+    var ozetler = "", satirlar = "";
+    b.iller.forEach(function (il) {
+      var ns = il.noktalar.filter(function (n) { return n.tur !== "koy" && n.kuraklik && n.kuraklik.seviye !== "veri_yok"; });
+      if (!ns.length) return;
+      var ty = 0, to = 0, t7 = 0;
+      ns.forEach(function (n) { ty += n.kuraklik.yagis_mm; to += n.kuraklik.iklim_yagis_medyan_mm; t7 += n.yagis_7g_mm || 0; });
+      var kurak = ns.slice().sort(function (x, y) { return y.kuraklik.yuzdelik - x.kuraklik.yuzdelik; })[0];
+      var r = oran(ty, to);
+      ozetler += '<div class="ayz-ik-kart"><div class="ayz-ik-ust"><h3>' + e(il.il) + "</h3>" + rozet(il.kuraklik_seviye) + "</div>" +
+        '<p class="ayz-ik-buyuk"><small>30 günde yağış, olağana göre</small>' + (r == null ? "–" : "%" + r) + "</p>" +
+        '<p class="ayz-ik-not">30 günde ortalama <b>' + sayi(ty / ns.length, 0) + " mm</b> yağış (olağan " + sayi(to / ns.length, 0) + " mm). " +
+        "En kurak: <b>" + e(kurak.ad) + "</b> (" + Math.round(kurak.kuraklik.yuzdelik) + ". yüzdelik). " +
+        "7 günde beklenen: ortalama <b>" + sayi(t7 / ns.length) + " mm</b>.</p></div>";
+      satirlar += '<div class="ayz-ik-il" role="row"><span role="rowheader">' + e(il.il) + "</span></div>";
+      ns.forEach(function (n) {
+        var k = n.kuraklik, yz = Math.max(0, Math.min(100, k.yuzdelik)), ro = oran(k.yagis_mm, k.iklim_yagis_medyan_mm);
+        satirlar += '<div class="ayz-ik-satir" role="row"><span class="ayz-ik-ad" role="rowheader">' + e(n.ad) + "</span>" +
+          '<span class="ayz-ik-yag" role="cell"><b>' + sayi(k.yagis_mm, 0) + " mm</b> / " + sayi(k.iklim_yagis_medyan_mm, 0) + " mm" +
+          (ro == null ? "" : ' <em class="' + (ro >= 100 ? "fazla" : "eksik") + '">%' + ro + "</em>") + "</span>" +
+          '<span class="ayz-ik-kur" role="cell"><span class="ayz-cubuk" role="img" aria-label="' + e(n.ad + ": " + Math.round(k.yuzdelik) + ". yüzdelik, " + SEVIYE_AD[k.seviye]) + '"><i style="left:' + yz + '%"></i></span>' +
+          "<small>" + Math.round(k.yuzdelik) + ".</small></span>" +
+          '<span class="ayz-ik-7" role="cell">' + sayi(n.yagis_7g_mm) + " mm</span></div>";
+      });
+    });
+    return '<section class="ayz-bolum ayz-iklim" id="iklim"><div class="kap"><div class="ayz-bolum-bas"><div><p class="ayz-ik-etiket">İklim köşesi</p><h2>Son 30 günde yağış ve kuraklık</h2>' +
+      '<p class="ayz-bolum-alt">' + e(b.ozet.kuraklik) + (son ? " Veri " + e(uzunTarih(son)) + " tarihine kadardır." : "") + "</p></div></div>" +
+      '<div class="ayz-ik-ozet">' + ozetler + "</div>" +
+      '<div class="ayz-ik-tablo" role="table" aria-label="İlçe başına son 30 gün yağış ve kuraklık"><div class="ayz-ik-bas" role="row">' +
+      '<span role="columnheader">İlçe</span><span role="columnheader">30 gün yağış / olağan</span><span role="columnheader">Kuraklık yüzdeliği</span><span role="columnheader">7 gün tahmin</span></div>' +
+      satirlar + "</div>" +
+      '<p class="ayz-dip">Kuraklık yüzdeliği su açığına (bitkinin su ihtiyacı eksi yağış) göredir: işaret sağa gittikçe dönem olağandan kuraktır; 75. yüzdelik üstü orta, 90. üstü yüksek. Yağış oranı olağan (medyan) yağışa göredir.</p>' +
+      "</div></section>";
   }
 
   function anahtar(b) {
@@ -141,7 +160,6 @@
       "<div>" + rozet("yuksek") + "<p>Gece en düşük sıcaklık 0 °C veya altında. Don bekleniyor.</p></div>" +
       "<div>" + rozet("orta") + "<p>0 ile 2 °C arası. Özellikle açık ve rüzgârsız gecede bitki seviyesinde don olabilir.</p></div>" +
       "<div>" + rozet("dusuk") + "<p>2 °C üstü. Don beklenmiyor.</p></div>" +
-      '<div><span class="ayz-roz orta">Kuraklık</span><p>75. yüzdelik üstü orta, 90. yüzdelik üstü yüksek. Resmî kuraklık ilanı değildir.</p></div>' +
       "</div></div></section>" +
       '<section class="ayz-bolum"><div class="kap ayz-kaynak"><div><h3>Kaynaklar ve yöntem</h3><ul>' +
       b.kaynaklar.map(function (k) { return '<li><a href="' + e(k.url) + '" rel="noopener" target="_blank">' + e(k.ad) + "</a> (" + e(k.lisans) + "): " + e(k.kullanim) + "</li>"; }).join("") +
