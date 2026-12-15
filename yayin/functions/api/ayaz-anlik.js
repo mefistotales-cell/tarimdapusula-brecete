@@ -103,19 +103,27 @@ function yanit(veri, ek) {
     "X-Robots-Tag": "noindex, nofollow", "X-Content-Type-Options": "nosniff" } });
 }
 
+/* Önbellek boşken aynı anda gelen istekler tek üretimi bekler; her biri MET'e ayrı ayrı 32 istek atmaz. */
+var ucan = null;
+async function tazele(onb, deps, anahtar, eskiAnahtar) {
+  var veri = null;
+  try { veri = await ayazUret(deps && deps.getir, deps && deps.simdi); } catch (e) { veri = null; }
+  if (veri) {
+    await onb.put(anahtar, new Response(JSON.stringify(veri), { headers: { "Cache-Control": "public, max-age=" + AYAZ_TTL } }));
+    await onb.put(eskiAnahtar, new Response(JSON.stringify(veri), { headers: { "Cache-Control": "public, max-age=" + AYAZ_ESKI_TTL } }));
+  }
+  return veri;
+}
+
 export async function ayazAnlikIstek(istek, deps) {
   var onb = (deps && deps.onb) || caches.default;
   var anahtar = new Request("https://www.cukurovadefteri.com/__ayaz/anlik");
   var eskiAnahtar = new Request("https://www.cukurovadefteri.com/__ayaz/anlik-eski");
   var bulunan = await onb.match(anahtar);
   if (bulunan) return yanit(await bulunan.json());
-  var veri = null;
-  try { veri = await ayazUret(deps && deps.getir, deps && deps.simdi); } catch (e) { veri = null; }
-  if (veri) {
-    await onb.put(anahtar, new Response(JSON.stringify(veri), { headers: { "Cache-Control": "public, max-age=" + AYAZ_TTL } }));
-    await onb.put(eskiAnahtar, new Response(JSON.stringify(veri), { headers: { "Cache-Control": "public, max-age=" + AYAZ_ESKI_TTL } }));
-    return yanit(veri);
-  }
+  if (!ucan) ucan = tazele(onb, deps, anahtar, eskiAnahtar).finally(function () { ucan = null; });
+  var veri = await ucan;
+  if (veri) return yanit(veri);
   var eski = await onb.match(eskiAnahtar);
   if (eski) return yanit(await eski.json(), { eski: true });
   return new Response(JSON.stringify({ hata: "kaynak" }), { status: 503, headers: { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "no-store", "X-Robots-Tag": "noindex, nofollow" } });

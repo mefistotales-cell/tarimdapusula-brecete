@@ -11,7 +11,9 @@ function json(veri, durum, onbellek) {
 export async function araIstek(istek, env) {
   const url = new URL(istek.url);
   const ham = (url.searchParams.get("q") || "").slice(0, 80);
-  const kelimeler = normallestir(ham).split(" ").filter((k) => k.length >= 2).slice(0, 5);
+  /* D1, LIKE kalıbını 50 baytla sınırlar ("% " + kelime + "%"); daha uzun kelime sorguyu düşürüp 503 verdiriyordu.
+     Normalleştirilmiş kelime yalnız a-z0-9'dur (1 bayt). Kelime başı eşleşmesi olduğu için kırpılan kelime yine bulur. */
+  const kelimeler = normallestir(ham).split(" ").filter((k) => k.length >= 2).slice(0, 5).map((k) => k.slice(0, 40));
   if (!kelimeler.length) return json({ sorgu: ham, sonuclar: [], hata: "En az 2 harf yazın." }, 400);
   if (!env || !env.DB) return json({ sorgu: ham, sonuclar: [], hata: "Arama şu an kullanılamıyor." }, 503);
   /* LIKE özel karakterleri kaçırılır. Her kelime bir sözcüğün başında geçmeli ("ilaç" -> "ilaçlama" evet, "toplatılacak" hayır).

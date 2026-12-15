@@ -48,3 +48,15 @@ test('kelime ortasındaki eşleşme sayılmaz, kelime başı sayılır', async (
   assert.ok(/(^| )ilac/.test(ilk), 'ilk sonucun başlığında "ilaç" ile başlayan bir kelime olmalı: ' + ilk);
   assert.ok(!r.sonuclar.some((s) => normallestir(s.baslik).includes('toplatilacak') && !/(^| )ilac/.test(normallestir(s.baslik + ' ' + s.ozet))));
 });
+
+test('çok uzun kelime 503 vermez: kalıp D1 sınırı olan 50 baytın altında kalır', async () => {
+  const sinirli = { DB: { prepare: (sql) => ({ bind: (...p) => ({ all: async () => {
+    if (p.some((x) => typeof x === 'string' && new TextEncoder().encode(x).length > 50)) throw new Error('LIKE or GLOB pattern too complex');
+    return { results: vt.prepare(sql).all(...p) };
+  } }) }) } };
+  assert.strictEqual((await ara('a'.repeat(48), sinirli)).durum, 200);
+  assert.strictEqual((await ara('https://www.cukurovadefteri.com/yazi/2026-11-24-tarim-dronlari-uzun-bir-adres', sinirli)).durum, 200);
+  const r = await ara('narenciyeihracatiuzunbirkelimeolarakyazilmisbirsorgu' + 'x'.repeat(20), sinirli);
+  assert.strictEqual(r.durum, 200);
+  assert.ok((await ara('narenciye', sinirli)).sonuclar.length > 0);
+});

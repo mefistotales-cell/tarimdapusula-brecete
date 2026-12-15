@@ -183,13 +183,17 @@
 
   function ciz(b) { return eskiUyari(b) + bas(b) + donTablosu(b) + kuraklik(b) + anahtar(b); }
 
-  /* Bülten 36 saatten eskiyse okuru uyar (sunucu ya da aktarım durmuş olabilir). */
+  /* Bülten 36 saatten eskiyse okuru uyar (sunucu ya da aktarım durmuş olabilir). Uyarı her zaman yazılır, taze bültende
+     gizli durur; böylece önceden işlenmiş sayfada gunluk.json yüklenemese de tarayıcı yaşı yeniden ölçüp gösterebilir. */
+  function bayat(uretildi) { return !!uretildi && (Date.now() - Date.parse(uretildi)) / 36e5 > 36; }
   function eskiUyari(b) {
-    if (typeof Date === "undefined" || !b.uretildi) return "";
-    var yas = (Date.now() - Date.parse(b.uretildi)) / 36e5;
-    if (!(yas > 36)) return "";
-    return '<div class="ayz-eski" role="status"><div class="kap">Bu bülten ' + e(uzunTarih(b.tarih)) +
-      " tarihlidir; güncel bülten henüz gelmedi. Tahminler eskimiş olabilir.</div></div>";
+    if (!b.uretildi) return "";
+    return '<div class="ayz-eski" role="status" data-uretildi="' + e(b.uretildi) + '"' + (bayat(b.uretildi) ? "" : " hidden") +
+      '><div class="kap">Bu bülten ' + e(uzunTarih(b.tarih)) + " tarihlidir; güncel bülten henüz gelmedi. Tahminler eskimiş olabilir.</div></div>";
+  }
+  function eskiDenetle() {
+    var u = KOK.querySelector(".ayz-eski[data-uretildi]");
+    if (u) u.hidden = !bayat(u.getAttribute("data-uretildi"));
   }
 
   /* /api/ayaz-anlik: 30 dakikada bir yenilenen anlık sıcaklık, nem ve çiy noktası ("Şimdi" sütunu). */
@@ -227,6 +231,6 @@
   }).catch(function () {
     /* Önceden işlenmiş bülten sayfada kalır; yalnız süzgeçler çalışmaz. */
     if (!KOK.querySelector(".ayz-tablo")) KOK.innerHTML = '<div class="kap ayz-yukleniyor">Bülten şu an yüklenemedi. Biraz sonra yeniden deneyin.</div>';
-    else canli();
+    else { eskiDenetle(); canli(); }
   });
 })();

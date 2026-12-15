@@ -54,3 +54,13 @@ test('yarıdan fazlası hatalıysa üretim yapılmaz; önbellek ve eski yedek ç
   const r3 = await ayazAnlikIstek(new Request('https://x/api/ayaz-anlik'), { onb, getir: async () => { throw new Error('x'); }, simdi });
   assert.strictEqual((await r3.json()).eski, true);
 });
+
+test('önbellek boşken eşzamanlı istekler MET\'e tek tur gider', async () => {
+  let cagri = 0;
+  const getir = async () => { cagri++; await new Promise((r) => setTimeout(r, 5)); return met(bas, [5, 4, 3, 2, 1, 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10]); };
+  const depo = new Map();
+  const onb = { match: async (r) => (depo.has(r.url) ? new Response(depo.get(r.url)) : undefined), put: async (r, y) => depo.set(r.url, await y.text()) };
+  const yanitlar = await Promise.all(Array.from({ length: 5 }, () => ayazAnlikIstek(new Request('https://x/api/ayaz-anlik'), { onb, getir, simdi })));
+  assert.deepStrictEqual(yanitlar.map((r) => r.status), [200, 200, 200, 200, 200]);
+  assert.strictEqual(cagri, AYAZ_NOKTALAR.length);
+});
