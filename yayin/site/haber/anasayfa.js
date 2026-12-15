@@ -140,7 +140,9 @@
       return '<article class="kose"><span class="tirnak" aria-hidden="true">“</span>' +
         '<h3><a href="' + link(y) + '">' + esc(y.baslik) + '</a></h3>' +
         '<p class="ozet">' + esc(y.ozet) + '</p>' + ara(y, 'Köşe yazısı') + '</article>';
-    }).join('') || '<p class="yer-tutucu">Yakında.</p>';
+    }).join('');
+    /* Köşe yazısı yoksa başlık da görünmez ("Yakında" boşluğu kalmaz). */
+    if ($('kose-baslik')) $('kose-baslik').hidden = !kose.length;
 
     if ($('arsiv-bag') && window.CDArsiv) {
       var arsiv = CDArsiv.arsivYazilari(hepsi);

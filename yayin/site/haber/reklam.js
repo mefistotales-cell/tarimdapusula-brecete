@@ -105,8 +105,8 @@
     if (!SLOTLAR.anasayfaAralik) return;
     [
       { sonra: 'arsiv-bag', sinif: 'reklam-son-yazilar' },
-      { sonraBolum: 'dunyadan', sinif: 'reklam-dunya-sonu' },
-      { sonraBolum: 'akilli-tarla', sinif: 'reklam-akilli-sonu' }
+      { sonraBolum: 'bolumlerden', sinif: 'reklam-dunya-sonu' },
+      { sonraBolum: 'sik-sorulanlar', sinif: 'reklam-akilli-sonu' }
     ].forEach(function (y) {
       var hedef = y.sonra ? document.getElementById(y.sonra) : document.getElementById(y.sonraBolum);
       if (hedef) yerlestir(hedef, SLOTLAR.anasayfaAralik, 'after', y.sinif);

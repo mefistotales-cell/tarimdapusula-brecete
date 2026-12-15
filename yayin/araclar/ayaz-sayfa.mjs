@@ -35,6 +35,22 @@ html = html.replace(/"dateModified":"[^"]*"/g, '"dateModified":"' + zaman + '"')
 html = html.replace(/<meta property="article:modified_time" content="[^"]*">/, '<meta property="article:modified_time" content="' + zaman + '">');
 writeFileSync(yol, html);
 
+/* Ana sayfadaki "Bugün" şeridinde kısa don özeti: ilçe başına en soğuk nokta, riskli ilk üç yer. */
+const c = (v) => v.toFixed(1).replace('.', ',').replace('-', '−');
+const ilce = {};
+for (const il of b.iller) for (const n of il.noktalar) {
+  const k = n.don && n.don.en_kotu; if (!k) continue;
+  const ad = n.ilce || n.ad;
+  if (!ilce[ad] || k.en_dusuk_c < ilce[ad].don.en_kotu.en_dusuk_c) ilce[ad] = n;
+}
+const risk = Object.values(ilce).filter((n) => n.don.en_kotu.seviye !== 'dusuk').sort((x, y) => x.don.en_kotu.en_dusuk_c - y.don.en_kotu.en_dusuk_c);
+const kisa = risk.length ? 'Don riski: ' + risk.slice(0, 3).map((n) => (n.tur === 'koy' ? n.ilce : n.ad) + ' ' + c(n.don.en_kotu.en_dusuk_c) + ' °C').join(', ') + '.' : 'Önümüzdeki 5 gecede don beklenmiyor.';
+const esc = (t) => t.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+const anaYol = join(kok, 'index.html');
+const ana = readFileSync(anaYol, 'utf8');
+const anaYeni = ana.replace(/<!-- ayaz-ozet -->[\s\S]*?<!-- \/ayaz-ozet -->/, '<!-- ayaz-ozet -->' + esc(kisa) + '<!-- /ayaz-ozet -->');
+if (anaYeni !== ana) writeFileSync(anaYol, anaYeni);
+
 const smYol = join(kok, 'sitemap.xml');
 const sm = readFileSync(smYol, 'utf8').replace(
   /(<loc>https:\/\/www\.cukurovadefteri\.com\/ayaz\.html<\/loc><lastmod>)[^<]*/, '$1' + b.tarih);
