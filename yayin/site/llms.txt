@@ -15,6 +15,7 @@ Son güncelleme: 2026-12-15. Toplam 212 yazı. Yazıların tamamı https://www.c
 - [Dünyadan](https://www.cukurovadefteri.com/kategori/dunyadan.html): Amerika, Güney Amerika, Avrupa ve Çin'de tarım ve hayvancılıktaki yeni teknolojiler, planlar ve araştırmalar. Yedi günden eski haberler Arşiv'e geçer ama burada listelenmeye devam eder.
 - [Araştırma](https://www.cukurovadefteri.com/kategori/arastirma.html): Bir konuyu bölüm bölüm, kaynağıyla birlikte inceleyen dosyalar. Şu an yayımlanan dizi: Pestisit Dosyası. Dünyadaki programlar ve destekler, Türkiye'deki çalışmalar ve Çukurova'daki üreticinin uygulayabileceği örnekler.
 - [Akıllı Tarla](https://www.cukurovadefteri.com/kategori/teknoloji.html): Tarım ve hayvancılıkta iş gücünden tasarruf sağlayan, Türkiye'ye katma değer katan teknolojiler. Dron, sürü izleme ve sulama: dünyada ne işe yarıyor, Türkiye'de kural ne, Çukurova'da nerede tutulur.
+- [Ayaz: Don ve Kuraklık Bülteni](https://www.cukurovadefteri.com/ayaz.html): Adana, Mersin ve Hatay'da 32 nokta için günde iki kez güncellenen don ve kuraklık bülteni: önümüzdeki 5 gecenin en düşük sıcaklığı, nem, 7 günlük yağış ve son 30 günün su açığı (MET Norway, NASA POWER, FAO-56).
 
 ## Çiftçinin sık sorduğu
 

@@ -1,9 +1,7 @@
 /* Ayaz: Don ve Kuraklık Bülteni. /ayaz/gunluk.json dosyasını okur ve sayfayı çizer. Kütüphane kullanmaz. */
 (function () {
   "use strict";
-  var KOK = document.getElementById("ayaz");
-  if (!KOK) return;
-  var VERI = KOK.getAttribute("data-veri") || "/ayaz/gunluk.json";
+  var KOK = typeof document !== "undefined" ? document.getElementById("ayaz") : null;
   var AYLAR = ["Ocak", "Şubat", "Mart", "Nisan", "Mayıs", "Haziran", "Temmuz", "Ağustos", "Eylül", "Ekim", "Kasım", "Aralık"];
   var AY_K = ["Oca", "Şub", "Mar", "Nis", "May", "Haz", "Tem", "Ağu", "Eyl", "Eki", "Kas", "Ara"];
   var GUN = ["Pazar", "Pazartesi", "Salı", "Çarşamba", "Perşembe", "Cuma", "Cumartesi"];
@@ -44,7 +42,7 @@
     return '<section class="ayz-bas"><div class="kap"><div>' +
       '<p class="ayz-yol"><a href="/">Ana sayfa</a> · <a href="/kategori/hava-ve-iklim.html">Hava ve iklim</a> · Ayaz</p>' +
       '<span class="ayz-marka">' + AY_SVG + "Ayaz</span>" +
-      "<h1>Don ve Kuraklık Bülteni</h1>" +
+      "<h1>Don ve Kuraklık Bülteni <span class=\"ayz-h1-alt\">Adana, Mersin, Hatay</span></h1>" +
       '<p class="ayz-tarih"><b>' + e(uzunTarih(b.tarih)) + "</b> · " + oglen + " · " + e(saat) + " güncellemesi</p>" +
       '<p class="ayz-ozet">' + e(b.ozet.don) + "</p>" +
       '<p class="ayz-ozet">' + e(b.ozet.kuraklik) + "</p>" +
@@ -183,14 +181,29 @@
     uygula();
   }
 
+  function ciz(b) { return eskiUyari(b) + bas(b) + donTablosu(b) + kuraklik(b) + anahtar(b); }
+
+  /* Bülten 36 saatten eskiyse okuru uyar (sunucu ya da aktarım durmuş olabilir). */
+  function eskiUyari(b) {
+    if (typeof Date === "undefined" || !b.uretildi) return "";
+    var yas = (Date.now() - Date.parse(b.uretildi)) / 36e5;
+    if (!(yas > 36)) return "";
+    return '<div class="ayz-eski" role="status"><div class="kap">Bu bülten ' + e(uzunTarih(b.tarih)) +
+      " tarihlidir; güncel bülten henüz gelmedi. Tahminler eskimiş olabilir.</div></div>";
+  }
+
+  if (typeof module !== "undefined" && module.exports) { module.exports = { ciz: ciz }; return; }
+  if (!KOK) return;
+  var VERI = KOK.getAttribute("data-veri") || "/ayaz/gunluk.json";
   fetch(VERI, { cache: "no-cache" }).then(function (r) {
     if (!r.ok) throw new Error(r.status);
     return r.json();
   }).then(function (b) {
-    KOK.innerHTML = bas(b) + donTablosu(b) + kuraklik(b) + anahtar(b);
+    KOK.innerHTML = ciz(b);
     KOK.setAttribute("aria-busy", "false");
     baglan();
   }).catch(function () {
-    KOK.innerHTML = '<div class="kap ayz-yukleniyor">Bülten şu an yüklenemedi. Biraz sonra yeniden deneyin.</div>';
+    /* Önceden işlenmiş bülten sayfada kalır; yalnız süzgeçler çalışmaz. */
+    if (!KOK.querySelector(".ayz-tablo")) KOK.innerHTML = '<div class="kap ayz-yukleniyor">Bülten şu an yüklenemedi. Biraz sonra yeniden deneyin.</div>';
   });
 })();

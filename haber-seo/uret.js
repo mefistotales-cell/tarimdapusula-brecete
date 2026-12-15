@@ -1062,7 +1062,7 @@
   }
 
   function siteHaritasi(hepsi, bo) {
-    var adresler = [SITE + '/', SITE + BORSA_YOLU, SITE + HAKKIMIZDA_YOLU, SITE + '/arsiv.html', SITE + '/tarimda-pusula.html', SITE + '/blog/tarimsal-yazilim-pilot-saha-testleri.html'];
+    var adresler = [SITE + '/', SITE + BORSA_YOLU, SITE + HAKKIMIZDA_YOLU, SITE + '/ayaz.html', SITE + '/arsiv.html', SITE + '/tarimda-pusula.html', SITE + '/blog/tarimsal-yazilim-pilot-saha-testleri.html'];
     Object.keys(KATAD).forEach(function (id) { adresler.push(SITE + katYolu(id)); });
     KONULAR.forEach(function (k) { adresler.push(SITE + konuYolu(k.id)); });
     ARACLAR.forEach(function (a) { adresler.push(SITE + aracYolu(a.id)); });
@@ -1128,7 +1128,8 @@
       '> Tarımdaki sorunları ve hayata geçmesi gereken konuları kaynağıyla yazan bağımsız tarım yayını. Tarsus, Mersin merkezli; Çukurova ve Türkiye çiftçisinin destek, mevzuat, maliyet, vergi, B-Reçete, iklim ve teknoloji gündemini izler. Her haberin sonunda kaynak listesi vardır.', '',
       'Son güncelleme: ' + guncelleme + '. Toplam ' + hepsi.length + ' yazı. Yazıların tamamı ' + SITE + '/yazi/<kimlik>.html adreslerinde, düz HTML olarak durur.', '',
       '## Bölümler', '',
-      Object.keys(KATAD).map(function (id) { return '- [' + KATAD[id] + '](' + SITE + katYolu(id) + '): ' + KATOZET[id]; }).join('\n'), '',
+      Object.keys(KATAD).map(function (id) { return '- [' + KATAD[id] + '](' + SITE + katYolu(id) + '): ' + KATOZET[id]; }).join('\n'),
+      '- [Ayaz: Don ve Kuraklık Bülteni](' + SITE + '/ayaz.html): Adana, Mersin ve Hatay\'da 32 nokta için günde iki kez güncellenen don ve kuraklık bülteni: önümüzdeki 5 gecenin en düşük sıcaklığı, nem, 7 günlük yağış ve son 30 günün su açığı (MET Norway, NASA POWER, FAO-56).', '',
       '## Çiftçinin sık sorduğu', '',
       REHBERLER.map(function (r) { var y = hepsi.filter(function (x) { return x.id === r.id; })[0]; return y ? '- [' + r.soru + '](' + SITE + yaziYolu(y) + '): ' + kisaAciklama(y.ozet, 200) : ''; }).filter(Boolean).join('\n'), '',
       '## Araştırma dizileri', '',
