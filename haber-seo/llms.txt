@@ -6,7 +6,7 @@ Son güncelleme: 2026-11-29. Toplam 103 yazı. Yazıların tamamı https://www.c
 
 ## Bölümler
 
-- [Sorunlar](https://www.cukurovadefteri.com/kategori/sorunlar.html): Tarlada, piyasada ve kurum kapısında yaşanan somut sorunlar.
+- [Eleştirel Çalışmalar](https://www.cukurovadefteri.com/kategori/sorunlar.html): Tarlada, piyasada ve kurum kapısında yaşanan somut sorunlar.
 - [Yapılması Gerekenler](https://www.cukurovadefteri.com/kategori/yapilmasi-gerekenler.html): Mevzuatta yazan, sahada tutulmayan veya tutulması gereken işler.
 - [Destekler ve Mevzuat](https://www.cukurovadefteri.com/kategori/destekler-ve-mevzuat.html): Resmî kararlar, destek tutarları ve kayıt şartları.
 - [Muhasebe ve Vergi](https://www.cukurovadefteri.com/kategori/muhasebe-ve-vergi.html): Makbuz, kesinti, Katma Değer Vergisi ve defter işleri. Eğitim yazısıdır; mali müşavirlik değildir.

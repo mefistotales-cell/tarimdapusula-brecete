@@ -2,11 +2,11 @@
 
 > Tarımdaki sorunları ve hayata geçmesi gereken konuları kaynağıyla yazan bağımsız tarım yayını. Tarsus, Mersin merkezli; Çukurova ve Türkiye çiftçisinin destek, mevzuat, maliyet, vergi, B-Reçete, iklim ve teknoloji gündemini izler. Her haberin sonunda kaynak listesi vardır.
 
-Son güncelleme: 2026-12-15. Toplam 212 yazı. Yazıların tamamı https://www.cukurovadefteri.com/yazi/<kimlik>.html adreslerinde, düz HTML olarak durur.
+Son güncelleme: 2026-12-16. Toplam 213 yazı. Yazıların tamamı https://www.cukurovadefteri.com/yazi/<kimlik>.html adreslerinde, düz HTML olarak durur.
 
 ## Bölümler
 
-- [Sorunlar](https://www.cukurovadefteri.com/kategori/sorunlar.html): Tarlada, piyasada ve kurum kapısında yaşanan somut sorunlar.
+- [Eleştirel Çalışmalar](https://www.cukurovadefteri.com/kategori/sorunlar.html): Tarlada, piyasada ve kurum kapısında yaşanan somut sorunlar.
 - [Yapılması Gerekenler](https://www.cukurovadefteri.com/kategori/yapilmasi-gerekenler.html): Mevzuatta yazan, sahada tutulmayan veya tutulması gereken işler.
 - [Destekler ve Mevzuat](https://www.cukurovadefteri.com/kategori/destekler-ve-mevzuat.html): Resmî kararlar, destek tutarları ve kayıt şartları.
 - [Muhasebe ve Vergi](https://www.cukurovadefteri.com/kategori/muhasebe-ve-vergi.html): Makbuz, kesinti, Katma Değer Vergisi ve defter işleri. Eğitim yazısıdır; mali müşavirlik değildir.
@@ -44,6 +44,7 @@ Son güncelleme: 2026-12-15. Toplam 212 yazı. Yazıların tamamı https://www.c
 
 ## Son yazılar
 
+- [Ziraat Odaları ve Ticaret Borsaları: Üreticinin Yanında Olmak Yeterli mi?](https://www.cukurovadefteri.com/yazi/2026-12-16-kose-ziraat-odalari-ticaret-borsalari.html): Ziraat odaları sorunları yalnızca iletiyor mu, çözümü de takip ediyor mu? Ticaret borsalarında ise fiyat listesi var, doğru düzgün veri akışı yok.
 - [ABD savunma ajansı DARPA bitkiyi sensöre çeviriyor: Belirti çıkmadan hastalığı ve stresi yakalama fikri Çukurova’da nasıl kullanılabilir?](https://www.cukurovadefteri.com/yazi/2026-12-15-akilli-tarla-darpa-bitki-sensor-erken-uyari.html): DARPA’nın tarım programları, bitkideki hastalık ve stresi belirti çıkmadan yakalamayı hedefliyor. Aynı fikir narenciyede don, buğdayda pas için uyarlanabilir.
 - [Yumaklı TBMM Genel Kurulu’nda: Düşük primli temel tarım sigortasına 2027’de 16 ürün eklenecek, 2025 don ve kuraklığı için 49 milyar lira ödendi](https://www.cukurovadefteri.com/yazi/2026-12-15-yumakli-tbmm-genel-kurul-butce-tarsim-16-urun.html): Bakan Yumaklı’ya göre düşük primli temel tarım sigortasına 2027’de 16 ürün eklenecek; 2025’teki don ve kuraklık için 49 milyar lira ödendi.
 - [Çiftçinin makası her yerde açılıyor: Türkiye, ABD, AB, İngiltere, Brezilya ve Arjantin’de maliyet ile ürün fiyatı arasındaki fark](https://www.cukurovadefteri.com/yazi/2026-12-15-ciftcinin-makasi-alti-ulke-maliyet-fiyat.html): Türkiye’de tarım girdi fiyatları bir yılda yüzde 32,36, ürün fiyatları yüzde 12,93 arttı. ABD’de maliyet rekorda; AB, İngiltere ve Brezilya’da gübre zorluyor.
@@ -68,7 +69,6 @@ Son güncelleme: 2026-12-15. Toplam 212 yazı. Yazıların tamamı https://www.c
 - [Ağaç gövdesi öğlen daralıyor: narenciyede sulama alarmı olabilir mi?](https://www.cukurovadefteri.com/yazi/2026-12-12-akilli-tarla-narenciye-dendrometre.html): Dendrometre narenciyede su stresini nasıl izler? Gövde çapı, toprak nemi ve hava verilerini birleştiren 12 ağaçlık Çukurova pilotunu inceleyin.
 - [MGM’den 11 Aralık için kuvvetli kar uyarısı](https://www.cukurovadefteri.com/yazi/2026-12-11-mgm-kuvvetli-kar-uyarisi.html): Meteoroloji Genel Müdürlüğü, 10 Aralık tarihli iki uyarıda batı ve doğudaki bazı illerde 10–20 cm, yer yer 20 cm ve üzeri kar beklediğini açıkladı.
 - [Tohum çeşitlerinde kayıt uzatma için son gün 31 Aralık](https://www.cukurovadefteri.com/yazi/2026-12-11-turktohum-kayit-uzatma.html): Tohumluk Tescil ve Sertifikasyon Merkez Müdürlüğü, yıl sonunda kayıt süresi dolacak çeşitler için başvuruların 31 Aralık 2026 saat 23.59’a kadar TÜRKTOHUM üzerinden yapılacağını duyurdu.
-- [Ordu’da koyun kırkım makinesi hibe sonuçları açıklandı](https://www.cukurovadefteri.com/yazi/2026-12-11-ordu-koyun-kirkim-hibesi.html): Ordu İl Tarım ve Orman Müdürlüğü 9 Aralık’ta, yüzde 70 hibeli şaftlı kırkım makinesi desteğinin başvuru sonuçlarını yayımladı.
 
 ## Konu sayfaları
 
