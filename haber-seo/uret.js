@@ -462,7 +462,8 @@
     var pin = function (y) { return y.manset && y.manset >= bugun ? 1 : 0; };
     mansetAdaylari = mansetAdaylari.map(function (y, i) { return [y, i]; }).sort(function (a, b) { return pin(b[0]) - pin(a[0]) || a[1] - b[1]; }).map(function (x) { return x[0]; });
     var bas = mansetAdaylari[0];
-    var kalan = haber.filter(function (y) { return y.sonYazilar; }).concat(mansetAdaylari.slice(3));
+    /* Akış en yeni yazıyla başlar (Son dakika). */
+    var kalan = sirala(haber.filter(function (y) { return y.sonYazilar; }).concat(mansetAdaylari.slice(3)));
     var tazeDunya = dunya.filter(function (y) { return !arsivdeMi(y, bugun); });
     var arsivSayisi = arsivYazilari(hepsi, bugun).length;
 

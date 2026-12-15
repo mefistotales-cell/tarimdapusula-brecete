@@ -92,12 +92,20 @@
 .sorun .ses-cagri { font: 400 1.0625rem/1.55 var(--f-metin); color: var(--soluk); max-width: 52ch; margin: .5rem 0 0; }
 
 @media (max-width: 1000px) {
-  .bugun-izgara { grid-template-columns: 1fr 1fr; }
+  .bugun-izgara { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .bugun-kart.ayaz { grid-column: 1 / -1; }
   .uc-bolum > .kap { grid-template-columns: 1fr; }
   .piyasa-kartlar { grid-template-columns: 1fr; }
 }
-@media (max-width: 520px) {
-  .bugun-izgara { grid-template-columns: 1fr; }
+/* Telefonda: Ayaz kartı tam genişlik, Borsa / Hal / Hesapla yan yana küçük kısayollar. */
+@media (max-width: 640px) {
+  .bugun { padding-block: 1rem .25rem; }
+  .bugun-izgara { gap: 8px; }
   .bugun-kart { min-height: 0; }
+  .bugun-kart:not(.ayaz) { padding: 10px 10px 12px; gap: 4px; border-radius: 8px; }
+  .bugun-kart:not(.ayaz) strong { font: 700 .875rem/1.25 var(--f-arayuz); }
+  .bugun-kart:not(.ayaz) span.alt, .bugun-kart:not(.ayaz) .git { display: none; }
+  .bugun-kart:not(.ayaz) .bugun-etiket { font-size: .625rem; }
+  .bugun-kart.ayaz { padding: 14px 16px; }
+  .bugun-kart.ayaz span.alt { font-size: .9375rem; }
 }

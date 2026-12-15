@@ -105,7 +105,7 @@
     /* Sık sorulanlar ve kalıcı rehberlerde zaten duran yazılar akışta ikinci kez görünmesin. */
     var sabit = {};
     [].slice.call(document.querySelectorAll('#sik-sorulanlar a[href^="/yazi/"], #kalici-rehberler a[href^="/yazi/"]')).forEach(function (a) { sabit[a.getAttribute('href')] = 1; });
-    var kalan = secilenler.concat(mansetAdaylari.slice(3)).filter(function (y) { return !sabit[link(y)]; });
+    var kalan = sirala(secilenler.concat(mansetAdaylari.slice(3))).filter(function (y) { return !sabit[link(y)]; });
     var etiketler = ['Tümü'];
     kalan.forEach(function (y) { if (y.etiket && etiketler.indexOf(y.etiket) < 0) etiketler.push(y.etiket); });
     var secili = 'Tümü';
