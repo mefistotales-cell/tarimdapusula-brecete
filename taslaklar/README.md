@@ -37,3 +37,11 @@ Durum: **taslak**. Ayşegül incelemesi ve Zeynep’in son kontrolü bekleniyor.
 - [Reels kurgusu](./22-sutte-plakali-on-sogutma-reels.md) · [Altyazı](./22-sutte-plakali-on-sogutma-reels.srt) · [Kapak](./22-sutte-plakali-on-sogutma-reels-kapak.webp) · [Sessiz MP4 önizleme](./22-sutte-plakali-on-sogutma-reels-onizleme.mp4)
 
 Durum: **taslak**. Türkçe ses kaydı, Ayşegül incelemesi ve Zeynep son kontrolü bekleniyor.
+
+### 23 — Damla sulamada basınç ve debi (15 Aralık 2026)
+
+- [Site yazısı (516 kelime)](./23-damla-sulamada-basinc-ve-debi.md) · [JSON](./23-damla-sulamada-basinc-ve-debi.json)
+- [Araştırma ve saha pilotu](./23-damla-sulamada-basinc-ve-debi-arastirma-notu.md)
+- [Reels kurgusu](./23-damla-sulamada-basinc-ve-debi-reels.md) · [Altyazı](./23-damla-sulamada-basinc-ve-debi-reels.srt) · [Kapak](./23-damla-sulamada-basinc-ve-debi-reels-kapak.webp) · [Sessiz önizleme](./23-damla-sulamada-basinc-ve-debi-reels-onizleme.mp4)
+
+Durum: **taslak**. Türkçe ses, Ayşegül incelemesi ve Zeynep son kontrolü bekleniyor.

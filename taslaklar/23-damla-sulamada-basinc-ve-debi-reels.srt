@@ -1,0 +1,28 @@
+1
+00:00:00,000 --> 00:00:02,000
+Hat sonu neden kuru?
+
+2
+00:00:02,000 --> 00:00:08,000
+İki şeyi birlikte ölç.
+Basınç ve damlatıcı debisi.
+
+3
+00:00:08,000 --> 00:00:14,000
+İkisi de düşüyorsa
+hattı ve beslemeyi incele.
+
+4
+00:00:14,000 --> 00:00:21,000
+Basınç benzer, debi düşükse
+damlatıcıyı kontrol et.
+
+5
+00:00:21,000 --> 00:00:28,000
+Her kaptaki suyu
+aynı sürede topla.
+
+6
+00:00:28,000 --> 00:00:35,000
+Bakım sonrası aynı yerlerde
+yeniden ölç.
