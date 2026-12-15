@@ -2,7 +2,7 @@
 
 > Tarımdaki sorunları ve hayata geçmesi gereken konuları kaynağıyla yazan bağımsız tarım yayını. Tarsus, Mersin merkezli; Çukurova ve Türkiye çiftçisinin destek, mevzuat, maliyet, vergi, B-Reçete, iklim ve teknoloji gündemini izler. Her haberin sonunda kaynak listesi vardır.
 
-Son güncelleme: 2026-12-15. Toplam 207 yazı. Yazıların tamamı https://www.cukurovadefteri.com/yazi/<kimlik>.html adreslerinde, düz HTML olarak durur.
+Son güncelleme: 2026-12-15. Toplam 209 yazı. Yazıların tamamı https://www.cukurovadefteri.com/yazi/<kimlik>.html adreslerinde, düz HTML olarak durur.
 
 ## Bölümler
 
@@ -43,6 +43,8 @@ Son güncelleme: 2026-12-15. Toplam 207 yazı. Yazıların tamamı https://www.c
 
 ## Son yazılar
 
+- [Thiophanate methyl, indoxacarb ve phosmet içeren ilaçların imalatı 18 Aralık’ta bitiyor: Kullanım için son tarih 31 Aralık 2027](https://www.cukurovadefteri.com/yazi/2026-12-15-thiophanate-indoxacarb-phosmet-imalat-18-aralik.html): Thiophanate methyl, indoxacarb ve phosmet içeren bitki koruma ürünlerinin imalatı 18 Aralık’ta bitiyor. Eldeki ürünler 31 Aralık 2027’ye kadar kullanılabilecek.
+- [TÜSEDAD: Çiğ sütün litre maliyeti kasımda 30,70 liraya çıktı, tavsiye fiyatı 24,30 lirada kaldı](https://www.cukurovadefteri.com/yazi/2026-12-15-tusedad-kasim-cig-sut-maliyeti-30-70.html): TÜSEDAD’a göre bir litre çiğ sütün üretim maliyeti kasımda 30,70 liraya yükseldi. Ulusal Süt Konseyi’nin 24,30 liralık tavsiye fiyatıyla arasındaki fark 6,40 lira.
 - [Hal hakem heyeti sınırı 2027’de 1.422.886,56 lira: Bu tutarın altındaki sebze meyve uyuşmazlıklarında başvuru zorunlu](https://www.cukurovadefteri.com/yazi/2026-12-15-hal-hakem-heyeti-parasal-sinir-2027.html): Resmî Gazete’de 15 Aralık’ta yayımlanan tebliğle hal uyuşmazlıklarında zorunlu hakem heyeti sınırı yüzde 27,83 artırıldı ve 2027 için 1.422.886,56 lira oldu.
 - [ABD Senatosu tarım yasasında ilk engeli 83’e 6 oyla aştı: Nihai oylama bu hafta bekleniyor](https://www.cukurovadefteri.com/yazi/2026-12-15-abd-senatosu-tarim-yasasi-83-6.html): ABD Senatosu 14 Aralık’ta beş yıllık tarım yasasının görüşülmesine geçilmesi için gereken oylamayı 83’e karşı 6 oyla kabul etti. Yasanın son oylaması bekleniyor.
 - [Muş’taki 13 bin tonluk buğday açığı ne gösteriyor? Lisanslı depoda ürünü olan üreticinin güvencesi ve sistemin zayıf noktası](https://www.cukurovadefteri.com/yazi/2026-12-14-lisansli-depo-bugday-acigi-uretici-guvencesi.html): Muş’taki lisanslı depoda TMO’ya ait 13.100 ton buğday aylarca ölçüme yakalanmadı. Sistem 15,4 milyon tona büyüdü; üreticinin yasal güvencesi ve denetimin açığı ne?
@@ -66,8 +68,6 @@ Son güncelleme: 2026-12-15. Toplam 207 yazı. Yazıların tamamı https://www.c
 - [USDA dünya buğday stok tahminini yükseltti](https://www.cukurovadefteri.com/yazi/2026-12-11-usda-bugday-misir-aralik.html): USDA, 10 Aralık raporunda 2026/27 dünya buğday sezon sonu stok tahminini 2,1 milyon ton artırarak 282,9 milyon tona çıkardı.
 - [USDA 2027 ABD kanatlı üretim tahminini düşürdü](https://www.cukurovadefteri.com/yazi/2026-12-11-usda-et-kanatli-2027.html): USDA’nın 10 Aralık raporunda ABD’nin 2027 piliç ve hindi üretim tahminleri düşürüldü. Sığır eti ve yumurta üretimi tahminleri ise yükseltildi.
 - [NOAA: ABD’de sonbahar 132 yıllık serinin en sıcağı](https://www.cukurovadefteri.com/yazi/2026-12-11-noaa-abd-sonbahar-iklim.html): NOAA’ya göre bitişik 48 ABD eyaletinde Eylül–Kasım 2026 ortalama sıcaklığı, 132 yıllık gözlem serisinde sonbahar rekoru kırdı.
-- [Adana ve Mersin'de 8-11 Aralık zirai don uyarısı: sıcaklık mevsim normallerinin 10 derece altına inebilir, en büyük risk seralarda](https://www.cukurovadefteri.com/yazi/2026-12-08-adana-mersin-zirai-don-uyarisi-8-11-aralik.html): Adana ve Mersin il tarım ve orman müdürlükleri, 8 Aralık'tan itibaren sıcaklıkların mevsim normallerinin 6 ila 10 derece altına inmesi beklendiği için üreticileri zirai don ve buzlanmaya karşı uyardı.
-- [Rusya'ya narenciye taşıyan gemi Karadeniz'de vuruldu: ihracatçılara göre Samsun'daki yüklemeler durdu, 26 bin ton ürün sevkiyat bekliyor](https://www.cukurovadefteri.com/yazi/2026-12-08-rusya-narenciye-sevkiyati-gemi-saldirisi-samsun.html): Türkiye'den Rusya'ya mandalina ve portakal taşıyan Lider İlyas gemisi 6 Aralık'ta Tuapse açıklarında insansız hava aracı saldırısına uğradı, 15 mürettebat yara almadan kurtuldu.
 
 ## Konu sayfaları
 

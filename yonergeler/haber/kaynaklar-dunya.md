@@ -72,3 +72,11 @@ Xinhua ve China Daily devlet yayın organıdır; plan ve hedef rakamları mümk�
 | Birleşmiş Milletler Gıda ve Tarım Örgütü (FAO) haber odası | https://www.fao.org/newsroom/en | Küresel tarım ve gıda |
 
 Türkiye'ye yansıyan hayvan veya bitki sağlığı gelişmelerinde Türkçe resmi arka plan için Sağlık Bakanlığı Seyahat Sağlığı sayfası (https://seyahatsagligi.saglik.gov.tr) kullanılabilir; asıl olay kaynağının yerini tutmaz.
+
+## Editörün öncelikli tarama listesi (15 Aralık 2026)
+
+- Uluslararası kurum: FAO, FAOSTAT, FAO AGRIS, Dünya Bankası, WOAH, EPPO, CGIAR, CIMMYT, ILRI
+- Ülke kurumları ve araştırma: USDA, Wageningen University & Research, INRAE, Embrapa, Teagasc, AHDB, GRDC, CORDIS (AB projeleri)
+- Basın ve meslek: Farm Progress, Husfarm, ASABE, AgGateway
+- Bilimsel künye: OpenAlex, Crossref
+- Reddit yalnızca konu ve soru keşfi içindir; tek başına haber kaynağı sayılmaz, iddia başka bir kaynakla doğrulanmadan yazılmaz.

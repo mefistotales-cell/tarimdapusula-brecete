@@ -61,3 +61,13 @@ Anadolu Ajansı (https://www.aa.com.tr) ikinci kaynak olabilir; resmi tutar ve t
 ## Yerel basın (ikinci kaynak veya bağlam; tek başına yetmez)
 
 Yerel tarama için bakılan yayınlar arasında Küçüksaat, Adana 24, Adana Toros Gazetesi, Mersin Haber, İş'te Mersin, Güney Gazetesi, Mersin Portal, Hatay Ekspres ve Habere Güven vardır. Ajans metninin (DHA, İHA) birçok sitedeki kopyası ikinci bağımsız kaynak sayılmaz.
+
+## Editörün öncelikli tarama listesi (15 Aralık 2026)
+
+Her haber turunda bu kaynaklar sırayla taranır. Robots.txt ile kapalı ya da bu ortamdan açılmayan resmî sitelerde (ör. tarimorman.gov.tr) duyuru, aynı metni aktaran iki bağımsız haberle doğrulanır.
+
+- Resmî: Tarım ve Orman Bakanlığı, TAGEM, TEPGE, TÜİK, TMO, TARSİM, TKDK, KAP, Resmî Gazete, DSİ, MGM, TCMB, 81 il tarım ve orman müdürlüğü, belediyeler (hal listeleri)
+- Borsa ve kurum: TÜRİB, ticaret borsaları, TZOB, Ulusal Süt Konseyi
+- Meslek örgütü: TÜSEDAD (Tüm Süt, Et ve Damızlık Sığır Yetiştiricileri Derneği), TZYMB (Türkiye Ziraat Yüksek Mühendisleri Birliği). Örgüt açıklaması kaynağıyla birlikte aktarılır; resmî veri yerine geçmez.
+- Tarım basını: Tarım Dünyası, Tarımdan Haber, TarımTürk. Tek başına yetmez; ikinci bağımsız kaynak ya da resmî metin gerekir.
+- Bilimsel: DergiPark (hakemli Türkçe dergiler)
