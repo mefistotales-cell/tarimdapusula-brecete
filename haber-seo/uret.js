@@ -1040,9 +1040,12 @@
   function noindexSok(html) { return html.replace(new RegExp('<!-- ' + ISARET_NOINDEX + ' -->[\\s\\S]*?<!-- /' + ISARET_NOINDEX + ' -->\\n?', 'g'), ''); }
   function noindexEkle(html) { return tekDegistir(noindexSok(html), '</head>', '<!-- ' + ISARET_NOINDEX + ' -->\n<meta name="robots" content="noindex, follow">\n<!-- /' + ISARET_NOINDEX + ' -->\n</head>', '</head>'); }
 
+  /* Üst fiyat bandını güncel veriden dolduran ve akıtan betik (yayin/site/haber/fiyat-bant.js). */
+  var FIYAT_BANT_SURUM = '1';
   function htmlBetikleri(html, surum) {
     html = noindexSok(html);
     html = html.replace(/<script src="\/haber\/statik\.js[^"]*" defer><\/script>\n?/g, '');
+    html = html.replace(/<script src="\/haber\/fiyat-bant\.js[^"]*" defer><\/script>\n?/g, '');
     html = html.replace(/(<script src="\/haber\/(?:anasayfa|arsiv|kategori|yazi)\.js)\?v=[^"]*(" defer><\/script>)/g, '$1?v=' + surum + '$2');
     /* Menü ve alt bilgideki kategori bağlantıları sabit adrese. */
     html = html.replace(/\/kategori\.html\?id=([a-z0-9-]+)/g, function (tam, id) { return KATAD[id] ? katYolu(id) : tam; });
@@ -1058,7 +1061,8 @@
     if (html.indexOf('href="' + HAKKIMIZDA_YOLU + '"') < 0) html = html.replace('<li><a href="/kvkk.html">KVKK</a></li>', '<li><a href="' + HAKKIMIZDA_YOLU + '">Hakkımızda</a></li>\n        <li><a href="/kvkk.html">KVKK</a></li>');
     var ilk = html.search(/<script src="\/haber\/(?:arsiv-kural|reklam|anasayfa|arsiv|kategori|yazi)\.js/);
     if (ilk < 0) throw new Error('Sayfa betiği bulunamadı');
-    return html.slice(0, ilk) + '<script src="/haber/statik.js?v=' + surum + '" defer></script>\n' + html.slice(ilk);
+    var bant = html.indexOf('id="piyasa-bant"') >= 0 ? '<script src="/haber/fiyat-bant.js?v=' + FIYAT_BANT_SURUM + '" defer></script>\n' : '';
+    return html.slice(0, ilk) + '<script src="/haber/statik.js?v=' + surum + '" defer></script>\n' + bant + html.slice(ilk);
   }
 
   function siteHaritasi(hepsi, bo) {
