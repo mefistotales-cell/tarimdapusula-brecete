@@ -2,15 +2,15 @@
  "ad": "Ayaz: Don ve Kuraklık Bülteni",
  "surum": 1,
  "tarih": "2026-12-16",
- "uretildi": "2026-12-16T00:23:21+03:00",
+ "uretildi": "2026-12-16T00:58:47+03:00",
  "ozet": {
-  "don": "Don riski olan yerler: Gülnar −1,3 °C (16 Aralık Çarşamba gecesi), Tarsus −0,1 °C (17 Aralık Perşembe gecesi), Mut −0,1 °C (17 Aralık Perşembe gecesi), İmamoğlu 0,2 °C (18 Aralık Cuma gecesi), Antakya 0,2 °C (17 Aralık Perşembe gecesi).",
+  "don": "Don riski olan yerler: Mut don ihtimali %85 (17 Aralık Perşembe gecesi), İmamoğlu don ihtimali %57 (18 Aralık Cuma gecesi), Ceyhan don ihtimali %53 (18 Aralık Cuma gecesi), Tarsus (Sağlıklı) don ihtimali %52 (17 Aralık Perşembe gecesi), Kozan don ihtimali %48 (18 Aralık Cuma gecesi).",
   "kuraklik": "Son 30 günün su açığı bütün noktalarda 2001–2025 aynı dönemin olağan aralığında."
  },
  "iller": [
   {
    "il": "Adana",
-   "don_seviye": "orta",
+   "don_seviye": "yuksek",
    "kuraklik_seviye": "dusuk",
    "noktalar": [
     {
@@ -33,7 +33,22 @@
         "ciy_noktasi_c": 7.8,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
-        "seviye": "dusuk"
+        "seviye": "dusuk",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 0,
+         "ayaz_olasilik_yuzde": 0,
+         "p10_c": 5.9,
+         "p50_c": 9.1,
+         "p90_c": 12.2,
+         "seviye": "dusuk",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": "LTAF"
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-16",
@@ -45,7 +60,22 @@
         "ciy_noktasi_c": -3.9,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
-        "seviye": "dusuk"
+        "seviye": "dusuk",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 6,
+         "ayaz_olasilik_yuzde": 21,
+         "p10_c": 0.7,
+         "p50_c": 4.3,
+         "p90_c": 8.2,
+         "seviye": "dusuk",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": "LTAF"
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-17",
@@ -57,7 +87,22 @@
         "ciy_noktasi_c": -0.9,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
-        "seviye": "dusuk"
+        "seviye": "orta",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 16,
+         "ayaz_olasilik_yuzde": 41,
+         "p10_c": -0.7,
+         "p50_c": 2.6,
+         "p90_c": 6.1,
+         "seviye": "orta",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": "LTAF"
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-18",
@@ -69,7 +114,22 @@
         "ciy_noktasi_c": 0.5,
         "acik_sakin": true,
         "cozunurluk_saat": 6.0,
-        "seviye": "dusuk"
+        "seviye": "orta",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 22,
+         "ayaz_olasilik_yuzde": 50,
+         "p10_c": -1.3,
+         "p50_c": 2.0,
+         "p90_c": 5.2,
+         "seviye": "orta",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": "LTAF"
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-19",
@@ -81,20 +141,50 @@
         "ciy_noktasi_c": 1.6,
         "acik_sakin": false,
         "cozunurluk_saat": 6.0,
-        "seviye": "dusuk"
+        "seviye": "dusuk",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 7,
+         "ayaz_olasilik_yuzde": 21,
+         "p10_c": 0.6,
+         "p50_c": 4.2,
+         "p90_c": 7.5,
+         "seviye": "dusuk",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": "LTAF"
+        },
+        "seviye_kaynagi": "ens_kalibre"
        }
       ],
       "en_kotu": {
-       "gece": "2026-12-17",
-       "en_dusuk_c": 2.6,
-       "saat": "08:00",
-       "bulut_yuzde": 0.8,
-       "ruzgar_ms": 2.6,
-       "nem_yuzde": 77.5,
-       "ciy_noktasi_c": -0.9,
-       "acik_sakin": false,
-       "cozunurluk_saat": 1.0,
-       "seviye": "dusuk"
+       "gece": "2026-12-18",
+       "en_dusuk_c": 3.7,
+       "saat": "03:00",
+       "bulut_yuzde": 14.1,
+       "ruzgar_ms": 2.0,
+       "nem_yuzde": 79.7,
+       "ciy_noktasi_c": 0.5,
+       "acik_sakin": true,
+       "cozunurluk_saat": 6.0,
+       "seviye": "orta",
+       "seviye_met": "dusuk",
+       "ens": {
+        "don_olasilik_yuzde": 22,
+        "ayaz_olasilik_yuzde": 50,
+        "p10_c": -1.3,
+        "p50_c": 2.0,
+        "p90_c": 5.2,
+        "seviye": "orta",
+        "yontem": "duzeltmesiz",
+        "sapma_c": null,
+        "kosu": "2026-12-15T12Z",
+        "uye_sayisi": 50,
+        "istasyon": "LTAF"
+       },
+       "seviye_kaynagi": "ens_kalibre"
       }
      },
      "yagis_7g_mm": 4.0,
@@ -180,7 +270,22 @@
         "ciy_noktasi_c": 6.7,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
-        "seviye": "dusuk"
+        "seviye": "dusuk",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 0,
+         "ayaz_olasilik_yuzde": 2,
+         "p10_c": 4.5,
+         "p50_c": 8.4,
+         "p90_c": 11.8,
+         "seviye": "dusuk",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-16",
@@ -192,7 +297,22 @@
         "ciy_noktasi_c": -8.7,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
-        "seviye": "dusuk"
+        "seviye": "dusuk",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 1,
+         "ayaz_olasilik_yuzde": 7,
+         "p10_c": 2.6,
+         "p50_c": 6.1,
+         "p90_c": 9.7,
+         "seviye": "dusuk",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-17",
@@ -204,7 +324,22 @@
         "ciy_noktasi_c": -6.4,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
-        "seviye": "dusuk"
+        "seviye": "orta",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 30,
+         "ayaz_olasilik_yuzde": 43,
+         "p10_c": -4.1,
+         "p50_c": 3.0,
+         "p90_c": 8.3,
+         "seviye": "orta",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-18",
@@ -216,7 +351,22 @@
         "ciy_noktasi_c": -2.5,
         "acik_sakin": true,
         "cozunurluk_saat": 6.0,
-        "seviye": "orta"
+        "seviye": "yuksek",
+        "seviye_met": "orta",
+        "ens": {
+         "don_olasilik_yuzde": 53,
+         "ayaz_olasilik_yuzde": 81,
+         "p10_c": -3.3,
+         "p50_c": -0.2,
+         "p90_c": 2.9,
+         "seviye": "yuksek",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-19",
@@ -228,7 +378,22 @@
         "ciy_noktasi_c": -1.7,
         "acik_sakin": false,
         "cozunurluk_saat": 6.0,
-        "seviye": "dusuk"
+        "seviye": "orta",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 22,
+         "ayaz_olasilik_yuzde": 47,
+         "p10_c": -1.4,
+         "p50_c": 2.3,
+         "p90_c": 6.0,
+         "seviye": "orta",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        }
       ],
       "en_kotu": {
@@ -241,7 +406,22 @@
        "ciy_noktasi_c": -2.5,
        "acik_sakin": true,
        "cozunurluk_saat": 6.0,
-       "seviye": "orta"
+       "seviye": "yuksek",
+       "seviye_met": "orta",
+       "ens": {
+        "don_olasilik_yuzde": 53,
+        "ayaz_olasilik_yuzde": 81,
+        "p10_c": -3.3,
+        "p50_c": -0.2,
+        "p90_c": 2.9,
+        "seviye": "yuksek",
+        "yontem": "duzeltmesiz",
+        "sapma_c": null,
+        "kosu": "2026-12-15T12Z",
+        "uye_sayisi": 50,
+        "istasyon": null
+       },
+       "seviye_kaynagi": "ens_kalibre"
       }
      },
      "yagis_7g_mm": 0.0,
@@ -327,7 +507,22 @@
         "ciy_noktasi_c": 6.8,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
-        "seviye": "dusuk"
+        "seviye": "dusuk",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 1,
+         "ayaz_olasilik_yuzde": 5,
+         "p10_c": 3.0,
+         "p50_c": 6.5,
+         "p90_c": 9.7,
+         "seviye": "dusuk",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-16",
@@ -339,7 +534,22 @@
         "ciy_noktasi_c": -10.8,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
-        "seviye": "dusuk"
+        "seviye": "orta",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 17,
+         "ayaz_olasilik_yuzde": 40,
+         "p10_c": -0.9,
+         "p50_c": 2.7,
+         "p90_c": 6.2,
+         "seviye": "orta",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-17",
@@ -351,7 +561,22 @@
         "ciy_noktasi_c": -8.3,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
-        "seviye": "dusuk"
+        "seviye": "yuksek",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 47,
+         "ayaz_olasilik_yuzde": 75,
+         "p10_c": -3.1,
+         "p50_c": 0.2,
+         "p90_c": 3.7,
+         "seviye": "yuksek",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-18",
@@ -363,7 +588,22 @@
         "ciy_noktasi_c": -8.2,
         "acik_sakin": false,
         "cozunurluk_saat": 6.0,
-        "seviye": "orta"
+        "seviye": "yuksek",
+        "seviye_met": "orta",
+        "ens": {
+         "don_olasilik_yuzde": 40,
+         "ayaz_olasilik_yuzde": 65,
+         "p10_c": -3.1,
+         "p50_c": 0.8,
+         "p90_c": 4.6,
+         "seviye": "yuksek",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-19",
@@ -375,20 +615,50 @@
         "ciy_noktasi_c": -5.7,
         "acik_sakin": false,
         "cozunurluk_saat": 6.0,
-        "seviye": "dusuk"
+        "seviye": "dusuk",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 9,
+         "ayaz_olasilik_yuzde": 28,
+         "p10_c": 0.2,
+         "p50_c": 3.6,
+         "p90_c": 6.9,
+         "seviye": "dusuk",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        }
       ],
       "en_kotu": {
-       "gece": "2026-12-18",
-       "en_dusuk_c": 1.0,
-       "saat": "03:00",
-       "bulut_yuzde": 10.9,
-       "ruzgar_ms": 2.3,
-       "nem_yuzde": 50.4,
-       "ciy_noktasi_c": -8.2,
+       "gece": "2026-12-17",
+       "en_dusuk_c": 2.1,
+       "saat": "08:00",
+       "bulut_yuzde": 1.6,
+       "ruzgar_ms": 4.2,
+       "nem_yuzde": 46.0,
+       "ciy_noktasi_c": -8.3,
        "acik_sakin": false,
-       "cozunurluk_saat": 6.0,
-       "seviye": "orta"
+       "cozunurluk_saat": 1.0,
+       "seviye": "yuksek",
+       "seviye_met": "dusuk",
+       "ens": {
+        "don_olasilik_yuzde": 47,
+        "ayaz_olasilik_yuzde": 75,
+        "p10_c": -3.1,
+        "p50_c": 0.2,
+        "p90_c": 3.7,
+        "seviye": "yuksek",
+        "yontem": "duzeltmesiz",
+        "sapma_c": null,
+        "kosu": "2026-12-15T12Z",
+        "uye_sayisi": 50,
+        "istasyon": null
+       },
+       "seviye_kaynagi": "ens_kalibre"
       }
      },
      "yagis_7g_mm": 1.4,
@@ -474,7 +744,22 @@
         "ciy_noktasi_c": 8.6,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
-        "seviye": "dusuk"
+        "seviye": "dusuk",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 0,
+         "ayaz_olasilik_yuzde": 0,
+         "p10_c": 8.7,
+         "p50_c": 11.8,
+         "p90_c": 14.9,
+         "seviye": "dusuk",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-16",
@@ -486,7 +771,22 @@
         "ciy_noktasi_c": -4.8,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
-        "seviye": "dusuk"
+        "seviye": "dusuk",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 0,
+         "ayaz_olasilik_yuzde": 1,
+         "p10_c": 5.4,
+         "p50_c": 9.1,
+         "p90_c": 12.6,
+         "seviye": "dusuk",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-17",
@@ -498,7 +798,22 @@
         "ciy_noktasi_c": -1.5,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
-        "seviye": "dusuk"
+        "seviye": "dusuk",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 0,
+         "ayaz_olasilik_yuzde": 3,
+         "p10_c": 3.7,
+         "p50_c": 7.3,
+         "p90_c": 10.8,
+         "seviye": "dusuk",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-18",
@@ -510,7 +825,22 @@
         "ciy_noktasi_c": 2.6,
         "acik_sakin": false,
         "cozunurluk_saat": 6.0,
-        "seviye": "dusuk"
+        "seviye": "dusuk",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 0,
+         "ayaz_olasilik_yuzde": 2,
+         "p10_c": 3.9,
+         "p50_c": 7.4,
+         "p90_c": 11.2,
+         "seviye": "dusuk",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-19",
@@ -522,7 +852,22 @@
         "ciy_noktasi_c": -0.5,
         "acik_sakin": false,
         "cozunurluk_saat": 6.0,
-        "seviye": "dusuk"
+        "seviye": "dusuk",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 0,
+         "ayaz_olasilik_yuzde": 0,
+         "p10_c": 5.7,
+         "p50_c": 9.2,
+         "p90_c": 12.5,
+         "seviye": "dusuk",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        }
       ],
       "en_kotu": {
@@ -535,7 +880,22 @@
        "ciy_noktasi_c": -1.5,
        "acik_sakin": false,
        "cozunurluk_saat": 1.0,
-       "seviye": "dusuk"
+       "seviye": "dusuk",
+       "seviye_met": "dusuk",
+       "ens": {
+        "don_olasilik_yuzde": 0,
+        "ayaz_olasilik_yuzde": 3,
+        "p10_c": 3.7,
+        "p50_c": 7.3,
+        "p90_c": 10.8,
+        "seviye": "dusuk",
+        "yontem": "duzeltmesiz",
+        "sapma_c": null,
+        "kosu": "2026-12-15T12Z",
+        "uye_sayisi": 50,
+        "istasyon": null
+       },
+       "seviye_kaynagi": "ens_kalibre"
       }
      },
      "yagis_7g_mm": 1.0,
@@ -621,7 +981,22 @@
         "ciy_noktasi_c": 6.1,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
-        "seviye": "dusuk"
+        "seviye": "dusuk",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 1,
+         "ayaz_olasilik_yuzde": 4,
+         "p10_c": 3.3,
+         "p50_c": 7.2,
+         "p90_c": 10.6,
+         "seviye": "dusuk",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-16",
@@ -633,7 +1008,22 @@
         "ciy_noktasi_c": -8.9,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
-        "seviye": "dusuk"
+        "seviye": "dusuk",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 8,
+         "ayaz_olasilik_yuzde": 24,
+         "p10_c": 0.4,
+         "p50_c": 4.0,
+         "p90_c": 7.7,
+         "seviye": "dusuk",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-17",
@@ -645,7 +1035,22 @@
         "ciy_noktasi_c": -7.0,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
-        "seviye": "dusuk"
+        "seviye": "orta",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 28,
+         "ayaz_olasilik_yuzde": 49,
+         "p10_c": -2.3,
+         "p50_c": 2.1,
+         "p90_c": 6.4,
+         "seviye": "orta",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-18",
@@ -657,7 +1062,22 @@
         "ciy_noktasi_c": -6.3,
         "acik_sakin": false,
         "cozunurluk_saat": 6.0,
-        "seviye": "orta"
+        "seviye": "yuksek",
+        "seviye_met": "orta",
+        "ens": {
+         "don_olasilik_yuzde": 48,
+         "ayaz_olasilik_yuzde": 75,
+         "p10_c": -3.2,
+         "p50_c": 0.2,
+         "p90_c": 3.7,
+         "seviye": "yuksek",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-19",
@@ -669,7 +1089,22 @@
         "ciy_noktasi_c": -1.3,
         "acik_sakin": false,
         "cozunurluk_saat": 6.0,
-        "seviye": "dusuk"
+        "seviye": "orta",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 18,
+         "ayaz_olasilik_yuzde": 44,
+         "p10_c": -1.0,
+         "p50_c": 2.4,
+         "p90_c": 5.7,
+         "seviye": "orta",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        }
       ],
       "en_kotu": {
@@ -682,7 +1117,22 @@
        "ciy_noktasi_c": -6.3,
        "acik_sakin": false,
        "cozunurluk_saat": 6.0,
-       "seviye": "orta"
+       "seviye": "yuksek",
+       "seviye_met": "orta",
+       "ens": {
+        "don_olasilik_yuzde": 48,
+        "ayaz_olasilik_yuzde": 75,
+        "p10_c": -3.2,
+        "p50_c": 0.2,
+        "p90_c": 3.7,
+        "seviye": "yuksek",
+        "yontem": "duzeltmesiz",
+        "sapma_c": null,
+        "kosu": "2026-12-15T12Z",
+        "uye_sayisi": 50,
+        "istasyon": null
+       },
+       "seviye_kaynagi": "ens_kalibre"
       }
      },
      "yagis_7g_mm": 0.0,
@@ -768,7 +1218,22 @@
         "ciy_noktasi_c": 7.9,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
-        "seviye": "dusuk"
+        "seviye": "dusuk",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 0,
+         "ayaz_olasilik_yuzde": 0,
+         "p10_c": 7.6,
+         "p50_c": 10.7,
+         "p90_c": 13.8,
+         "seviye": "dusuk",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-16",
@@ -780,7 +1245,22 @@
         "ciy_noktasi_c": -8.8,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
-        "seviye": "dusuk"
+        "seviye": "dusuk",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 0,
+         "ayaz_olasilik_yuzde": 2,
+         "p10_c": 4.1,
+         "p50_c": 7.8,
+         "p90_c": 11.3,
+         "seviye": "dusuk",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-17",
@@ -792,7 +1272,22 @@
         "ciy_noktasi_c": -7.1,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
-        "seviye": "dusuk"
+        "seviye": "dusuk",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 6,
+         "ayaz_olasilik_yuzde": 15,
+         "p10_c": 1.0,
+         "p50_c": 6.3,
+         "p90_c": 10.8,
+         "seviye": "dusuk",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-18",
@@ -804,7 +1299,22 @@
         "ciy_noktasi_c": -1.7,
         "acik_sakin": false,
         "cozunurluk_saat": 6.0,
-        "seviye": "dusuk"
+        "seviye": "dusuk",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 3,
+         "ayaz_olasilik_yuzde": 13,
+         "p10_c": 1.6,
+         "p50_c": 5.1,
+         "p90_c": 8.4,
+         "seviye": "dusuk",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-19",
@@ -816,20 +1326,50 @@
         "ciy_noktasi_c": -2.4,
         "acik_sakin": false,
         "cozunurluk_saat": 6.0,
-        "seviye": "dusuk"
+        "seviye": "dusuk",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 0,
+         "ayaz_olasilik_yuzde": 2,
+         "p10_c": 3.9,
+         "p50_c": 7.3,
+         "p90_c": 10.7,
+         "seviye": "dusuk",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        }
       ],
       "en_kotu": {
-       "gece": "2026-12-18",
-       "en_dusuk_c": 3.4,
-       "saat": "03:00",
-       "bulut_yuzde": 1.6,
-       "ruzgar_ms": 2.2,
-       "nem_yuzde": 69.3,
-       "ciy_noktasi_c": -1.7,
+       "gece": "2026-12-17",
+       "en_dusuk_c": 4.8,
+       "saat": "08:00",
+       "bulut_yuzde": 0.0,
+       "ruzgar_ms": 5.9,
+       "nem_yuzde": 41.7,
+       "ciy_noktasi_c": -7.1,
        "acik_sakin": false,
-       "cozunurluk_saat": 6.0,
-       "seviye": "dusuk"
+       "cozunurluk_saat": 1.0,
+       "seviye": "dusuk",
+       "seviye_met": "dusuk",
+       "ens": {
+        "don_olasilik_yuzde": 6,
+        "ayaz_olasilik_yuzde": 15,
+        "p10_c": 1.0,
+        "p50_c": 6.3,
+        "p90_c": 10.8,
+        "seviye": "dusuk",
+        "yontem": "duzeltmesiz",
+        "sapma_c": null,
+        "kosu": "2026-12-15T12Z",
+        "uye_sayisi": 50,
+        "istasyon": null
+       },
+       "seviye_kaynagi": "ens_kalibre"
       }
      },
      "yagis_7g_mm": 1.0,
@@ -915,7 +1455,22 @@
         "ciy_noktasi_c": 8.6,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
-        "seviye": "dusuk"
+        "seviye": "dusuk",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 0,
+         "ayaz_olasilik_yuzde": 0,
+         "p10_c": 6.8,
+         "p50_c": 10.0,
+         "p90_c": 13.0,
+         "seviye": "dusuk",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-16",
@@ -927,7 +1482,22 @@
         "ciy_noktasi_c": -6.7,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
-        "seviye": "dusuk"
+        "seviye": "dusuk",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 1,
+         "ayaz_olasilik_yuzde": 4,
+         "p10_c": 3.2,
+         "p50_c": 6.7,
+         "p90_c": 10.2,
+         "seviye": "dusuk",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-17",
@@ -939,7 +1509,22 @@
         "ciy_noktasi_c": -2.4,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
-        "seviye": "dusuk"
+        "seviye": "orta",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 12,
+         "ayaz_olasilik_yuzde": 33,
+         "p10_c": -0.4,
+         "p50_c": 3.2,
+         "p90_c": 6.8,
+         "seviye": "orta",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-18",
@@ -951,7 +1536,22 @@
         "ciy_noktasi_c": -0.1,
         "acik_sakin": false,
         "cozunurluk_saat": 6.0,
-        "seviye": "dusuk"
+        "seviye": "orta",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 15,
+         "ayaz_olasilik_yuzde": 38,
+         "p10_c": -0.7,
+         "p50_c": 2.8,
+         "p90_c": 6.3,
+         "seviye": "orta",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-19",
@@ -963,20 +1563,50 @@
         "ciy_noktasi_c": -0.2,
         "acik_sakin": false,
         "cozunurluk_saat": 6.0,
-        "seviye": "dusuk"
+        "seviye": "dusuk",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 5,
+         "ayaz_olasilik_yuzde": 17,
+         "p10_c": 1.0,
+         "p50_c": 4.8,
+         "p90_c": 8.5,
+         "seviye": "dusuk",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        }
       ],
       "en_kotu": {
-       "gece": "2026-12-17",
-       "en_dusuk_c": 3.1,
-       "saat": "08:00",
-       "bulut_yuzde": 0.0,
-       "ruzgar_ms": 5.1,
-       "nem_yuzde": 67.1,
-       "ciy_noktasi_c": -2.4,
+       "gece": "2026-12-18",
+       "en_dusuk_c": 3.8,
+       "saat": "03:00",
+       "bulut_yuzde": 55.5,
+       "ruzgar_ms": 2.6,
+       "nem_yuzde": 75.9,
+       "ciy_noktasi_c": -0.1,
        "acik_sakin": false,
-       "cozunurluk_saat": 1.0,
-       "seviye": "dusuk"
+       "cozunurluk_saat": 6.0,
+       "seviye": "orta",
+       "seviye_met": "dusuk",
+       "ens": {
+        "don_olasilik_yuzde": 15,
+        "ayaz_olasilik_yuzde": 38,
+        "p10_c": -0.7,
+        "p50_c": 2.8,
+        "p90_c": 6.3,
+        "seviye": "orta",
+        "yontem": "duzeltmesiz",
+        "sapma_c": null,
+        "kosu": "2026-12-15T12Z",
+        "uye_sayisi": 50,
+        "istasyon": null
+       },
+       "seviye_kaynagi": "ens_kalibre"
       }
      },
      "yagis_7g_mm": 2.7,
@@ -1062,7 +1692,22 @@
         "ciy_noktasi_c": 6.2,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
-        "seviye": "dusuk"
+        "seviye": "dusuk",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 0,
+         "ayaz_olasilik_yuzde": 1,
+         "p10_c": 5.5,
+         "p50_c": 9.0,
+         "p90_c": 12.3,
+         "seviye": "dusuk",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-16",
@@ -1074,7 +1719,22 @@
         "ciy_noktasi_c": -8.5,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
-        "seviye": "dusuk"
+        "seviye": "dusuk",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 2,
+         "ayaz_olasilik_yuzde": 9,
+         "p10_c": 2.1,
+         "p50_c": 5.7,
+         "p90_c": 9.3,
+         "seviye": "dusuk",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-17",
@@ -1086,7 +1746,22 @@
         "ciy_noktasi_c": -5.2,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
-        "seviye": "dusuk"
+        "seviye": "orta",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 28,
+         "ayaz_olasilik_yuzde": 43,
+         "p10_c": -3.1,
+         "p50_c": 2.8,
+         "p90_c": 7.8,
+         "seviye": "orta",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-18",
@@ -1098,7 +1773,22 @@
         "ciy_noktasi_c": -3.6,
         "acik_sakin": false,
         "cozunurluk_saat": 6.0,
-        "seviye": "orta"
+        "seviye": "yuksek",
+        "seviye_met": "orta",
+        "ens": {
+         "don_olasilik_yuzde": 34,
+         "ayaz_olasilik_yuzde": 65,
+         "p10_c": -2.2,
+         "p50_c": 1.0,
+         "p90_c": 4.3,
+         "seviye": "yuksek",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-19",
@@ -1110,7 +1800,22 @@
         "ciy_noktasi_c": -2.4,
         "acik_sakin": false,
         "cozunurluk_saat": 6.0,
-        "seviye": "dusuk"
+        "seviye": "orta",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 11,
+         "ayaz_olasilik_yuzde": 31,
+         "p10_c": -0.2,
+         "p50_c": 3.4,
+         "p90_c": 6.9,
+         "seviye": "orta",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        }
       ],
       "en_kotu": {
@@ -1123,7 +1828,22 @@
        "ciy_noktasi_c": -3.6,
        "acik_sakin": false,
        "cozunurluk_saat": 6.0,
-       "seviye": "orta"
+       "seviye": "yuksek",
+       "seviye_met": "orta",
+       "ens": {
+        "don_olasilik_yuzde": 34,
+        "ayaz_olasilik_yuzde": 65,
+        "p10_c": -2.2,
+        "p50_c": 1.0,
+        "p90_c": 4.3,
+        "seviye": "yuksek",
+        "yontem": "duzeltmesiz",
+        "sapma_c": null,
+        "kosu": "2026-12-15T12Z",
+        "uye_sayisi": 50,
+        "istasyon": null
+       },
+       "seviye_kaynagi": "ens_kalibre"
       }
      },
      "yagis_7g_mm": 0.9,
@@ -1209,7 +1929,22 @@
         "ciy_noktasi_c": 6.4,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
-        "seviye": "dusuk"
+        "seviye": "dusuk",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 1,
+         "ayaz_olasilik_yuzde": 3,
+         "p10_c": 4.1,
+         "p50_c": 7.9,
+         "p90_c": 11.2,
+         "seviye": "dusuk",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-16",
@@ -1221,7 +1956,22 @@
         "ciy_noktasi_c": -7.4,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
-        "seviye": "dusuk"
+        "seviye": "dusuk",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 6,
+         "ayaz_olasilik_yuzde": 21,
+         "p10_c": 0.7,
+         "p50_c": 4.2,
+         "p90_c": 7.7,
+         "seviye": "dusuk",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-17",
@@ -1233,7 +1983,22 @@
         "ciy_noktasi_c": -2.0,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
-        "seviye": "orta"
+        "seviye": "yuksek",
+        "seviye_met": "orta",
+        "ens": {
+         "don_olasilik_yuzde": 41,
+         "ayaz_olasilik_yuzde": 67,
+         "p10_c": -2.9,
+         "p50_c": 0.7,
+         "p90_c": 4.9,
+         "seviye": "yuksek",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-18",
@@ -1245,7 +2010,22 @@
         "ciy_noktasi_c": -3.8,
         "acik_sakin": true,
         "cozunurluk_saat": 6.0,
-        "seviye": "orta"
+        "seviye": "yuksek",
+        "seviye_met": "orta",
+        "ens": {
+         "don_olasilik_yuzde": 57,
+         "ayaz_olasilik_yuzde": 84,
+         "p10_c": -3.5,
+         "p50_c": -0.4,
+         "p90_c": 2.7,
+         "seviye": "yuksek",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-19",
@@ -1257,7 +2037,22 @@
         "ciy_noktasi_c": -3.3,
         "acik_sakin": false,
         "cozunurluk_saat": 6.0,
-        "seviye": "orta"
+        "seviye": "orta",
+        "seviye_met": "orta",
+        "ens": {
+         "don_olasilik_yuzde": 19,
+         "ayaz_olasilik_yuzde": 46,
+         "p10_c": -1.1,
+         "p50_c": 2.3,
+         "p90_c": 5.7,
+         "seviye": "orta",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        }
       ],
       "en_kotu": {
@@ -1270,7 +2065,22 @@
        "ciy_noktasi_c": -3.8,
        "acik_sakin": true,
        "cozunurluk_saat": 6.0,
-       "seviye": "orta"
+       "seviye": "yuksek",
+       "seviye_met": "orta",
+       "ens": {
+        "don_olasilik_yuzde": 57,
+        "ayaz_olasilik_yuzde": 84,
+        "p10_c": -3.5,
+        "p50_c": -0.4,
+        "p90_c": 2.7,
+        "seviye": "yuksek",
+        "yontem": "duzeltmesiz",
+        "sapma_c": null,
+        "kosu": "2026-12-15T12Z",
+        "uye_sayisi": 50,
+        "istasyon": null
+       },
+       "seviye_kaynagi": "ens_kalibre"
       }
      },
      "yagis_7g_mm": 0.4,
@@ -1363,7 +2173,22 @@
         "ciy_noktasi_c": 7.1,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
-        "seviye": "dusuk"
+        "seviye": "dusuk",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 0,
+         "ayaz_olasilik_yuzde": 0,
+         "p10_c": 6.6,
+         "p50_c": 9.8,
+         "p90_c": 12.8,
+         "seviye": "dusuk",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-16",
@@ -1375,7 +2200,22 @@
         "ciy_noktasi_c": -3.1,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
-        "seviye": "dusuk"
+        "seviye": "dusuk",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 2,
+         "ayaz_olasilik_yuzde": 10,
+         "p10_c": 2.0,
+         "p50_c": 5.5,
+         "p90_c": 9.5,
+         "seviye": "dusuk",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-17",
@@ -1387,7 +2227,22 @@
         "ciy_noktasi_c": -4.6,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
-        "seviye": "dusuk"
+        "seviye": "dusuk",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 10,
+         "ayaz_olasilik_yuzde": 28,
+         "p10_c": 0.1,
+         "p50_c": 3.6,
+         "p90_c": 6.9,
+         "seviye": "dusuk",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-18",
@@ -1399,7 +2254,22 @@
         "ciy_noktasi_c": -5.8,
         "acik_sakin": true,
         "cozunurluk_saat": 6.0,
-        "seviye": "dusuk"
+        "seviye": "dusuk",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 6,
+         "ayaz_olasilik_yuzde": 17,
+         "p10_c": 0.9,
+         "p50_c": 5.1,
+         "p90_c": 8.7,
+         "seviye": "dusuk",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-19",
@@ -1411,7 +2281,22 @@
         "ciy_noktasi_c": -3.7,
         "acik_sakin": false,
         "cozunurluk_saat": 6.0,
-        "seviye": "dusuk"
+        "seviye": "dusuk",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 1,
+         "ayaz_olasilik_yuzde": 4,
+         "p10_c": 3.4,
+         "p50_c": 7.0,
+         "p90_c": 10.6,
+         "seviye": "dusuk",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        }
       ],
       "en_kotu": {
@@ -1424,7 +2309,22 @@
        "ciy_noktasi_c": -4.6,
        "acik_sakin": false,
        "cozunurluk_saat": 1.0,
-       "seviye": "dusuk"
+       "seviye": "dusuk",
+       "seviye_met": "dusuk",
+       "ens": {
+        "don_olasilik_yuzde": 10,
+        "ayaz_olasilik_yuzde": 28,
+        "p10_c": 0.1,
+        "p50_c": 3.6,
+        "p90_c": 6.9,
+        "seviye": "dusuk",
+        "yontem": "duzeltmesiz",
+        "sapma_c": null,
+        "kosu": "2026-12-15T12Z",
+        "uye_sayisi": 50,
+        "istasyon": null
+       },
+       "seviye_kaynagi": "ens_kalibre"
       }
      },
      "yagis_7g_mm": 5.7,
@@ -1510,7 +2410,22 @@
         "ciy_noktasi_c": 8.5,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
-        "seviye": "dusuk"
+        "seviye": "dusuk",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 0,
+         "ayaz_olasilik_yuzde": 1,
+         "p10_c": 5.4,
+         "p50_c": 9.0,
+         "p90_c": 12.3,
+         "seviye": "dusuk",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": "LTDB"
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-16",
@@ -1522,7 +2437,22 @@
         "ciy_noktasi_c": -2.8,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
-        "seviye": "dusuk"
+        "seviye": "dusuk",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 7,
+         "ayaz_olasilik_yuzde": 21,
+         "p10_c": 0.6,
+         "p50_c": 4.6,
+         "p90_c": 8.6,
+         "seviye": "dusuk",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": "LTDB"
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-17",
@@ -1534,7 +2464,22 @@
         "ciy_noktasi_c": -2.1,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
-        "seviye": "yuksek"
+        "seviye": "yuksek",
+        "seviye_met": "yuksek",
+        "ens": {
+         "don_olasilik_yuzde": 30,
+         "ayaz_olasilik_yuzde": 61,
+         "p10_c": -1.8,
+         "p50_c": 1.3,
+         "p90_c": 4.5,
+         "seviye": "yuksek",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": "LTDB"
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-18",
@@ -1546,7 +2491,22 @@
         "ciy_noktasi_c": -2.2,
         "acik_sakin": false,
         "cozunurluk_saat": 6.0,
-        "seviye": "dusuk"
+        "seviye": "orta",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 23,
+         "ayaz_olasilik_yuzde": 42,
+         "p10_c": -1.7,
+         "p50_c": 2.8,
+         "p90_c": 7.0,
+         "seviye": "orta",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": "LTDB"
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-19",
@@ -1558,7 +2518,22 @@
         "ciy_noktasi_c": -1.1,
         "acik_sakin": false,
         "cozunurluk_saat": 6.0,
-        "seviye": "dusuk"
+        "seviye": "dusuk",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 4,
+         "ayaz_olasilik_yuzde": 15,
+         "p10_c": 1.3,
+         "p50_c": 5.0,
+         "p90_c": 8.3,
+         "seviye": "dusuk",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": "LTDB"
+        },
+        "seviye_kaynagi": "ens_kalibre"
        }
       ],
       "en_kotu": {
@@ -1571,7 +2546,22 @@
        "ciy_noktasi_c": -2.1,
        "acik_sakin": false,
        "cozunurluk_saat": 1.0,
-       "seviye": "yuksek"
+       "seviye": "yuksek",
+       "seviye_met": "yuksek",
+       "ens": {
+        "don_olasilik_yuzde": 30,
+        "ayaz_olasilik_yuzde": 61,
+        "p10_c": -1.8,
+        "p50_c": 1.3,
+        "p90_c": 4.5,
+        "seviye": "yuksek",
+        "yontem": "duzeltmesiz",
+        "sapma_c": null,
+        "kosu": "2026-12-15T12Z",
+        "uye_sayisi": 50,
+        "istasyon": "LTDB"
+       },
+       "seviye_kaynagi": "ens_kalibre"
       }
      },
      "yagis_7g_mm": 5.6,
@@ -1657,7 +2647,22 @@
         "ciy_noktasi_c": 8.8,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
-        "seviye": "dusuk"
+        "seviye": "dusuk",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 0,
+         "ayaz_olasilik_yuzde": 0,
+         "p10_c": 6.2,
+         "p50_c": 9.6,
+         "p90_c": 12.7,
+         "seviye": "dusuk",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-16",
@@ -1669,7 +2674,22 @@
         "ciy_noktasi_c": -6.5,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
-        "seviye": "dusuk"
+        "seviye": "dusuk",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 2,
+         "ayaz_olasilik_yuzde": 9,
+         "p10_c": 2.3,
+         "p50_c": 6.1,
+         "p90_c": 9.8,
+         "seviye": "dusuk",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-17",
@@ -1681,7 +2701,22 @@
         "ciy_noktasi_c": -3.8,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
-        "seviye": "orta"
+        "seviye": "orta",
+        "seviye_met": "orta",
+        "ens": {
+         "don_olasilik_yuzde": 22,
+         "ayaz_olasilik_yuzde": 50,
+         "p10_c": -1.3,
+         "p50_c": 2.0,
+         "p90_c": 5.5,
+         "seviye": "orta",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-18",
@@ -1693,7 +2728,22 @@
         "ciy_noktasi_c": -2.2,
         "acik_sakin": false,
         "cozunurluk_saat": 6.0,
-        "seviye": "orta"
+        "seviye": "orta",
+        "seviye_met": "orta",
+        "ens": {
+         "don_olasilik_yuzde": 19,
+         "ayaz_olasilik_yuzde": 43,
+         "p10_c": -1.2,
+         "p50_c": 2.5,
+         "p90_c": 6.2,
+         "seviye": "orta",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-19",
@@ -1705,7 +2755,22 @@
         "ciy_noktasi_c": -1.2,
         "acik_sakin": false,
         "cozunurluk_saat": 6.0,
-        "seviye": "dusuk"
+        "seviye": "dusuk",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 7,
+         "ayaz_olasilik_yuzde": 21,
+         "p10_c": 0.6,
+         "p50_c": 4.4,
+         "p90_c": 8.0,
+         "seviye": "dusuk",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        }
       ],
       "en_kotu": {
@@ -1718,7 +2783,22 @@
        "ciy_noktasi_c": -3.8,
        "acik_sakin": false,
        "cozunurluk_saat": 1.0,
-       "seviye": "orta"
+       "seviye": "orta",
+       "seviye_met": "orta",
+       "ens": {
+        "don_olasilik_yuzde": 22,
+        "ayaz_olasilik_yuzde": 50,
+        "p10_c": -1.3,
+        "p50_c": 2.0,
+        "p90_c": 5.5,
+        "seviye": "orta",
+        "yontem": "duzeltmesiz",
+        "sapma_c": null,
+        "kosu": "2026-12-15T12Z",
+        "uye_sayisi": 50,
+        "istasyon": null
+       },
+       "seviye_kaynagi": "ens_kalibre"
       }
      },
      "yagis_7g_mm": 2.3,
@@ -1804,7 +2884,22 @@
         "ciy_noktasi_c": 7.1,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
-        "seviye": "dusuk"
+        "seviye": "dusuk",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 0,
+         "ayaz_olasilik_yuzde": 1,
+         "p10_c": 5.8,
+         "p50_c": 9.3,
+         "p90_c": 12.4,
+         "seviye": "dusuk",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-16",
@@ -1816,7 +2911,22 @@
         "ciy_noktasi_c": -6.4,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
-        "seviye": "dusuk"
+        "seviye": "dusuk",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 2,
+         "ayaz_olasilik_yuzde": 10,
+         "p10_c": 2.0,
+         "p50_c": 5.6,
+         "p90_c": 9.2,
+         "seviye": "dusuk",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-17",
@@ -1828,7 +2938,22 @@
         "ciy_noktasi_c": -1.7,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
-        "seviye": "orta"
+        "seviye": "orta",
+        "seviye_met": "orta",
+        "ens": {
+         "don_olasilik_yuzde": 29,
+         "ayaz_olasilik_yuzde": 57,
+         "p10_c": -2.0,
+         "p50_c": 1.5,
+         "p90_c": 5.1,
+         "seviye": "orta",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-18",
@@ -1840,7 +2965,22 @@
         "ciy_noktasi_c": -0.6,
         "acik_sakin": false,
         "cozunurluk_saat": 6.0,
-        "seviye": "orta"
+        "seviye": "yuksek",
+        "seviye_met": "orta",
+        "ens": {
+         "don_olasilik_yuzde": 35,
+         "ayaz_olasilik_yuzde": 63,
+         "p10_c": -2.5,
+         "p50_c": 1.1,
+         "p90_c": 4.7,
+         "seviye": "yuksek",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-19",
@@ -1852,20 +2992,50 @@
         "ciy_noktasi_c": -0.5,
         "acik_sakin": false,
         "cozunurluk_saat": 6.0,
-        "seviye": "dusuk"
+        "seviye": "orta",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 15,
+         "ayaz_olasilik_yuzde": 34,
+         "p10_c": -0.7,
+         "p50_c": 3.2,
+         "p90_c": 7.1,
+         "seviye": "orta",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        }
       ],
       "en_kotu": {
-       "gece": "2026-12-17",
+       "gece": "2026-12-18",
        "en_dusuk_c": 1.6,
-       "saat": "08:00",
-       "bulut_yuzde": 0.0,
-       "ruzgar_ms": 3.3,
-       "nem_yuzde": 78.6,
-       "ciy_noktasi_c": -1.7,
+       "saat": "03:00",
+       "bulut_yuzde": 58.6,
+       "ruzgar_ms": 1.9,
+       "nem_yuzde": 85.6,
+       "ciy_noktasi_c": -0.6,
        "acik_sakin": false,
-       "cozunurluk_saat": 1.0,
-       "seviye": "orta"
+       "cozunurluk_saat": 6.0,
+       "seviye": "yuksek",
+       "seviye_met": "orta",
+       "ens": {
+        "don_olasilik_yuzde": 35,
+        "ayaz_olasilik_yuzde": 63,
+        "p10_c": -2.5,
+        "p50_c": 1.1,
+        "p90_c": 4.7,
+        "seviye": "yuksek",
+        "yontem": "duzeltmesiz",
+        "sapma_c": null,
+        "kosu": "2026-12-15T12Z",
+        "uye_sayisi": 50,
+        "istasyon": null
+       },
+       "seviye_kaynagi": "ens_kalibre"
       }
      },
      "yagis_7g_mm": 2.9,
@@ -1951,7 +3121,22 @@
         "ciy_noktasi_c": 7.1,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
-        "seviye": "dusuk"
+        "seviye": "dusuk",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 0,
+         "ayaz_olasilik_yuzde": 1,
+         "p10_c": 5.6,
+         "p50_c": 9.2,
+         "p90_c": 12.3,
+         "seviye": "dusuk",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-16",
@@ -1963,7 +3148,22 @@
         "ciy_noktasi_c": -6.5,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
-        "seviye": "dusuk"
+        "seviye": "dusuk",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 2,
+         "ayaz_olasilik_yuzde": 10,
+         "p10_c": 1.9,
+         "p50_c": 5.7,
+         "p90_c": 9.5,
+         "seviye": "dusuk",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-17",
@@ -1975,7 +3175,22 @@
         "ciy_noktasi_c": -2.2,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
-        "seviye": "orta"
+        "seviye": "orta",
+        "seviye_met": "orta",
+        "ens": {
+         "don_olasilik_yuzde": 29,
+         "ayaz_olasilik_yuzde": 58,
+         "p10_c": -1.9,
+         "p50_c": 1.5,
+         "p90_c": 5.0,
+         "seviye": "orta",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-18",
@@ -1987,7 +3202,22 @@
         "ciy_noktasi_c": -0.9,
         "acik_sakin": false,
         "cozunurluk_saat": 6.0,
-        "seviye": "orta"
+        "seviye": "yuksek",
+        "seviye_met": "orta",
+        "ens": {
+         "don_olasilik_yuzde": 32,
+         "ayaz_olasilik_yuzde": 59,
+         "p10_c": -2.3,
+         "p50_c": 1.3,
+         "p90_c": 5.0,
+         "seviye": "yuksek",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-19",
@@ -1999,20 +3229,50 @@
         "ciy_noktasi_c": -0.9,
         "acik_sakin": false,
         "cozunurluk_saat": 6.0,
-        "seviye": "dusuk"
+        "seviye": "orta",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 13,
+         "ayaz_olasilik_yuzde": 32,
+         "p10_c": -0.5,
+         "p50_c": 3.4,
+         "p90_c": 7.2,
+         "seviye": "orta",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        }
       ],
       "en_kotu": {
-       "gece": "2026-12-17",
-       "en_dusuk_c": 0.6,
-       "saat": "08:00",
-       "bulut_yuzde": 0.0,
-       "ruzgar_ms": 3.9,
-       "nem_yuzde": 81.7,
-       "ciy_noktasi_c": -2.2,
+       "gece": "2026-12-18",
+       "en_dusuk_c": 1.0,
+       "saat": "03:00",
+       "bulut_yuzde": 57.0,
+       "ruzgar_ms": 2.0,
+       "nem_yuzde": 87.2,
+       "ciy_noktasi_c": -0.9,
        "acik_sakin": false,
-       "cozunurluk_saat": 1.0,
-       "seviye": "orta"
+       "cozunurluk_saat": 6.0,
+       "seviye": "yuksek",
+       "seviye_met": "orta",
+       "ens": {
+        "don_olasilik_yuzde": 32,
+        "ayaz_olasilik_yuzde": 59,
+        "p10_c": -2.3,
+        "p50_c": 1.3,
+        "p90_c": 5.0,
+        "seviye": "yuksek",
+        "yontem": "duzeltmesiz",
+        "sapma_c": null,
+        "kosu": "2026-12-15T12Z",
+        "uye_sayisi": 50,
+        "istasyon": null
+       },
+       "seviye_kaynagi": "ens_kalibre"
       }
      },
      "yagis_7g_mm": 2.7,
@@ -2098,7 +3358,22 @@
         "ciy_noktasi_c": 8.4,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
-        "seviye": "dusuk"
+        "seviye": "dusuk",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 0,
+         "ayaz_olasilik_yuzde": 1,
+         "p10_c": 5.7,
+         "p50_c": 9.4,
+         "p90_c": 12.6,
+         "seviye": "dusuk",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-16",
@@ -2110,7 +3385,22 @@
         "ciy_noktasi_c": -5.7,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
-        "seviye": "dusuk"
+        "seviye": "dusuk",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 5,
+         "ayaz_olasilik_yuzde": 16,
+         "p10_c": 1.1,
+         "p50_c": 5.3,
+         "p90_c": 9.6,
+         "seviye": "dusuk",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-17",
@@ -2122,7 +3412,22 @@
         "ciy_noktasi_c": -3.2,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
-        "seviye": "orta"
+        "seviye": "yuksek",
+        "seviye_met": "orta",
+        "ens": {
+         "don_olasilik_yuzde": 33,
+         "ayaz_olasilik_yuzde": 64,
+         "p10_c": -2.1,
+         "p50_c": 1.1,
+         "p90_c": 4.4,
+         "seviye": "yuksek",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-18",
@@ -2134,7 +3439,22 @@
         "ciy_noktasi_c": -2.3,
         "acik_sakin": false,
         "cozunurluk_saat": 6.0,
-        "seviye": "dusuk"
+        "seviye": "orta",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 24,
+         "ayaz_olasilik_yuzde": 50,
+         "p10_c": -1.7,
+         "p50_c": 2.0,
+         "p90_c": 5.6,
+         "seviye": "orta",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-19",
@@ -2146,7 +3466,22 @@
         "ciy_noktasi_c": -1.4,
         "acik_sakin": false,
         "cozunurluk_saat": 6.0,
-        "seviye": "dusuk"
+        "seviye": "dusuk",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 10,
+         "ayaz_olasilik_yuzde": 26,
+         "p10_c": 0.1,
+         "p50_c": 3.8,
+         "p90_c": 7.4,
+         "seviye": "dusuk",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        }
       ],
       "en_kotu": {
@@ -2159,7 +3494,22 @@
        "ciy_noktasi_c": -3.2,
        "acik_sakin": false,
        "cozunurluk_saat": 1.0,
-       "seviye": "orta"
+       "seviye": "yuksek",
+       "seviye_met": "orta",
+       "ens": {
+        "don_olasilik_yuzde": 33,
+        "ayaz_olasilik_yuzde": 64,
+        "p10_c": -2.1,
+        "p50_c": 1.1,
+        "p90_c": 4.4,
+        "seviye": "yuksek",
+        "yontem": "duzeltmesiz",
+        "sapma_c": null,
+        "kosu": "2026-12-15T12Z",
+        "uye_sayisi": 50,
+        "istasyon": null
+       },
+       "seviye_kaynagi": "ens_kalibre"
       }
      },
      "yagis_7g_mm": 5.5,
@@ -2245,7 +3595,22 @@
         "ciy_noktasi_c": 8.8,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
-        "seviye": "dusuk"
+        "seviye": "dusuk",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 0,
+         "ayaz_olasilik_yuzde": 0,
+         "p10_c": 6.4,
+         "p50_c": 9.8,
+         "p90_c": 13.0,
+         "seviye": "dusuk",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-16",
@@ -2257,7 +3622,22 @@
         "ciy_noktasi_c": -6.5,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
-        "seviye": "dusuk"
+        "seviye": "dusuk",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 2,
+         "ayaz_olasilik_yuzde": 11,
+         "p10_c": 1.9,
+         "p50_c": 5.7,
+         "p90_c": 9.4,
+         "seviye": "dusuk",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-17",
@@ -2269,7 +3649,22 @@
         "ciy_noktasi_c": -3.8,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
-        "seviye": "orta"
+        "seviye": "orta",
+        "seviye_met": "orta",
+        "ens": {
+         "don_olasilik_yuzde": 17,
+         "ayaz_olasilik_yuzde": 45,
+         "p10_c": -0.8,
+         "p50_c": 2.3,
+         "p90_c": 5.6,
+         "seviye": "orta",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-18",
@@ -2281,7 +3676,22 @@
         "ciy_noktasi_c": -2.2,
         "acik_sakin": false,
         "cozunurluk_saat": 6.0,
-        "seviye": "orta"
+        "seviye": "orta",
+        "seviye_met": "orta",
+        "ens": {
+         "don_olasilik_yuzde": 15,
+         "ayaz_olasilik_yuzde": 35,
+         "p10_c": -0.8,
+         "p50_c": 3.2,
+         "p90_c": 6.9,
+         "seviye": "orta",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-19",
@@ -2293,7 +3703,22 @@
         "ciy_noktasi_c": -1.2,
         "acik_sakin": false,
         "cozunurluk_saat": 6.0,
-        "seviye": "dusuk"
+        "seviye": "dusuk",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 3,
+         "ayaz_olasilik_yuzde": 13,
+         "p10_c": 1.6,
+         "p50_c": 5.2,
+         "p90_c": 8.6,
+         "seviye": "dusuk",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        }
       ],
       "en_kotu": {
@@ -2306,7 +3731,22 @@
        "ciy_noktasi_c": -3.8,
        "acik_sakin": false,
        "cozunurluk_saat": 1.0,
-       "seviye": "orta"
+       "seviye": "orta",
+       "seviye_met": "orta",
+       "ens": {
+        "don_olasilik_yuzde": 17,
+        "ayaz_olasilik_yuzde": 45,
+        "p10_c": -0.8,
+        "p50_c": 2.3,
+        "p90_c": 5.6,
+        "seviye": "orta",
+        "yontem": "duzeltmesiz",
+        "sapma_c": null,
+        "kosu": "2026-12-15T12Z",
+        "uye_sayisi": 50,
+        "istasyon": null
+       },
+       "seviye_kaynagi": "ens_kalibre"
       }
      },
      "yagis_7g_mm": 2.3,
@@ -2392,7 +3832,22 @@
         "ciy_noktasi_c": 8.8,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
-        "seviye": "dusuk"
+        "seviye": "dusuk",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 0,
+         "ayaz_olasilik_yuzde": 0,
+         "p10_c": 6.6,
+         "p50_c": 10.0,
+         "p90_c": 13.1,
+         "seviye": "dusuk",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-16",
@@ -2404,7 +3859,22 @@
         "ciy_noktasi_c": -6.5,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
-        "seviye": "dusuk"
+        "seviye": "dusuk",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 1,
+         "ayaz_olasilik_yuzde": 7,
+         "p10_c": 2.4,
+         "p50_c": 6.1,
+         "p90_c": 9.8,
+         "seviye": "dusuk",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-17",
@@ -2416,7 +3886,22 @@
         "ciy_noktasi_c": -3.8,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
-        "seviye": "orta"
+        "seviye": "orta",
+        "seviye_met": "orta",
+        "ens": {
+         "don_olasilik_yuzde": 13,
+         "ayaz_olasilik_yuzde": 38,
+         "p10_c": -0.4,
+         "p50_c": 2.7,
+         "p90_c": 6.0,
+         "seviye": "orta",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-18",
@@ -2428,7 +3913,22 @@
         "ciy_noktasi_c": -2.2,
         "acik_sakin": false,
         "cozunurluk_saat": 6.0,
-        "seviye": "orta"
+        "seviye": "orta",
+        "seviye_met": "orta",
+        "ens": {
+         "don_olasilik_yuzde": 13,
+         "ayaz_olasilik_yuzde": 31,
+         "p10_c": -0.5,
+         "p50_c": 3.5,
+         "p90_c": 7.2,
+         "seviye": "orta",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-19",
@@ -2440,7 +3940,22 @@
         "ciy_noktasi_c": -1.2,
         "acik_sakin": false,
         "cozunurluk_saat": 6.0,
-        "seviye": "dusuk"
+        "seviye": "dusuk",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 3,
+         "ayaz_olasilik_yuzde": 12,
+         "p10_c": 1.7,
+         "p50_c": 5.3,
+         "p90_c": 8.8,
+         "seviye": "dusuk",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        }
       ],
       "en_kotu": {
@@ -2453,7 +3968,22 @@
        "ciy_noktasi_c": -3.8,
        "acik_sakin": false,
        "cozunurluk_saat": 1.0,
-       "seviye": "orta"
+       "seviye": "orta",
+       "seviye_met": "orta",
+       "ens": {
+        "don_olasilik_yuzde": 13,
+        "ayaz_olasilik_yuzde": 38,
+        "p10_c": -0.4,
+        "p50_c": 2.7,
+        "p90_c": 6.0,
+        "seviye": "orta",
+        "yontem": "duzeltmesiz",
+        "sapma_c": null,
+        "kosu": "2026-12-15T12Z",
+        "uye_sayisi": 50,
+        "istasyon": null
+       },
+       "seviye_kaynagi": "ens_kalibre"
       }
      },
      "yagis_7g_mm": 2.3,
@@ -2539,7 +4069,22 @@
         "ciy_noktasi_c": 8.8,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
-        "seviye": "dusuk"
+        "seviye": "dusuk",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 0,
+         "ayaz_olasilik_yuzde": 0,
+         "p10_c": 7.1,
+         "p50_c": 10.3,
+         "p90_c": 13.4,
+         "seviye": "dusuk",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-16",
@@ -2551,7 +4096,22 @@
         "ciy_noktasi_c": -6.5,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
-        "seviye": "dusuk"
+        "seviye": "dusuk",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 1,
+         "ayaz_olasilik_yuzde": 5,
+         "p10_c": 3.1,
+         "p50_c": 6.7,
+         "p90_c": 10.2,
+         "seviye": "dusuk",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-17",
@@ -2563,7 +4123,22 @@
         "ciy_noktasi_c": -3.8,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
-        "seviye": "orta"
+        "seviye": "dusuk",
+        "seviye_met": "orta",
+        "ens": {
+         "don_olasilik_yuzde": 9,
+         "ayaz_olasilik_yuzde": 29,
+         "p10_c": 0.1,
+         "p50_c": 3.4,
+         "p90_c": 6.7,
+         "seviye": "dusuk",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-18",
@@ -2575,7 +4150,22 @@
         "ciy_noktasi_c": -2.2,
         "acik_sakin": false,
         "cozunurluk_saat": 6.0,
-        "seviye": "orta"
+        "seviye": "dusuk",
+        "seviye_met": "orta",
+        "ens": {
+         "don_olasilik_yuzde": 9,
+         "ayaz_olasilik_yuzde": 26,
+         "p10_c": 0.1,
+         "p50_c": 4.0,
+         "p90_c": 7.7,
+         "seviye": "dusuk",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-19",
@@ -2587,7 +4177,22 @@
         "ciy_noktasi_c": -1.2,
         "acik_sakin": false,
         "cozunurluk_saat": 6.0,
-        "seviye": "dusuk"
+        "seviye": "dusuk",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 2,
+         "ayaz_olasilik_yuzde": 8,
+         "p10_c": 2.3,
+         "p50_c": 5.9,
+         "p90_c": 9.6,
+         "seviye": "dusuk",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        }
       ],
       "en_kotu": {
@@ -2600,7 +4205,22 @@
        "ciy_noktasi_c": -3.8,
        "acik_sakin": false,
        "cozunurluk_saat": 1.0,
-       "seviye": "orta"
+       "seviye": "dusuk",
+       "seviye_met": "orta",
+       "ens": {
+        "don_olasilik_yuzde": 9,
+        "ayaz_olasilik_yuzde": 29,
+        "p10_c": 0.1,
+        "p50_c": 3.4,
+        "p90_c": 6.7,
+        "seviye": "dusuk",
+        "yontem": "duzeltmesiz",
+        "sapma_c": null,
+        "kosu": "2026-12-15T12Z",
+        "uye_sayisi": 50,
+        "istasyon": null
+       },
+       "seviye_kaynagi": "ens_kalibre"
       }
      },
      "yagis_7g_mm": 2.3,
@@ -2686,7 +4306,22 @@
         "ciy_noktasi_c": 8.1,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
-        "seviye": "dusuk"
+        "seviye": "dusuk",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 0,
+         "ayaz_olasilik_yuzde": 2,
+         "p10_c": 5.2,
+         "p50_c": 9.1,
+         "p90_c": 12.4,
+         "seviye": "dusuk",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-16",
@@ -2698,7 +4333,22 @@
         "ciy_noktasi_c": -5.2,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
-        "seviye": "dusuk"
+        "seviye": "dusuk",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 8,
+         "ayaz_olasilik_yuzde": 21,
+         "p10_c": 0.4,
+         "p50_c": 5.2,
+         "p90_c": 9.8,
+         "seviye": "dusuk",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-17",
@@ -2710,7 +4360,22 @@
         "ciy_noktasi_c": -5.9,
         "acik_sakin": true,
         "cozunurluk_saat": 1.0,
-        "seviye": "orta"
+        "seviye": "yuksek",
+        "seviye_met": "orta",
+        "ens": {
+         "don_olasilik_yuzde": 39,
+         "ayaz_olasilik_yuzde": 69,
+         "p10_c": -2.5,
+         "p50_c": 0.7,
+         "p90_c": 4.1,
+         "seviye": "yuksek",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-18",
@@ -2722,7 +4387,22 @@
         "ciy_noktasi_c": -5.0,
         "acik_sakin": false,
         "cozunurluk_saat": 6.0,
-        "seviye": "dusuk"
+        "seviye": "orta",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 25,
+         "ayaz_olasilik_yuzde": 49,
+         "p10_c": -1.9,
+         "p50_c": 2.1,
+         "p90_c": 5.8,
+         "seviye": "orta",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-19",
@@ -2734,7 +4414,22 @@
         "ciy_noktasi_c": -4.9,
         "acik_sakin": false,
         "cozunurluk_saat": 6.0,
-        "seviye": "dusuk"
+        "seviye": "dusuk",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 8,
+         "ayaz_olasilik_yuzde": 21,
+         "p10_c": 0.5,
+         "p50_c": 4.3,
+         "p90_c": 7.9,
+         "seviye": "dusuk",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        }
       ],
       "en_kotu": {
@@ -2747,7 +4442,22 @@
        "ciy_noktasi_c": -5.9,
        "acik_sakin": true,
        "cozunurluk_saat": 1.0,
-       "seviye": "orta"
+       "seviye": "yuksek",
+       "seviye_met": "orta",
+       "ens": {
+        "don_olasilik_yuzde": 39,
+        "ayaz_olasilik_yuzde": 69,
+        "p10_c": -2.5,
+        "p50_c": 0.7,
+        "p90_c": 4.1,
+        "seviye": "yuksek",
+        "yontem": "duzeltmesiz",
+        "sapma_c": null,
+        "kosu": "2026-12-15T12Z",
+        "uye_sayisi": 50,
+        "istasyon": null
+       },
+       "seviye_kaynagi": "ens_kalibre"
       }
      },
      "yagis_7g_mm": 8.5,
@@ -2833,7 +4543,22 @@
         "ciy_noktasi_c": 8.4,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
-        "seviye": "dusuk"
+        "seviye": "dusuk",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 0,
+         "ayaz_olasilik_yuzde": 1,
+         "p10_c": 5.4,
+         "p50_c": 9.2,
+         "p90_c": 12.5,
+         "seviye": "dusuk",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-16",
@@ -2845,7 +4570,22 @@
         "ciy_noktasi_c": -5.7,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
-        "seviye": "dusuk"
+        "seviye": "dusuk",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 7,
+         "ayaz_olasilik_yuzde": 19,
+         "p10_c": 0.6,
+         "p50_c": 5.2,
+         "p90_c": 9.6,
+         "seviye": "dusuk",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-17",
@@ -2857,7 +4597,22 @@
         "ciy_noktasi_c": -3.2,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
-        "seviye": "orta"
+        "seviye": "yuksek",
+        "seviye_met": "orta",
+        "ens": {
+         "don_olasilik_yuzde": 35,
+         "ayaz_olasilik_yuzde": 66,
+         "p10_c": -2.2,
+         "p50_c": 1.0,
+         "p90_c": 4.3,
+         "seviye": "yuksek",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-18",
@@ -2869,7 +4624,22 @@
         "ciy_noktasi_c": -2.3,
         "acik_sakin": false,
         "cozunurluk_saat": 6.0,
-        "seviye": "dusuk"
+        "seviye": "orta",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 23,
+         "ayaz_olasilik_yuzde": 47,
+         "p10_c": -1.6,
+         "p50_c": 2.2,
+         "p90_c": 5.8,
+         "seviye": "orta",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-19",
@@ -2881,7 +4651,22 @@
         "ciy_noktasi_c": -1.4,
         "acik_sakin": false,
         "cozunurluk_saat": 6.0,
-        "seviye": "dusuk"
+        "seviye": "dusuk",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 9,
+         "ayaz_olasilik_yuzde": 24,
+         "p10_c": 0.3,
+         "p50_c": 4.0,
+         "p90_c": 7.6,
+         "seviye": "dusuk",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        }
       ],
       "en_kotu": {
@@ -2894,7 +4679,22 @@
        "ciy_noktasi_c": -3.2,
        "acik_sakin": false,
        "cozunurluk_saat": 1.0,
-       "seviye": "orta"
+       "seviye": "yuksek",
+       "seviye_met": "orta",
+       "ens": {
+        "don_olasilik_yuzde": 35,
+        "ayaz_olasilik_yuzde": 66,
+        "p10_c": -2.2,
+        "p50_c": 1.0,
+        "p90_c": 4.3,
+        "seviye": "yuksek",
+        "yontem": "duzeltmesiz",
+        "sapma_c": null,
+        "kosu": "2026-12-15T12Z",
+        "uye_sayisi": 50,
+        "istasyon": null
+       },
+       "seviye_kaynagi": "ens_kalibre"
       }
      },
      "yagis_7g_mm": 5.5,
@@ -2980,7 +4780,22 @@
         "ciy_noktasi_c": 8.4,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
-        "seviye": "dusuk"
+        "seviye": "dusuk",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 0,
+         "ayaz_olasilik_yuzde": 1,
+         "p10_c": 5.6,
+         "p50_c": 9.3,
+         "p90_c": 12.5,
+         "seviye": "dusuk",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-16",
@@ -2992,7 +4807,22 @@
         "ciy_noktasi_c": -5.7,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
-        "seviye": "dusuk"
+        "seviye": "dusuk",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 6,
+         "ayaz_olasilik_yuzde": 19,
+         "p10_c": 0.7,
+         "p50_c": 5.1,
+         "p90_c": 9.4,
+         "seviye": "dusuk",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-17",
@@ -3004,7 +4834,22 @@
         "ciy_noktasi_c": -3.2,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
-        "seviye": "orta"
+        "seviye": "yuksek",
+        "seviye_met": "orta",
+        "ens": {
+         "don_olasilik_yuzde": 36,
+         "ayaz_olasilik_yuzde": 67,
+         "p10_c": -2.3,
+         "p50_c": 0.9,
+         "p90_c": 4.2,
+         "seviye": "yuksek",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-18",
@@ -3016,7 +4861,22 @@
         "ciy_noktasi_c": -2.3,
         "acik_sakin": false,
         "cozunurluk_saat": 6.0,
-        "seviye": "dusuk"
+        "seviye": "orta",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 24,
+         "ayaz_olasilik_yuzde": 50,
+         "p10_c": -1.7,
+         "p50_c": 2.0,
+         "p90_c": 5.6,
+         "seviye": "orta",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-19",
@@ -3028,7 +4888,22 @@
         "ciy_noktasi_c": -1.4,
         "acik_sakin": false,
         "cozunurluk_saat": 6.0,
-        "seviye": "dusuk"
+        "seviye": "dusuk",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 8,
+         "ayaz_olasilik_yuzde": 24,
+         "p10_c": 0.3,
+         "p50_c": 4.0,
+         "p90_c": 7.6,
+         "seviye": "dusuk",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        }
       ],
       "en_kotu": {
@@ -3041,7 +4916,22 @@
        "ciy_noktasi_c": -3.2,
        "acik_sakin": false,
        "cozunurluk_saat": 1.0,
-       "seviye": "orta"
+       "seviye": "yuksek",
+       "seviye_met": "orta",
+       "ens": {
+        "don_olasilik_yuzde": 36,
+        "ayaz_olasilik_yuzde": 67,
+        "p10_c": -2.3,
+        "p50_c": 0.9,
+        "p90_c": 4.2,
+        "seviye": "yuksek",
+        "yontem": "duzeltmesiz",
+        "sapma_c": null,
+        "kosu": "2026-12-15T12Z",
+        "uye_sayisi": 50,
+        "istasyon": null
+       },
+       "seviye_kaynagi": "ens_kalibre"
       }
      },
      "yagis_7g_mm": 5.5,
@@ -3127,7 +5017,22 @@
         "ciy_noktasi_c": 7.1,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
-        "seviye": "dusuk"
+        "seviye": "dusuk",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 0,
+         "ayaz_olasilik_yuzde": 0,
+         "p10_c": 6.0,
+         "p50_c": 9.5,
+         "p90_c": 12.7,
+         "seviye": "dusuk",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-16",
@@ -3139,7 +5044,22 @@
         "ciy_noktasi_c": -6.5,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
-        "seviye": "dusuk"
+        "seviye": "dusuk",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 2,
+         "ayaz_olasilik_yuzde": 10,
+         "p10_c": 2.0,
+         "p50_c": 6.0,
+         "p90_c": 9.8,
+         "seviye": "dusuk",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-17",
@@ -3151,7 +5071,22 @@
         "ciy_noktasi_c": -2.2,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
-        "seviye": "orta"
+        "seviye": "orta",
+        "seviye_met": "orta",
+        "ens": {
+         "don_olasilik_yuzde": 26,
+         "ayaz_olasilik_yuzde": 54,
+         "p10_c": -1.7,
+         "p50_c": 1.7,
+         "p90_c": 5.2,
+         "seviye": "orta",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-18",
@@ -3163,7 +5098,22 @@
         "ciy_noktasi_c": -0.9,
         "acik_sakin": false,
         "cozunurluk_saat": 6.0,
-        "seviye": "orta"
+        "seviye": "orta",
+        "seviye_met": "orta",
+        "ens": {
+         "don_olasilik_yuzde": 26,
+         "ayaz_olasilik_yuzde": 51,
+         "p10_c": -1.8,
+         "p50_c": 1.9,
+         "p90_c": 5.7,
+         "seviye": "orta",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-19",
@@ -3175,7 +5125,22 @@
         "ciy_noktasi_c": -0.9,
         "acik_sakin": false,
         "cozunurluk_saat": 6.0,
-        "seviye": "dusuk"
+        "seviye": "dusuk",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 9,
+         "ayaz_olasilik_yuzde": 25,
+         "p10_c": 0.2,
+         "p50_c": 4.0,
+         "p90_c": 7.7,
+         "seviye": "dusuk",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        }
       ],
       "en_kotu": {
@@ -3188,7 +5153,22 @@
        "ciy_noktasi_c": -2.2,
        "acik_sakin": false,
        "cozunurluk_saat": 1.0,
-       "seviye": "orta"
+       "seviye": "orta",
+       "seviye_met": "orta",
+       "ens": {
+        "don_olasilik_yuzde": 26,
+        "ayaz_olasilik_yuzde": 54,
+        "p10_c": -1.7,
+        "p50_c": 1.7,
+        "p90_c": 5.2,
+        "seviye": "orta",
+        "yontem": "duzeltmesiz",
+        "sapma_c": null,
+        "kosu": "2026-12-15T12Z",
+        "uye_sayisi": 50,
+        "istasyon": null
+       },
+       "seviye_kaynagi": "ens_kalibre"
       }
      },
      "yagis_7g_mm": 2.7,
@@ -3274,7 +5254,22 @@
         "ciy_noktasi_c": 7.1,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
-        "seviye": "dusuk"
+        "seviye": "dusuk",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 0,
+         "ayaz_olasilik_yuzde": 1,
+         "p10_c": 5.9,
+         "p50_c": 9.4,
+         "p90_c": 12.6,
+         "seviye": "dusuk",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-16",
@@ -3286,7 +5281,22 @@
         "ciy_noktasi_c": -6.5,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
-        "seviye": "dusuk"
+        "seviye": "dusuk",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 3,
+         "ayaz_olasilik_yuzde": 10,
+         "p10_c": 1.9,
+         "p50_c": 5.9,
+         "p90_c": 9.8,
+         "seviye": "dusuk",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-17",
@@ -3298,7 +5308,22 @@
         "ciy_noktasi_c": -2.2,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
-        "seviye": "orta"
+        "seviye": "orta",
+        "seviye_met": "orta",
+        "ens": {
+         "don_olasilik_yuzde": 28,
+         "ayaz_olasilik_yuzde": 57,
+         "p10_c": -1.8,
+         "p50_c": 1.5,
+         "p90_c": 5.0,
+         "seviye": "orta",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-18",
@@ -3310,7 +5335,22 @@
         "ciy_noktasi_c": -0.9,
         "acik_sakin": false,
         "cozunurluk_saat": 6.0,
-        "seviye": "orta"
+        "seviye": "orta",
+        "seviye_met": "orta",
+        "ens": {
+         "don_olasilik_yuzde": 26,
+         "ayaz_olasilik_yuzde": 52,
+         "p10_c": -1.8,
+         "p50_c": 1.8,
+         "p90_c": 5.5,
+         "seviye": "orta",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-19",
@@ -3322,7 +5362,22 @@
         "ciy_noktasi_c": -0.9,
         "acik_sakin": false,
         "cozunurluk_saat": 6.0,
-        "seviye": "dusuk"
+        "seviye": "dusuk",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 9,
+         "ayaz_olasilik_yuzde": 26,
+         "p10_c": 0.1,
+         "p50_c": 3.9,
+         "p90_c": 7.6,
+         "seviye": "dusuk",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        }
       ],
       "en_kotu": {
@@ -3335,7 +5390,22 @@
        "ciy_noktasi_c": -2.2,
        "acik_sakin": false,
        "cozunurluk_saat": 1.0,
-       "seviye": "orta"
+       "seviye": "orta",
+       "seviye_met": "orta",
+       "ens": {
+        "don_olasilik_yuzde": 28,
+        "ayaz_olasilik_yuzde": 57,
+        "p10_c": -1.8,
+        "p50_c": 1.5,
+        "p90_c": 5.0,
+        "seviye": "orta",
+        "yontem": "duzeltmesiz",
+        "sapma_c": null,
+        "kosu": "2026-12-15T12Z",
+        "uye_sayisi": 50,
+        "istasyon": null
+       },
+       "seviye_kaynagi": "ens_kalibre"
       }
      },
      "yagis_7g_mm": 2.7,
@@ -3421,7 +5491,22 @@
         "ciy_noktasi_c": 8.0,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
-        "seviye": "dusuk"
+        "seviye": "dusuk",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 1,
+         "ayaz_olasilik_yuzde": 3,
+         "p10_c": 4.0,
+         "p50_c": 8.0,
+         "p90_c": 11.3,
+         "seviye": "dusuk",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-16",
@@ -3433,7 +5518,22 @@
         "ciy_noktasi_c": -0.9,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
-        "seviye": "dusuk"
+        "seviye": "orta",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 16,
+         "ayaz_olasilik_yuzde": 37,
+         "p10_c": -0.9,
+         "p50_c": 3.1,
+         "p90_c": 7.0,
+         "seviye": "orta",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-17",
@@ -3445,7 +5545,22 @@
         "ciy_noktasi_c": -3.7,
         "acik_sakin": true,
         "cozunurluk_saat": 1.0,
-        "seviye": "yuksek"
+        "seviye": "yuksek",
+        "seviye_met": "yuksek",
+        "ens": {
+         "don_olasilik_yuzde": 52,
+         "ayaz_olasilik_yuzde": 80,
+         "p10_c": -3.2,
+         "p50_c": -0.1,
+         "p90_c": 3.1,
+         "seviye": "yuksek",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-18",
@@ -3457,7 +5572,22 @@
         "ciy_noktasi_c": -2.1,
         "acik_sakin": true,
         "cozunurluk_saat": 6.0,
-        "seviye": "dusuk"
+        "seviye": "yuksek",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 33,
+         "ayaz_olasilik_yuzde": 52,
+         "p10_c": -3.0,
+         "p50_c": 1.8,
+         "p90_c": 6.7,
+         "seviye": "yuksek",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-19",
@@ -3469,7 +5599,22 @@
         "ciy_noktasi_c": -0.5,
         "acik_sakin": false,
         "cozunurluk_saat": 6.0,
-        "seviye": "dusuk"
+        "seviye": "dusuk",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 7,
+         "ayaz_olasilik_yuzde": 20,
+         "p10_c": 0.7,
+         "p50_c": 4.3,
+         "p90_c": 7.7,
+         "seviye": "dusuk",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        }
       ],
       "en_kotu": {
@@ -3482,7 +5627,22 @@
        "ciy_noktasi_c": -3.7,
        "acik_sakin": true,
        "cozunurluk_saat": 1.0,
-       "seviye": "yuksek"
+       "seviye": "yuksek",
+       "seviye_met": "yuksek",
+       "ens": {
+        "don_olasilik_yuzde": 52,
+        "ayaz_olasilik_yuzde": 80,
+        "p10_c": -3.2,
+        "p50_c": -0.1,
+        "p90_c": 3.1,
+        "seviye": "yuksek",
+        "yontem": "duzeltmesiz",
+        "sapma_c": null,
+        "kosu": "2026-12-15T12Z",
+        "uye_sayisi": 50,
+        "istasyon": null
+       },
+       "seviye_kaynagi": "ens_kalibre"
       }
      },
      "yagis_7g_mm": 8.0,
@@ -3568,7 +5728,22 @@
         "ciy_noktasi_c": 8.4,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
-        "seviye": "dusuk"
+        "seviye": "dusuk",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 0,
+         "ayaz_olasilik_yuzde": 1,
+         "p10_c": 5.7,
+         "p50_c": 9.4,
+         "p90_c": 12.5,
+         "seviye": "dusuk",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-16",
@@ -3580,7 +5755,22 @@
         "ciy_noktasi_c": -5.7,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
-        "seviye": "dusuk"
+        "seviye": "dusuk",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 5,
+         "ayaz_olasilik_yuzde": 17,
+         "p10_c": 1.0,
+         "p50_c": 5.2,
+         "p90_c": 9.4,
+         "seviye": "dusuk",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-17",
@@ -3592,7 +5782,22 @@
         "ciy_noktasi_c": -3.2,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
-        "seviye": "orta"
+        "seviye": "yuksek",
+        "seviye_met": "orta",
+        "ens": {
+         "don_olasilik_yuzde": 33,
+         "ayaz_olasilik_yuzde": 64,
+         "p10_c": -2.1,
+         "p50_c": 1.1,
+         "p90_c": 4.4,
+         "seviye": "yuksek",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-18",
@@ -3604,7 +5809,22 @@
         "ciy_noktasi_c": -2.3,
         "acik_sakin": false,
         "cozunurluk_saat": 6.0,
-        "seviye": "dusuk"
+        "seviye": "orta",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 25,
+         "ayaz_olasilik_yuzde": 50,
+         "p10_c": -1.7,
+         "p50_c": 2.0,
+         "p90_c": 5.5,
+         "seviye": "orta",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-19",
@@ -3616,7 +5836,22 @@
         "ciy_noktasi_c": -1.4,
         "acik_sakin": false,
         "cozunurluk_saat": 6.0,
-        "seviye": "dusuk"
+        "seviye": "dusuk",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 10,
+         "ayaz_olasilik_yuzde": 27,
+         "p10_c": 0.0,
+         "p50_c": 3.8,
+         "p90_c": 7.4,
+         "seviye": "dusuk",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        }
       ],
       "en_kotu": {
@@ -3629,15 +5864,30 @@
        "ciy_noktasi_c": -3.2,
        "acik_sakin": false,
        "cozunurluk_saat": 1.0,
-       "seviye": "orta"
+       "seviye": "yuksek",
+       "seviye_met": "orta",
+       "ens": {
+        "don_olasilik_yuzde": 33,
+        "ayaz_olasilik_yuzde": 64,
+        "p10_c": -2.1,
+        "p50_c": 1.1,
+        "p90_c": 4.4,
+        "seviye": "yuksek",
+        "yontem": "duzeltmesiz",
+        "sapma_c": null,
+        "kosu": "2026-12-15T12Z",
+        "uye_sayisi": 50,
+        "istasyon": null
+       },
+       "seviye_kaynagi": "ens_kalibre"
       }
      },
-     "yagis_7g_mm": 5.5,
+     "yagis_7g_mm": 2.7,
      "anlik": {
-      "zaman": "2026-12-16T00:00",
-      "sicaklik_c": 10.3,
-      "nem_yuzde": 88.8,
-      "ruzgar_ms": 5.3,
+      "zaman": "2026-12-16T01:00",
+      "sicaklik_c": 10.5,
+      "nem_yuzde": 87.2,
+      "ruzgar_ms": 5.5,
       "bulut_yuzde": 100.0
      },
      "gunler": [
@@ -3645,9 +5895,9 @@
        "gun": "2026-12-16",
        "en_yuksek_c": 17.0,
        "en_dusuk_c": 10.2,
-       "nem_ort_yuzde": 64,
+       "nem_ort_yuzde": 63,
        "nem_en_dusuk_yuzde": 44,
-       "adim": 24
+       "adim": 23
       },
       {
        "gun": "2026-12-17",
@@ -3708,14 +5958,29 @@
        {
         "gece": "2026-12-15",
         "en_dusuk_c": 9.7,
-        "saat": "00:00",
+        "saat": "06:00",
         "bulut_yuzde": 100.0,
-        "ruzgar_ms": 9.6,
-        "nem_yuzde": 87.5,
-        "ciy_noktasi_c": 7.7,
+        "ruzgar_ms": 7.5,
+        "nem_yuzde": 87.0,
+        "ciy_noktasi_c": 7.6,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
-        "seviye": "dusuk"
+        "seviye": "dusuk",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 0,
+         "ayaz_olasilik_yuzde": 0,
+         "p10_c": 6.6,
+         "p50_c": 9.6,
+         "p90_c": 12.7,
+         "seviye": "dusuk",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-16",
@@ -3727,7 +5992,22 @@
         "ciy_noktasi_c": -7.3,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
-        "seviye": "dusuk"
+        "seviye": "dusuk",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 0,
+         "ayaz_olasilik_yuzde": 1,
+         "p10_c": 4.5,
+         "p50_c": 7.6,
+         "p90_c": 10.7,
+         "seviye": "dusuk",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-17",
@@ -3739,7 +6019,22 @@
         "ciy_noktasi_c": -6.3,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
-        "seviye": "dusuk"
+        "seviye": "dusuk",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 3,
+         "ayaz_olasilik_yuzde": 13,
+         "p10_c": 1.6,
+         "p50_c": 5.0,
+         "p90_c": 8.4,
+         "seviye": "dusuk",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-18",
@@ -3751,7 +6046,22 @@
         "ciy_noktasi_c": -5.0,
         "acik_sakin": false,
         "cozunurluk_saat": 6.0,
-        "seviye": "dusuk"
+        "seviye": "dusuk",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 2,
+         "ayaz_olasilik_yuzde": 7,
+         "p10_c": 2.6,
+         "p50_c": 6.6,
+         "p90_c": 10.0,
+         "seviye": "dusuk",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-19",
@@ -3763,28 +6073,58 @@
         "ciy_noktasi_c": 1.7,
         "acik_sakin": false,
         "cozunurluk_saat": 6.0,
-        "seviye": "dusuk"
+        "seviye": "dusuk",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 0,
+         "ayaz_olasilik_yuzde": 1,
+         "p10_c": 5.6,
+         "p50_c": 8.9,
+         "p90_c": 12.0,
+         "seviye": "dusuk",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        }
       ],
       "en_kotu": {
-       "gece": "2026-12-18",
-       "en_dusuk_c": 3.7,
-       "saat": "03:00",
-       "bulut_yuzde": 89.1,
-       "ruzgar_ms": 1.7,
-       "nem_yuzde": 53.0,
-       "ciy_noktasi_c": -5.0,
+       "gece": "2026-12-17",
+       "en_dusuk_c": 4.8,
+       "saat": "08:00",
+       "bulut_yuzde": 5.5,
+       "ruzgar_ms": 3.9,
+       "nem_yuzde": 44.5,
+       "ciy_noktasi_c": -6.3,
        "acik_sakin": false,
-       "cozunurluk_saat": 6.0,
-       "seviye": "dusuk"
+       "cozunurluk_saat": 1.0,
+       "seviye": "dusuk",
+       "seviye_met": "dusuk",
+       "ens": {
+        "don_olasilik_yuzde": 3,
+        "ayaz_olasilik_yuzde": 13,
+        "p10_c": 1.6,
+        "p50_c": 5.0,
+        "p90_c": 8.4,
+        "seviye": "dusuk",
+        "yontem": "duzeltmesiz",
+        "sapma_c": null,
+        "kosu": "2026-12-15T12Z",
+        "uye_sayisi": 50,
+        "istasyon": null
+       },
+       "seviye_kaynagi": "ens_kalibre"
       }
      },
-     "yagis_7g_mm": 11.0,
+     "yagis_7g_mm": 7.7,
      "anlik": {
-      "zaman": "2026-12-16T00:00",
-      "sicaklik_c": 9.7,
-      "nem_yuzde": 87.5,
-      "ruzgar_ms": 9.6,
+      "zaman": "2026-12-16T01:00",
+      "sicaklik_c": 9.9,
+      "nem_yuzde": 86.4,
+      "ruzgar_ms": 8.7,
       "bulut_yuzde": 100.0
      },
      "gunler": [
@@ -3792,9 +6132,9 @@
        "gun": "2026-12-16",
        "en_yuksek_c": 15.4,
        "en_dusuk_c": 9.7,
-       "nem_ort_yuzde": 66,
+       "nem_ort_yuzde": 65,
        "nem_en_dusuk_yuzde": 42,
-       "adim": 24
+       "adim": 23
       },
       {
        "gun": "2026-12-17",
@@ -3862,7 +6202,22 @@
         "ciy_noktasi_c": 7.4,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
-        "seviye": "dusuk"
+        "seviye": "dusuk",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 0,
+         "ayaz_olasilik_yuzde": 0,
+         "p10_c": 5.4,
+         "p50_c": 8.4,
+         "p90_c": 11.4,
+         "seviye": "dusuk",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-16",
@@ -3874,7 +6229,22 @@
         "ciy_noktasi_c": -5.4,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
-        "seviye": "dusuk"
+        "seviye": "dusuk",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 3,
+         "ayaz_olasilik_yuzde": 14,
+         "p10_c": 1.5,
+         "p50_c": 4.8,
+         "p90_c": 8.0,
+         "seviye": "dusuk",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-17",
@@ -3886,7 +6256,22 @@
         "ciy_noktasi_c": -6.3,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
-        "seviye": "dusuk"
+        "seviye": "dusuk",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 8,
+         "ayaz_olasilik_yuzde": 27,
+         "p10_c": 0.3,
+         "p50_c": 3.6,
+         "p90_c": 7.0,
+         "seviye": "dusuk",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-18",
@@ -3898,7 +6283,22 @@
         "ciy_noktasi_c": -1.0,
         "acik_sakin": true,
         "cozunurluk_saat": 6.0,
-        "seviye": "dusuk"
+        "seviye": "dusuk",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 9,
+         "ayaz_olasilik_yuzde": 23,
+         "p10_c": 0.2,
+         "p50_c": 4.2,
+         "p90_c": 7.8,
+         "seviye": "dusuk",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-19",
@@ -3910,28 +6310,58 @@
         "ciy_noktasi_c": -1.6,
         "acik_sakin": false,
         "cozunurluk_saat": 6.0,
-        "seviye": "dusuk"
+        "seviye": "dusuk",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 0,
+         "ayaz_olasilik_yuzde": 3,
+         "p10_c": 3.5,
+         "p50_c": 6.8,
+         "p90_c": 10.1,
+         "seviye": "dusuk",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        }
       ],
       "en_kotu": {
-       "gece": "2026-12-17",
-       "en_dusuk_c": 2.3,
-       "saat": "08:00",
-       "bulut_yuzde": 1.6,
-       "ruzgar_ms": 4.6,
-       "nem_yuzde": 53.1,
-       "ciy_noktasi_c": -6.3,
-       "acik_sakin": false,
-       "cozunurluk_saat": 1.0,
-       "seviye": "dusuk"
+       "gece": "2026-12-18",
+       "en_dusuk_c": 3.5,
+       "saat": "21:00",
+       "bulut_yuzde": 0.0,
+       "ruzgar_ms": 1.5,
+       "nem_yuzde": 72.3,
+       "ciy_noktasi_c": -1.0,
+       "acik_sakin": true,
+       "cozunurluk_saat": 6.0,
+       "seviye": "dusuk",
+       "seviye_met": "dusuk",
+       "ens": {
+        "don_olasilik_yuzde": 9,
+        "ayaz_olasilik_yuzde": 23,
+        "p10_c": 0.2,
+        "p50_c": 4.2,
+        "p90_c": 7.8,
+        "seviye": "dusuk",
+        "yontem": "duzeltmesiz",
+        "sapma_c": null,
+        "kosu": "2026-12-15T12Z",
+        "uye_sayisi": 50,
+        "istasyon": null
+       },
+       "seviye_kaynagi": "ens_kalibre"
       }
      },
-     "yagis_7g_mm": 4.6,
+     "yagis_7g_mm": 3.5,
      "anlik": {
-      "zaman": "2026-12-16T00:00",
+      "zaman": "2026-12-16T01:00",
       "sicaklik_c": 9.8,
       "nem_yuzde": 87.8,
-      "ruzgar_ms": 6.5,
+      "ruzgar_ms": 7.0,
       "bulut_yuzde": 100.0
      },
      "gunler": [
@@ -3939,9 +6369,9 @@
        "gun": "2026-12-16",
        "en_yuksek_c": 13.7,
        "en_dusuk_c": 8.8,
-       "nem_ort_yuzde": 67,
+       "nem_ort_yuzde": 66,
        "nem_en_dusuk_yuzde": 44,
-       "adim": 24
+       "adim": 23
       },
       {
        "gun": "2026-12-17",
@@ -4009,7 +6439,22 @@
         "ciy_noktasi_c": 1.0,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
-        "seviye": "dusuk"
+        "seviye": "dusuk",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 7,
+         "ayaz_olasilik_yuzde": 24,
+         "p10_c": 0.6,
+         "p50_c": 3.7,
+         "p90_c": 6.8,
+         "seviye": "dusuk",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-16",
@@ -4021,7 +6466,22 @@
         "ciy_noktasi_c": -6.7,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
-        "seviye": "dusuk"
+        "seviye": "yuksek",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 71,
+         "ayaz_olasilik_yuzde": 92,
+         "p10_c": -4.6,
+         "p50_c": -1.4,
+         "p90_c": 1.7,
+         "seviye": "yuksek",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-17",
@@ -4033,7 +6493,22 @@
         "ciy_noktasi_c": -7.1,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
-        "seviye": "yuksek"
+        "seviye": "yuksek",
+        "seviye_met": "yuksek",
+        "ens": {
+         "don_olasilik_yuzde": 85,
+         "ayaz_olasilik_yuzde": 97,
+         "p10_c": -5.7,
+         "p50_c": -2.5,
+         "p90_c": 0.7,
+         "seviye": "yuksek",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-18",
@@ -4045,7 +6520,22 @@
         "ciy_noktasi_c": -6.1,
         "acik_sakin": false,
         "cozunurluk_saat": 6.0,
-        "seviye": "orta"
+        "seviye": "yuksek",
+        "seviye_met": "orta",
+        "ens": {
+         "don_olasilik_yuzde": 63,
+         "ayaz_olasilik_yuzde": 84,
+         "p10_c": -6.0,
+         "p50_c": -1.1,
+         "p90_c": 2.7,
+         "seviye": "yuksek",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-19",
@@ -4057,7 +6547,22 @@
         "ciy_noktasi_c": -4.1,
         "acik_sakin": false,
         "cozunurluk_saat": 6.0,
-        "seviye": "dusuk"
+        "seviye": "dusuk",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 9,
+         "ayaz_olasilik_yuzde": 29,
+         "p10_c": 0.1,
+         "p50_c": 3.4,
+         "p90_c": 6.6,
+         "seviye": "dusuk",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        }
       ],
       "en_kotu": {
@@ -4070,15 +6575,30 @@
        "ciy_noktasi_c": -7.1,
        "acik_sakin": false,
        "cozunurluk_saat": 1.0,
-       "seviye": "yuksek"
+       "seviye": "yuksek",
+       "seviye_met": "yuksek",
+       "ens": {
+        "don_olasilik_yuzde": 85,
+        "ayaz_olasilik_yuzde": 97,
+        "p10_c": -5.7,
+        "p50_c": -2.5,
+        "p90_c": 0.7,
+        "seviye": "yuksek",
+        "yontem": "duzeltmesiz",
+        "sapma_c": null,
+        "kosu": "2026-12-15T12Z",
+        "uye_sayisi": 50,
+        "istasyon": null
+       },
+       "seviye_kaynagi": "ens_kalibre"
       }
      },
      "yagis_7g_mm": 0.0,
      "anlik": {
-      "zaman": "2026-12-16T00:00",
-      "sicaklik_c": 9.2,
-      "nem_yuzde": 88.6,
-      "ruzgar_ms": 1.5,
+      "zaman": "2026-12-16T01:00",
+      "sicaklik_c": 8.9,
+      "nem_yuzde": 85.4,
+      "ruzgar_ms": 2.1,
       "bulut_yuzde": 100.0
      },
      "gunler": [
@@ -4086,9 +6606,9 @@
        "gun": "2026-12-16",
        "en_yuksek_c": 10.4,
        "en_dusuk_c": 7.2,
-       "nem_ort_yuzde": 58,
+       "nem_ort_yuzde": 56,
        "nem_en_dusuk_yuzde": 44,
-       "adim": 24
+       "adim": 23
       },
       {
        "gun": "2026-12-17",
@@ -4156,7 +6676,22 @@
         "ciy_noktasi_c": 2.5,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
-        "seviye": "dusuk"
+        "seviye": "dusuk",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 1,
+         "ayaz_olasilik_yuzde": 7,
+         "p10_c": 2.5,
+         "p50_c": 5.7,
+         "p90_c": 8.9,
+         "seviye": "dusuk",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-16",
@@ -4168,7 +6703,22 @@
         "ciy_noktasi_c": -9.0,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
-        "seviye": "yuksek"
+        "seviye": "yuksek",
+        "seviye_met": "yuksek",
+        "ens": {
+         "don_olasilik_yuzde": 37,
+         "ayaz_olasilik_yuzde": 67,
+         "p10_c": -2.5,
+         "p50_c": 0.9,
+         "p90_c": 4.2,
+         "seviye": "yuksek",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-17",
@@ -4180,7 +6730,22 @@
         "ciy_noktasi_c": -9.2,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
-        "seviye": "yuksek"
+        "seviye": "yuksek",
+        "seviye_met": "yuksek",
+        "ens": {
+         "don_olasilik_yuzde": 45,
+         "ayaz_olasilik_yuzde": 72,
+         "p10_c": -3.5,
+         "p50_c": 0.3,
+         "p90_c": 3.8,
+         "seviye": "yuksek",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-18",
@@ -4192,7 +6757,22 @@
         "ciy_noktasi_c": -9.7,
         "acik_sakin": false,
         "cozunurluk_saat": 6.0,
-        "seviye": "yuksek"
+        "seviye": "yuksek",
+        "seviye_met": "yuksek",
+        "ens": {
+         "don_olasilik_yuzde": 45,
+         "ayaz_olasilik_yuzde": 73,
+         "p10_c": -3.7,
+         "p50_c": 0.3,
+         "p90_c": 3.7,
+         "seviye": "yuksek",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-19",
@@ -4204,38 +6784,68 @@
         "ciy_noktasi_c": 1.0,
         "acik_sakin": false,
         "cozunurluk_saat": 6.0,
-        "seviye": "dusuk"
+        "seviye": "dusuk",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 8,
+         "ayaz_olasilik_yuzde": 25,
+         "p10_c": 0.4,
+         "p50_c": 3.8,
+         "p90_c": 7.4,
+         "seviye": "dusuk",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        }
       ],
       "en_kotu": {
-       "gece": "2026-12-16",
-       "en_dusuk_c": -1.3,
-       "saat": "08:00",
-       "bulut_yuzde": 37.5,
-       "ruzgar_ms": 10.9,
-       "nem_yuzde": 55.7,
-       "ciy_noktasi_c": -9.0,
+       "gece": "2026-12-17",
+       "en_dusuk_c": -0.9,
+       "saat": "22:00",
+       "bulut_yuzde": 0.0,
+       "ruzgar_ms": 10.0,
+       "nem_yuzde": 53.4,
+       "ciy_noktasi_c": -9.2,
        "acik_sakin": false,
        "cozunurluk_saat": 1.0,
-       "seviye": "yuksek"
+       "seviye": "yuksek",
+       "seviye_met": "yuksek",
+       "ens": {
+        "don_olasilik_yuzde": 45,
+        "ayaz_olasilik_yuzde": 72,
+        "p10_c": -3.5,
+        "p50_c": 0.3,
+        "p90_c": 3.8,
+        "seviye": "yuksek",
+        "yontem": "duzeltmesiz",
+        "sapma_c": null,
+        "kosu": "2026-12-15T12Z",
+        "uye_sayisi": 50,
+        "istasyon": null
+       },
+       "seviye_kaynagi": "ens_kalibre"
       }
      },
      "yagis_7g_mm": 0.0,
      "anlik": {
-      "zaman": "2026-12-16T00:00",
-      "sicaklik_c": 4.9,
-      "nem_yuzde": 94.7,
-      "ruzgar_ms": 4.9,
-      "bulut_yuzde": 99.2
+      "zaman": "2026-12-16T01:00",
+      "sicaklik_c": 4.8,
+      "nem_yuzde": 94.5,
+      "ruzgar_ms": 4.8,
+      "bulut_yuzde": 90.6
      },
      "gunler": [
       {
        "gun": "2026-12-16",
        "en_yuksek_c": 6.1,
        "en_dusuk_c": 1.8,
-       "nem_ort_yuzde": 67,
+       "nem_ort_yuzde": 65,
        "nem_en_dusuk_yuzde": 52,
-       "adim": 24
+       "adim": 23
       },
       {
        "gun": "2026-12-17",
@@ -4303,7 +6913,22 @@
         "ciy_noktasi_c": 7.8,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
-        "seviye": "dusuk"
+        "seviye": "dusuk",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 0,
+         "ayaz_olasilik_yuzde": 0,
+         "p10_c": 7.2,
+         "p50_c": 10.3,
+         "p90_c": 13.3,
+         "seviye": "dusuk",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-16",
@@ -4315,7 +6940,22 @@
         "ciy_noktasi_c": -9.4,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
-        "seviye": "dusuk"
+        "seviye": "dusuk",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 0,
+         "ayaz_olasilik_yuzde": 2,
+         "p10_c": 4.0,
+         "p50_c": 7.4,
+         "p90_c": 10.9,
+         "seviye": "dusuk",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-17",
@@ -4327,7 +6967,22 @@
         "ciy_noktasi_c": -4.3,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
-        "seviye": "dusuk"
+        "seviye": "dusuk",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 0,
+         "ayaz_olasilik_yuzde": 3,
+         "p10_c": 4.0,
+         "p50_c": 7.6,
+         "p90_c": 11.3,
+         "seviye": "dusuk",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-18",
@@ -4339,7 +6994,22 @@
         "ciy_noktasi_c": 1.9,
         "acik_sakin": false,
         "cozunurluk_saat": 6.0,
-        "seviye": "dusuk"
+        "seviye": "dusuk",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 0,
+         "ayaz_olasilik_yuzde": 2,
+         "p10_c": 4.8,
+         "p50_c": 8.6,
+         "p90_c": 12.0,
+         "seviye": "dusuk",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-19",
@@ -4351,7 +7021,22 @@
         "ciy_noktasi_c": 5.1,
         "acik_sakin": false,
         "cozunurluk_saat": 6.0,
-        "seviye": "dusuk"
+        "seviye": "dusuk",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 0,
+         "ayaz_olasilik_yuzde": 0,
+         "p10_c": 6.9,
+         "p50_c": 10.1,
+         "p90_c": 13.3,
+         "seviye": "dusuk",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        }
       ],
       "en_kotu": {
@@ -4364,25 +7049,40 @@
        "ciy_noktasi_c": -4.3,
        "acik_sakin": false,
        "cozunurluk_saat": 1.0,
-       "seviye": "dusuk"
+       "seviye": "dusuk",
+       "seviye_met": "dusuk",
+       "ens": {
+        "don_olasilik_yuzde": 0,
+        "ayaz_olasilik_yuzde": 3,
+        "p10_c": 4.0,
+        "p50_c": 7.6,
+        "p90_c": 11.3,
+        "seviye": "dusuk",
+        "yontem": "duzeltmesiz",
+        "sapma_c": null,
+        "kosu": "2026-12-15T12Z",
+        "uye_sayisi": 50,
+        "istasyon": null
+       },
+       "seviye_kaynagi": "ens_kalibre"
       }
      },
-     "yagis_7g_mm": 3.7,
+     "yagis_7g_mm": 1.4,
      "anlik": {
-      "zaman": "2026-12-16T00:00",
-      "sicaklik_c": 10.5,
-      "nem_yuzde": 93.0,
-      "ruzgar_ms": 5.3,
-      "bulut_yuzde": 99.2
+      "zaman": "2026-12-16T01:00",
+      "sicaklik_c": 10.3,
+      "nem_yuzde": 91.9,
+      "ruzgar_ms": 6.5,
+      "bulut_yuzde": 100.0
      },
      "gunler": [
       {
        "gun": "2026-12-16",
        "en_yuksek_c": 16.3,
        "en_dusuk_c": 9.3,
-       "nem_ort_yuzde": 69,
+       "nem_ort_yuzde": 68,
        "nem_en_dusuk_yuzde": 38,
-       "adim": 24
+       "adim": 23
       },
       {
        "gun": "2026-12-17",
@@ -4434,7 +7134,7 @@
   },
   {
    "il": "Hatay",
-   "don_seviye": "orta",
+   "don_seviye": "yuksek",
    "kuraklik_seviye": "dusuk",
    "noktalar": [
     {
@@ -4457,7 +7157,22 @@
         "ciy_noktasi_c": 7.3,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
-        "seviye": "dusuk"
+        "seviye": "dusuk",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 0,
+         "ayaz_olasilik_yuzde": 1,
+         "p10_c": 4.6,
+         "p50_c": 7.5,
+         "p90_c": 10.3,
+         "seviye": "dusuk",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": "LTDA"
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-16",
@@ -4469,7 +7184,22 @@
         "ciy_noktasi_c": 1.9,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
-        "seviye": "dusuk"
+        "seviye": "orta",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 18,
+         "ayaz_olasilik_yuzde": 38,
+         "p10_c": -1.1,
+         "p50_c": 3.0,
+         "p90_c": 7.1,
+         "seviye": "orta",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": "LTDA"
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-17",
@@ -4481,7 +7211,22 @@
         "ciy_noktasi_c": -4.7,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
-        "seviye": "orta"
+        "seviye": "yuksek",
+        "seviye_met": "orta",
+        "ens": {
+         "don_olasilik_yuzde": 37,
+         "ayaz_olasilik_yuzde": 68,
+         "p10_c": -2.5,
+         "p50_c": 0.8,
+         "p90_c": 4.0,
+         "seviye": "yuksek",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": "LTDA"
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-18",
@@ -4493,7 +7238,22 @@
         "ciy_noktasi_c": -5.6,
         "acik_sakin": true,
         "cozunurluk_saat": 6.0,
-        "seviye": "dusuk"
+        "seviye": "orta",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 19,
+         "ayaz_olasilik_yuzde": 47,
+         "p10_c": -1.0,
+         "p50_c": 2.2,
+         "p90_c": 5.4,
+         "seviye": "orta",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": "LTDA"
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-19",
@@ -4505,7 +7265,22 @@
         "ciy_noktasi_c": -5.9,
         "acik_sakin": false,
         "cozunurluk_saat": 6.0,
-        "seviye": "dusuk"
+        "seviye": "orta",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 12,
+         "ayaz_olasilik_yuzde": 33,
+         "p10_c": -0.3,
+         "p50_c": 3.2,
+         "p90_c": 6.6,
+         "seviye": "orta",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": "LTDA"
+        },
+        "seviye_kaynagi": "ens_kalibre"
        }
       ],
       "en_kotu": {
@@ -4518,15 +7293,30 @@
        "ciy_noktasi_c": -4.7,
        "acik_sakin": false,
        "cozunurluk_saat": 1.0,
-       "seviye": "orta"
+       "seviye": "yuksek",
+       "seviye_met": "orta",
+       "ens": {
+        "don_olasilik_yuzde": 37,
+        "ayaz_olasilik_yuzde": 68,
+        "p10_c": -2.5,
+        "p50_c": 0.8,
+        "p90_c": 4.0,
+        "seviye": "yuksek",
+        "yontem": "duzeltmesiz",
+        "sapma_c": null,
+        "kosu": "2026-12-15T12Z",
+        "uye_sayisi": 50,
+        "istasyon": "LTDA"
+       },
+       "seviye_kaynagi": "ens_kalibre"
       }
      },
      "yagis_7g_mm": 1.0,
      "anlik": {
-      "zaman": "2026-12-16T00:00",
-      "sicaklik_c": 9.1,
-      "nem_yuzde": 88.6,
-      "ruzgar_ms": 3.5,
+      "zaman": "2026-12-16T01:00",
+      "sicaklik_c": 9.0,
+      "nem_yuzde": 88.7,
+      "ruzgar_ms": 3.7,
       "bulut_yuzde": 100.0
      },
      "gunler": [
@@ -4536,7 +7326,7 @@
        "en_dusuk_c": 5.6,
        "nem_ort_yuzde": 85,
        "nem_en_dusuk_yuzde": 67,
-       "adim": 24
+       "adim": 23
       },
       {
        "gun": "2026-12-17",
@@ -4604,7 +7394,22 @@
         "ciy_noktasi_c": 7.5,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
-        "seviye": "dusuk"
+        "seviye": "dusuk",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 0,
+         "ayaz_olasilik_yuzde": 0,
+         "p10_c": 5.3,
+         "p50_c": 8.5,
+         "p90_c": 11.4,
+         "seviye": "dusuk",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-16",
@@ -4616,7 +7421,22 @@
         "ciy_noktasi_c": 1.7,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
-        "seviye": "dusuk"
+        "seviye": "dusuk",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 6,
+         "ayaz_olasilik_yuzde": 19,
+         "p10_c": 0.8,
+         "p50_c": 4.6,
+         "p90_c": 8.4,
+         "seviye": "dusuk",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-17",
@@ -4628,7 +7448,22 @@
         "ciy_noktasi_c": -3.3,
         "acik_sakin": true,
         "cozunurluk_saat": 1.0,
-        "seviye": "dusuk"
+        "seviye": "orta",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 12,
+         "ayaz_olasilik_yuzde": 31,
+         "p10_c": -0.4,
+         "p50_c": 3.4,
+         "p90_c": 6.7,
+         "seviye": "orta",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-18",
@@ -4640,7 +7475,22 @@
         "ciy_noktasi_c": -3.1,
         "acik_sakin": true,
         "cozunurluk_saat": 6.0,
-        "seviye": "dusuk"
+        "seviye": "dusuk",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 5,
+         "ayaz_olasilik_yuzde": 19,
+         "p10_c": 0.9,
+         "p50_c": 4.4,
+         "p90_c": 8.4,
+         "seviye": "dusuk",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-19",
@@ -4652,7 +7502,22 @@
         "ciy_noktasi_c": -5.8,
         "acik_sakin": false,
         "cozunurluk_saat": 6.0,
-        "seviye": "dusuk"
+        "seviye": "dusuk",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 1,
+         "ayaz_olasilik_yuzde": 7,
+         "p10_c": 2.5,
+         "p50_c": 5.7,
+         "p90_c": 8.9,
+         "seviye": "dusuk",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        }
       ],
       "en_kotu": {
@@ -4665,16 +7530,31 @@
        "ciy_noktasi_c": -3.3,
        "acik_sakin": true,
        "cozunurluk_saat": 1.0,
-       "seviye": "dusuk"
+       "seviye": "orta",
+       "seviye_met": "dusuk",
+       "ens": {
+        "don_olasilik_yuzde": 12,
+        "ayaz_olasilik_yuzde": 31,
+        "p10_c": -0.4,
+        "p50_c": 3.4,
+        "p90_c": 6.7,
+        "seviye": "orta",
+        "yontem": "duzeltmesiz",
+        "sapma_c": null,
+        "kosu": "2026-12-15T12Z",
+        "uye_sayisi": 50,
+        "istasyon": null
+       },
+       "seviye_kaynagi": "ens_kalibre"
       }
      },
      "yagis_7g_mm": 0.4,
      "anlik": {
-      "zaman": "2026-12-16T00:00",
-      "sicaklik_c": 10.0,
-      "nem_yuzde": 85.7,
+      "zaman": "2026-12-16T01:00",
+      "sicaklik_c": 9.9,
+      "nem_yuzde": 85.3,
       "ruzgar_ms": 3.9,
-      "bulut_yuzde": 99.2
+      "bulut_yuzde": 100.0
      },
      "gunler": [
       {
@@ -4683,7 +7563,7 @@
        "en_dusuk_c": 9.7,
        "nem_ort_yuzde": 83,
        "nem_en_dusuk_yuzde": 64,
-       "adim": 24
+       "adim": 23
       },
       {
        "gun": "2026-12-17",
@@ -4751,7 +7631,22 @@
         "ciy_noktasi_c": 7.1,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
-        "seviye": "dusuk"
+        "seviye": "dusuk",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 0,
+         "ayaz_olasilik_yuzde": 1,
+         "p10_c": 4.3,
+         "p50_c": 7.5,
+         "p90_c": 10.6,
+         "seviye": "dusuk",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-16",
@@ -4763,7 +7658,22 @@
         "ciy_noktasi_c": -5.7,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
-        "seviye": "dusuk"
+        "seviye": "orta",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 19,
+         "ayaz_olasilik_yuzde": 43,
+         "p10_c": -1.2,
+         "p50_c": 2.6,
+         "p90_c": 6.4,
+         "seviye": "orta",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-17",
@@ -4775,7 +7685,22 @@
         "ciy_noktasi_c": -8.9,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
-        "seviye": "dusuk"
+        "seviye": "yuksek",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 32,
+         "ayaz_olasilik_yuzde": 61,
+         "p10_c": -2.4,
+         "p50_c": 1.3,
+         "p90_c": 4.4,
+         "seviye": "yuksek",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-18",
@@ -4787,7 +7712,22 @@
         "ciy_noktasi_c": -5.6,
         "acik_sakin": true,
         "cozunurluk_saat": 6.0,
-        "seviye": "dusuk"
+        "seviye": "orta",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 12,
+         "ayaz_olasilik_yuzde": 31,
+         "p10_c": -0.3,
+         "p50_c": 3.4,
+         "p90_c": 6.9,
+         "seviye": "orta",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-19",
@@ -4799,7 +7739,22 @@
         "ciy_noktasi_c": -7.3,
         "acik_sakin": false,
         "cozunurluk_saat": 6.0,
-        "seviye": "dusuk"
+        "seviye": "dusuk",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 4,
+         "ayaz_olasilik_yuzde": 15,
+         "p10_c": 1.3,
+         "p50_c": 4.9,
+         "p90_c": 8.5,
+         "seviye": "dusuk",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        }
       ],
       "en_kotu": {
@@ -4812,15 +7767,30 @@
        "ciy_noktasi_c": -8.9,
        "acik_sakin": false,
        "cozunurluk_saat": 1.0,
-       "seviye": "dusuk"
+       "seviye": "yuksek",
+       "seviye_met": "dusuk",
+       "ens": {
+        "don_olasilik_yuzde": 32,
+        "ayaz_olasilik_yuzde": 61,
+        "p10_c": -2.4,
+        "p50_c": 1.3,
+        "p90_c": 4.4,
+        "seviye": "yuksek",
+        "yontem": "duzeltmesiz",
+        "sapma_c": null,
+        "kosu": "2026-12-15T12Z",
+        "uye_sayisi": 50,
+        "istasyon": null
+       },
+       "seviye_kaynagi": "ens_kalibre"
       }
      },
      "yagis_7g_mm": 0.0,
      "anlik": {
-      "zaman": "2026-12-16T00:00",
+      "zaman": "2026-12-16T01:00",
       "sicaklik_c": 11.0,
       "nem_yuzde": 80.2,
-      "ruzgar_ms": 3.0,
+      "ruzgar_ms": 2.8,
       "bulut_yuzde": 99.2
      },
      "gunler": [
@@ -4830,7 +7800,7 @@
        "en_dusuk_c": 8.8,
        "nem_ort_yuzde": 73,
        "nem_en_dusuk_yuzde": 62,
-       "adim": 24
+       "adim": 23
       },
       {
        "gun": "2026-12-17",
@@ -4898,7 +7868,22 @@
         "ciy_noktasi_c": 8.0,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
-        "seviye": "dusuk"
+        "seviye": "dusuk",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 0,
+         "ayaz_olasilik_yuzde": 1,
+         "p10_c": 4.5,
+         "p50_c": 7.4,
+         "p90_c": 10.2,
+         "seviye": "dusuk",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-16",
@@ -4910,7 +7895,22 @@
         "ciy_noktasi_c": 6.2,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
-        "seviye": "dusuk"
+        "seviye": "dusuk",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 7,
+         "ayaz_olasilik_yuzde": 22,
+         "p10_c": 0.5,
+         "p50_c": 4.2,
+         "p90_c": 7.7,
+         "seviye": "dusuk",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-17",
@@ -4922,7 +7922,22 @@
         "ciy_noktasi_c": -1.1,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
-        "seviye": "dusuk"
+        "seviye": "orta",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 19,
+         "ayaz_olasilik_yuzde": 40,
+         "p10_c": -1.5,
+         "p50_c": 2.8,
+         "p90_c": 6.2,
+         "seviye": "orta",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-18",
@@ -4934,7 +7949,22 @@
         "ciy_noktasi_c": -0.3,
         "acik_sakin": false,
         "cozunurluk_saat": 6.0,
-        "seviye": "dusuk"
+        "seviye": "dusuk",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 8,
+         "ayaz_olasilik_yuzde": 25,
+         "p10_c": 0.4,
+         "p50_c": 3.9,
+         "p90_c": 7.9,
+         "seviye": "dusuk",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        },
        {
         "gece": "2026-12-19",
@@ -4946,7 +7976,22 @@
         "ciy_noktasi_c": -5.0,
         "acik_sakin": false,
         "cozunurluk_saat": 6.0,
-        "seviye": "dusuk"
+        "seviye": "dusuk",
+        "seviye_met": "dusuk",
+        "ens": {
+         "don_olasilik_yuzde": 3,
+         "ayaz_olasilik_yuzde": 13,
+         "p10_c": 1.6,
+         "p50_c": 5.0,
+         "p90_c": 8.2,
+         "seviye": "dusuk",
+         "yontem": "duzeltmesiz",
+         "sapma_c": null,
+         "kosu": "2026-12-15T12Z",
+         "uye_sayisi": 50,
+         "istasyon": null
+        },
+        "seviye_kaynagi": "ens_kalibre"
        }
       ],
       "en_kotu": {
@@ -4959,15 +8004,30 @@
        "ciy_noktasi_c": -1.1,
        "acik_sakin": false,
        "cozunurluk_saat": 1.0,
-       "seviye": "dusuk"
+       "seviye": "orta",
+       "seviye_met": "dusuk",
+       "ens": {
+        "don_olasilik_yuzde": 19,
+        "ayaz_olasilik_yuzde": 40,
+        "p10_c": -1.5,
+        "p50_c": 2.8,
+        "p90_c": 6.2,
+        "seviye": "orta",
+        "yontem": "duzeltmesiz",
+        "sapma_c": null,
+        "kosu": "2026-12-15T12Z",
+        "uye_sayisi": 50,
+        "istasyon": null
+       },
+       "seviye_kaynagi": "ens_kalibre"
       }
      },
      "yagis_7g_mm": 2.2,
      "anlik": {
-      "zaman": "2026-12-16T00:00",
-      "sicaklik_c": 10.8,
-      "nem_yuzde": 82.1,
-      "ruzgar_ms": 9.4,
+      "zaman": "2026-12-16T01:00",
+      "sicaklik_c": 10.7,
+      "nem_yuzde": 83.1,
+      "ruzgar_ms": 9.3,
       "bulut_yuzde": 100.0
      },
      "gunler": [
@@ -4977,7 +8037,7 @@
        "en_dusuk_c": 8.3,
        "nem_ort_yuzde": 82,
        "nem_en_dusuk_yuzde": 68,
-       "adim": 24
+       "adim": 23
       },
       {
        "gun": "2026-12-17",
@@ -5073,8 +8133,25 @@
    "url": "https://www.fao.org/4/x0490e/x0490e00.htm",
    "lisans": "yöntem",
    "kullanim": "referans evapotranspirasyon"
+  },
+  {
+   "ad": "ECMWF IFS topluluk tahmini (ENS, açık veri)",
+   "url": "https://www.ecmwf.int/en/forecasts/datasets/open-data",
+   "lisans": "CC BY 4.0",
+   "kullanim": "gece en düşük sıcaklığın 50 senaryosu; kalibre don olasılığı (2 kış geriye dönük testle ayarlandı)"
+  },
+  {
+   "ad": "Havalimanı gözlemleri (METAR; Iowa Environmental Mesonet ve aviationweather.gov)",
+   "url": "https://mesonet.agron.iastate.edu/",
+   "lisans": "kamuya açık",
+   "kullanim": "gerçekleşen gece en düşük sıcaklığı; tahmin sapmasının ölçümü"
   }
  ],
- "uyari_notu": "Bu bülten model tahminine ve uydu/yeniden analiz verisine dayanır; tarladaki ölçümün yerini tutmaz. Don seviyesi 2 metredeki hava sıcaklığına göredir, bitki seviyesi daha soğuk olabilir. Kuraklık seviyesi son 30 günün su açığının 2001–2025 aynı dönemine göre yüzdeliğidir (75 ve 90 sınırları modelleme seçimidir); resmî kuraklık ilanı değildir. NASA POWER yaklaşık 50 km'lik ızgara kullanır; yakın ilçeler (örneğin Adana ile Ceyhan) aynı kuraklık değerini alabilir.",
+ "topluluk": {
+  "kosu": "2026-12-15T12Z",
+  "gece": 170,
+  "kural": "0 °C altı olasılığı ≥ %30 yüksek; 2 °C altı olasılığı ≥ %30 orta"
+ },
+ "uyari_notu": "Bu bülten model tahminine ve uydu/yeniden analiz verisine dayanır; tarladaki ölçümün yerini tutmaz. Don seviyesi 2 metredeki hava sıcaklığı içindir, bitki seviyesi daha soğuk olabilir. Topluluk verisi varken seviye olasılığa göredir: 0 °C altı olasılığı %30 ve üstü yüksek, 2 °C altı olasılığı %30 ve üstü orta. Bu kural iki kışlık geriye dönük testte donların yaklaşık 10'da 7'sini yakaladı; uyarıların yaklaşık 10'da 4'ü boş çıktı. Kuraklık seviyesi son 30 günün su açığının 2001–2025 aynı dönemine göre yüzdeliğidir (75 ve 90 sınırları modelleme seçimidir); resmî kuraklık ilanı değildir. NASA POWER yaklaşık 50 km'lik ızgara kullanır; yakın ilçeler (örneğin Adana ile Ceyhan) aynı kuraklık değerini alabilir.",
  "hatalar": []
 }
