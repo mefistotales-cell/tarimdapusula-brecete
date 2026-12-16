@@ -2,6 +2,89 @@
   "guncelleme": "2026-12-16",
   "yazilar": [
     {
+      "id": "2026-12-16-tarim-ufe-kasim-sebze-yuzde-75-cok-yillik-bitkisel-dustu",
+      "tur": "haber",
+      "tarih": "2026-12-16",
+      "yer": "Türkiye",
+      "etiket": "Araştırma",
+      "kategori": "arastirma",
+      "baslik": "Tarım-ÜFE kasımda yıllık yüzde 14,16 arttı: Sebze yüzde 75 pahalandı, meyve ve narenciyenin girdiği grup bir ayda yüzde 11,68 geriledi",
+      "seoBaslik": "Tarım-ÜFE kasım 2026: yıllık yüzde 14,16",
+      "ozet": "TÜİK’e göre tarım ürünlerinde üretici fiyatları kasımda aylık yüzde 2,46, yıllık yüzde 14,16 arttı. Tek yıllık bitkisel ürünler bir ayda yüzde 9,67 pahalanırken narenciye, meyve ve zeytinin girdiği çok yıllık bitkisel ürünler yüzde 11,68 ucuzladı.",
+      "govde": [
+        "Türkiye İstatistik Kurumu (TÜİK), tarım ürünleri üretici fiyat endeksinin (Tarım-ÜFE) kasım ayında bir önceki aya göre yüzde 2,46, geçen yılın aynı ayına göre yüzde 14,16 arttığını açıkladı. Ekimde yıllık artış yüzde 9,69’du; yıllık artış bir ayda yaklaşık 4,5 puan hızlandı. Geçen yılın aralık ayına göre artış yüzde 10,77, on iki aylık ortalamalara göre artış yüzde 26,12 oldu.",
+        "Ana gruplarda tablo ikiye ayrıldı. Tek yıllık bitkisel ürünler, yani sebze, tahıl ve tarla ürünleri, bir ayda yüzde 9,67, bir yılda yüzde 42,49 pahalandı. Canlı hayvanlar ve hayvansal ürünlerde aylık artış yüzde 1,96, yıllık artış yüzde 32,82 oldu. Çok yıllık bitkisel ürünler ise bir ayda yüzde 11,68 ucuzladı.",
+        "Alt gruplarda yıllık en yüksek artış yüzde 75,41 ile sebze ve kavun-karpuz, kök ve yumrularda görüldü. Aylık en sert düşüş yüzde 24,85 ile tropikal ve subtropikal meyvelerdeydi. TÜİK sınıflamasında turunçgiller bu gruptan ayrı bir alt gruptur; narenciyenin kendi rakamı açıklamayı aktaran haberlerde yer almıyor.",
+        "Çukurova için anlamı şu: Narenciye, meyve ve zeytin çok yıllık bitkisel ürünler grubunda. Bu grubun bir ayda yüzde 11,68 gerilemesi, Adana ve Mersin’de ürününü tarlada 3 liraya bile satamayan narenciye üreticisinin şikâyetiyle aynı yönde. Sebzede ise üreticinin aldığı fiyat bir yılda dörtte üç arttı; seracı ve sebze üreticisi için maliyetle fiyat arasındaki fark ürüne göre çok değişiyor.",
+        "Tarım-ÜFE, üreticinin tarlada ve ahırda sattığı fiyatı ölçer; markette ödenen fiyatı değil. Çiftçinin eline geçen ile tüketicinin ödediği arasındaki farkı izlemek için borsa ve hal fiyatları sayfalarımız her gün güncelleniyor."
+      ],
+      "kaynaklar": [
+        {
+          "ad": "TÜİK Veri Portalı, Tarım Ürünleri Üretici Fiyat Endeksi, Kasım 2026, 16 Aralık 2026",
+          "url": "https://veriportali.tuik.gov.tr/tr/"
+        },
+        {
+          "ad": "Ticaret Gazetesi, Tarım ürünleri üretici fiyat endeksi kasımda yüzde 2,46 arttı, 16 Aralık 2026",
+          "url": "https://ticaretgazetesi.com.tr/2026/12/16/tarim-urunleri-uretici-fiyat-endeksi-kasimda-yuzde-246-artti/"
+        },
+        {
+          "ad": "Sabah, Tarım-ÜFE kasımda yüzde 14,16 arttı, 16 Aralık 2026",
+          "url": "https://www.sabah.com.tr/ekonomi/tarimda-uretici-fiyat-artisi-yavasladi-tarim-ufe-kasimda-yuzde-1416-artti-7723121"
+        },
+        {
+          "ad": "Karar, TÜİK: Tarım-ÜFE yıllık yüzde 14,16 arttı, 16 Aralık 2026",
+          "url": "https://www.karar.com/ekonomi-haberleri/tuik-tarim-ufe-yillik-yuzde-1416-artti-2090582"
+        },
+        {
+          "ad": "Emlak Haber Ajansı, Tarım-ÜFE kasımda yıllık yüzde 14,16 arttı, sebzede artış yüzde 75,41, 16 Aralık 2026",
+          "url": "https://www.emlakhaberajansi.com/tarim-ufe-kasimda-yillik-yuzde-1416-artti-sebzede-artis-yuzde-7541.html"
+        },
+        {
+          "ad": "Milliyet, Adana ve Mersin’de narenciye üreticisi, 3 Aralık 2026",
+          "url": "https://www.milliyet.com.tr/haber/7713029/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-dunyadan-abd-ciftci-geliri-dusuyor-yakit-destegi",
+      "tur": "haber",
+      "tarih": "2026-12-16",
+      "yer": "ABD",
+      "etiket": "Dünyadan",
+      "kategori": "dunyadan",
+      "baslik": "ABD’de çiftçi geliri yüzde 11,8 düşüyor: Washington yakıt maliyeti için dönüm başına buğdayda 5,31, pamukta 19,54 dolar destek verecek",
+      "seoBaslik": "ABD'de çiftçi geliri düşüyor, yakıt desteği geliyor",
+      "ozet": "ABD Tarım Bakanlığı, 2026’da çiftçinin net gelirinin bir önceki yıla göre yüzde 11,8 düşerek 143,6 milyar dolara ineceğini tahmin ediyor. Yakıt maliyetine karşı açıklanan 8 milyar dolarlık desteğin ürün başına oranları belli oldu; başvurular ocakta bekleniyor.",
+      "govde": [
+        "ABD Tarım Bakanlığı’nın (USDA) Ekonomik Araştırma Servisi’nin 2 Aralık’ta güncellediği tahmine göre ABD’de tarım sektörünün net geliri 2026’da 143,6 milyar dolar olacak. Bu, 2025’e göre 19,2 milyar dolar, yüzde 11,8 düşüş demek; enflasyondan arındırıldığında düşüş yüzde 14,8. Bakanlık, gelirin düşmesine rağmen 20 yıllık ortalamanın üstünde kalacağını belirtiyor. Çiftlik başına ortalama net nakit gelirin yüzde 0,7 azalarak 112.800 dolara inmesi bekleniyor; hayvancılık işletmelerinin hepsinde gelir düşüşü öngörülüyor.",
+        "Bakanlık 30 Kasım’da Hasat Yakıt Desteği (Harvest Fuel Relief) programının dönüm (acre, yaklaşık 4 dönüm) başına ödeme oranlarını açıkladı. Programın toplam büyüklüğü 8 milyar dolara kadar; bunun yaklaşık 2,5 milyar doları tarla ürünü üreticilerine dönüm başına sabit ödeme olarak gidecek. Oranlar çeltikte 52,56, yer fıstığında 31,35, pamukta 19,54, mısırda 11,70, yulafta 9,48, arpada 8,95, soya, kanola ve bazı yağlı tohum ve baklagillerde 7,47, sorgumda 5,71, buğdayda 5,31 dolar.",
+        "Oranlar, üreticilerin 16 Ekim’e kadar bakanlığın Çiftçi Hizmetleri Ajansı’na bildirdiği 2026 ekim alanı, bakanlığın mazot maliyeti tahmini ve ABD Enerji Bilgi İdaresi’nin yakıt fiyatlarıyla hesaplandı. Desteği almak için tarım sigortası şartı aranmıyor. Başvuruların ocak ayında açılması bekleniyor; ödeme tarihi henüz açıklanmadı. ABD Çiftçi Federasyonu (Farm Bureau), ödemenin ürüne göre dönüm başına yakıt, yağ ve elektrik maliyetinin yaklaşık üçte birini karşıladığını hesapladı.",
+        "Programın dikkat çeken yanı, ödemenin ürüne göre farklılaşması ve hesabının açıkça yayımlanması: Hangi ürüne neden o tutarın verildiği, ekim alanı ve yakıt maliyeti verisiyle birlikte görülebiliyor."
+      ],
+      "kaynaklar": [
+        {
+          "ad": "USDA Ekonomik Araştırma Servisi, Highlights from the Farm Income Forecast, 2 Aralık 2026",
+          "url": "https://www.ers.usda.gov/topics/farm-economy/farm-sector-income-finances/highlights-from-the-farm-income-forecast"
+        },
+        {
+          "ad": "RFD-TV, USDA Announces Harvest Fuel Relief Payment Rates for 20 Eligible Commodities",
+          "url": "https://www.rfdtv.com/usda-announces-harvest-fuel-relief-payment-rates-for-20-eligible-commodities"
+        },
+        {
+          "ad": "AgWeb, USDA Sets Per-Acre Fuel Relief Rates: Here’s What Farmers Will Receive",
+          "url": "https://www.agweb.com/news/crops/usda-sets-acre-fuel-relief-rates-heres-what-farmers-will-receive"
+        },
+        {
+          "ad": "American Farm Bureau Federation, Harvest Fuel Relief: An Estimated $2.5 Billion for Title I Crops",
+          "url": "https://www.fb.org/intel/markets/harvest-fuel-relief-an-estimated-2-5-billion-for-title-i-crops"
+        },
+        {
+          "ad": "USDA Çiftçi Hizmetleri Ajansı, Harvest Fuel Relief program sayfası",
+          "url": "https://www.fsa.usda.gov/hfr"
+        }
+      ]
+    },
+    {
       "id": "2026-12-16-kose-ziraat-odalari-ticaret-borsalari",
       "tur": "kose",
       "tarih": "2026-12-16",
