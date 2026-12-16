@@ -113,6 +113,21 @@
     });
   }
 
+  /* Reklam betiği hiç yüklenmezse (engelleyici, izin yok, ağ hatası) yer tutan boş kutular kapanır;
+     sonradan dolan birim yeniden görünür. */
+  function bosuKapat() {
+    document.querySelectorAll('.reklam-alani').forEach(function (k) {
+      var ins = k.querySelector('ins.adsbygoogle');
+      if (!ins) return;
+      var bos = function () { return ins.getAttribute('data-ad-status') !== 'filled' && !ins.querySelector('iframe'); };
+      if (bos()) k.classList.add('reklam-bos');
+      if (window.MutationObserver) new MutationObserver(function () { if (!bos()) k.classList.remove('reklam-bos'); })
+        .observe(ins, { attributes: true, childList: true, subtree: true });
+    });
+  }
+  if (document.readyState === 'complete') setTimeout(bosuKapat, 9000);
+  else g.addEventListener('load', function () { setTimeout(bosuKapat, 9000); });
+
   g.CD_REKLAM = {
     MUSTERI: MUSTERI,
     SLOTLAR: SLOTLAR,
