@@ -31,7 +31,7 @@
     return r.enAz + '–' + r.enCok;
   }
   function kisa(ad, n) { return ad.length > n ? ad.slice(0, n - 1).replace(/[\s(,]+$/, '') + '…' : ad; }
-  var HAL_SAYFA = { Mersin: '/hal/mersin.html', Adana: '/hal/adana.html', Antalya: '/hal/antalya.html' };
+  var HAL_SAYFA = { Mersin: '/hal/mersin.html', Adana: '/hal/adana.html', Antalya: '/hal/antalya.html', 'İzmir': '/hal/izmir.html' };
 
   function ogeler(veri) {
     var h = [];

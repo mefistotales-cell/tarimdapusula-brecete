@@ -8,6 +8,7 @@ Kaynaklar (robots.txt izinli, saniyede en çok 1 istek):
 - Mersin Büyükşehir hal listesi (POST /hal-fiyatlari-day, MEYVE=3 ve SEBZE=4), kartta yalnız Merkez Hal şubesi
 - Adana Büyükşehir günlük rayiç bülteni (/tr/hal-fiyat-listesi içindeki en yeni /tr/hal-detay/<no>)
 - Antalya Büyükşehir günlük fiyat PDF'i (bağlantı sayfada betikle yüklenir; Playwright ile bulunur)
+- İzmir Büyükşehir açık veri servisi, sebze-meyve hali günlük bülteni (openapi.izmir.bel.tr, JSON)
 - Adana Ticaret Borsası günlük işlem PDF'i (/wp-content/uploads/YYYY/MM/DDMMYYYY.pdf)
 - Mersin Ticaret Borsası Mersin teslimi fiyatlar
 - Gaziantep Ticaret Borsası salon satış fiyatları
@@ -166,9 +167,39 @@ def antalya(gun):
     return dict(tarih=gun, kaynak=url, satirlar=[[ad(r), aralik(r['enAz'], r['enCok'])] for r in ham]) if ham else None
 
 
+# İzmir listesinde Türkçe harf yerine ASCII yazılmış kelimeler (kaynak verisi böyle gelir)
+IZMIR_DUZELT = {'CILEK': 'ÇİLEK', 'BROKOLI': 'BROKOLİ', 'KIVI': 'KİVİ', 'DENIZ': 'DENİZ', 'HINDISTAN': 'HİNDİSTAN', 'CEVIZI': 'CEVİZİ',
+                'KEREVIZ': 'KEREVİZ', 'BORULCE': 'BÖRÜLCE', 'ITHAL': 'İTHAL', 'YERLI': 'YERLİ', 'DEVECI': 'DEVECİ', 'S.MARIA': 'S.MARİA',
+                'SEMIZ': 'SEMİZ', 'AYSE': 'AYŞE', 'CALI': 'ÇALI', 'CALMA': 'ÇALMA', 'ANJELIKA': 'ANJELİKA', 'GSMİT': 'G.SMİTH',
+                'AVAKADO': 'AVOKADO', 'STARKING': 'STARKİNG', 'KÖY(MAZO)': 'KÖY MAZO', '(KOKTEYL)': 'KOKTEYL', 'Y.DEREOTU': 'DEREOTU', 'Y.MAYDONOZ': 'MAYDANOZ', 'Y.NANE': 'NANE',
+                'Y.REYHAN': 'REYHAN', 'Y.ROKA': 'ROKA', 'Y.TERE': 'TERE'}
+
+
+def izmir(gun):
+    """İzmir Büyükşehir Belediyesi açık veri servisi: sebze-meyve hali günlük bülteni (JSON)."""
+    url = 'https://openapi.izmir.bel.tr/api/ibb/halfiyatlari/sebzemeyve/' + gun
+    d = json.loads(al(url))
+    if not str(d.get('BultenTarihi', '')).startswith(gun):
+        return None
+    satir = []
+    for r in d.get('HalFiyatListesi') or []:
+        if r.get('AsgariUcret') is None or r.get('AzamiUcret') is None:
+            continue
+        k = [IZMIR_DUZELT.get(w, w) for w in r['MalAdi'].split()]
+        if ' '.join(k[:2]) in ('CENNET ELMASI', 'DENİZ BÖRÜLCESİ', 'HİNDİSTAN CEVİZİ', 'SEMİZ OTU'):
+            k = [' '.join(k[:2]).replace(' ', '\u00a0')] + k[2:]
+        ad = bas(k[0]).replace('\u00a0', ' ') + (' (%s)' % bas(' '.join(k[1:])).replace('S.maria', 'Santa Maria').replace('G.smith', 'Granny Smith') if len(k) > 1 else '')
+        birim = (r.get('Birim') or 'KG').upper()
+        ad += '' if birim == 'KG' else ' (%s)' % ('bağ' if birim == 'BAĞ' else 'adet')
+        o = r.get('OrtalamaUcret')
+        satir.append([ad, aralik(float(r['AsgariUcret']), float(r['AzamiUcret'])), tl(float(o)) if o is not None else '–'])
+    return dict(tarih=gun, kaynak=url, satirlar=satir) if satir else None
+
+
 SECILI = {'mersin': ['Domates', 'Salatalık', 'Biber Çarliston', 'Patlıcan', 'Kabak', 'Limon (Enter)', 'Portakal', 'Mandalina'],
           'adana': ['Domates (Antalya)', 'Salatalık', 'Biber (Sivri Sera)', 'Patlıcan (Topak)', 'Kabak', 'Limon (Enter)', 'Portakal', 'Mandalina'],
-          'antalya': ['Domates', 'Biber (Dolma)', 'Patlıcan', 'Kabak (Bal)', 'Limon', 'Portakal (Sıkmalık)', 'Mandalina', 'Elma (Golden)']}
+          'antalya': ['Domates', 'Biber (Dolma)', 'Patlıcan', 'Kabak (Bal)', 'Limon', 'Portakal (Sıkmalık)', 'Mandalina', 'Elma (Golden)'],
+          'izmir': ['Domates (Sera)', 'Salatalık', 'Biber (Çarliston)', 'Patlıcan (Topan)', 'Kabak (Taze)', 'Limon (Lamas)', 'Portakal', 'Mandalina']}
 
 
 def _tr(r):
@@ -178,6 +209,23 @@ def _tr(r):
 def _kart(s, k):
     i = s.index('<div class="borsa-kart hal-kart" id="%s">' % k)
     return i, s.index('</p></div>', s.index('<p class="borsa-kaynak">', i)) + len('</p></div>')
+
+
+def sss_fiyat(s, k, tarih, sec):
+    """Şehir sayfasının ilk SSS cevabını (HTML ve FAQPage) güncel listedeki ilk dört ürünle yeniden yazar.
+    Eskiden yalnız tarih değişiyor, rakamlar eski kalıyordu."""
+    m = re.search(r'<h2 id="hal-%s-sss">.*?<h3>(.*?)</h3><p>(.*?)</p>' % k, s, re.S)
+    if not m or not sec:
+        return s
+    kurum = re.search(r'tarihli (.*?) (?:bülteninde|listesine)', m.group(2))
+    kurum = kurum.group(1) if kurum else 'belediye'
+    cevap = '%s tarihli %s bülteninde %s aralığında listelendi. Ürün tablosunda bültenin ayrıntıları yer alır.' % (
+        tarih_yaz(tarih), kurum, ', '.join('%s %s TL/%s' % (r[0], r[1], 'adet' if '(adet)' in r[0] else 'bağ' if '(bağ)' in r[0] else 'kg') for r in sec[:4]))
+    eski = m.group(2)
+    s = s[:m.start(2)] + H.escape(cevap, False) + s[m.end(2):]
+    soru = json.dumps(H.unescape(m.group(1)), ensure_ascii=False)
+    s = re.sub(r'("name":%s,"acceptedAnswer":\{"@type":"Answer","text":)"(?:[^"\\]|\\.)*"' % re.escape(soru), lambda x: x.group(1) + json.dumps(cevap, ensure_ascii=False), s, count=1)
+    return s
 
 
 def haller_yaz(kok, veri):
@@ -206,9 +254,10 @@ def haller_yaz(kok, veri):
         s = (s[:a] + yeni + s[b:]).replace(eski_t, tarih_yaz(v['tarih']))
         s = re.sub(r'(Hal güncelleme: )[^<]*', lambda m: m.group(1) + tarih_yaz(v['tarih']), s)
         s = re.sub(r'"dateModified":"[^"]*"', '"dateModified":"%s"' % v['tarih'], s)
+        s = sss_fiyat(s, k, v['tarih'], sec)
         open(p, 'w', encoding='utf-8').write(s)
         for c in ic['hal']['sehirler']:
-            if c['ad'].lower() == k:
+            if c['ad'].replace('İ', 'i').lower() == k:
                 c['tarih'] = 'Günlük hal listesi, ' + tarih_yaz(v['tarih'])
                 c['kaynak'] = v['kaynak']
                 c['satirlar'] = [dict(urun=r[0], enAz=r[1].split('–')[0], enCok=r[1].split('–')[-1], **({'ort': r[2]} if len(r) > 2 else {}),
@@ -217,6 +266,7 @@ def haller_yaz(kok, veri):
     son = max(v['tarih'] for v in veri.values())
     hl = re.sub(r'(Hal güncelleme: )[^<]*', lambda m: m.group(1) + tarih_yaz(son), hl)
     hl = re.sub(r'"dateModified":"[^"]*"', '"dateModified":"%s"' % son, hl)
+    hl = re.sub(r'(Hal fiyatları bugün: [^(<"]*\()\d{1,2} \w+ \d{4}\)', lambda m: m.group(1) + tarih_yaz(son) + ')', hl)
     open(kok + '/haller.html', 'w', encoding='utf-8').write(hl)
     ic['hal']['guncelleme'] = max(son, ic['hal'].get('guncelleme', ''))
     open(kok + '/haber/icerik.json', 'w', encoding='utf-8').write(json.dumps(ic, ensure_ascii=False, indent=2) + '\n')
@@ -380,7 +430,7 @@ def main():
     p.add_argument('--kuru', action='store_true', help='yalnız oku ve özetle, dosya yazma')
     a = p.parse_args()
     hal, borsa = {}, {}
-    for ad, fn in [('mersin', mersin), ('adana', adana), ('antalya', antalya)]:
+    for ad, fn in [('mersin', mersin), ('adana', adana), ('antalya', antalya), ('izmir', izmir)]:
         try:
             v = fn(a.tarih)
         except Exception as e:
