@@ -235,10 +235,20 @@ writeFileSync(join(kok, haberYolu.slice(1)), sayfa({ yol: haberYolu, baslikT: ba
 
 /* Arşiv listesi, arşiv sayfası, site haritaları */
 const kayit = { tarih: b.tarih, baslik, ozet, yayin, guncelleme: b.uretildi, yol: haberYolu, yuksek: yuksekSay, orta: ortaSay };
-const yeniListe = [kayit, ...liste.filter((x) => x.tarih !== b.tarih)].sort((x, y) => y.tarih.localeCompare(x.tarih));
+/* Eski değer kalmaz: her bültende 5 gece baştan değerlendirilir. Önceki günlerin sayfaları en güncel uyarıya yönlenir
+ * (dizine girmez, eski olasılıkları göstermez); listede ve site haritalarında yalnız güncel uyarı kalır. */
+const yeniListe = [kayit];
+for (const ad of readdirSync(dizin)) {
+  const m = /^(\d{4}-\d{2}-\d{2})\.html$/.exec(ad);
+  if (!m || m[1] === b.tarih) continue;
+  writeFileSync(join(dizin, ad), '<!doctype html>\n<html lang="tr"><head><meta charset="utf-8"><title>Güncel Ayaz uyarısı</title>' +
+    '<meta name="robots" content="noindex, follow"><link rel="canonical" href="' + haberUrl + '">' +
+    '<meta http-equiv="refresh" content="0; url=' + haberYolu + '"></head><body><p>Bu uyarının yerini güncel değerlendirme aldı: ' +
+    '<a href="' + haberYolu + '">' + esc(baslik) + '</a>. Ayaz her bültende önümüzdeki 5 geceyi yeniden hesaplar; eski olasılıklar saklanmaz.</p></body></html>\n');
+}
 writeFileSync(listeYol, JSON.stringify(yeniListe, null, 1) + '\n');
 const arsivHtml = '    <article class="yazi" id="yazi"><p class="kırıntı"><a href="/">Ana sayfa</a> · <a href="/ayaz.html">Ayaz</a></p>' +
-  '<h1>Ayaz don uyarıları</h1><p class="yazi-ozet">' + BOLGE + ' için günde iki kez güncellenen don, ayaz, kuraklık ve yağış uyarıları. Her gün tek haber; akşam bülteniyle güncellenir.</p>' +
+  '<h1>Ayaz don uyarıları</h1><p class="yazi-ozet">' + BOLGE + ' için günde iki kez güncellenen don, ayaz, kuraklık ve yağış uyarıları. Her bültende önümüzdeki 5 gece baştan değerlendirilir; önceki değerler saklanmaz, eski uyarılar güncel olana yönlenir.</p>' +
   '<div class="govde"><ul>' + yeniListe.map((x) => '<li><a href="' + esc(x.yol) + '"><strong>' + esc(x.baslik) + '</strong></a><br>' + esc(x.ozet) + '</li>').join('') + '</ul>' +
   '<p>Güncel tablo ve harita: <a href="/ayaz.html">Ayaz don ve kuraklık bülteni</a>.</p></div></article>';
 writeFileSync(join(dizin, 'index.html'), sayfa({ yol: '/ayaz/uyari/', baslikT: 'Ayaz don uyarıları: ' + BOLGE_KISA, aciklama: BOLGE + ' için günlük don, ayaz, kuraklık ve yağış uyarıları; bölge bölge, köy köy.',
