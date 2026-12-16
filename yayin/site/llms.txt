@@ -2,7 +2,7 @@
 
 > Tarımdaki sorunları ve hayata geçmesi gereken konuları kaynağıyla yazan bağımsız tarım yayını. Tarsus, Mersin merkezli; Çukurova ve Türkiye çiftçisinin destek, mevzuat, maliyet, vergi, B-Reçete, iklim ve teknoloji gündemini izler. Her haberin sonunda kaynak listesi vardır.
 
-Son güncelleme: 2026-12-16. Toplam 218 yazı. Yazıların tamamı https://www.cukurovadefteri.com/yazi/<kimlik>.html adreslerinde, düz HTML olarak durur.
+Son güncelleme: 2026-12-16. Toplam 219 yazı. Yazıların tamamı https://www.cukurovadefteri.com/yazi/<kimlik>.html adreslerinde, düz HTML olarak durur.
 
 ## Bölümler
 
@@ -47,6 +47,7 @@ Son güncelleme: 2026-12-16. Toplam 218 yazı. Yazıların tamamı https://www.c
 - [Tarım-ÜFE kasımda yıllık yüzde 14,16 arttı: Sebze yüzde 75 pahalandı, meyve ve narenciyenin girdiği grup bir ayda yüzde 11,68 geriledi](https://www.cukurovadefteri.com/yazi/2026-12-16-tarim-ufe-kasim-sebze-yuzde-75-cok-yillik-bitkisel-dustu.html): TÜİK’e göre tarım ürünlerinde üretici fiyatları kasımda aylık yüzde 2,46, yıllık yüzde 14,16 arttı.
 - [Tarım ve Orman Bakanlığı 128 sözleşmeli personel alıyor: Mülakat yok, başvuru 20 Aralık'ta bitiyor, en büyük kadro veteriner hekim](https://www.cukurovadefteri.com/yazi/2026-12-16-tarim-orman-bakanligi-128-sozlesmeli-personel-basvuru-20-aralik.html): Tarım ve Orman Bakanlığı taşra birimleri için 128 sözleşmeli personel alıyor. Yerleştirme mülakatsız, 2026 KPSS puan sırasına göre yapılacak.
 - [Seyhan Ziraat Odası Başkanı Özkan: Mısır, ayçiçeği, buğday, soya ve pamuk üreticisi destek ödemelerini bekliyor](https://www.cukurovadefteri.com/yazi/2026-12-16-seyhan-ziraat-odasi-ozkan-destek-odemeleri-bekleniyor.html): Seyhan Ziraat Odası Başkanı Yaşar Özkan, Çukurova'da beş ürünün üreticisinin tarımsal destekleme ödemelerini beklediğini söyledi.
+- [Mısırda verim: Türkiye 2024'te hektarda 10,3 tonla İtalya, Yunanistan ve Fransa'yı geçti, İspanya ve ABD'nin gerisinde kaldı; hasat alanı ise yüzde 18 daraldı](https://www.cukurovadefteri.com/yazi/2026-12-16-misir-verimi-turkiye-2024-italya-yunanistan-fransa.html): FAO verilerine göre Türkiye'de dane mısır verimi 2024'te hektarda 10.261 kilograma, dekarda 1.026 kilograma çıktı. Bu, İtalya, Yunanistan ve Fransa'nın üzerinde; İspanya ve ABD'nin altında.
 - [Ziraat Odaları ve Ticaret Borsaları: Üreticinin Yanında Olmak Yeterli mi?](https://www.cukurovadefteri.com/yazi/2026-12-16-kose-ziraat-odalari-ticaret-borsalari.html): Ziraat odaları sorunları yalnızca iletiyor mu, çözümü de takip ediyor mu? Ticaret borsalarında ise fiyat listesi var, doğru düzgün veri akışı yok.
 - [ABD’de çiftçi geliri yüzde 11,8 düşüyor: Washington yakıt maliyeti için dönüm başına buğdayda 5,31, pamukta 19,54 dolar destek verecek](https://www.cukurovadefteri.com/yazi/2026-12-16-dunyadan-abd-ciftci-geliri-dusuyor-yakit-destegi.html): ABD Tarım Bakanlığı, 2026’da çiftçinin net gelirinin bir önceki yıla göre yüzde 11,8 düşerek 143,6 milyar dolara ineceğini tahmin ediyor.
 - [2027'de buğday, arpa ve dane mısırda temel ve planlı üretim desteği dekara 1.149 liraya kadar çıkıyor: ÇKS için son 15 gün](https://www.cukurovadefteri.com/yazi/2026-12-16-2027-bugday-arpa-misir-destegi-dekar-1149-lira.html): 2027 üretim yılı destek katsayı değeri dekar başına 442 lira. Buğday, arpa ve dane mısırda temel destek bunun 1,3 katı, 574,60 lira.
@@ -68,7 +69,6 @@ Son güncelleme: 2026-12-16. Toplam 218 yazı. Yazıların tamamı https://www.c
 - [Türkiye’nin su ürünleri ihracatı 11 ayda 2,39 milyar dolarla 2025’in tamamını geçti](https://www.cukurovadefteri.com/yazi/2026-12-13-su-urunleri-ihracati-2026-kasim-rekor.html): Türkiye, ocak-kasım 2026’da 294 bin 432 ton su ürünü ihraç etti. İhracat geliri yüzde 19,8 artarak 2,39 milyar dolara çıktı. Levrek ilk sırada.
 - [İngiltere’de Driffield yakınındaki altıncı ticari kanatlı işletmesinde H5N1 doğrulandı](https://www.cukurovadefteri.com/yazi/2026-12-13-ingiltere-driffield-kus-gribi-altinci-isletme.html): İngiltere, Driffield yakınındaki altıncı ticari kanatlı işletmesinde H5N1’i doğruladı. 3 km koruma ve 10 km gözetim bölgesi ilan edildi.
 - [Güney Afrika’nın Batı Kap bölgesi şapla mücadele için 200 bin ek doz temin etti](https://www.cukurovadefteri.com/yazi/2026-12-13-bati-kap-sap-asisi-200-bin-ek-doz.html): Güney Afrika’da Batı Kap yönetimi 200 bin ek şap aşısı dozu temin etti. 9 Aralık verisinde aşılama kapsamı bölge sürüsünün yüzde 90’ına ulaştı.
-- [Arjantin’de buğday hasadı yüzde 54’e yaklaştı, soya ve mısır ekimi hızlandı](https://www.cukurovadefteri.com/yazi/2026-12-13-arjantin-bugday-hasadi-yuzde-54.html): Buenos Aires Tahıl Borsasına göre Arjantin’de 10 Aralık itibarıyla buğday hasadı yüzde 53,9’a ulaştı. Soya ekimi yüzde 61,2, mısır ekimi yüzde 62,8.
 
 ## Konu sayfaları
 
