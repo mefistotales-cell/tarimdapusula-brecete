@@ -9017,54 +9017,6 @@
         "not": "Gaziantep Ticaret Borsası salon satış fiyatları."
       },
       {
-        "ad": "Et ve Süt Kurumu",
-        "tarih": "Hayvan alım fiyat listesi, 2 Aralık 2026'da kontrol edildi",
-        "kaynak": "https://www.esk.gov.tr/tr/11861/Fiyatlarimiz",
-        "birim": "TL/et kg (karkas)",
-        "not": "Kurumun üreticiden kesimlik hayvan alım fiyatları; canlı ağırlık değil, karkas (et) kilogramı başınadır. Sayfada listenin yürürlük tarihi yazmıyor. Kesimlik piliç 69,00 TL/canlı kg.",
-        "satirlar": [
-          {
-            "urun": "Tosun, I. kalite (randıman 57 ve üzeri)",
-            "enAz": "331,00",
-            "enCok": "331,00"
-          },
-          {
-            "urun": "Düve, erkek manda, II. kalite",
-            "enAz": "318,00",
-            "enCok": "318,00"
-          },
-          {
-            "urun": "İnek, dişi manda, III. kalite (randıman 49+)",
-            "enAz": "308,00",
-            "enCok": "308,00"
-          },
-          {
-            "urun": "Kuzu (15–26 kg, kuyruk yağlı)",
-            "enAz": "381,00",
-            "enCok": "381,00"
-          },
-          {
-            "urun": "Koyun (22 kg ve üzeri)",
-            "enAz": "323,00",
-            "enCok": "323,00"
-          }
-        ]
-      },
-      {
-        "ad": "Ulusal Süt Konseyi",
-        "tarih": "Çiğ süt tavsiye fiyatı, 1 Mayıs 2026'dan beri geçerli (2 Aralık 2026'da kontrol edildi)",
-        "kaynak": "https://ulusalsutkonseyi.org.tr/yillara-gore-cig-sut-fiyatlari-2194/",
-        "birim": "TL/litre",
-        "not": "Konsey 30 Ekim 2026 toplantısında yeni fiyat kararı almadı; bazı yerel birlikler kendi alım fiyatlarını tavsiye fiyatının üzerinde belirledi.",
-        "satirlar": [
-          {
-            "urun": "Çiğ inek sütü (%3,6 yağ, %3,2 protein)",
-            "enAz": "24,30",
-            "enCok": "24,30"
-          }
-        ]
-      },
-      {
         "ad": "Polatlı Ticaret Borsası",
         "tarih": "TR Hububat Bülteni (Polatlı sütunu), 11 Aralık 2026",
         "kaynak": "https://www.polatliborsa.org.tr/tr-hububat-bulteni/",
@@ -9117,6 +9069,54 @@
             "enAz": "12,351",
             "enCok": "13,440",
             "ort": "12,904"
+          }
+        ]
+      },
+      {
+        "ad": "Et ve Süt Kurumu",
+        "tarih": "Hayvan alım fiyat listesi, 2 Aralık 2026'da kontrol edildi",
+        "kaynak": "https://www.esk.gov.tr/tr/11861/Fiyatlarimiz",
+        "birim": "TL/et kg (karkas)",
+        "not": "Kurumun üreticiden kesimlik hayvan alım fiyatları; canlı ağırlık değil, karkas (et) kilogramı başınadır. Sayfada listenin yürürlük tarihi yazmıyor. Kesimlik piliç 69,00 TL/canlı kg.",
+        "satirlar": [
+          {
+            "urun": "Tosun, I. kalite (randıman 57 ve üzeri)",
+            "enAz": "331,00",
+            "enCok": "331,00"
+          },
+          {
+            "urun": "Düve, erkek manda, II. kalite",
+            "enAz": "318,00",
+            "enCok": "318,00"
+          },
+          {
+            "urun": "İnek, dişi manda, III. kalite (randıman 49+)",
+            "enAz": "308,00",
+            "enCok": "308,00"
+          },
+          {
+            "urun": "Kuzu (15–26 kg, kuyruk yağlı)",
+            "enAz": "381,00",
+            "enCok": "381,00"
+          },
+          {
+            "urun": "Koyun (22 kg ve üzeri)",
+            "enAz": "323,00",
+            "enCok": "323,00"
+          }
+        ]
+      },
+      {
+        "ad": "Ulusal Süt Konseyi",
+        "tarih": "Çiğ süt tavsiye fiyatı, 1 Mayıs 2026'dan beri geçerli (2 Aralık 2026'da kontrol edildi)",
+        "kaynak": "https://ulusalsutkonseyi.org.tr/yillara-gore-cig-sut-fiyatlari-2194/",
+        "birim": "TL/litre",
+        "not": "Konsey 30 Ekim 2026 toplantısında yeni fiyat kararı almadı; bazı yerel birlikler kendi alım fiyatlarını tavsiye fiyatının üzerinde belirledi.",
+        "satirlar": [
+          {
+            "urun": "Çiğ inek sütü (%3,6 yağ, %3,2 protein)",
+            "enAz": "24,30",
+            "enCok": "24,30"
           }
         ]
       }
