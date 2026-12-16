@@ -2,7 +2,7 @@
 
 > Tarımdaki sorunları ve hayata geçmesi gereken konuları kaynağıyla yazan bağımsız tarım yayını. Tarsus, Mersin merkezli; Çukurova ve Türkiye çiftçisinin destek, mevzuat, maliyet, vergi, B-Reçete, iklim ve teknoloji gündemini izler. Her haberin sonunda kaynak listesi vardır.
 
-Son güncelleme: 2026-12-16. Toplam 215 yazı. Yazıların tamamı https://www.cukurovadefteri.com/yazi/<kimlik>.html adreslerinde, düz HTML olarak durur.
+Son güncelleme: 2026-12-16. Toplam 218 yazı. Yazıların tamamı https://www.cukurovadefteri.com/yazi/<kimlik>.html adreslerinde, düz HTML olarak durur.
 
 ## Bölümler
 
@@ -45,8 +45,11 @@ Son güncelleme: 2026-12-16. Toplam 215 yazı. Yazıların tamamı https://www.c
 ## Son yazılar
 
 - [Tarım-ÜFE kasımda yıllık yüzde 14,16 arttı: Sebze yüzde 75 pahalandı, meyve ve narenciyenin girdiği grup bir ayda yüzde 11,68 geriledi](https://www.cukurovadefteri.com/yazi/2026-12-16-tarim-ufe-kasim-sebze-yuzde-75-cok-yillik-bitkisel-dustu.html): TÜİK’e göre tarım ürünlerinde üretici fiyatları kasımda aylık yüzde 2,46, yıllık yüzde 14,16 arttı.
+- [Tarım ve Orman Bakanlığı 128 sözleşmeli personel alıyor: Mülakat yok, başvuru 20 Aralık'ta bitiyor, en büyük kadro veteriner hekim](https://www.cukurovadefteri.com/yazi/2026-12-16-tarim-orman-bakanligi-128-sozlesmeli-personel-basvuru-20-aralik.html): Tarım ve Orman Bakanlığı taşra birimleri için 128 sözleşmeli personel alıyor. Yerleştirme mülakatsız, 2026 KPSS puan sırasına göre yapılacak.
+- [Seyhan Ziraat Odası Başkanı Özkan: Mısır, ayçiçeği, buğday, soya ve pamuk üreticisi destek ödemelerini bekliyor](https://www.cukurovadefteri.com/yazi/2026-12-16-seyhan-ziraat-odasi-ozkan-destek-odemeleri-bekleniyor.html): Seyhan Ziraat Odası Başkanı Yaşar Özkan, Çukurova'da beş ürünün üreticisinin tarımsal destekleme ödemelerini beklediğini söyledi.
 - [Ziraat Odaları ve Ticaret Borsaları: Üreticinin Yanında Olmak Yeterli mi?](https://www.cukurovadefteri.com/yazi/2026-12-16-kose-ziraat-odalari-ticaret-borsalari.html): Ziraat odaları sorunları yalnızca iletiyor mu, çözümü de takip ediyor mu? Ticaret borsalarında ise fiyat listesi var, doğru düzgün veri akışı yok.
 - [ABD’de çiftçi geliri yüzde 11,8 düşüyor: Washington yakıt maliyeti için dönüm başına buğdayda 5,31, pamukta 19,54 dolar destek verecek](https://www.cukurovadefteri.com/yazi/2026-12-16-dunyadan-abd-ciftci-geliri-dusuyor-yakit-destegi.html): ABD Tarım Bakanlığı, 2026’da çiftçinin net gelirinin bir önceki yıla göre yüzde 11,8 düşerek 143,6 milyar dolara ineceğini tahmin ediyor.
+- [2027'de buğday, arpa ve dane mısırda temel ve planlı üretim desteği dekara 1.149 liraya kadar çıkıyor: ÇKS için son 15 gün](https://www.cukurovadefteri.com/yazi/2026-12-16-2027-bugday-arpa-misir-destegi-dekar-1149-lira.html): 2027 üretim yılı destek katsayı değeri dekar başına 442 lira. Buğday, arpa ve dane mısırda temel destek bunun 1,3 katı, 574,60 lira.
 - [Yumaklı TBMM Genel Kurulu’nda: Düşük primli temel tarım sigortasına 2027’de 16 ürün eklenecek, 2025 don ve kuraklığı için 49 milyar lira ödendi](https://www.cukurovadefteri.com/yazi/2026-12-15-yumakli-tbmm-genel-kurul-butce-tarsim-16-urun.html): Bakan Yumaklı’ya göre düşük primli temel tarım sigortasına 2027’de 16 ürün eklenecek; 2025’teki don ve kuraklık için 49 milyar lira ödendi.
 - [TÜSEDAD: Çiğ sütün litre maliyeti kasımda 30,70 liraya çıktı, tavsiye fiyatı 24,30 lirada kaldı](https://www.cukurovadefteri.com/yazi/2026-12-15-tusedad-kasim-cig-sut-maliyeti-30-70.html): TÜSEDAD’a göre bir litre çiğ sütün üretim maliyeti kasımda 30,70 liraya yükseldi. Ulusal Süt Konseyi’nin 24,30 liralık tavsiye fiyatıyla arasındaki fark 6,40 lira.
 - [Thiophanate methyl, indoxacarb ve phosmet içeren ilaçların imalatı 18 Aralık’ta bitiyor: Kullanım için son tarih 31 Aralık 2027](https://www.cukurovadefteri.com/yazi/2026-12-15-thiophanate-indoxacarb-phosmet-imalat-18-aralik.html): Thiophanate methyl, indoxacarb ve phosmet içeren bitki koruma ürünlerinin imalatı 18 Aralık’ta bitiyor. Eldeki ürünler 31 Aralık 2027’ye kadar kullanılabilecek.
@@ -66,9 +69,6 @@ Son güncelleme: 2026-12-16. Toplam 215 yazı. Yazıların tamamı https://www.c
 - [İngiltere’de Driffield yakınındaki altıncı ticari kanatlı işletmesinde H5N1 doğrulandı](https://www.cukurovadefteri.com/yazi/2026-12-13-ingiltere-driffield-kus-gribi-altinci-isletme.html): İngiltere, Driffield yakınındaki altıncı ticari kanatlı işletmesinde H5N1’i doğruladı. 3 km koruma ve 10 km gözetim bölgesi ilan edildi.
 - [Güney Afrika’nın Batı Kap bölgesi şapla mücadele için 200 bin ek doz temin etti](https://www.cukurovadefteri.com/yazi/2026-12-13-bati-kap-sap-asisi-200-bin-ek-doz.html): Güney Afrika’da Batı Kap yönetimi 200 bin ek şap aşısı dozu temin etti. 9 Aralık verisinde aşılama kapsamı bölge sürüsünün yüzde 90’ına ulaştı.
 - [Arjantin’de buğday hasadı yüzde 54’e yaklaştı, soya ve mısır ekimi hızlandı](https://www.cukurovadefteri.com/yazi/2026-12-13-arjantin-bugday-hasadi-yuzde-54.html): Buenos Aires Tahıl Borsasına göre Arjantin’de 10 Aralık itibarıyla buğday hasadı yüzde 53,9’a ulaştı. Soya ekimi yüzde 61,2, mısır ekimi yüzde 62,8.
-- [922 milyon TL tarımsal destek ödemesi açıklandı: Hayvancılık ve sulama öne çıktı](https://www.cukurovadefteri.com/yazi/2026-12-13-922-milyon-tl-tarimsal-destek-odemesi.html): 11 Aralık’ta açıklanan 922,2 milyon TL’lik tarım desteğinde hayvan gen kaynakları, hastalık tazminatı ve tasarruflu sulama öne çıktı.
-- [Ağaç gövdesi öğlen daralıyor: narenciyede sulama alarmı olabilir mi?](https://www.cukurovadefteri.com/yazi/2026-12-12-akilli-tarla-narenciye-dendrometre.html): Dendrometre narenciyede su stresini nasıl izler? Gövde çapı, toprak nemi ve hava verilerini birleştiren 12 ağaçlık Çukurova pilotunu inceleyin.
-- [Kamera ağaçtaki portakalı saydı: görünmeyen meyve ne olacak?](https://www.cukurovadefteri.com/yazi/2026-12-09-akilli-tarla-narenciye-meyve-sayimi.html): Telefon kamerasıyla portakal sayımı rekolte tahminine nasıl yardımcı olur? Görünmeyen meyveleri hesaba katan 100 ağaçlık Çukurova pilotu.
 
 ## Konu sayfaları
 

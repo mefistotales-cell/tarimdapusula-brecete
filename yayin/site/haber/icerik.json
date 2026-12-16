@@ -2,6 +2,116 @@
   "guncelleme": "2026-12-16",
   "yazilar": [
     {
+      "id": "2026-12-16-seyhan-ziraat-odasi-ozkan-destek-odemeleri-bekleniyor",
+      "tur": "haber",
+      "tarih": "2026-12-16",
+      "yer": "Adana",
+      "etiket": "Destek ödemesi",
+      "kategori": "destekler-ve-mevzuat",
+      "baslik": "Seyhan Ziraat Odası Başkanı Özkan: Mısır, ayçiçeği, buğday, soya ve pamuk üreticisi destek ödemelerini bekliyor",
+      "seoBaslik": "Seyhan Ziraat Odası: Destek bekleniyor",
+      "ozet": "Seyhan Ziraat Odası Başkanı Yaşar Özkan, Çukurova'da beş ürünün üreticisinin tarımsal destekleme ödemelerini beklediğini söyledi. Özkan, ödemelerin kısa sürede yapılmasının yeni sezona hazırlanan çiftçiye nefes aldıracağını belirtti. Açıklamada tutar ya da ödeme tarihi yok.",
+      "govde": [
+        "Seyhan Ziraat Odası Başkanı Yaşar Özkan, 16 Aralık 2026'da yaptığı açıklamada Çukurova'da mısır, ayçiçeği, buğday, soya ve pamuk üreticilerinin tarımsal destekleme ödemelerini beklediğini söyledi. Açıklama Adana'daki yerel gazetelerde aynı gün, \"Ödemelerin yapılması üreticiye nefes aldıracak\" başlığıyla yer aldı.",
+        "Özkan'a göre bölge çiftçisi yeni üretim sezonuna hazırlanırken girdi maliyetlerini bu ödemelerle karşılamayı planlıyor. Oda başkanı, ödemelerin bir an önce üreticinin hesabına geçmesini istedi ve bunun hem çiftçinin hem bölge piyasasının nefes almasını sağlayacağını belirtti.",
+        "Açıklamada hangi destek kaleminin ne zaman ve ne kadar ödeneceği yazmıyor. Tarım ve Orman Bakanlığı'nın bu beş ürün için duyurduğu yeni bir ödeme tarihine de ulaşamadık. Bakanlık bir ödeme listesi açıkladığında tutar ve tarihleri ayrıca yazacağız.",
+        "Üretici, kendi adına tahakkuk eden ödemeyi e-Devlet'teki Tarım ve Orman Bakanlığı hizmetlerinden ve ödemeyi yapan bankadan sorgulayabilir. Nasıl yapıldığını \"Tarımsal destek ödemeleri e-Devlet'ten nasıl sorgulanır?\" rehberimizde adım adım anlattık. 2027 desteklerinden yararlanmak için Çiftçi Kayıt Sistemi (ÇKS) kaydının 31 Aralık 2026'ya kadar yenilenmesi gerekiyor."
+      ],
+      "kaynaklar": [
+        {
+          "ad": "Sportürk Adana, Yaşar Özkan: Tarımsal destekleme ödemelerinin yatırılması üreticiye nefes aldıracak, 16 Aralık 2026",
+          "url": "https://sporturkadana.com/haberler/spor-disi-haberler/yasar-ozkan-tarimsal-destekleme-odemelerinin-yatirilmasi-ureticiye-nefes-aldiracak-16-12-2026"
+        },
+        {
+          "ad": "Güney Gündemi, Ödemelerin yapılması üreticiye nefes aldıracak, 16 Aralık 2026",
+          "url": "https://guneygundemi.com/haber/odemelerin-yapilmasi-ureticiye-nefes-aldiracak-22655"
+        },
+        {
+          "ad": "Habere Güven, Çukurova çiftçisi destekleme ödemelerini bekliyor, 16 Aralık 2026",
+          "url": "https://www.habereguven.com/cukurova-ciftcisi-destekleme-odemelerini-bekliyor-odemeler-ureticiye-nefes-aldiracak"
+        },
+        {
+          "ad": "Adana Yerel Haber, Çukurova'da destekleme beklentisi, 16 Aralık 2026",
+          "url": "https://www.adanayerelhaber.com/cukurovada-destekleme-beklentisiodemelerin-yapilmasi-ureticiye-nefes-aldiracak-8274685"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-2027-bugday-arpa-misir-destegi-dekar-1149-lira",
+      "tur": "haber",
+      "tarih": "2026-12-16",
+      "yer": "Ankara",
+      "etiket": "Destekler ve Mevzuat",
+      "kategori": "destekler-ve-mevzuat",
+      "baslik": "2027'de buğday, arpa ve dane mısırda temel ve planlı üretim desteği dekara 1.149 liraya kadar çıkıyor: ÇKS için son 15 gün",
+      "seoBaslik": "2027 buğday, arpa, mısır desteği 1.149 TL",
+      "ozet": "2027 üretim yılı destek katsayı değeri dekar başına 442 lira. Buğday, arpa ve dane mısırda temel destek bunun 1,3 katı, 574,60 lira. Haberlere göre planlı üretim desteğiyle toplam dekara 1.149,20 liraya kadar çıkıyor; 2026'da aynı toplam 954 liraydı. Destek için ÇKS kaydı 31 Aralık'ta bitiyor.",
+      "govde": [
+        "8 Eylül 2026 tarihli ve 33364 sayılı Resmî Gazete'de yayımlanan 11781 sayılı Cumhurbaşkanı Kararı, 2027 üretim yılı için destek katsayı değerini dekar başına 442 lira olarak belirledi. 2026 için bu değer 367 liraydı. Bitkisel üretim destekleri bu değerin ürün ve kalem katsayılarıyla çarpılmasıyla hesaplanır.",
+        "8859 sayılı Cumhurbaşkanı Kararı'ndaki tabloya göre buğday, arpa ve dane mısır temel destekte ikinci kategoridedir ve katsayıları 1,3'tür. 442 liranın 1,3 katı dekar başına 574,60 lira eder. Bu tutar, 2026'daki 477,10 liraya göre 97,50 lira fazladır.",
+        "Ulusal basında yayımlanan 2027 destek tablolarına göre bu üç ürüne planlı üretim desteği de aynı tutarda ödeniyor; ikisinin toplamı dekara 1.149,20 liraya kadar çıkıyor. 2026'da aynı toplam 954,20 liraydı; fark dekar başına 195 lira. Planlı üretim desteği yalnız Tarımsal Üretimin Planlanması Kurulu'nun o ürün için belirlediği havzada ekim yapan üreticiye ödenir. Bu nedenle her çiftçi tutarın tamamını almaz.",
+        "Hesap 100 dekar buğday eken bir üretici için şöyle: Temel destek 57.460 lira, şartları sağlarsa planlı üretim desteğiyle birlikte 114.920 lira. Sertifikalı tohum, mazot, gübre gibi kalemler bu toplamın dışında, ayrı şartlarla ödenir.",
+        "Bu desteklerin ilk şartı Çiftçi Kayıt Sistemi'ne (ÇKS) kayıtlı olmaktır. 2027 üretim yılı için ÇKS başvuruları 31 Aralık 2026'da bitiyor; bugünden itibaren 15 gün kaldı. Kayıt il ve ilçe tarım müdürlüklerinden yapılıyor. Adımları \"ÇKS kaydı nasıl yapılır?\" rehberimizde anlattık. Ödeme tarihleri ayrıca Bakanlık duyurusuyla belirlenir."
+      ],
+      "kaynaklar": [
+        {
+          "ad": "11781 sayılı Cumhurbaşkanı Kararı, Resmî Gazete 8 Eylül 2026, sayı 33364",
+          "url": "https://www.resmigazete.gov.tr/eskiler/2026/09/20260908-7.pdf"
+        },
+        {
+          "ad": "8859 sayılı Cumhurbaşkanı Kararı, konsolide metin, mevzuat.gov.tr",
+          "url": "https://www.mevzuat.gov.tr/MevzuatMetin/20.5.8859.pdf"
+        },
+        {
+          "ad": "Milli Gazete, 2027 tarımsal destekleme ödemeleri ne kadar? Buğday, arpa ve mısır desteği kaç TL?",
+          "url": "https://www.milligazete.com.tr/2027-tarimsal-destekleme-odemeleri-ne-kadar-bugday-arpa-ve-misir-destegi-kac-tl-1"
+        },
+        {
+          "ad": "Manşetiz, Resmî Gazete'de yayımlandı: 2027 tarımsal destek katsayısı ne kadar oldu?",
+          "url": "https://www.mansetiz.com/resmi-gazetede-yayimlandi-2027-tarimsal-destek-katsayisi-ne-kadar-oldu-hangi-urune-ne-kadar-odenecek"
+        },
+        {
+          "ad": "Gıda Bülteni, 100 dekar buğday eken çiftçiye uyarı: Son tarih 31 Aralık",
+          "url": "https://www.gidabulteni.com/tarim/100-dekar-bugday-eken-ciftciye-115-bin-tllik-uyari-son-tarih-31-aralik/4690"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-tarim-orman-bakanligi-128-sozlesmeli-personel-basvuru-20-aralik",
+      "tur": "haber",
+      "tarih": "2026-12-16",
+      "yer": "Ankara",
+      "etiket": "Günün gündemi",
+      "kategori": "destekler-ve-mevzuat",
+      "baslik": "Tarım ve Orman Bakanlığı 128 sözleşmeli personel alıyor: Mülakat yok, başvuru 20 Aralık'ta bitiyor, en büyük kadro veteriner hekim",
+      "seoBaslik": "Tarım Bakanlığı 128 sözleşmeli personel",
+      "ozet": "Tarım ve Orman Bakanlığı taşra birimleri için 128 sözleşmeli personel alıyor. Yerleştirme mülakatsız, 2026 KPSS puan sırasına göre yapılacak. Başvurular Kariyer Kapısı üzerinden 20 Aralık 2026 saat 23.59'da kapanıyor.",
+      "govde": [
+        "Tarım ve Orman Bakanlığı, 657 sayılı Devlet Memurları Kanunu'nun 4/B maddesine göre taşra birimlerinde çalıştırılmak üzere 128 sözleşmeli personel alacak. İlan 12 ve 13 Aralık'ta duyuruldu; başvurular 14 Aralık'ta başladı ve 20 Aralık 2026 saat 23.59'da bitiyor.",
+        "Sözlü ya da yazılı sınav yapılmayacak. Yerleştirme 2026 KPSS (B) puan sırasına göre yapılacak. Lisans mezunları için KPSSP3, ön lisans için KPSSP93, ortaöğretim için KPSSP94 puan türünden en az 50 puan isteniyor. Her kadro için üç yedek aday belirlenecek; asıl 128 adayın yanında 384 yedek olacak.",
+        "Haberlere göre en büyük kadro 46 kişiyle veteriner hekim. İlanda ziraat mühendisi, gıda mühendisi, harita mühendisi, büro personeli, avukat, koruma ve güvenlik görevlisi ile destek personeli kadroları da var. Mühendislik kadrolarının sayısı haberlerde farklı gruplanarak verildiği için unvan ve il dağılımına ilan metninden bakılmalı.",
+        "Başvurular yalnız Cumhurbaşkanlığı İnsan Kaynakları Ofisi'nin Kariyer Kapısı sistemi üzerinden e-Devlet şifresiyle yapılıyor. Elden ya da posta yoluyla yapılan başvurular kabul edilmiyor. Adana, Mersin, Hatay ve Osmaniye'den başvuracak adaylar, ilanın il dağılımı tablosundan kendi illerine kadro verilip verilmediğini kontrol etmeli."
+      ],
+      "kaynaklar": [
+        {
+          "ad": "Sabah Memurlar, Tarım ve Orman Bakanlığı 128 sözleşmeli personel alacak, il ve unvan dağılımı, 13 Aralık 2026",
+          "url": "https://www.sabah.com.tr/memurlar/haberler/2026/12/13/tarim-ve-orman-bakanligi-128-sozlesmeli-personel-alacak-il-ve-unvan-dagilimi-sabah-memurlarda"
+        },
+        {
+          "ad": "Takvim, Kamuda mülakatsız 128 kadro açıldı, 12 Aralık 2026",
+          "url": "https://www.takvim.com.tr/memur/2026/12/12/kamuda-128-sozlesmeli-personel-alimi-sadece-7-gun-surecek-basvuruda-50-kpss-puani-yetiyor"
+        },
+        {
+          "ad": "Milli Gazete, Tarım ve Orman Bakanlığı 128 personel alımı: KPSS P3, P93, P94 puanları ve kadro dağılımı",
+          "url": "https://www.milligazete.com.tr/tarim-ve-orman-bakanligi-128-personel-alimi-basvurusu-kpss-p3-p93-p94-puanlari-ve-kadro-dagilimi"
+        },
+        {
+          "ad": "Kocaeli TV, Tarım ve Orman Bakanlığı 128 sözleşmeli personel alımı yapacak: Başvurular 14 Aralık'ta başlıyor",
+          "url": "https://www.kocaelitv.com.tr/tarim-ve-orman-bakanligi-128-sozlesmeli-personel-alimi-yapacak-basvurular-14-aralikta-basliyor"
+        }
+      ]
+    },
+    {
       "id": "2026-12-16-tarim-ufe-kasim-sebze-yuzde-75-cok-yillik-bitkisel-dustu",
       "tur": "haber",
       "tarih": "2026-12-16",
