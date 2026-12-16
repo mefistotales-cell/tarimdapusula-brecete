@@ -5049,15 +5049,7 @@
        "istasyon": "Ali Efendioğlu",
        "uzaklik_km": 2.7,
        "rakim_m": 4.8,
-       "son": {
-        "zaman": "2026-12-16T10:00:01+03:00",
-        "sicaklik_c": 10.4,
-        "nem_yuzde": 100.0,
-        "ruzgar_kmsa": 0.0,
-        "yagis_bugun_mm": 0.0,
-        "yaprak_islakligi_dk": 60.0,
-        "toprak_kpa": 97.0
-       },
+       "son": null,
        "son_gece": null
       }
      ]
@@ -6009,15 +6001,7 @@
        "istasyon": "Camilimanda",
        "uzaklik_km": 4.3,
        "rakim_m": 54.6,
-       "son": {
-        "zaman": "2026-12-16T10:00:01+03:00",
-        "sicaklik_c": 12.0,
-        "nem_yuzde": 72.5,
-        "ruzgar_kmsa": 1.1,
-        "yagis_bugun_mm": 0.0,
-        "yaprak_islakligi_dk": 15.0,
-        "toprak_kpa": 86.5
-       },
+       "son": null,
        "son_gece": null
       }
      ]
@@ -11404,5 +11388,6 @@
   "kural": "0 °C altı olasılığı ≥ %30 yüksek; 2 °C altı olasılığı ≥ %30 orta"
  },
  "uyari_notu": "Bu bülten model tahminine ve uydu/yeniden analiz verisine dayanır; tarladaki ölçümün yerini tutmaz. Don seviyesi 2 metredeki hava sıcaklığı içindir, bitki seviyesi daha soğuk olabilir. Topluluk verisi varken seviye olasılığa göredir: 0 °C altı olasılığı %30 ve üstü yüksek, 2 °C altı olasılığı %30 ve üstü orta. Bu kural iki kışlık geriye dönük testte donların yaklaşık 10'da 7'sini yakaladı; uyarıların yaklaşık 10'da 4'ü boş çıktı. Kuraklık seviyesi son 30 günün su açığının 2001–2025 aynı dönemine göre yüzdeliğidir (75 ve 90 sınırları modelleme seçimidir); resmî kuraklık ilanı değildir. NASA POWER yaklaşık 50 km'lik ızgara kullanır; yakın ilçeler (örneğin Adana ile Ceyhan) aynı kuraklık değerini alabilir.",
- "hatalar": []
+ "hatalar": [],
+ "olcum_guncelleme": "2026-12-16T13:38+03:00"
 }
