@@ -12,7 +12,7 @@ Son güncelleme: 2026-12-16. Toplam 215 yazı. Yazıların tamamı https://www.c
 - [Muhasebe ve Vergi](https://www.cukurovadefteri.com/kategori/muhasebe-ve-vergi.html): Makbuz, kesinti, Katma Değer Vergisi ve defter işleri. Eğitim yazısıdır; mali müşavirlik değildir.
 - [B-Reçete](https://www.cukurovadefteri.com/kategori/b-recete.html): Bitki koruma ürünü satışı, reçete ve üretici kaydı.
 - [Hava ve iklim](https://www.cukurovadefteri.com/kategori/hava-ve-iklim.html): Meteoroloji uyarıları, yağış ve tarımı etkileyen iklim haberleri.
-- [Dünyadan](https://www.cukurovadefteri.com/kategori/dunyadan.html): Amerika, Güney Amerika, Avrupa ve Çin'de tarım ve hayvancılıktaki yeni teknolojiler, planlar ve araştırmalar. Yedi günden eski haberler Arşiv'e geçer ama burada listelenmeye devam eder.
+- [Dünyadan](https://www.cukurovadefteri.com/kategori/dunyadan.html): Amerika, Güney Amerika, Avrupa ve Çin'de tarım ve hayvancılıktaki yeni teknolojiler, planlar ve araştırmalar. Haberler yayımlandığı günün ertesinde Arşiv'e geçer ama burada listelenmeye devam eder.
 - [Araştırma](https://www.cukurovadefteri.com/kategori/arastirma.html): Bir konuyu bölüm bölüm, kaynağıyla birlikte inceleyen dosyalar. Şu an yayımlanan dizi: Pestisit Dosyası. Dünyadaki programlar ve destekler, Türkiye'deki çalışmalar ve Çukurova'daki üreticinin uygulayabileceği örnekler.
 - [Akıllı Tarla](https://www.cukurovadefteri.com/kategori/teknoloji.html): Tarım ve hayvancılıkta iş gücünden tasarruf sağlayan, Türkiye'ye katma değer katan teknolojiler. Dron, sürü izleme ve sulama: dünyada ne işe yarıyor, Türkiye'de kural ne, Çukurova'da nerede tutulur.
 - [Ayaz: Don ve Kuraklık Bülteni](https://www.cukurovadefteri.com/ayaz.html): Adana, Mersin, Hatay ve Kadirli (Osmaniye) için 35 noktada günde iki kez güncellenen don ve kuraklık bülteni: her bültende önümüzdeki 5 gece baştan değerlendirilir; en düşük sıcaklık, don ihtimali, nem, 7 günlük yağış ve son 30 günün su açığı (MET Norway, ECMWF ENS, NOAA GEFS, NASA POWER, FAO-56; havalimanı ölçümüyle doğrulanır).
@@ -99,7 +99,7 @@ Son güncelleme: 2026-12-16. Toplam 215 yazı. Yazıların tamamı https://www.c
 - [Borsa fiyatları](https://www.cukurovadefteri.com/borsa.html): Adana, Konya, Polatlı ve Mersin ticaret borsalarında mısır, pamuk, buğday ve arpa fiyatları, kaynağıyla; her gün güncellenir.
 - [Adana hali fiyatları](https://www.cukurovadefteri.com/hal/adana.html): Adana Büyükşehir Belediyesinin resmi günlük hal rayiç bedelleri, kaynağıyla.
 - [Hakkımızda](https://www.cukurovadefteri.com/hakkimizda.html): Tarsus, Mersin merkezli bağımsız tarım yayını; köşe yazıları, YouTube serileri, iletişim.
-- [Yazı arşivi](https://www.cukurovadefteri.com/arsiv.html): Yedi günden eski bütün yazılar, ay ay.
+- [Yazı arşivi](https://www.cukurovadefteri.com/arsiv.html): Yayımlandığı günün ertesinde arşive geçen bütün yazılar, ay ay ve gün gün.
 - [Tarımda Pusula](https://www.cukurovadefteri.com/tarimda-pusula.html): Girdi maliyetleri, TMO ve borsa fiyatları, destekler.
 - [Site haritası](https://www.cukurovadefteri.com/haber/yazilar-sitemap.txt)
 - [YouTube kanalı](https://www.youtube.com/@CukurovaDefteri)

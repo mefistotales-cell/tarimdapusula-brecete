@@ -144,7 +144,11 @@
     if (gl) yeni.appendChild(gl);
     kap.textContent = '';
     kap.appendChild(yeni);
-    if (guncelEl) guncelEl.textContent = 'Güncelleme: ' + v.saat + (v.eski ? ' (son veri)' : '');
+    if (guncelEl) {
+      /* Ölçüm saati: havalimanları (METAR) yarım saatte bir rapor verir; en yeni ölçümün saati ayrıca yazılır. */
+      var olc = v.sehirler.map(function (s) { return s.simdi && s.simdi.kaynak === 'gozlem' ? s.simdi.zaman : null; }).filter(Boolean).sort().pop();
+      guncelEl.textContent = 'Güncelleme: ' + v.saat + (olc ? ' · son ölçüm ' + olc : '') + (v.eski ? ' (son veri)' : '');
+    }
   }
   function yukle() {
     if (yukleniyor) return;
@@ -161,6 +165,7 @@
     }).then(function () { yukleniyor = false; });
   }
   yukle();
-  setInterval(function () { if (!document.hidden && Date.now() - son > 18e5) yukle(); }, 6e4);
-  document.addEventListener('visibilitychange', function () { if (!document.hidden && Date.now() - son > 18e5) yukle(); });
+  /* Açık sayfa 5 dakikada bir tazelenir; sekmeye dönünce de veri 5 dakikadan eskiyse yeniden alınır. */
+  setInterval(function () { if (!document.hidden && Date.now() - son > 3e5) yukle(); }, 6e4);
+  document.addEventListener('visibilitychange', function () { if (!document.hidden && Date.now() - son > 3e5) yukle(); });
 })();

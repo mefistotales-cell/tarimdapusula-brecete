@@ -156,18 +156,37 @@
     var genis = document.getElementById('cdu-weather-content');
     var dar = document.getElementById('cdu-weather-sidebar-content');
     if (!genis && !dar) return;
-    getJson('/api/hava').then(function (veri) {
-      if (!veri || !veri.sehirler || !veri.sehirler.length) throw new Error('boş');
-      var ilk = 'tarsus';
-      if (genis) { havaGenis(genis, veri, ilk); bindTabs('weather', function (k) { havaGenis(genis, veri, k); }); }
-      if (dar) { havaDar(dar, veri, ilk); bindTabs('weather-sidebar', function (k) { havaDar(dar, veri, k); }); }
-      var gun = document.querySelectorAll('[data-hava-guncel]');
-      gun.forEach(function (e) { e.textContent = (e.getAttribute('data-hava-guncel') === 'kisa' ? '' : 'Güncelleme: ') + veri.saat; });
-    }).catch(function () {
-      var yedek = '<p class="cdu-meta" style="padding:1rem">Hava verisi şu an alınamadı. <a href="https://www.mgm.gov.tr/tahmin/il-ve-ilceler.aspx?il=Mersin" target="_blank" rel="noopener">MGM tahminleri</a></p>';
-      if (genis) genis.innerHTML = yedek;
-      if (dar) dar.innerHTML = yedek;
-    });
+    var secG = 'tarsus', secD = 'tarsus', sonVeri = null, son = 0, yukleniyor = false;
+    function yukle() {
+      if (yukleniyor) return;
+      yukleniyor = true;
+      getJson('/api/hava').then(function (veri) {
+        if (!veri || !veri.sehirler || !veri.sehirler.length) throw new Error('boş');
+        var ilkKez = !sonVeri;
+        sonVeri = veri; son = Date.now();
+        if (genis) havaGenis(genis, veri, secG);
+        if (dar) havaDar(dar, veri, secD);
+        if (ilkKez) {
+          if (genis) bindTabs('weather', function (k) { secG = k; havaGenis(genis, sonVeri, k); });
+          if (dar) bindTabs('weather-sidebar', function (k) { secD = k; havaDar(dar, sonVeri, k); });
+        }
+        /* Havalimanı ölçümü (METAR) yarım saatte bir gelir: en yeni ölçümün saati ayrıca yazılır. */
+        var olc = veri.sehirler.map(function (x) { return x.simdi && x.simdi.kaynak === 'gozlem' ? x.simdi.zaman : null; }).filter(Boolean).sort().pop();
+        var gun = document.querySelectorAll('[data-hava-guncel]');
+        gun.forEach(function (e) {
+          e.textContent = e.getAttribute('data-hava-guncel') === 'kisa' ? veri.saat : 'Güncelleme: ' + veri.saat + (olc ? ' · son ölçüm ' + olc : '') + (veri.eski ? ' (son veri)' : '');
+        });
+      }).catch(function () {
+        if (sonVeri) return; /* tazeleme başarısızsa eldeki veri kalır */
+        var yedek = '<p class="cdu-meta" style="padding:1rem">Hava verisi şu an alınamadı. <a href="https://www.mgm.gov.tr/tahmin/il-ve-ilceler.aspx?il=Mersin" target="_blank" rel="noopener">MGM tahminleri</a></p>';
+        if (genis) genis.innerHTML = yedek;
+        if (dar) dar.innerHTML = yedek;
+      }).then(function () { yukleniyor = false; });
+    }
+    yukle();
+    /* Açık sayfa 5 dakikada bir tazelenir; sekmeye dönünce veri 5 dakikadan eskiyse yeniden alınır. */
+    setInterval(function () { if (!document.hidden && Date.now() - son > 3e5) yukle(); }, 6e4);
+    document.addEventListener('visibilitychange', function () { if (!document.hidden && Date.now() - son > 3e5) yukle(); });
   }
 
   /* ---------------- 2) BORSA ---------------- */

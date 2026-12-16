@@ -1,11 +1,11 @@
-/* /api/hava: Mersin, Adana ve Tarsus için tahmin (met.no) ve havalimanı gözlemi (METAR); 30 dk önbellek. */
+/* /api/hava: Mersin, Adana ve Tarsus için tahmin (met.no) ve havalimanı gözlemi (METAR); 10 dk önbellek (havalimanı ölçümü yarım saatte bir yayımlanır). */
 var HAVA_UA = "cukurovadefteri.com bilgi@cukurovadefteri.com";
 var HAVA_SEHIRLER = [
   { id: "mersin", ad: "Mersin", lat: 36.8121, lon: 34.6415, istasyon: null },
   { id: "adana", ad: "Adana", lat: 36.9914, lon: 35.3308, istasyon: "LTAF", istasyonAd: "Adana Havalimanı" },
   { id: "tarsus", ad: "Tarsus", lat: 36.9177, lon: 34.892, istasyon: "LTDB", istasyonAd: "Çukurova Havalimanı (Tarsus)" }
 ];
-var HAVA_TTL = 1800;
+var HAVA_TTL = 600;
 var HAVA_ESKI_TTL = 21600;
 function havaYerelTarih(ms) {
   return new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Istanbul", year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date(ms));
@@ -176,7 +176,7 @@ async function havaUret() {
   return { surum: 1, uretim: simdi, saat: havaYerelSaat(simdi), tarih: havaYerelTarih(simdi), sehirler: sehirler, kaynak: { gozlem: "NOAA Aviation Weather Center (METAR)", tahmin: "MET Norway (Locationforecast, CC BY 4.0)" } };
 }
 function havaYanit(veri, ek) {
-  var h = { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "public, max-age=300", "X-Robots-Tag": "noindex, nofollow", "X-Content-Type-Options": "nosniff" };
+  var h = { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "public, max-age=60", "X-Robots-Tag": "noindex, nofollow", "X-Content-Type-Options": "nosniff" };
   return new Response(JSON.stringify(Object.assign({}, veri, ek || {})), { status: 200, headers: h });
 }
 export async function havaIstek(istek) {

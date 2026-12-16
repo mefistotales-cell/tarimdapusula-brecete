@@ -14,7 +14,7 @@
     'hava-ve-iklim': 'Meteoroloji uyarıları, yağış ve tarımı etkileyen iklim haberleri.',
     'teknoloji': 'Tarım ve hayvancılıkta iş gücünden tasarruf sağlayan, Türkiye\'ye katma değer katan teknolojiler. Dron, sürü izleme ve sulama: dünyada ne işe yarıyor, Türkiye\'de kural ne, Çukurova\'da nerede tutulur.',
     'arastirma': 'Bir konuyu bölüm bölüm, kaynağıyla birlikte inceleyen dosyalar. Şu an yayımlanan dizi: Pestisit Dosyası. Dünyadaki programlar ve destekler, Türkiye\'deki çalışmalar ve Çukurova\'daki üreticinin uygulayabileceği örnekler.',
-    'dunyadan': 'Amerika, Güney Amerika, Avrupa ve Çin\'de tarım ve hayvancılıktaki yeni teknolojiler, planlar ve araştırmalar. Yedi günden eski haberler Arşiv\'e geçer ama burada listelenmeye devam eder.'
+    'dunyadan': 'Amerika, Güney Amerika, Avrupa ve Çin\'de tarım ve hayvancılıktaki yeni teknolojiler, planlar ve araştırmalar. Haberler yayımlandığı günün ertesinde Arşiv\'e geçer ama burada listelenmeye devam eder.'
   };
   function tarih(t) { var p = String(t || '').split('-'); return p.length === 3 ? (+p[2]) + ' ' + AYLAR[+p[1] - 1] + ' ' + p[0] : ''; }
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }

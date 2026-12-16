@@ -28,7 +28,7 @@
     'hava-ve-iklim': 'Meteoroloji uyarıları, yağış ve tarımı etkileyen iklim haberleri.',
     'teknoloji': 'Tarım ve hayvancılıkta iş gücünden tasarruf sağlayan, Türkiye\'ye katma değer katan teknolojiler. Dron, sürü izleme ve sulama: dünyada ne işe yarıyor, Türkiye\'de kural ne, Çukurova\'da nerede tutulur.',
     'arastirma': 'Bir konuyu bölüm bölüm, kaynağıyla birlikte inceleyen dosyalar. Şu an yayımlanan dizi: Pestisit Dosyası. Dünyadaki programlar ve destekler, Türkiye\'deki çalışmalar ve Çukurova\'daki üreticinin uygulayabileceği örnekler.',
-    'dunyadan': 'Amerika, Güney Amerika, Avrupa ve Çin\'de tarım ve hayvancılıktaki yeni teknolojiler, planlar ve araştırmalar. Yedi günden eski haberler Arşiv\'e geçer ama burada listelenmeye devam eder.'
+    'dunyadan': 'Amerika, Güney Amerika, Avrupa ve Çin\'de tarım ve hayvancılıktaki yeni teknolojiler, planlar ve araştırmalar. Haberler yayımlandığı günün ertesinde Arşiv\'e geçer ama burada listelenmeye devam eder.'
   };
   /* Arşiv kuralı haber/arsiv-kural.js ile aynıdır. */
   var ANA_SAYFA_GUN = 1; /* haber yayımlandığı günün ertesinde arşive geçer */
@@ -1156,7 +1156,7 @@
       '- [Borsa fiyatları](' + SITE + BORSA_YOLU + '): Adana, Konya, Polatlı ve Mersin ticaret borsalarında mısır, pamuk, buğday ve arpa fiyatları, kaynağıyla; her gün güncellenir.',
       '- [Adana hali fiyatları](' + SITE + '/hal/adana.html): Adana Büyükşehir Belediyesinin resmi günlük hal rayiç bedelleri, kaynağıyla.',
       '- [Hakkımızda](' + SITE + HAKKIMIZDA_YOLU + '): Tarsus, Mersin merkezli bağımsız tarım yayını; köşe yazıları, YouTube serileri, iletişim.',
-      '- [Yazı arşivi](' + SITE + '/arsiv.html): Yedi günden eski bütün yazılar, ay ay.',
+      '- [Yazı arşivi](' + SITE + '/arsiv.html): Yayımlandığı günün ertesinde arşive geçen bütün yazılar, ay ay ve gün gün.',
       '- [Tarımda Pusula](' + SITE + '/tarimda-pusula.html): Girdi maliyetleri, TMO ve borsa fiyatları, destekler.',
       '- [Site haritası](' + SITE + '/haber/yazilar-sitemap.txt)',
       '- [YouTube kanalı](' + SOSYAL[0] + ')', ''
