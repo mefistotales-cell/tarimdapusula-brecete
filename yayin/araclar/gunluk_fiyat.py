@@ -320,16 +320,20 @@ def b_kiziltepe(gun):
     t = re.sub(r'\s+', ' ', t)
     i = t.find('Online İşlem Fiyatları')
     if i < 0:
+        print('borsa kiziltepe: "Online İşlem Fiyatları" kutusu sayfada yok (%d karakter)' % len(t))
         return None
     t = t[i:i + 1500]
     m = re.search(r'(\d{1,2}) (\w+) (\d{4})', t)
     if not m or m.group(2).lower().replace('I', 'ı') not in AYLAR:
+        print('borsa kiziltepe: tarih okunamadı:', t[:200])
         return None
     ay = AYLAR.index(m.group(2).lower().replace('I', 'ı')) + 1
     tarih = '%s-%02d-%02d' % (m.group(3), ay, int(m.group(1)))
     if tarih > gun:
         return None
     out = []
+    if not re.search(r'(HTS|HMS) \d', t):
+        print('borsa kiziltepe: fiyat satırı yok:', t[:300])
     for u, tur, a, b in re.findall(r'([A-ZÇĞİÖŞÜ][A-ZÇĞİÖŞÜ ]+?) (HTS|HMS) (\d+[.,]\d+) (\d+[.,]\d+)', t):
         u = u.strip()
         u = u[:1] + u[1:].replace('I', 'ı').replace('İ', 'i').lower()
