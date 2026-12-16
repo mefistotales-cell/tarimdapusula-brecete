@@ -14,6 +14,7 @@ import { onRequestPost } from './functions/api/sorun.js';
 import { havaIstek } from './functions/api/hava.js';
 import { araIstek } from './functions/api/ara.js';
 import { ayazAnlikIstek } from './functions/api/ayaz-anlik.js';
+import { ibbHalDene, ibbHalDenemeIstek } from './functions/api/ibb-hal-deneme.js';
 import { eskiHedef, onbellek, yolCoz } from './yonlendirmeler.js';
 
 var ASIL = "www.cukurovadefteri.com";
@@ -69,6 +70,7 @@ async function isle(istek, env) {
     if (istek.method !== "GET" && istek.method !== "HEAD") return new Response("Yaln\u0131zca GET", { status: 405 });
     return ayazAnlikIstek(istek);
   }
+  if (url.pathname === "/api/ibb-hal-deneme") return ibbHalDenemeIstek(env);
   if (url.pathname === "/api/ara") {
     if (istek.method !== "GET" && istek.method !== "HEAD") return new Response("Yaln\u0131zca GET", { status: 405 });
     return araIstek(istek, env);
@@ -115,6 +117,7 @@ async function zamanlayiciTetikle(env) {
 export default {
   async scheduled(olay, env, ctx) {
     ctx.waitUntil(zamanlayiciTetikle(env));
+    ctx.waitUntil(ibbHalDene(env).catch((e) => console.log("ibb-hal-deneme: " + (e && e.message))));
   },
   async fetch(istek, env) {
     const yanit2 = await isle(istek, env);
