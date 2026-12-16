@@ -9156,6 +9156,34 @@
         ]
       },
       {
+        "ad": "Kızıltepe Ticaret Borsası",
+        "tarih": "Online işlem fiyatları, 14 Aralık 2026",
+        "kaynak": "https://kiziltepetb.org.tr/",
+        "satirlar": [
+          {
+            "urun": "Buğday (HTS)",
+            "enAz": "19,30",
+            "enCok": "19,30"
+          },
+          {
+            "urun": "Mısır (HTS)",
+            "enAz": "10,35",
+            "enCok": "16,50"
+          },
+          {
+            "urun": "Soya fasulyesi (HMS)",
+            "enAz": "27,50",
+            "enCok": "27,50"
+          },
+          {
+            "urun": "Soya fasulyesi (HTS)",
+            "enAz": "28,25",
+            "enCok": "28,25"
+          }
+        ],
+        "not": "HTS ve HMS, borsanın işlem türü kısaltmalarıdır."
+      },
+      {
         "ad": "Et ve Süt Kurumu",
         "tarih": "Aralık 2026 fiyat listeleri, geçerlilik 3 Aralık 2026–4 Ocak 2027 (16 Aralık 2026'da kontrol edildi)",
         "kaynak": "https://www.esk.gov.tr/tr/17474/Ithal-Besilik-Sigir-Satis-Fiyat-Listesi",

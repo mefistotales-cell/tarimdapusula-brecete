@@ -309,6 +309,35 @@ def b_gaziantep(gun, eski_adlar):
     return ('Salon satış fiyatları, ' + tarih_yaz(gun), None, out) if out else None
 
 
+AYLAR = ['ocak', 'şubat', 'mart', 'nisan', 'mayıs', 'haziran', 'temmuz', 'ağustos', 'eylül', 'ekim', 'kasım', 'aralık']
+
+
+def b_kiziltepe(gun):
+    """Kızıltepe TB ana sayfasındaki "Online İşlem Fiyatları" kutusu. Kutunun kendi tarihi kullanılır;
+    bu tarih istenen günden yeniyse ya da okunamazsa None döner (eski veri kalır)."""
+    url = 'https://kiziltepetb.org.tr/'
+    t = H.unescape(re.sub(r'<[^>]+>', ' ', al(url)))
+    t = re.sub(r'\s+', ' ', t)
+    i = t.find('Online İşlem Fiyatları')
+    if i < 0:
+        return None
+    t = t[i:i + 1500]
+    m = re.search(r'(\d{1,2}) (\w+) (\d{4})', t)
+    if not m or m.group(2).lower().replace('I', 'ı') not in AYLAR:
+        return None
+    ay = AYLAR.index(m.group(2).lower().replace('I', 'ı')) + 1
+    tarih = '%s-%02d-%02d' % (m.group(3), ay, int(m.group(1)))
+    if tarih > gun:
+        return None
+    out = []
+    for u, tur, a, b in re.findall(r'([A-ZÇĞİÖŞÜ][A-ZÇĞİÖŞÜ ]+?) (HTS|HMS) (\d+[.,]\d+) (\d+[.,]\d+)', t):
+        u = u.strip()
+        u = u[:1] + u[1:].replace('I', 'ı').replace('İ', 'i').lower()
+        u = u.replace('fasülye', 'fasulye')
+        out.append(('%s (%s)' % (u, tur), tl(float(a.replace(',', '.'))), tl(float(b.replace(',', '.')))))
+    return ('Online işlem fiyatları, ' + tarih_yaz(tarih), None, out) if out else None
+
+
 def borsa_yaz(kok, gun, yeni):
     s = open(kok + '/borsa.html', encoding='utf-8').read()
 
@@ -316,7 +345,7 @@ def borsa_yaz(kok, gun, yeni):
         i = s.index('<div class="borsa-kart" id="%s">' % k)
         return i, s.index('<div class="borsa-kart"', i + 10)
     ic = json.load(open(kok + '/haber/icerik.json', encoding='utf-8'))
-    AD = {'adana': 'Adana Ticaret Borsası', 'mersin': 'Mersin Ticaret Borsası', 'gaziantep': 'Gaziantep Ticaret Borsası'}
+    AD = {'adana': 'Adana Ticaret Borsası', 'mersin': 'Mersin Ticaret Borsası', 'gaziantep': 'Gaziantep Ticaret Borsası', 'kiziltepe': 'Kızıltepe Ticaret Borsası'}
     for k, (baslik, url, rows) in yeni.items():
         i, j = kart(k)
         c = s[i:j]
@@ -360,7 +389,7 @@ def main():
     s = open(a.site + '/borsa.html', encoding='utf-8').read()
     i = s.index('<div class="borsa-kart" id="gaziantep">')
     eski_g = [H.unescape(x) for x in re.findall(r'<tr><td>(.*?)</td>', s[i:s.index('<div class="borsa-kart"', i + 10)])]
-    for ad, fn in [('adana', lambda g: b_adana(g)), ('mersin', lambda g: b_mersin(g)), ('gaziantep', lambda g: b_gaziantep(g, eski_g))]:
+    for ad, fn in [('adana', lambda g: b_adana(g)), ('mersin', lambda g: b_mersin(g)), ('gaziantep', lambda g: b_gaziantep(g, eski_g)), ('kiziltepe', b_kiziltepe)]:
         try:
             v = fn(a.tarih)
         except Exception as e:
