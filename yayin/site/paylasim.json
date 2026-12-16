@@ -1,0 +1,61 @@
+{
+ "surum": 1,
+ "uretici": "site",
+ "uretim": "2026-12-16T11:29Z",
+ "dosyalar": [
+  {
+   "yol": "yayin/site/ayaz/gunluk.json",
+   "tur": "tahmin",
+   "sema": 1,
+   "aciklama": "Ayaz don ve kuraklık bülteni (yayımlanan)",
+   "degisti": "2026-12-16T11:29Z",
+   "sha256": "57c7661dd79bdd7e0519f1f118864cd45ea6211565739a363b57dc12d9249594",
+   "boyut": 282005
+  },
+  {
+   "yol": "yayin/site/ayaz/uyari/liste.json",
+   "tur": "tahmin",
+   "sema": 1,
+   "aciklama": "Ayaz uyarı sayfaları listesi",
+   "degisti": "2026-12-16T11:29Z",
+   "sha256": "c84a677e55f02ae4027ba1bd3c22b208f73b467fa54bd137316f11194b86d3ef",
+   "boyut": 492
+  },
+  {
+   "yol": "yayin/site/haber/hal.json",
+   "tur": "fiyat",
+   "sema": 1,
+   "aciklama": "Hal fiyatları",
+   "degisti": "2026-12-16T11:29Z",
+   "sha256": "e764466232095eae10845286a65acf69cee5fb6477dbb46f1589f371bbfb8d45",
+   "boyut": 4377
+  },
+  {
+   "yol": "yayin/site/haber/adana-hal.json",
+   "tur": "fiyat",
+   "sema": 1,
+   "aciklama": "Adana hal fiyatları",
+   "degisti": "2026-12-16T11:29Z",
+   "sha256": "c97fe4e0ad2ca178471df455d4b76db7050204c33a7c882b788586f909021d2b",
+   "boyut": 7935
+  },
+  {
+   "yol": "yayin/site/haber/piyasa.json",
+   "tur": "fiyat",
+   "sema": 1,
+   "aciklama": "Borsa ve piyasa fiyatları",
+   "degisti": "2026-12-16T11:29Z",
+   "sha256": "805bbbcb62a75f2381de19b67abc7ad08e66477556e934c2902a579a167d0a96",
+   "boyut": 17242
+  },
+  {
+   "yol": "yayin/site/haber/borsa-gecmis.json",
+   "tur": "fiyat",
+   "sema": 1,
+   "aciklama": "Borsa fiyat geçmişi",
+   "degisti": "2026-12-16T11:29Z",
+   "sha256": "f5f9cad2d41cd8f35de8a9486d4616e3612ef1e106111fec983d2d7401b7c7be",
+   "boyut": 3170
+  }
+ ]
+}

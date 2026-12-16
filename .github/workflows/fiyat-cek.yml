@@ -80,6 +80,7 @@ jobs:
           if git diff --quiet; then echo "Değişiklik yok."; exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          node yayin/araclar/paylasim.mjs
           git add -A yayin/site
           git commit -q -m "Fiyatlar $(TZ=Europe/Istanbul date +%F) (otomatik)"
           for i in 1 2 3; do
