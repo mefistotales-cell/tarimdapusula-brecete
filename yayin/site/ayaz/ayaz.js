@@ -258,12 +258,15 @@
     var satir = d.istasyonlar.map(function (s) {
       var iyi = s.durum === "tamam";
       return "<tr><th scope=\"row\">" + e(s.ad) + "</th><td>" + e(saatGun(s.son_olcum)) + "</td><td>" +
-        (iyi ? '<span class="ayz-ist-iyi">Ölçüm geliyor</span>' : '<span class="ayz-ist-yok">Ölçüm gelmiyor, ' + sayi(s.yas_saat) + " saattir</span>") +
+        (iyi ? '<span class="ayz-ist-iyi">Ölçüm geliyor</span>' : '<span class="ayz-ist-yok">Ölçüm gelmiyor, ' + sayi(s.yas_saat) + " saattir</span>" +
+          (s.teshis && s.teshis !== "tamam" ? '<br><small>' + e(s.teshis.charAt(0).toUpperCase() + s.teshis.slice(1)) +
+            (s.son_haberlesme ? " (son haberleşme " + e(saatGun(s.son_haberlesme)) + ")" : "") + "</small>" : "")) +
         "</td><td class=\"sayi\">" + (s.son_24s_saat == null ? "–" : s.son_24s_saat) + "</td></tr>";
     }).join("");
     return '<section class="ayz-bolum"><div class="kap"><div class="ayz-bolum-bas"><h2>Ölçüm istasyonlarının durumu</h2></div>' +
       "<p>Tarsus Ticaret Borsası’nın akıllı tarım istasyonları. Saat, istasyonun gönderdiği son ölçümün saatidir (TSİ). " +
-      "3 saatten uzun süre ölçüm gelmeyen istasyon “ölçüm gelmiyor” olarak işaretlenir ve gece en düşüğüne katılmaz.</p>" +
+      "3 saatten uzun süre ölçüm gelmeyen istasyon “ölçüm gelmiyor” olarak işaretlenir ve gece en düşüğüne katılmaz; listeden çıkarılmaz. " +
+      "Teşhis, istasyonun son haberleşme zamanından çıkarılır; kesin neden ancak yerinde bakımla anlaşılır.</p>" +
       '<div class="tablo-kay" tabindex="0" role="region" aria-label="İstasyon durumu"><table class="ayz-ist"><thead><tr><th scope="col">İstasyon</th><th scope="col">Son ölçüm</th><th scope="col">Durum</th><th scope="col" class="sayi">Son 24 saatte ölçüm gelen saat</th></tr></thead><tbody>' +
       satir + "</tbody></table></div>" +
       '<p class="ayz-dip">Kaynak: <a href="' + e(d.kaynak) + '" rel="noopener" target="_blank">Tarsus Ticaret Borsası akıllı tarım</a>' +
