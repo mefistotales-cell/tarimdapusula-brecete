@@ -37,6 +37,10 @@ function bulunma(ad) {
   return ad + '’' + (sert ? 't' : 'd') + ('aıou'.includes(unlu) ? 'a' : 'e');
 }
 
+/* Bölge adı bültendeki illerden: Osmaniye'den yalnız Kadirli izlenir. */
+const ilAdlari = b.iller.map((il) => (il.il === 'Osmaniye' && il.noktalar.length === 1 ? yer(il.noktalar[0]) : il.il));
+const BOLGE = ilAdlari.length > 1 ? ilAdlari.slice(0, -1).join(', ') + ' ve ' + ilAdlari[ilAdlari.length - 1] : ilAdlari[0];
+const BOLGE_KISA = ilAdlari.join(', ');
 const noktalar = b.iller.flatMap((il) => il.noktalar.map((n) => ({ ...n, il: il.il })));
 const riskGeceleri = (n) => ((n.don && n.don.geceler) || []).filter((g) => g.seviye === 'yuksek' || g.seviye === 'orta');
 const enKotu = (n) => riskGeceleri(n).sort((x, y) => (SIRA[y.seviye] - SIRA[x.seviye]) ||
@@ -91,7 +95,7 @@ const ozet = riskliIlce.length
     (yuksekSay ? yuksekSay + ' ilçede yüksek don riski' : '') + (yuksekSay && ortaSay ? ', ' : '') + (ortaSay ? ortaSay + ' ilçede ayaz riski' : '') +
     ' görüyor. En riskli yer ' + yer(enRiskli) + ': ' + geceKisa(enKotu(enRiskli).gece) +
     (enKotu(enRiskli).ens ? ' don ihtimali %' + enKotu(enRiskli).ens.don_olasilik_yuzde : ' en düşük ' + c(enKotu(enRiskli).en_dusuk_c) + ' °C') + '.'
-  : 'Ayaz erken uyarı sistemi ' + uzunTarih(b.tarih) + ' saat ' + saat + ' bülteninde Adana, Mersin ve Hatay’da önümüzdeki 5 gece için don ya da ayaz riski görmüyor.';
+  : 'Ayaz erken uyarı sistemi ' + uzunTarih(b.tarih) + ' saat ' + saat + ' bülteninde ' + BOLGE + '’da önümüzdeki 5 gece için don ya da ayaz riski görmüyor.';
 
 let govde = '';
 /* Bu gece */
@@ -209,7 +213,7 @@ const metin = govde.replace(/<[^>]+>/g, ' ');
 const paylasMetin = encodeURIComponent(baslik + ' ' + haberUrl);
 const haberHtml = '    <article class="yazi" id="yazi"><p class="kırıntı"><a href="/">Ana sayfa</a> · <a href="/ayaz.html">Ayaz</a> · <a href="/ayaz/uyari/">Uyarılar</a></p>' +
   '<p class="ara"><span class="etiket"><a href="/kategori/hava-ve-iklim.html">Hava ve iklim</a></span> · <time datetime="' + esc(yayin) + '">' + uzunTarih(b.tarih) + '</time>' +
-  ' · Güncelleme <time datetime="' + esc(b.uretildi) + '">' + saat + '</time> · Adana, Mersin, Hatay · Yazan: <a href="/hakkimizda.html" rel="author">Çukurova Defteri</a> (Ayaz erken uyarı sistemi)</p>' +
+  ' · Güncelleme <time datetime="' + esc(b.uretildi) + '">' + saat + '</time> · ' + BOLGE_KISA + ' · Yazan: <a href="/hakkimizda.html" rel="author">Çukurova Defteri</a> (Ayaz erken uyarı sistemi)</p>' +
   '<h1>' + esc(baslik) + '</h1><p class="yazi-ozet">' + esc(ozet) + '</p><div class="govde">' + govde + '</div>' +
   '<aside class="kaynaklar" aria-labelledby="kaynak-baslik"><h2 id="kaynak-baslik">Kaynaklar</h2><ol>' + kaynaklar + '</ol></aside>' +
   '<div class="paylas"><span>Paylaş</span><a href="https://wa.me/?text=' + paylasMetin + '" target="_blank" rel="noopener">WhatsApp</a>' +
@@ -219,7 +223,7 @@ const ld = { '@context': 'https://schema.org', '@graph': [
   { '@type': 'NewsArticle', '@id': haberUrl + '#yazi', mainEntityOfPage: haberUrl, url: haberUrl, headline: baslik, description: ozet, inLanguage: 'tr-TR',
     datePublished: yayin, dateModified: b.uretildi, author: [KURULUS], publisher: KURULUS, articleSection: 'Hava ve iklim',
     wordCount: metin.split(/\s+/).filter(Boolean).length, image: [SITE + '/assets/og.jpg'],
-    contentLocation: ['Adana', 'Mersin', 'Hatay'].map((name) => ({ '@type': 'Place', name })),
+    contentLocation: b.iller.map((il) => il.il).map((name) => ({ '@type': 'Place', name })),
     isBasedOn: (b.kaynaklar || []).map((k) => ({ '@type': 'Dataset', name: k.ad, url: k.url })) },
   { '@type': 'BreadcrumbList', itemListElement: [
     { '@type': 'ListItem', position: 1, name: 'Ana sayfa', item: SITE + '/' },
@@ -234,10 +238,10 @@ const kayit = { tarih: b.tarih, baslik, ozet, yayin, guncelleme: b.uretildi, yol
 const yeniListe = [kayit, ...liste.filter((x) => x.tarih !== b.tarih)].sort((x, y) => y.tarih.localeCompare(x.tarih));
 writeFileSync(listeYol, JSON.stringify(yeniListe, null, 1) + '\n');
 const arsivHtml = '    <article class="yazi" id="yazi"><p class="kırıntı"><a href="/">Ana sayfa</a> · <a href="/ayaz.html">Ayaz</a></p>' +
-  '<h1>Ayaz don uyarıları</h1><p class="yazi-ozet">Adana, Mersin ve Hatay için günde iki kez güncellenen don, ayaz, kuraklık ve yağış uyarıları. Her gün tek haber; akşam bülteniyle güncellenir.</p>' +
+  '<h1>Ayaz don uyarıları</h1><p class="yazi-ozet">' + BOLGE + ' için günde iki kez güncellenen don, ayaz, kuraklık ve yağış uyarıları. Her gün tek haber; akşam bülteniyle güncellenir.</p>' +
   '<div class="govde"><ul>' + yeniListe.map((x) => '<li><a href="' + esc(x.yol) + '"><strong>' + esc(x.baslik) + '</strong></a><br>' + esc(x.ozet) + '</li>').join('') + '</ul>' +
   '<p>Güncel tablo ve harita: <a href="/ayaz.html">Ayaz don ve kuraklık bülteni</a>.</p></div></article>';
-writeFileSync(join(dizin, 'index.html'), sayfa({ yol: '/ayaz/uyari/', baslikT: 'Ayaz don uyarıları: Adana, Mersin, Hatay', aciklama: 'Adana, Mersin ve Hatay için günlük don, ayaz, kuraklık ve yağış uyarıları; bölge bölge, köy köy.',
+writeFileSync(join(dizin, 'index.html'), sayfa({ yol: '/ayaz/uyari/', baslikT: 'Ayaz don uyarıları: ' + BOLGE_KISA, aciklama: BOLGE + ' için günlük don, ayaz, kuraklık ve yağış uyarıları; bölge bölge, köy köy.',
   bas: '', govdeHtml: arsivHtml, tur: 'website',
   ldJson: { '@context': 'https://schema.org', '@type': 'CollectionPage', name: 'Ayaz don uyarıları', url: SITE + '/ayaz/uyari/', inLanguage: 'tr-TR', publisher: KURULUS,
     mainEntity: { '@type': 'ItemList', itemListElement: yeniListe.slice(0, 30).map((x, i) => ({ '@type': 'ListItem', position: i + 1, url: SITE + x.yol, name: x.baslik })) } } }));

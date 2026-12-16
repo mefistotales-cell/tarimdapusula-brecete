@@ -17,7 +17,7 @@ const sorun = [];
 if (b.ad !== 'Ayaz: Don ve Kuraklık Bülteni' || b.surum !== 1) sorun.push('ad/sürüm');
 if (!/^\d{4}-\d{2}-\d{2}$/.test(b.tarih || '')) sorun.push('tarih');
 const iller = (b.iller || []).map((i) => i.il).sort().join(',');
-if (iller !== 'Adana,Hatay,Mersin') sorun.push('iller: ' + iller);
+if (!['Adana,Hatay,Mersin', 'Adana,Hatay,Mersin,Osmaniye'].includes(iller)) sorun.push('iller: ' + iller);
 if (!b.ozet || !b.ozet.don || !b.ozet.kuraklik) sorun.push('özet');
 if (sorun.length) { console.error('Bülten reddedildi:', sorun.join('; ')); process.exit(1); }
 if (kaynak !== hedefJson) copyFileSync(kaynak, hedefJson);
