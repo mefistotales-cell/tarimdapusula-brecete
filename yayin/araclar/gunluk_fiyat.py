@@ -254,6 +254,7 @@ def ankara(gun):
 SECILI = {'mersin': ['Domates', 'Salatalık', 'Biber Çarliston', 'Patlıcan', 'Kabak', 'Limon (Enter)', 'Portakal', 'Mandalina'],
           'adana': ['Domates (Antalya)', 'Salatalık', 'Biber (Sivri Sera)', 'Patlıcan (Topak)', 'Kabak', 'Limon (Enter)', 'Portakal', 'Mandalina'],
           'antalya': ['Domates', 'Biber (Dolma)', 'Patlıcan', 'Kabak (Bal)', 'Limon', 'Portakal (Sıkmalık)', 'Mandalina', 'Elma (Golden)'],
+          'ankara': ['Domates', 'Salatalık', 'Biber Çarliston', 'Patlıcan', 'Kabak', 'Limon', 'Portakal', 'Mandalina'],
           'izmir': ['Domates (Sera)', 'Salatalık', 'Biber (Çarliston)', 'Patlıcan (Topan)', 'Kabak (Taze)', 'Limon (Lamas)', 'Portakal', 'Mandalina']}
 
 
@@ -294,7 +295,9 @@ def haller_yaz(kok, veri):
         adlar = {}
         for r in rows:
             adlar.setdefault(r[0], r)
-        sec = [adlar[a] for a in SECILI[k] if a in adlar]
+        # Tam ad yoksa adı bu sözcükle başlayan ilk ürün alınır (yeni eklenen şehirlerde liste adları değişebilir).
+        sec = [adlar[a] if a in adlar else next((r for r in rows if r[0].startswith(a)), None) for a in SECILI[k]]
+        sec = [r for r in sec if r]
         tb = re.findall(r'<tbody>.*?</tbody>', eski, re.S)
         yeni = eski.replace(tb[0], '<tbody>' + ''.join(_tr(r) for r in sec) + '</tbody>', 1)
         yeni = yeni.replace(tb[1], '<tbody>' + ''.join(_tr(r) for r in rows) + '</tbody>', 1)

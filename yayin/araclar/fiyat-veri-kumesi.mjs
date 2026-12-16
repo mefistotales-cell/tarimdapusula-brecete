@@ -3,6 +3,7 @@ const sayfalar = new Map([
   ['/hal/adana.html', 'Adana hali'],
   ['/hal/antalya.html', 'Antalya hali'],
   ['/hal/izmir.html', 'İzmir hali'],
+  ['/hal/ankara.html', 'Ankara hali'],
   ['/hal/mersin.html', 'Mersin hali'],
   ['/borsa/bugday.html', 'Buğday'],
   ['/borsa/misir.html', 'Mısır'],
