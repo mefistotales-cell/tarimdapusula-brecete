@@ -1,0 +1,7 @@
+# dosya              aralık_dk  UTC_saatler   dakika  günler(1=Pzt)
+# İstasyon ölçümü Ayaz sayfasına: saatte bir (TTB okuması :04/:34'te veri dalına yazılır)
+ayaz-olcum.yml       50
+# Ayaz bülteni: 06:17 ve 18:17 TSİ; kaçarsa en geç 12 saatte yakalanır
+ayaz-bulten.yml      720        3,15          17
+# Borsa fiyatları: Pazartesi–Cumartesi 10:23, 13:23, 16:23, 19:23 TSİ
+fiyat-cek.yml        1440       7,10,13,16    23      1,2,3,4,5,6

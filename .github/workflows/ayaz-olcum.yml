@@ -4,8 +4,7 @@ name: Ayaz istasyon ölçümü (saatlik)
 # ayaz/olcum_guncelle.py). Tahmin ve kuraklık değişmez; bülten günde iki kez ayaz-bulten.yml ile üretilir.
 # Ölçümler ayasiz-erken-uyari veri dalına saatin 4. dakikasında yazılır; bu iş 14. dakikada okur.
 on:
-  schedule:
-    - cron: '14 * * * *'
+  # Zamanlamayı .github/workflows/zamanlayici.yml yapar (bkz. .github/zamanlayici.txt)
   workflow_dispatch:
 
 permissions:

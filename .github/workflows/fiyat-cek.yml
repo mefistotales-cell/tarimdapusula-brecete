@@ -4,9 +4,7 @@ name: Günlük fiyatlar
 # ürün sayfalarını ve fiyat geçmişini yeniler; değişiklik varsa main'e işler (Cloudflare otomatik yayına alır).
 # O günün listesi yoksa kaynak eski tarihiyle kalır; tahmini fiyat yazılmaz.
 on:
-  schedule:
-    # TSİ 10:23, 13:23, 16:23, 19:23 (UTC+3), pazartesi–cumartesi
-    - cron: '23 7,10,13,16 * * 1-6'
+  # Zamanlamayı .github/workflows/zamanlayici.yml yapar (bkz. .github/zamanlayici.txt)
   workflow_dispatch:
     inputs:
       tarih:
