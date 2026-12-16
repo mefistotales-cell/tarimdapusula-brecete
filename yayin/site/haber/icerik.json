@@ -9157,41 +9157,41 @@
       },
       {
         "ad": "Et ve Süt Kurumu",
-        "tarih": "Hayvan alım fiyat listesi, 2 Aralık 2026'da kontrol edildi",
-        "kaynak": "https://www.esk.gov.tr/tr/11861/Fiyatlarimiz",
+        "tarih": "Aralık 2026 fiyat listeleri, geçerlilik 3 Aralık 2026–4 Ocak 2027 (16 Aralık 2026'da kontrol edildi)",
+        "kaynak": "https://www.esk.gov.tr/tr/17474/Ithal-Besilik-Sigir-Satis-Fiyat-Listesi",
         "birim": "TL/et kg (karkas)",
-        "not": "Kurumun üreticiden kesimlik hayvan alım fiyatları; canlı ağırlık değil, karkas (et) kilogramı başınadır. Sayfada listenin yürürlük tarihi yazmıyor. Kesimlik piliç 69,00 TL/canlı kg.",
+        "not": "TL/canlı kg + KDV; karkas geri alım TL/karkas kg KDV hariç. Kesimlik hayvan alım listesi kurum sayfasında yer almıyor.",
         "satirlar": [
           {
-            "urun": "Tosun, I. kalite (randıman 57 ve üzeri)",
-            "enAz": "331,00",
-            "enCok": "331,00"
+            "urun": "İthal besilik sığır, geri alımsız, 161–300 kg (200 baş ve üzeri ahır)",
+            "enAz": "450,00",
+            "enCok": "450,00"
           },
           {
-            "urun": "Düve, erkek manda, II. kalite",
-            "enAz": "318,00",
-            "enCok": "318,00"
+            "urun": "İthal besilik sığır, geri alımsız, 301–399 kg (200 baş ve üzeri ahır)",
+            "enAz": "415,00",
+            "enCok": "415,00"
           },
           {
-            "urun": "İnek, dişi manda, III. kalite (randıman 49+)",
-            "enAz": "308,00",
-            "enCok": "308,00"
+            "urun": "İthal besilik sığır, geri alımlı sözleşmeli (200 baş ve üzeri ahır)",
+            "enAz": "365,00",
+            "enCok": "365,00"
           },
           {
-            "urun": "Kuzu (15–26 kg, kuyruk yağlı)",
-            "enAz": "381,00",
-            "enCok": "381,00"
+            "urun": "İthal besilik sığır, geri alımlı sözleşmeli (200 başın altı)",
+            "enAz": "340,00",
+            "enCok": "340,00"
           },
           {
-            "urun": "Koyun (22 kg ve üzeri)",
-            "enAz": "323,00",
-            "enCok": "323,00"
+            "urun": "Karkas geri alım, sözleşmeli besici (TL/karkas kg, KDV hariç)",
+            "enAz": "605,00",
+            "enCok": "605,00"
           }
         ]
       },
       {
         "ad": "Ulusal Süt Konseyi",
-        "tarih": "Çiğ süt tavsiye fiyatı, 1 Mayıs 2026'dan beri geçerli (2 Aralık 2026'da kontrol edildi)",
+        "tarih": "Çiğ süt tavsiye fiyatı, 1 Mayıs 2026'dan beri geçerli (16 Aralık 2026'da kontrol edildi)",
         "kaynak": "https://ulusalsutkonseyi.org.tr/yillara-gore-cig-sut-fiyatlari-2194/",
         "birim": "TL/litre",
         "not": "Konsey 30 Ekim 2026 toplantısında yeni fiyat kararı almadı; bazı yerel birlikler kendi alım fiyatlarını tavsiye fiyatının üzerinde belirledi.",
