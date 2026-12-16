@@ -83,7 +83,11 @@ jobs:
           git add -A yayin/site
           git commit -q -m "Fiyatlar $(TZ=Europe/Istanbul date +%F) (otomatik)"
           for i in 1 2 3; do
-            git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0
+            git pull -q --rebase origin main && git push -q origin HEAD:main && { echo "YAYINLANDI=1" >> "$GITHUB_ENV"; exit 0; }
             sleep $((i * 10))
           done
           exit 1
+
+      - name: Arama motorlarına bildir (IndexNow)
+        if: env.YAYINLANDI == '1'
+        run: node yayin/araclar/indexnow.mjs HEAD~1 HEAD

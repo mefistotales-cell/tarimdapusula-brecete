@@ -1,0 +1,38 @@
+name: Arama motorlarına bildir (IndexNow)
+# main'e gönderilen (elle ya da Claude ile) sayfa değişikliklerini Bing, Yandex, Seznam ve Naver'e bildirir.
+# Otomatik bülten ve fiyat işleri kendi adımlarında bildirir (GITHUB_TOKEN ile yapılan gönderim bu iş akışını başlatmaz).
+on:
+  push:
+    branches: [main]
+    paths: ['yayin/site/**']
+  workflow_dispatch:
+    inputs:
+      adresler:
+        description: 'Boşlukla ayrılmış yollar (ör. /son-dakika.html /ayaz.html)'
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  bildir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 50
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Bildir
+        env:
+          ESKI: ${{ github.event.before }}
+          YENI: ${{ github.sha }}
+          ADRESLER: ${{ inputs.adresler }}
+        run: |
+          # Cloudflare yayını bitsin diye kısa bekleme
+          sleep 150
+          if [ -n "${ADRESLER:-}" ]; then node yayin/araclar/indexnow.mjs --url $ADRESLER
+          else git cat-file -e "$ESKI^{commit}" 2>/dev/null || git fetch -q --depth=200 origin "$ESKI" || true
+               node yayin/araclar/indexnow.mjs "$ESKI" "$YENI"; fi
