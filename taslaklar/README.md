@@ -45,3 +45,11 @@ Durum: **taslak**. Türkçe ses kaydı, Ayşegül incelemesi ve Zeynep son kontr
 - [Reels kurgusu](./23-damla-sulamada-basinc-ve-debi-reels.md) · [Altyazı](./23-damla-sulamada-basinc-ve-debi-reels.srt) · [Kapak](./23-damla-sulamada-basinc-ve-debi-reels-kapak.webp) · [Sessiz önizleme](./23-damla-sulamada-basinc-ve-debi-reels-onizleme.mp4)
 
 Durum: **taslak**. Türkçe ses, Ayşegül incelemesi ve Zeynep son kontrolü bekleniyor.
+
+### 24 — Sulama pompasında enerji izleme ve değişken hızlı sürüş (16 Aralık 2026)
+
+- [Site yazısı](./24-sulama-pompasi-enerji-izleme.md) · [Yayın şemasında JSON](./24-sulama-pompasi-enerji-izleme.json)
+- [Araştırma notu, dünya örnekleri ve Çukurova pilotu](./24-sulama-pompasi-enerji-izleme-arastirma-notu.md)
+- [Reels kurgusu ve paylaşım metni](./24-sulama-pompasi-enerji-izleme-reels.md) · [SRT altyazı](./24-sulama-pompasi-enerji-izleme-reels.srt)
+
+Durum: **taslak**. Ayşegül incelemesi ve Zeynep son kontrolü bekleniyor. Ücretsiz, yetkili Türkçe ses üretimi ve kullanım hakkı doğrulanmış video medyası bulunmadığından MP4 üretilmedi; ücretli üretim başlatılmadı.
