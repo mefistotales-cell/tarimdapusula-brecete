@@ -66,6 +66,7 @@ jobs:
         run: |
           python3 -I yayin/araclar/fiyat_guncelle.py yayin/site yayin/site/haber/hal.json
           node yayin/araclar/borsa-gecmis.mjs yayin/site
+          python3 -I yayin/araclar/borsa_bulten.py yayin/site
           find yayin -name __pycache__ -type d -prune -exec rm -rf {} +
 
       - name: Testler
