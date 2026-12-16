@@ -273,8 +273,8 @@ def sss_fiyat(s, k, tarih, sec):
     m = re.search(r'<h2 id="hal-%s-sss">.*?<h3>(.*?)</h3><p>(.*?)</p>' % k, s, re.S)
     if not m or not sec:
         return s
-    kurum = re.search(r'tarihli (.*?) (?:bülteninde|listesine)', m.group(2))
-    kurum = kurum.group(1) if kurum else 'belediye'
+    kurum = re.search(r'<p class="ara hal-ozet">([^<·]*?) ·', s)
+    kurum = kurum.group(1).strip() if kurum else 'belediye'
     cevap = '%s tarihli %s bülteninde %s aralığında listelendi. Ürün tablosunda bültenin ayrıntıları yer alır.' % (
         tarih_yaz(tarih), kurum, ', '.join('%s %s TL/%s' % (r[0], r[1], 'adet' if '(adet)' in r[0] else 'bağ' if '(bağ)' in r[0] else 'kg') for r in sec[:4]))
     eski = m.group(2)
