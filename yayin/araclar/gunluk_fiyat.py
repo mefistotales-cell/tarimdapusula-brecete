@@ -230,15 +230,24 @@ def ankara(gun):
     for tur, rows in veri.items():
         bas_ = rows[0] if rows else []
         print('hal ankara', tur, len(rows), 'satır; başlık:', bas_)
+        try:
+            iu, ib = bas_.index('Ürün Adı'), bas_.index('Birim')
+            ia = next(k for k, x in enumerate(bas_) if x.startswith('En Düşük'))
+            ic = next(k for k, x in enumerate(bas_) if x.startswith('En Yüksek'))
+            it = bas_.index('Tarih')
+        except (ValueError, StopIteration):
+            print('hal ankara', tur, 'tablo başlığı beklenen biçimde değil')
+            continue
         for c in rows[1:]:
-            n = [sayi(x) for x in c[1:]]
-            n = [x for x in n if x is not None]
-            if len(c) < 3 or len(n) < 2:
+            if len(c) <= max(iu, ib, ia, ic, it) or c[it].strip() != tarih:
                 continue
-            ad = bas(' '.join(c[0].split()))
-            birim = next((x for x in c[1:] if re.fullmatch(r'(?i)kg|adet|bağ|demet|kasa', x.strip())), 'kg').lower()
-            ad += '' if birim == 'kg' else ' (%s)' % birim
-            satir.append([ad, aralik(n[0], n[1])] + ([tl(n[2])] if len(n) > 2 else []))
+            a_, b_ = sayi(c[ia]), sayi(c[ic])
+            if a_ is None or b_ is None:
+                continue
+            ad = bas(' '.join(c[iu].split()))
+            birim = c[ib].strip().lower()
+            ad += '' if birim in ('kg', 'kilogram', '') else ' (%s)' % birim
+            satir.append([ad, aralik(a_, b_)])
     return dict(tarih=gun, kaynak='https://www.ankara.bel.tr/hal-fiyatlari', satirlar=satir) if satir else None
 
 
