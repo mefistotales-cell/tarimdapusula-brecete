@@ -8834,7 +8834,7 @@
     }
   ],
   "borsa": {
-    "guncelleme": "2026-12-15",
+    "guncelleme": "2026-12-16",
     "borsalar": [
       {
         "ad": "Adana Ticaret Borsası",
@@ -9210,64 +9210,64 @@
     "sehirler": [
       {
         "ad": "Mersin",
-        "tarih": "Günlük hal listesi, 15 Aralık 2026",
+        "tarih": "Günlük hal listesi, 16 Aralık 2026",
         "kaynak": "https://www.mersin.bel.tr/hal-fiyatlari",
         "kaynakAd": "Mersin Büyükşehir Belediyesi",
         "satirlar": [
           {
             "urun": "Domates",
-            "enAz": "7,00",
-            "enCok": "90,00",
-            "ort": "29,05",
+            "enAz": "6,00",
+            "enCok": "100,00",
+            "ort": "34,84",
             "birim": "kg"
           },
           {
             "urun": "Salatalık",
             "enAz": "10,00",
-            "enCok": "118,00",
-            "ort": "66,35",
+            "enCok": "120,00",
+            "ort": "71,46",
             "birim": "kg"
           },
           {
             "urun": "Biber Çarliston",
-            "enAz": "10,00",
-            "enCok": "70,00",
-            "ort": "30,43",
+            "enAz": "13,00",
+            "enCok": "396,00",
+            "ort": "55,93",
             "birim": "kg"
           },
           {
             "urun": "Patlıcan",
             "enAz": "10,00",
-            "enCok": "90,00",
-            "ort": "38,70",
+            "enCok": "110,00",
+            "ort": "49,44",
             "birim": "kg"
           },
           {
             "urun": "Kabak",
-            "enAz": "13,00",
-            "enCok": "95,00",
-            "ort": "37,71",
+            "enAz": "10,00",
+            "enCok": "50,00",
+            "ort": "26,63",
             "birim": "kg"
           },
           {
             "urun": "Limon (Enter)",
-            "enAz": "4,00",
-            "enCok": "25,00",
-            "ort": "15,15",
+            "enAz": "10,00",
+            "enCok": "15,00",
+            "ort": "12,97",
             "birim": "kg"
           },
           {
             "urun": "Portakal",
             "enAz": "3,00",
-            "enCok": "35,00",
-            "ort": "11,50",
+            "enCok": "25,00",
+            "ort": "10,27",
             "birim": "kg"
           },
           {
             "urun": "Mandalina",
-            "enAz": "3,00",
-            "enCok": "30,00",
-            "ort": "11,16",
+            "enAz": "2,50",
+            "enCok": "36,00",
+            "ort": "12,03",
             "birim": "kg"
           }
         ],
@@ -9275,8 +9275,8 @@
       },
       {
         "ad": "Adana",
-        "tarih": "Günlük hal listesi, 15 Aralık 2026",
-        "kaynak": "https://www.adana.bel.tr/tr/hal-detay/2807",
+        "tarih": "Günlük hal listesi, 16 Aralık 2026",
+        "kaynak": "https://www.adana.bel.tr/tr/hal-detay/2808",
         "kaynakAd": "Adana Büyükşehir Belediyesi",
         "satirlar": [
           {
@@ -9326,26 +9326,26 @@
       },
       {
         "ad": "Antalya",
-        "tarih": "Günlük hal listesi, 14 Aralık 2026",
-        "kaynak": "https://gezipanel.antalya.bel.tr/Hal/Uploads/GunlukFiyatlar/590a5c9e-c527-4adf-8e67-ce4385a911ab_14.12.2026.pdf",
+        "tarih": "Günlük hal listesi, 16 Aralık 2026",
+        "kaynak": "https://gezipanel.antalya.bel.tr/Hal/Uploads/GunlukFiyatlar/d729f065-9eb9-4997-8207-bdda0544a5a0_16.12.2026.pdf",
         "kaynakAd": "Antalya Büyükşehir Belediyesi",
         "satirlar": [
           {
             "urun": "Domates",
-            "enAz": "25,00",
-            "enCok": "65,00",
+            "enAz": "45,00",
+            "enCok": "90,00",
             "birim": "kg"
           },
           {
             "urun": "Biber (Dolma)",
             "enAz": "50,00",
-            "enCok": "100,00",
+            "enCok": "110,00",
             "birim": "kg"
           },
           {
             "urun": "Patlıcan",
             "enAz": "50,00",
-            "enCok": "110,00",
+            "enCok": "120,00",
             "birim": "kg"
           },
           {
