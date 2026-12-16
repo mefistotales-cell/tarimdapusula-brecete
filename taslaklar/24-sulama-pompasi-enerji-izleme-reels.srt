@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:03,000
+Pompanın enerjisini, verdiği suyla birlikte ölçüyor muyuz?
+
+2
+00:00:03,000 --> 00:00:09,000
+Elektrik tüketimini, su hacmini ve basıncı aynı sulama çevriminde kaydet.
+
+3
+00:00:09,000 --> 00:00:15,000
+Pompa tipi ve çalışma noktası tasarruf ihtimalini değiştirir.
+
+4
+00:00:15,000 --> 00:00:22,000
+Frekans sürücüsü her pompada aynı sonucu vermez.
+
+5
+00:00:22,000 --> 00:00:30,000
+Önce kaçakları, filtreyi, vanaları ve pompa eğrisini kontrol et.
+
+6
+00:00:30,000 --> 00:00:38,000
+Çukurova'da önce kWh bölü metreküp hesabını yap.
