@@ -27,7 +27,12 @@ export async function ibbHalDene(env) {
   await env.GORSEL.put(ANAHTAR, JSON.stringify(kayit), { expirationTtl: 3 * 24 * 3600 });
 }
 
-export async function ibbHalDenemeIstek(env) {
+export async function ibbHalDenemeIstek(istek, env) {
+  /* ?simdi=1: isteği karşılayan Cloudflare noktasından hemen dener (en çok dakikada bir). */
+  if (new URL(istek.url).searchParams.get("simdi") === "1" && env.GORSEL) {
+    const son = await env.GORSEL.get(ANAHTAR, "json");
+    if (!son || Date.now() - Date.parse(son.zaman) > 60000) await ibbHalDene(env);
+  }
   const v = env.GORSEL ? await env.GORSEL.get(ANAHTAR) : null;
   return new Response(v || '{"durum":"henüz kayıt yok"}', {
     headers: { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "no-store", "X-Robots-Tag": "noindex, nofollow" }

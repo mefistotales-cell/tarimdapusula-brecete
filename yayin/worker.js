@@ -70,7 +70,7 @@ async function isle(istek, env) {
     if (istek.method !== "GET" && istek.method !== "HEAD") return new Response("Yaln\u0131zca GET", { status: 405 });
     return ayazAnlikIstek(istek);
   }
-  if (url.pathname === "/api/ibb-hal-deneme") return ibbHalDenemeIstek(env);
+  if (url.pathname === "/api/ibb-hal-deneme") return ibbHalDenemeIstek(istek, env);
   if (url.pathname === "/api/ara") {
     if (istek.method !== "GET" && istek.method !== "HEAD") return new Response("Yaln\u0131zca GET", { status: 405 });
     return araIstek(istek, env);
