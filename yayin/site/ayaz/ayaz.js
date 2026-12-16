@@ -198,6 +198,25 @@
       "</div></section>";
   }
 
+  /* Yerel farklar: iki kışlık ölçümde istasyonun modelden sistematik farkı (rapor; tahmin sayılarını değiştirmez). */
+  function yerelFark(b) {
+    var m = b.mikroklima;
+    if (!m || !m.istasyonlar || !m.istasyonlar.length) return "";
+    var d = function (v) { return (Math.abs(v) < 0.05 ? "0,0" : Math.abs(v).toFixed(1).replace(".", ",")) + " °C " + (v < 0 ? "daha soğuk" : "daha ılık"); };
+    var yil = function (t) { return t ? t.slice(0, 4) : ""; };
+    var anlamli = function (g) { return g && (g[0] > 0 || g[1] < 0); };
+    var satir = m.istasyonlar.map(function (x) {
+      return "<li><strong>" + e(x.ad) + "</strong>: gece en düşüğü modelden " +
+        e(anlamli(x.ga95_c) ? "ortalama " + d(x.fark_c) : "belirgin farklı değil") + " (" + x.n + " gece)" +
+        (x.soguk_n >= 10 ? "; don riskli gecelerde " + e(anlamli(x.soguk_ga95_c) ? d(x.soguk_fark_c) : "belirgin fark yok") + " (" + x.soguk_n + " gece)" : "") + ".</li>";
+    }).join("");
+    return '<section class="ayz-bolum"><div class="kap"><div class="ayz-bolum-bas"><h2>Yerel farklar</h2></div>' +
+      "<p>Havalimanı istasyonlarında ölçülen gece en düşük sıcaklığın ECMWF modelinin tahmininden ortalama farkı" +
+      (m.donem ? " (" + e(yil(m.donem.ilk_gece)) + "–" + e(yil(m.donem.son_gece)) + " arası kışlar, aralık–mart)" : "") + ":</p><ul>" + satir + "</ul>" +
+      '<p class="ayz-dip">Don riskli gece: modelin beklediği en düşük 4 °C veya altı. “Belirgin fark yok”: %95 güven aralığı sıfırı kapsıyor. Bu liste bilgi amaçlıdır; kutulardaki sayıları değiştirmez. ' +
+      "Tarsus TB istasyonları yeterli gece biriktirince listeye eklenir.</p></div></section>";
+  }
+
   function anahtar(b) {
     return '<section class="ayz-bolum"><div class="kap"><div class="ayz-bolum-bas"><h2>Nasıl okunur?</h2></div><div class="ayz-anahtar">' +
       "<div>" + rozet("yuksek") + "<p>Don ihtimali %30 veya üstü (0 °C altı). Önlem alın.</p></div>" +
@@ -242,7 +261,7 @@
     uygula();
   }
 
-  function ciz(b) { return eskiUyari(b) + bas(b) + donTablosu(b) + kuraklik(b) + anahtar(b); }
+  function ciz(b) { return eskiUyari(b) + bas(b) + donTablosu(b) + kuraklik(b) + yerelFark(b) + anahtar(b); }
 
   /* Bülten 36 saatten eskiyse okuru uyar (sunucu ya da aktarım durmuş olabilir). Uyarı her zaman yazılır, taze bültende
      gizli durur; böylece önceden işlenmiş sayfada gunluk.json yüklenemese de tarayıcı yaşı yeniden ölçüp gösterebilir. */
