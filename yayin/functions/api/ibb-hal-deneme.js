@@ -24,17 +24,26 @@ export async function ibbHalDene(env) {
     kayit.hata = String(e && e.message || e);
   }
   kayit.sure_ms = Date.now() - bas;
-  await env.GORSEL.put(ANAHTAR, JSON.stringify(kayit), { expirationTtl: 3 * 24 * 3600 });
+  await env.GORSEL.put(ANAHTAR + ":" + (kayit.colo || "bilinmiyor"), JSON.stringify(kayit), { expirationTtl: 3 * 24 * 3600 });
 }
 
 export async function ibbHalDenemeIstek(istek, env) {
-  /* ?simdi=1: isteği karşılayan Cloudflare noktasından hemen dener (en çok dakikada bir). */
-  if (new URL(istek.url).searchParams.get("simdi") === "1" && env.GORSEL) {
-    const son = await env.GORSEL.get(ANAHTAR, "json");
+  if (!env.GORSEL) return new Response("{}", { headers: { "Content-Type": "application/json" } });
+  const u = new URL(istek.url);
+  /* ?simdi=1: isteği karşılayan Cloudflare noktasından hemen dener (aynı noktadan en çok dakikada bir). */
+  if (u.searchParams.get("simdi") === "1") {
+    const colo = (istek.cf && istek.cf.colo) || "bilinmiyor";
+    const son = await env.GORSEL.get(ANAHTAR + ":" + colo, "json");
     if (!son || Date.now() - Date.parse(son.zaman) > 60000) await ibbHalDene(env);
   }
-  const v = env.GORSEL ? await env.GORSEL.get(ANAHTAR) : null;
-  return new Response(v || '{"durum":"henüz kayıt yok"}', {
+  const liste = await env.GORSEL.list({ prefix: ANAHTAR + ":" });
+  const kayitlar = {};
+  for (const k of liste.keys) {
+    const v = await env.GORSEL.get(k.name, "json");
+    if (v && u.searchParams.get("html") !== "1") { v.html_ozet = (v.html || "").replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/g, "").replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").slice(0, 3000); delete v.html; }
+    kayitlar[k.name.slice(ANAHTAR.length + 1)] = v;
+  }
+  return new Response(JSON.stringify(Object.keys(kayitlar).length ? kayitlar : { durum: "henüz kayıt yok" }), {
     headers: { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "no-store", "X-Robots-Tag": "noindex, nofollow" }
   });
 }
