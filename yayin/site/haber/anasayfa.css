@@ -462,6 +462,7 @@ ins.adsbygoogle[data-ad-status="unfilled"] {
   height: 0 !important;
   min-height: 0 !important;
 }
+.reklam-alani.reklam-bos,
 .reklam-alani:has(ins.adsbygoogle[data-ad-status="unfilled"]) {
   display: none;
   min-height: 0;
@@ -655,3 +656,8 @@ article.haber p.ozet { max-width: 32rem; }
 
 /* Dokunma: manset yani baslik baglantilari en az 44 px (4 Aralik 2026). */
 .yan-haber h3 a{display:inline-block;min-height:44px;padding-block:11px;margin-block:-11px}
+
+/* Geniş ekranda haber akışı uzun, sağ sütun kısa: köşe yazıları ve kategoriler kaydırırken görünür kalır. */
+@media (min-width: 961px) {
+  .akis-izgara > #koseler-bolum { position: sticky; top: var(--b5); }
+}
