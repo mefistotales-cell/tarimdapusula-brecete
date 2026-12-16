@@ -424,7 +424,21 @@ def b_kiziltepe(gun):
     """Kızıltepe TB ana sayfasındaki "Online İşlem Fiyatları" kutusu. Kutunun kendi tarihi kullanılır;
     bu tarih istenen günden yeniyse ya da okunamazsa None döner (eski veri kalır)."""
     url = 'https://kiziltepetb.org.tr/'
-    t = H.unescape(re.sub(r'<[^>]+>', ' ', al(url)))
+    # Site tarayıcı dışı isteğe boş sayfa döner; Playwright ile açılıp görünen metin okunur.
+    js = r"""const { chromium } = require('playwright');
+(async () => { const b = await chromium.launch(); const p = await b.newPage({userAgent: '%s'});
+ await p.goto('%s', { waitUntil: 'load', timeout: 60000 });
+ await p.waitForFunction(() => document.body && document.body.innerText.includes('Online İşlem Fiyatları'), null, { timeout: 30000 }).catch(() => {});
+ await p.waitForTimeout(1500);
+ console.log(JSON.stringify(await p.evaluate(() => document.body.innerText))); await b.close(); })();""" % (UA, url)
+    with tempfile.NamedTemporaryFile('w', suffix='.js', delete=False) as f:
+        f.write(js)
+    r = subprocess.run(['node', f.name], capture_output=True, text=True, timeout=150)
+    try:
+        t = json.loads(r.stdout.strip().splitlines()[-1])
+    except Exception:
+        print('borsa kiziltepe: sayfa açılamadı', r.stderr[-300:])
+        return None
     t = re.sub(r'\s+', ' ', t)
     i = t.find('Online İşlem Fiyatları')
     if i < 0:
