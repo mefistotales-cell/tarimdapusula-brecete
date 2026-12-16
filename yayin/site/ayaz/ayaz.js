@@ -88,6 +88,7 @@
     return (n.olcum || []).map(function (o) {
       var p = [];
       if (o.son && o.son.sicaklik_c != null) p.push(o.son.zaman.slice(11, 16) + "’de " + sayi(o.son.sicaklik_c) + "°");
+      else if (o.olcum_geliyor === false && o.son_zaman) p.push("ölçüm gelmiyor (son: " + saatGun(o.son_zaman) + ")");
       if (o.son_gece) p.push("son gece en düşük " + sayi(o.son_gece.en_dusuk_c) + "°");
       if (!p.length) return "";
       var t = "Tarsus Ticaret Borsası " + o.istasyon + " istasyonunun ölçümü (" + sayi(o.uzaklik_km) + " km uzakta" +
@@ -244,6 +245,31 @@
       (b.dogrulanmis_bilgi ? "" : " Şu an bültene uygulanan öğrenilmiş bilgi yok; sayılar yayımlanan kalibrasyon kuralıyla hesaplanıyor.") + "</p></div></section>";
   }
 
+  /* "16 Aralık 05:45" biçimi; ISO zamanın kendi saat dilimiyle (TSİ) */
+  function saatGun(z) {
+    var AY = ["Ocak", "Şubat", "Mart", "Nisan", "Mayıs", "Haziran", "Temmuz", "Ağustos", "Eylül", "Ekim", "Kasım", "Aralık"];
+    return (+z.slice(8, 10)) + " " + AY[+z.slice(5, 7) - 1] + " " + z.slice(11, 16);
+  }
+
+  /* Tarsus TB istasyonlarının her biri: son ölçüm zamanı, son 24 saatte ölçüm gelen saat, süren kesinti. */
+  function istasyonDurumu(b) {
+    var d = b.istasyon_durumu;
+    if (!d || !d.istasyonlar || !d.istasyonlar.length) return "";
+    var satir = d.istasyonlar.map(function (s) {
+      var iyi = s.durum === "tamam";
+      return "<tr><th scope=\"row\">" + e(s.ad) + "</th><td>" + e(saatGun(s.son_olcum)) + "</td><td>" +
+        (iyi ? '<span class="ayz-ist-iyi">Ölçüm geliyor</span>' : '<span class="ayz-ist-yok">Ölçüm gelmiyor, ' + sayi(s.yas_saat) + " saattir</span>") +
+        "</td><td class=\"sayi\">" + (s.son_24s_saat == null ? "–" : s.son_24s_saat) + "</td></tr>";
+    }).join("");
+    return '<section class="ayz-bolum"><div class="kap"><div class="ayz-bolum-bas"><h2>Ölçüm istasyonlarının durumu</h2></div>' +
+      "<p>Tarsus Ticaret Borsası’nın akıllı tarım istasyonları. Saat, istasyonun gönderdiği son ölçümün saatidir (TSİ). " +
+      "3 saatten uzun süre ölçüm gelmeyen istasyon “ölçüm gelmiyor” olarak işaretlenir ve gece en düşüğüne katılmaz.</p>" +
+      '<div class="tablo-kay" tabindex="0" role="region" aria-label="İstasyon durumu"><table class="ayz-ist"><thead><tr><th scope="col">İstasyon</th><th scope="col">Son ölçüm</th><th scope="col">Durum</th><th scope="col" class="sayi">Son 24 saatte ölçüm gelen saat</th></tr></thead><tbody>' +
+      satir + "</tbody></table></div>" +
+      '<p class="ayz-dip">Kaynak: <a href="' + e(d.kaynak) + '" rel="noopener" target="_blank">Tarsus Ticaret Borsası akıllı tarım</a>' +
+      (b.olcum_guncelleme ? " · Denetim: " + e(saatGun(b.olcum_guncelleme)) : "") + "</p></div></section>";
+  }
+
   function anahtar(b) {
     return '<section class="ayz-bolum"><div class="kap"><div class="ayz-bolum-bas"><h2>Nasıl okunur?</h2></div><div class="ayz-anahtar">' +
       "<div>" + rozet("yuksek") + "<p><strong>Don</strong>: hava sıcaklığının 0 °C altına düşme ihtimali %30 veya üstü. Önlem alın.</p></div>" +
@@ -289,7 +315,7 @@
     uygula();
   }
 
-  function ciz(b) { return eskiUyari(b) + bas(b) + donTablosu(b) + kuraklik(b) + yerelFark(b) + ogrendikleri(b) + anahtar(b); }
+  function ciz(b) { return eskiUyari(b) + bas(b) + donTablosu(b) + kuraklik(b) + yerelFark(b) + ogrendikleri(b) + istasyonDurumu(b) + anahtar(b); }
 
   /* Bülten 36 saatten eskiyse okuru uyar (sunucu ya da aktarım durmuş olabilir). Uyarı her zaman yazılır, taze bültende
      gizli durur; böylece önceden işlenmiş sayfada gunluk.json yüklenemese de tarayıcı yaşı yeniden ölçüp gösterebilir. */

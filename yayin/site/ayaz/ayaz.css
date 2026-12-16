@@ -193,3 +193,5 @@
 .ayz-ogr-liste li{padding:.45rem 0;border-bottom:1px solid rgba(0,0,0,.08);line-height:1.5}
 .ayz-ogr{display:inline-block;font-size:.78rem;font-weight:600;padding:.1rem .5rem;border-radius:999px;background:#eef1f4;color:#44505c;margin-right:.35rem}
 .ayz-ogr-dog{background:#e3f4e8;color:#1f6b3a}
+.ayz-ist{width:100%;border-collapse:collapse}.ayz-ist th,.ayz-ist td{padding:.4rem .5rem;border-bottom:1px solid var(--cizgi);text-align:left}.ayz-ist td.sayi,.ayz-ist th.sayi{text-align:right}
+.ayz-ist-iyi{color:#2f6b3a;font-weight:600}.ayz-ist-yok{color:#a33b20;font-weight:700}
