@@ -49,6 +49,8 @@
       '</div><div class="ayz-iller" aria-label="İl özeti">' + iller + "</div></div></section>";
   }
 
+  var GUVEN_AD = { yuksek: "yüksek, kaynaklar uyuşuyor", orta: "orta", dusuk: "düşük, kaynaklar ayrışıyor" };
+
   function hucre(g) {
     if (!g) return '<td class="ayz-hucre">–</td>';
     var en = g.ens;
@@ -60,9 +62,20 @@
       (g.bulut_yuzde != null ? ", bulut %" + Math.round(g.bulut_yuzde) : "") +
       (g.ruzgar_ms != null ? ", rüzgâr " + sayi(g.ruzgar_ms) + " m/s" : "") +
       (en ? ". 50 senaryolu tahmin: don (0 °C altı) ihtimali %" + en.don_olasilik_yuzde + ", 2 °C altı %" + en.ayaz_olasilik_yuzde +
-        "; büyük olasılıkla " + sayi(en.p10_c) + " ile " + sayi(en.p90_c) + " °C arası" : "");
+        "; büyük olasılıkla " + sayi(en.p10_c) + " ile " + sayi(en.p90_c) + " °C arası" : "") +
+      (g.uyum && g.uyum.fark_c != null ? ". Modeller arası fark " + sayi(g.uyum.fark_c) + " °C (güven: " + GUVEN_AD[g.uyum.guven] + ")" : "");
+    if (g.uyum && g.uyum.celiski) alt += '<small class="ayz-celiski">modeller ayrışıyor</small>';
     return '<td class="ayz-hucre"><span class="ayz-sic ' + e(g.seviye) + '" title="' + e(baslik) + '">' +
       sayi(g.en_dusuk_c) + "°" + alt + "</span></td>";
+  }
+
+  function yerBaslik(n) {
+    var y = n.yerel_baglam;
+    if (!y) return "";
+    var t = "Uydu bilgisi (tahmini değiştirmez): rakım " + Math.round(y.rakim_m) + " m" +
+      (y.cukur_m <= -15 ? ", çevresinden " + Math.round(-y.cukur_m) + " m alçakta (soğuk hava birikebilir)" : "") +
+      (y.soguk_gece_yuzey_farki_c != null ? ", soğuk gecelerde yüzey çevresine göre " + (y.soguk_gece_yuzey_farki_c >= 0 ? "+" : "") + sayi(y.soguk_gece_yuzey_farki_c) + " °C" : "");
+    return ' title="' + e(t) + '"';
   }
 
   function satir(n, geceler, ek) {
@@ -71,7 +84,7 @@
     ((n.don && n.don.geceler) || []).forEach(function (g) { gecemap[g.gece] = g; });
     var yarin = (n.gunler || []).filter(function (g) { return g.adim >= 6; })[0];
     return '<tr class="' + (ek || "") + '" data-il="' + e(n.il) + '" data-seviye="' + e(enKotuSeviye(n)) + '">' +
-      '<th scope="row"><span class="ayz-yer">' + e(n.ad) +
+      '<th scope="row"><span class="ayz-yer"' + yerBaslik(n) + ">" + e(n.ad) +
       (n.tur === "koy" ? "<small>" + e(n.ilce) + " köyü</small>" : "") + "</span>" + (n._koyDugme || "") + "</th>" +
       '<td data-simdi="' + e(n.id) + '"><span class="ayz-simdi">' + sayi(a.sicaklik_c) + "°<small>nem %" + (a.nem_yuzde != null ? Math.round(a.nem_yuzde) : "–") + "</small></span></td>" +
       geceler.map(function (d) { return hucre(gecemap[d]); }).join("") +
@@ -126,36 +139,49 @@
     b.iller.forEach(function (il) { il.noktalar.forEach(function (n) { if (n.kuraklik && n.kuraklik.son_veri_gunu) son = n.kuraklik.son_veri_gunu; }); });
     function oran(y, o) { return o > 0 ? Math.round(100 * y / o) : null; }
     var ozetler = "", satirlar = "";
+    var nokta = {};
+    b.iller.forEach(function (il) { il.noktalar.forEach(function (n) { nokta[n.id] = n; }); });
+    /* Kuraklık NASA POWER hücresi (~50 km) başına tek değerdir: köyler ve yakın ilçeler aynı satırda. */
+    var bolgeler = (b.kuraklik_bolgeleri || []).filter(function (x) { return x.kuraklik && x.kuraklik.seviye !== "veri_yok"; });
+    function yedi(x) {
+      var t = 0, say = 0;
+      x.noktalar.forEach(function (id) { var n = nokta[id]; if (n && n.yagis_7g_mm != null) { t += n.yagis_7g_mm; say++; } });
+      return say ? t / say : null;
+    }
+    function bolgeAd(x) {
+      var koy = x.noktalar.filter(function (id) { return nokta[id] && nokta[id].tur === "koy"; }).length;
+      return x.ilceler.join(", ") + (koy ? " ve " + koy + " köy" : "");
+    }
     b.iller.forEach(function (il) {
-      var ns = il.noktalar.filter(function (n) { return n.tur !== "koy" && n.kuraklik && n.kuraklik.seviye !== "veri_yok"; });
-      if (!ns.length) return;
-      var ty = 0, to = 0, t7 = 0;
-      ns.forEach(function (n) { ty += n.kuraklik.yagis_mm; to += n.kuraklik.iklim_yagis_medyan_mm; t7 += n.yagis_7g_mm || 0; });
-      var kurak = ns.slice().sort(function (x, y) { return y.kuraklik.yuzdelik - x.kuraklik.yuzdelik; })[0];
+      var bs = bolgeler.filter(function (x) { return x.iller[0] === il.il; });
+      if (!bs.length) return;
+      var ty = 0, to = 0, t7 = 0, s7 = 0;
+      bs.forEach(function (x) { ty += x.kuraklik.yagis_mm; to += x.kuraklik.iklim_yagis_medyan_mm; var y = yedi(x); if (y != null) { t7 += y; s7++; } });
+      var kurak = bs.slice().sort(function (x, y) { return y.kuraklik.yuzdelik - x.kuraklik.yuzdelik; })[0];
       var r = oran(ty, to);
       ozetler += '<div class="ayz-ik-kart"><div class="ayz-ik-ust"><h3>' + e(il.il) + "</h3>" + rozet(il.kuraklik_seviye) + "</div>" +
         '<p class="ayz-ik-buyuk"><small>30 günde yağış, olağana göre</small>' + (r == null ? "–" : "%" + r) + "</p>" +
-        '<p class="ayz-ik-not">30 günde ortalama <b>' + sayi(ty / ns.length, 0) + " mm</b> yağış (olağan " + sayi(to / ns.length, 0) + " mm). " +
-        "En kurak: <b>" + e(kurak.ad) + "</b> (" + Math.round(kurak.kuraklik.yuzdelik) + ". yüzdelik). " +
-        "7 günde beklenen: ortalama <b>" + sayi(t7 / ns.length) + " mm</b>.</p></div>";
+        '<p class="ayz-ik-not">' + bs.length + " bölgede ortalama <b>" + sayi(ty / bs.length, 0) + " mm</b> yağış (olağan " + sayi(to / bs.length, 0) + " mm). " +
+        "En kurak bölge: <b>" + e(kurak.ilceler.join(", ")) + "</b> (" + Math.round(kurak.kuraklik.yuzdelik) + ". yüzdelik)." +
+        (s7 ? " 7 günde beklenen: ortalama <b>" + sayi(t7 / s7) + " mm</b>." : "") + "</p></div>";
       satirlar += '<div class="ayz-ik-il" role="row"><span role="rowheader">' + e(il.il) + "</span></div>";
-      ns.forEach(function (n) {
-        var k = n.kuraklik, yz = Math.max(0, Math.min(100, k.yuzdelik)), ro = oran(k.yagis_mm, k.iklim_yagis_medyan_mm);
-        satirlar += '<div class="ayz-ik-satir" role="row"><span class="ayz-ik-ad" role="rowheader">' + e(n.ad) + "</span>" +
+      bs.forEach(function (x) {
+        var k = x.kuraklik, yz = Math.max(0, Math.min(100, k.yuzdelik)), ro = oran(k.yagis_mm, k.iklim_yagis_medyan_mm), y7 = yedi(x);
+        satirlar += '<div class="ayz-ik-satir" role="row"><span class="ayz-ik-ad" role="rowheader">' + e(bolgeAd(x)) + "</span>" +
           '<span class="ayz-ik-yag" role="cell"><b>' + sayi(k.yagis_mm, 0) + " mm</b> / " + sayi(k.iklim_yagis_medyan_mm, 0) + " mm" +
           (ro == null ? "" : ' <em class="' + (ro >= 100 ? "fazla" : "eksik") + '">%' + ro + "</em>") + "</span>" +
-          '<span class="ayz-ik-kur" role="cell"><span class="ayz-cubuk" role="img" aria-label="' + e(n.ad + ": " + Math.round(k.yuzdelik) + ". yüzdelik, " + SEVIYE_AD[k.seviye]) + '"><i style="left:' + yz + '%"></i></span>' +
+          '<span class="ayz-ik-kur" role="cell"><span class="ayz-cubuk" role="img" aria-label="' + e(bolgeAd(x) + ": " + Math.round(k.yuzdelik) + ". yüzdelik, " + SEVIYE_AD[k.seviye]) + '"><i style="left:' + yz + '%"></i></span>' +
           "<small>" + Math.round(k.yuzdelik) + ".</small></span>" +
-          '<span class="ayz-ik-7" role="cell">' + sayi(n.yagis_7g_mm) + " mm</span></div>";
+          '<span class="ayz-ik-7" role="cell">' + (y7 == null ? "–" : sayi(y7) + " mm") + "</span></div>";
       });
     });
     return '<section class="ayz-bolum ayz-iklim" id="iklim"><div class="kap"><div class="ayz-bolum-bas"><div><p class="ayz-ik-etiket">İklim köşesi</p><h2>Son 30 günde yağış ve kuraklık</h2>' +
       '<p class="ayz-bolum-alt">' + e(b.ozet.kuraklik) + (son ? " Veri " + e(uzunTarih(son)) + " tarihine kadardır." : "") + "</p></div></div>" +
       '<div class="ayz-ik-ozet">' + ozetler + "</div>" +
-      '<div class="ayz-ik-tablo" role="table" aria-label="İlçe başına son 30 gün yağış ve kuraklık"><div class="ayz-ik-bas" role="row">' +
-      '<span role="columnheader">İlçe</span><span role="columnheader">30 gün yağış / olağan</span><span role="columnheader">Kuraklık yüzdeliği</span><span role="columnheader">7 gün tahmin</span></div>' +
+      '<div class="ayz-ik-tablo" role="table" aria-label="Bölge başına son 30 gün yağış ve kuraklık"><div class="ayz-ik-bas" role="row">' +
+      '<span role="columnheader">Bölge (~50 km)</span><span role="columnheader">30 gün yağış / olağan</span><span role="columnheader">Kuraklık yüzdeliği</span><span role="columnheader">7 gün tahmin</span></div>' +
       satirlar + "</div>" +
-      '<p class="ayz-dip">Kuraklık yüzdeliği su açığına (bitkinin su ihtiyacı eksi yağış) göredir: işaret sağa gittikçe dönem olağandan kuraktır; 75. yüzdelik üstü orta, 90. üstü yüksek. Yağış oranı olağan (medyan) yağışa göredir.</p>' +
+      '<p class="ayz-dip">Kuraklık yüzdeliği su açığına (bitkinin su ihtiyacı eksi yağış) göredir: işaret sağa gittikçe dönem olağandan kuraktır; 75. yüzdelik üstü orta, 90. üstü yüksek. Yağış oranı olağan (medyan) yağışa göredir. Kuraklık verisi (NASA POWER) yaklaşık 50 km’lik karelerle gelir; aynı karedeki ilçe ve köyler aynı değeri alır, bu yüzden kuraklık köy köy değil bölge bölge verilir. Don tahmini ise her köy için ayrı hesaplanır.</p>' +
       "</div></section>";
   }
 

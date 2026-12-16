@@ -180,3 +180,4 @@
   .ayz-ik-kur { grid-column: 1 / -1; grid-row: 3; }
   .ayz-ik-7::before { content: "7 gün: "; color: var(--soluk); font-weight: 500; }
 }
+.ayz-sic small.ayz-celiski { color: #8a4b00; font-weight: 700; }
