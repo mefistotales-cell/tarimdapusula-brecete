@@ -1,24 +1,24 @@
 {
  "surum": 1,
  "uretici": "site",
- "uretim": "2026-12-16T14:51Z",
+ "uretim": "2026-12-16T15:23Z",
  "dosyalar": [
   {
    "yol": "yayin/site/ayaz/gunluk.json",
    "tur": "tahmin",
    "sema": 1,
    "aciklama": "Ayaz don ve kuraklık bülteni (yayımlanan)",
-   "degisti": "2026-12-16T14:51Z",
-   "sha256": "1034e3102e12a4a348a93ddfb6dabd2b075a43fe0b4858864a226e83f35f08cb",
-   "boyut": 372211
+   "degisti": "2026-12-16T15:23Z",
+   "sha256": "2c2778f11c5dd5d4d8518be4f08753e7b31b14f987441349605b037091eb843e",
+   "boyut": 371964
   },
   {
    "yol": "yayin/site/ayaz/uyari/liste.json",
    "tur": "tahmin",
    "sema": 1,
    "aciklama": "Ayaz uyarı sayfaları listesi",
-   "degisti": "2026-12-16T12:02Z",
-   "sha256": "946df927bae87e482387191ad8fe6d6ddc88d5b5c4b23d66a56679e8387138d6",
+   "degisti": "2026-12-16T15:23Z",
+   "sha256": "abd66f99cdde8fa06f9adf7881cd8eebf75172b0463251b53ee6d8a3f8a9f788",
    "boyut": 489
   },
   {
@@ -44,9 +44,9 @@
    "tur": "fiyat",
    "sema": 1,
    "aciklama": "Borsa ve piyasa fiyatları",
-   "degisti": "2026-12-16T11:29Z",
-   "sha256": "805bbbcb62a75f2381de19b67abc7ad08e66477556e934c2902a579a167d0a96",
-   "boyut": 17242
+   "degisti": "2026-12-16T15:23Z",
+   "sha256": "ffe3ebc682e880bca89a635d197b23cf258f30ca5a6582547c557e581b3ecdc4",
+   "boyut": 12772
   },
   {
    "yol": "yayin/site/haber/borsa-gecmis.json",

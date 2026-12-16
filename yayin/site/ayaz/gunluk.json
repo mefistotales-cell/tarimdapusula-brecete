@@ -2,7 +2,7 @@
  "ad": "Ayaz: Don ve Kuraklık Bülteni",
  "surum": 1,
  "tarih": "2026-12-16",
- "uretildi": "2026-12-16T15:01:00+03:00",
+ "uretildi": "2026-12-16T18:22:00+03:00",
  "ozet": {
   "don": "Don riski olan yerler: Mut don ihtimali %84 (17 Aralık Perşembe gecesi), İmamoğlu don ihtimali %61 (18 Aralık Cuma gecesi), Kozan don ihtimali %57 (18 Aralık Cuma gecesi), Tarsus (Sağlıklı) don ihtimali %54 (17 Aralık Perşembe gecesi), Ceyhan don ihtimali %53 (18 Aralık Cuma gecesi).",
   "kuraklik": "Son 30 günün su açığı bütün noktalarda 2001–2025 aynı dönemin olağan aralığında."
@@ -25,12 +25,12 @@
       "geceler": [
        {
         "gece": "2026-12-16",
-        "en_dusuk_c": 4.6,
+        "en_dusuk_c": 4.9,
         "saat": "08:00",
         "bulut_yuzde": 2.3,
-        "ruzgar_ms": 5.7,
-        "nem_yuzde": 55.5,
-        "ciy_noktasi_c": -3.6,
+        "ruzgar_ms": 6.0,
+        "nem_yuzde": 54.5,
+        "ciy_noktasi_c": -3.5,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
         "seviye": "dusuk",
@@ -54,11 +54,11 @@
         "uyum": {
          "kaynaklar_c": {
           "ecmwf_ens": 4.5,
-          "met_norway": 4.6,
+          "met_norway": 4.9,
           "noaa_gefs": 4.4
          },
          "ecmwf_aifs_anlik": 7.8,
-         "fark_c": 0.2,
+         "fark_c": 0.5,
          "guven": "yuksek",
          "celiski": false
         },
@@ -80,12 +80,12 @@
        },
        {
         "gece": "2026-12-17",
-        "en_dusuk_c": 3.0,
-        "saat": "08:00",
-        "bulut_yuzde": 0.0,
-        "ruzgar_ms": 2.8,
-        "nem_yuzde": 74.4,
-        "ciy_noktasi_c": -1.1,
+        "en_dusuk_c": 3.6,
+        "saat": "07:00",
+        "bulut_yuzde": 0.8,
+        "ruzgar_ms": 3.9,
+        "nem_yuzde": 66.9,
+        "ciy_noktasi_c": -2.0,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
         "seviye": "orta",
@@ -109,11 +109,11 @@
         "uyum": {
          "kaynaklar_c": {
           "ecmwf_ens": 2.8,
-          "met_norway": 3.0,
+          "met_norway": 3.6,
           "noaa_gefs": 2.6
          },
          "ecmwf_aifs_anlik": 4.1,
-         "fark_c": 0.4,
+         "fark_c": 1.0,
          "guven": "yuksek",
          "celiski": false
         },
@@ -135,17 +135,17 @@
        },
        {
         "gece": "2026-12-18",
-        "en_dusuk_c": 2.5,
-        "saat": "03:00",
-        "bulut_yuzde": 7.0,
-        "ruzgar_ms": 1.8,
-        "nem_yuzde": 85.9,
-        "ciy_noktasi_c": 0.4,
-        "acik_sakin": true,
-        "cozunurluk_saat": 6.0,
+        "en_dusuk_c": 2.2,
+        "saat": "07:00",
+        "bulut_yuzde": 32.8,
+        "ruzgar_ms": 2.2,
+        "nem_yuzde": 86.3,
+        "ciy_noktasi_c": 0.1,
+        "acik_sakin": false,
+        "cozunurluk_saat": 1.0,
         "seviye": "orta",
         "urun_saat": {
-         "narenciye_meyve": null
+         "narenciye_meyve": 0
         },
         "seviye_met": "dusuk",
         "ens": {
@@ -164,7 +164,7 @@
         "uyum": {
          "kaynaklar_c": {
           "ecmwf_ens": 1.9,
-          "met_norway": 2.5,
+          "met_norway": 2.2,
           "noaa_gefs": 3.4
          },
          "ecmwf_aifs_anlik": 2.0,
@@ -183,7 +183,7 @@
           "ihtimal_yuzde": 52,
           "uyari": true,
           "kaynak": "ens_kalibre",
-          "acik_sakin": true
+          "acik_sakin": false
          },
          "bitki": []
         }
@@ -301,17 +301,17 @@
       ],
       "en_kotu": {
        "gece": "2026-12-18",
-       "en_dusuk_c": 2.5,
-       "saat": "03:00",
-       "bulut_yuzde": 7.0,
-       "ruzgar_ms": 1.8,
-       "nem_yuzde": 85.9,
-       "ciy_noktasi_c": 0.4,
-       "acik_sakin": true,
-       "cozunurluk_saat": 6.0,
+       "en_dusuk_c": 2.2,
+       "saat": "07:00",
+       "bulut_yuzde": 32.8,
+       "ruzgar_ms": 2.2,
+       "nem_yuzde": 86.3,
+       "ciy_noktasi_c": 0.1,
+       "acik_sakin": false,
+       "cozunurluk_saat": 1.0,
        "seviye": "orta",
        "urun_saat": {
-        "narenciye_meyve": null
+        "narenciye_meyve": 0
        },
        "seviye_met": "dusuk",
        "ens": {
@@ -330,7 +330,7 @@
        "uyum": {
         "kaynaklar_c": {
          "ecmwf_ens": 1.9,
-         "met_norway": 2.5,
+         "met_norway": 2.2,
          "noaa_gefs": 3.4
         },
         "ecmwf_aifs_anlik": 2.0,
@@ -349,7 +349,7 @@
          "ihtimal_yuzde": 52,
          "uyari": true,
          "kaynak": "ens_kalibre",
-         "acik_sakin": true
+         "acik_sakin": false
         },
         "bitki": []
        }
@@ -357,44 +357,44 @@
      },
      "yagis_7g_mm": 0.0,
      "anlik": {
-      "zaman": "2026-12-16T14:00",
-      "sicaklik_c": 16.2,
+      "zaman": "2026-12-16T18:00",
+      "sicaklik_c": 11.8,
       "nem_yuzde": 48.1,
-      "ruzgar_ms": 2.8,
-      "bulut_yuzde": 25.8
+      "ruzgar_ms": 5.3,
+      "bulut_yuzde": 89.8
      },
      "gunler": [
       {
        "gun": "2026-12-16",
-       "en_yuksek_c": 16.3,
-       "en_dusuk_c": 9.6,
-       "nem_ort_yuzde": 53,
-       "nem_en_dusuk_yuzde": 46,
-       "adim": 10
+       "en_yuksek_c": 11.8,
+       "en_dusuk_c": 9.7,
+       "nem_ort_yuzde": 55,
+       "nem_en_dusuk_yuzde": 48,
+       "adim": 6
       },
       {
        "gun": "2026-12-17",
-       "en_yuksek_c": 11.3,
-       "en_dusuk_c": 4.6,
+       "en_yuksek_c": 11.4,
+       "en_dusuk_c": 4.9,
        "nem_ort_yuzde": 48,
        "nem_en_dusuk_yuzde": 34,
        "adim": 24
       },
       {
        "gun": "2026-12-18",
-       "en_yuksek_c": 12.8,
-       "en_dusuk_c": 3.0,
-       "nem_ort_yuzde": 61,
-       "nem_en_dusuk_yuzde": 35,
+       "en_yuksek_c": 12.5,
+       "en_dusuk_c": 3.6,
+       "nem_ort_yuzde": 60,
+       "nem_en_dusuk_yuzde": 36,
        "adim": 24
       },
       {
        "gun": "2026-12-19",
        "en_yuksek_c": 13.4,
-       "en_dusuk_c": 2.5,
-       "nem_ort_yuzde": 77,
+       "en_dusuk_c": 2.2,
+       "nem_ort_yuzde": 79,
        "nem_en_dusuk_yuzde": 44,
-       "adim": 7
+       "adim": 12
       },
       {
        "gun": "2026-12-20",
@@ -441,12 +441,12 @@
       "geceler": [
        {
         "gece": "2026-12-16",
-        "en_dusuk_c": 6.0,
+        "en_dusuk_c": 5.8,
         "saat": "08:00",
-        "bulut_yuzde": 9.4,
-        "ruzgar_ms": 9.8,
-        "nem_yuzde": 35.0,
-        "ciy_noktasi_c": -8.3,
+        "bulut_yuzde": 7.0,
+        "ruzgar_ms": 9.5,
+        "nem_yuzde": 36.5,
+        "ciy_noktasi_c": -8.0,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
         "seviye": "dusuk",
@@ -470,12 +470,12 @@
         "uyum": {
          "kaynaklar_c": {
           "ecmwf_ens": 5.8,
-          "met_norway": 6.0,
+          "met_norway": 5.8,
           "noaa_gefs": 3.8
          },
          "ecmwf_aifs_anlik": 8.0,
-         "fark_c": 2.2,
-         "guven": "orta",
+         "fark_c": 2.0,
+         "guven": "yuksek",
          "celiski": false
         },
         "seviye_kaynagi": "ens_kalibre",
@@ -496,12 +496,12 @@
        },
        {
         "gece": "2026-12-17",
-        "en_dusuk_c": 5.1,
-        "saat": "07:00",
-        "bulut_yuzde": 0.8,
-        "ruzgar_ms": 4.9,
-        "nem_yuzde": 42.6,
-        "ciy_noktasi_c": -6.6,
+        "en_dusuk_c": 5.4,
+        "saat": "08:00",
+        "bulut_yuzde": 2.3,
+        "ruzgar_ms": 5.7,
+        "nem_yuzde": 41.3,
+        "ciy_noktasi_c": -6.7,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
         "seviye": "orta",
@@ -525,11 +525,11 @@
         "uyum": {
          "kaynaklar_c": {
           "ecmwf_ens": 4.2,
-          "met_norway": 5.1,
+          "met_norway": 5.4,
           "noaa_gefs": 1.5
          },
          "ecmwf_aifs_anlik": 4.6,
-         "fark_c": 3.6,
+         "fark_c": 3.9,
          "guven": "orta",
          "celiski": false
         },
@@ -551,19 +551,19 @@
        },
        {
         "gece": "2026-12-18",
-        "en_dusuk_c": 0.6,
-        "saat": "03:00",
-        "bulut_yuzde": 0.0,
-        "ruzgar_ms": 1.8,
-        "nem_yuzde": 67.7,
-        "ciy_noktasi_c": -4.7,
+        "en_dusuk_c": -0.4,
+        "saat": "08:00",
+        "bulut_yuzde": 6.2,
+        "ruzgar_ms": 2.0,
+        "nem_yuzde": 73.3,
+        "ciy_noktasi_c": -4.6,
         "acik_sakin": true,
-        "cozunurluk_saat": 6.0,
+        "cozunurluk_saat": 1.0,
         "seviye": "yuksek",
         "urun_saat": {
-         "narenciye_meyve": null
+         "narenciye_meyve": 0
         },
-        "seviye_met": "orta",
+        "seviye_met": "yuksek",
         "ens": {
          "don_olasilik_yuzde": 53,
          "ayaz_olasilik_yuzde": 82,
@@ -580,11 +580,11 @@
         "uyum": {
          "kaynaklar_c": {
           "ecmwf_ens": -0.1,
-          "met_norway": 0.6,
+          "met_norway": -0.4,
           "noaa_gefs": 3.0
          },
          "ecmwf_aifs_anlik": 1.6,
-         "fark_c": 3.1,
+         "fark_c": 3.4,
          "guven": "orta",
          "celiski": false
         },
@@ -717,19 +717,19 @@
       ],
       "en_kotu": {
        "gece": "2026-12-18",
-       "en_dusuk_c": 0.6,
-       "saat": "03:00",
-       "bulut_yuzde": 0.0,
-       "ruzgar_ms": 1.8,
-       "nem_yuzde": 67.7,
-       "ciy_noktasi_c": -4.7,
+       "en_dusuk_c": -0.4,
+       "saat": "08:00",
+       "bulut_yuzde": 6.2,
+       "ruzgar_ms": 2.0,
+       "nem_yuzde": 73.3,
+       "ciy_noktasi_c": -4.6,
        "acik_sakin": true,
-       "cozunurluk_saat": 6.0,
+       "cozunurluk_saat": 1.0,
        "seviye": "yuksek",
        "urun_saat": {
-        "narenciye_meyve": null
+        "narenciye_meyve": 0
        },
-       "seviye_met": "orta",
+       "seviye_met": "yuksek",
        "ens": {
         "don_olasilik_yuzde": 53,
         "ayaz_olasilik_yuzde": 82,
@@ -746,11 +746,11 @@
        "uyum": {
         "kaynaklar_c": {
          "ecmwf_ens": -0.1,
-         "met_norway": 0.6,
+         "met_norway": -0.4,
          "noaa_gefs": 3.0
         },
         "ecmwf_aifs_anlik": 1.6,
-        "fark_c": 3.1,
+        "fark_c": 3.4,
         "guven": "orta",
         "celiski": false
        },
@@ -773,44 +773,44 @@
      },
      "yagis_7g_mm": 0.0,
      "anlik": {
-      "zaman": "2026-12-16T14:00",
-      "sicaklik_c": 16.3,
-      "nem_yuzde": 46.0,
-      "ruzgar_ms": 2.3,
-      "bulut_yuzde": 21.9
+      "zaman": "2026-12-16T18:00",
+      "sicaklik_c": 12.3,
+      "nem_yuzde": 40.4,
+      "ruzgar_ms": 6.2,
+      "bulut_yuzde": 61.7
      },
      "gunler": [
       {
        "gun": "2026-12-16",
-       "en_yuksek_c": 16.3,
-       "en_dusuk_c": 10.3,
-       "nem_ort_yuzde": 42,
-       "nem_en_dusuk_yuzde": 38,
-       "adim": 10
+       "en_yuksek_c": 12.3,
+       "en_dusuk_c": 10.2,
+       "nem_ort_yuzde": 40,
+       "nem_en_dusuk_yuzde": 39,
+       "adim": 6
       },
       {
        "gun": "2026-12-17",
-       "en_yuksek_c": 10.9,
-       "en_dusuk_c": 6.0,
-       "nem_ort_yuzde": 34,
-       "nem_en_dusuk_yuzde": 26,
+       "en_yuksek_c": 10.8,
+       "en_dusuk_c": 5.8,
+       "nem_ort_yuzde": 35,
+       "nem_en_dusuk_yuzde": 27,
        "adim": 24
       },
       {
        "gun": "2026-12-18",
-       "en_yuksek_c": 13.3,
-       "en_dusuk_c": 2.6,
+       "en_yuksek_c": 13.4,
+       "en_dusuk_c": 2.7,
        "nem_ort_yuzde": 43,
-       "nem_en_dusuk_yuzde": 27,
+       "nem_en_dusuk_yuzde": 26,
        "adim": 24
       },
       {
        "gun": "2026-12-19",
        "en_yuksek_c": 13.8,
-       "en_dusuk_c": 0.6,
-       "nem_ort_yuzde": 59,
+       "en_dusuk_c": -0.4,
+       "nem_ort_yuzde": 65,
        "nem_en_dusuk_yuzde": 28,
-       "adim": 7
+       "adim": 12
       },
       {
        "gun": "2026-12-20",
@@ -859,10 +859,10 @@
         "gece": "2026-12-16",
         "en_dusuk_c": 4.4,
         "saat": "08:00",
-        "bulut_yuzde": 15.6,
-        "ruzgar_ms": 8.9,
-        "nem_yuzde": 33.4,
-        "ciy_noktasi_c": -10.3,
+        "bulut_yuzde": 14.1,
+        "ruzgar_ms": 8.6,
+        "nem_yuzde": 34.4,
+        "ciy_noktasi_c": -10.0,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
         "seviye": "orta",
@@ -912,12 +912,12 @@
        },
        {
         "gece": "2026-12-17",
-        "en_dusuk_c": 2.0,
+        "en_dusuk_c": 1.9,
         "saat": "08:00",
-        "bulut_yuzde": 1.6,
-        "ruzgar_ms": 4.4,
-        "nem_yuzde": 45.9,
-        "ciy_noktasi_c": -8.4,
+        "bulut_yuzde": 0.8,
+        "ruzgar_ms": 4.3,
+        "nem_yuzde": 48.0,
+        "ciy_noktasi_c": -8.0,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
         "seviye": "yuksek",
@@ -941,11 +941,11 @@
         "uyum": {
          "kaynaklar_c": {
           "ecmwf_ens": 0.3,
-          "met_norway": 2.0,
+          "met_norway": 1.9,
           "noaa_gefs": -0.3
          },
          "ecmwf_aifs_anlik": 2.0,
-         "fark_c": 2.3,
+         "fark_c": 2.2,
          "guven": "orta",
          "celiski": false
         },
@@ -967,19 +967,19 @@
        },
        {
         "gece": "2026-12-18",
-        "en_dusuk_c": 0.9,
-        "saat": "03:00",
-        "bulut_yuzde": 0.0,
-        "ruzgar_ms": 3.4,
-        "nem_yuzde": 41.5,
-        "ciy_noktasi_c": -10.7,
+        "en_dusuk_c": -0.3,
+        "saat": "08:00",
+        "bulut_yuzde": 0.8,
+        "ruzgar_ms": 2.7,
+        "nem_yuzde": 41.8,
+        "ciy_noktasi_c": -11.7,
         "acik_sakin": false,
-        "cozunurluk_saat": 6.0,
+        "cozunurluk_saat": 1.0,
         "seviye": "yuksek",
         "urun_saat": {
-         "narenciye_meyve": null
+         "narenciye_meyve": 0
         },
-        "seviye_met": "orta",
+        "seviye_met": "yuksek",
         "ens": {
          "don_olasilik_yuzde": 38,
          "ayaz_olasilik_yuzde": 70,
@@ -996,11 +996,11 @@
         "uyum": {
          "kaynaklar_c": {
           "ecmwf_ens": 0.5,
-          "met_norway": 0.9,
+          "met_norway": -0.3,
           "noaa_gefs": 1.2
          },
          "ecmwf_aifs_anlik": 0.2,
-         "fark_c": 0.7,
+         "fark_c": 1.5,
          "guven": "yuksek",
          "celiski": false
         },
@@ -1133,12 +1133,12 @@
       ],
       "en_kotu": {
        "gece": "2026-12-17",
-       "en_dusuk_c": 2.0,
+       "en_dusuk_c": 1.9,
        "saat": "08:00",
-       "bulut_yuzde": 1.6,
-       "ruzgar_ms": 4.4,
-       "nem_yuzde": 45.9,
-       "ciy_noktasi_c": -8.4,
+       "bulut_yuzde": 0.8,
+       "ruzgar_ms": 4.3,
+       "nem_yuzde": 48.0,
+       "ciy_noktasi_c": -8.0,
        "acik_sakin": false,
        "cozunurluk_saat": 1.0,
        "seviye": "yuksek",
@@ -1162,11 +1162,11 @@
        "uyum": {
         "kaynaklar_c": {
          "ecmwf_ens": 0.3,
-         "met_norway": 2.0,
+         "met_norway": 1.9,
          "noaa_gefs": -0.3
         },
         "ecmwf_aifs_anlik": 2.0,
-        "fark_c": 2.3,
+        "fark_c": 2.2,
         "guven": "orta",
         "celiski": false
        },
@@ -1189,44 +1189,44 @@
      },
      "yagis_7g_mm": 0.0,
      "anlik": {
-      "zaman": "2026-12-16T14:00",
-      "sicaklik_c": 12.9,
-      "nem_yuzde": 44.5,
-      "ruzgar_ms": 4.3,
-      "bulut_yuzde": 68.7
+      "zaman": "2026-12-16T18:00",
+      "sicaklik_c": 9.8,
+      "nem_yuzde": 46.9,
+      "ruzgar_ms": 5.3,
+      "bulut_yuzde": 86.7
      },
      "gunler": [
       {
        "gun": "2026-12-16",
-       "en_yuksek_c": 12.9,
-       "en_dusuk_c": 7.5,
+       "en_yuksek_c": 9.8,
+       "en_dusuk_c": 7.6,
        "nem_ort_yuzde": 45,
-       "nem_en_dusuk_yuzde": 42,
-       "adim": 10
+       "nem_en_dusuk_yuzde": 43,
+       "adim": 6
       },
       {
        "gun": "2026-12-17",
        "en_yuksek_c": 8.3,
-       "en_dusuk_c": 3.4,
+       "en_dusuk_c": 3.7,
        "nem_ort_yuzde": 37,
        "nem_en_dusuk_yuzde": 30,
        "adim": 24
       },
       {
        "gun": "2026-12-18",
-       "en_yuksek_c": 11.9,
-       "en_dusuk_c": 2.0,
-       "nem_ort_yuzde": 45,
-       "nem_en_dusuk_yuzde": 35,
+       "en_yuksek_c": 12.1,
+       "en_dusuk_c": 1.9,
+       "nem_ort_yuzde": 44,
+       "nem_en_dusuk_yuzde": 32,
        "adim": 24
       },
       {
        "gun": "2026-12-19",
        "en_yuksek_c": 12.3,
-       "en_dusuk_c": 0.9,
-       "nem_ort_yuzde": 47,
+       "en_dusuk_c": -0.3,
+       "nem_ort_yuzde": 43,
        "nem_en_dusuk_yuzde": 36,
-       "adim": 7
+       "adim": 12
       },
       {
        "gun": "2026-12-20",
@@ -1273,12 +1273,12 @@
       "geceler": [
        {
         "gece": "2026-12-16",
-        "en_dusuk_c": 8.0,
+        "en_dusuk_c": 8.1,
         "saat": "08:00",
-        "bulut_yuzde": 5.5,
-        "ruzgar_ms": 12.1,
-        "nem_yuzde": 40.1,
-        "ciy_noktasi_c": -4.8,
+        "bulut_yuzde": 4.7,
+        "ruzgar_ms": 12.4,
+        "nem_yuzde": 39.9,
+        "ciy_noktasi_c": -4.7,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
         "seviye": "dusuk",
@@ -1302,7 +1302,7 @@
         "uyum": {
          "kaynaklar_c": {
           "ecmwf_ens": 9.0,
-          "met_norway": 8.0,
+          "met_norway": 8.1,
           "noaa_gefs": 7.8
          },
          "ecmwf_aifs_anlik": 10.5,
@@ -1328,12 +1328,12 @@
        },
        {
         "gece": "2026-12-17",
-        "en_dusuk_c": 5.7,
-        "saat": "08:00",
+        "en_dusuk_c": 6.6,
+        "saat": "05:00",
         "bulut_yuzde": 0.0,
-        "ruzgar_ms": 7.2,
-        "nem_yuzde": 58.4,
-        "ciy_noktasi_c": -1.8,
+        "ruzgar_ms": 7.9,
+        "nem_yuzde": 53.9,
+        "ciy_noktasi_c": -2.1,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
         "seviye": "dusuk",
@@ -1357,12 +1357,12 @@
         "uyum": {
          "kaynaklar_c": {
           "ecmwf_ens": 7.9,
-          "met_norway": 5.7,
+          "met_norway": 6.6,
           "noaa_gefs": 6.0
          },
          "ecmwf_aifs_anlik": 8.5,
-         "fark_c": 2.2,
-         "guven": "orta",
+         "fark_c": 1.9,
+         "guven": "yuksek",
          "celiski": false
         },
         "seviye_kaynagi": "ens_kalibre",
@@ -1383,17 +1383,17 @@
        },
        {
         "gece": "2026-12-18",
-        "en_dusuk_c": 5.1,
-        "saat": "03:00",
-        "bulut_yuzde": 0.0,
-        "ruzgar_ms": 3.9,
-        "nem_yuzde": 68.8,
-        "ciy_noktasi_c": -0.2,
+        "en_dusuk_c": 4.0,
+        "saat": "05:00",
+        "bulut_yuzde": 10.9,
+        "ruzgar_ms": 4.0,
+        "nem_yuzde": 79.7,
+        "ciy_noktasi_c": 0.8,
         "acik_sakin": false,
-        "cozunurluk_saat": 6.0,
+        "cozunurluk_saat": 1.0,
         "seviye": "dusuk",
         "urun_saat": {
-         "narenciye_meyve": null
+         "narenciye_meyve": 0
         },
         "seviye_met": "dusuk",
         "ens": {
@@ -1412,11 +1412,11 @@
         "uyum": {
          "kaynaklar_c": {
           "ecmwf_ens": 7.5,
-          "met_norway": 5.1,
+          "met_norway": 4.0,
           "noaa_gefs": 7.4
          },
          "ecmwf_aifs_anlik": 8.1,
-         "fark_c": 2.4,
+         "fark_c": 3.5,
          "guven": "orta",
          "celiski": false
         },
@@ -1549,17 +1549,17 @@
       ],
       "en_kotu": {
        "gece": "2026-12-18",
-       "en_dusuk_c": 5.1,
-       "saat": "03:00",
-       "bulut_yuzde": 0.0,
-       "ruzgar_ms": 3.9,
-       "nem_yuzde": 68.8,
-       "ciy_noktasi_c": -0.2,
+       "en_dusuk_c": 4.0,
+       "saat": "05:00",
+       "bulut_yuzde": 10.9,
+       "ruzgar_ms": 4.0,
+       "nem_yuzde": 79.7,
+       "ciy_noktasi_c": 0.8,
        "acik_sakin": false,
-       "cozunurluk_saat": 6.0,
+       "cozunurluk_saat": 1.0,
        "seviye": "dusuk",
        "urun_saat": {
-        "narenciye_meyve": null
+        "narenciye_meyve": 0
        },
        "seviye_met": "dusuk",
        "ens": {
@@ -1578,11 +1578,11 @@
        "uyum": {
         "kaynaklar_c": {
          "ecmwf_ens": 7.5,
-         "met_norway": 5.1,
+         "met_norway": 4.0,
          "noaa_gefs": 7.4
         },
         "ecmwf_aifs_anlik": 8.1,
-        "fark_c": 2.4,
+        "fark_c": 3.5,
         "guven": "orta",
         "celiski": false
        },
@@ -1605,44 +1605,44 @@
      },
      "yagis_7g_mm": 0.0,
      "anlik": {
-      "zaman": "2026-12-16T14:00",
-      "sicaklik_c": 15.9,
-      "nem_yuzde": 55.9,
-      "ruzgar_ms": 5.1,
-      "bulut_yuzde": 26.6
+      "zaman": "2026-12-16T18:00",
+      "sicaklik_c": 13.8,
+      "nem_yuzde": 62.4,
+      "ruzgar_ms": 5.3,
+      "bulut_yuzde": 39.1
      },
      "gunler": [
       {
        "gun": "2026-12-16",
-       "en_yuksek_c": 15.9,
-       "en_dusuk_c": 11.7,
-       "nem_ort_yuzde": 56,
+       "en_yuksek_c": 13.8,
+       "en_dusuk_c": 11.8,
+       "nem_ort_yuzde": 52,
        "nem_en_dusuk_yuzde": 42,
-       "adim": 10
+       "adim": 6
       },
       {
        "gun": "2026-12-17",
        "en_yuksek_c": 12.6,
        "en_dusuk_c": 7.6,
        "nem_ort_yuzde": 41,
-       "nem_en_dusuk_yuzde": 32,
+       "nem_en_dusuk_yuzde": 33,
        "adim": 24
       },
       {
        "gun": "2026-12-18",
-       "en_yuksek_c": 13.4,
-       "en_dusuk_c": 5.7,
-       "nem_ort_yuzde": 54,
-       "nem_en_dusuk_yuzde": 33,
+       "en_yuksek_c": 13.1,
+       "en_dusuk_c": 5.9,
+       "nem_ort_yuzde": 53,
+       "nem_en_dusuk_yuzde": 34,
        "adim": 24
       },
       {
        "gun": "2026-12-19",
        "en_yuksek_c": 14.8,
-       "en_dusuk_c": 5.1,
-       "nem_ort_yuzde": 68,
+       "en_dusuk_c": 4.0,
+       "nem_ort_yuzde": 74,
        "nem_en_dusuk_yuzde": 34,
-       "adim": 7
+       "adim": 12
       },
       {
        "gun": "2026-12-20",
@@ -1689,12 +1689,12 @@
       "geceler": [
        {
         "gece": "2026-12-16",
-        "en_dusuk_c": 5.5,
+        "en_dusuk_c": 5.4,
         "saat": "08:00",
-        "bulut_yuzde": 27.3,
-        "ruzgar_ms": 10.6,
-        "nem_yuzde": 35.5,
-        "ciy_noktasi_c": -8.6,
+        "bulut_yuzde": 19.5,
+        "ruzgar_ms": 11.2,
+        "nem_yuzde": 36.1,
+        "ciy_noktasi_c": -8.5,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
         "seviye": "dusuk",
@@ -1718,11 +1718,11 @@
         "uyum": {
          "kaynaklar_c": {
           "ecmwf_ens": 3.6,
-          "met_norway": 5.5,
+          "met_norway": 5.4,
           "noaa_gefs": 1.7
          },
          "ecmwf_aifs_anlik": 5.3,
-         "fark_c": 3.8,
+         "fark_c": 3.7,
          "guven": "orta",
          "celiski": false
         },
@@ -1744,12 +1744,12 @@
        },
        {
         "gece": "2026-12-17",
-        "en_dusuk_c": 4.8,
-        "saat": "07:00",
-        "bulut_yuzde": 3.9,
-        "ruzgar_ms": 7.8,
-        "nem_yuzde": 41.5,
-        "ciy_noktasi_c": -7.2,
+        "en_dusuk_c": 5.5,
+        "saat": "06:00",
+        "bulut_yuzde": 14.1,
+        "ruzgar_ms": 8.8,
+        "nem_yuzde": 39.8,
+        "ciy_noktasi_c": -7.1,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
         "seviye": "orta",
@@ -1773,11 +1773,11 @@
         "uyum": {
          "kaynaklar_c": {
           "ecmwf_ens": 2.9,
-          "met_norway": 4.8,
+          "met_norway": 5.5,
           "noaa_gefs": 0.6
          },
          "ecmwf_aifs_anlik": 2.9,
-         "fark_c": 4.2,
+         "fark_c": 4.9,
          "guven": "dusuk",
          "celiski": true
         },
@@ -1799,19 +1799,19 @@
        },
        {
         "gece": "2026-12-18",
-        "en_dusuk_c": 1.2,
-        "saat": "03:00",
-        "bulut_yuzde": 0.8,
-        "ruzgar_ms": 4.1,
-        "nem_yuzde": 54.7,
-        "ciy_noktasi_c": -6.9,
+        "en_dusuk_c": -0.7,
+        "saat": "08:00",
+        "bulut_yuzde": 10.9,
+        "ruzgar_ms": 3.1,
+        "nem_yuzde": 64.7,
+        "ciy_noktasi_c": -6.5,
         "acik_sakin": false,
-        "cozunurluk_saat": 6.0,
+        "cozunurluk_saat": 1.0,
         "seviye": "yuksek",
         "urun_saat": {
-         "narenciye_meyve": null
+         "narenciye_meyve": 0
         },
-        "seviye_met": "orta",
+        "seviye_met": "yuksek",
         "ens": {
          "don_olasilik_yuzde": 57,
          "ayaz_olasilik_yuzde": 83,
@@ -1828,11 +1828,11 @@
         "uyum": {
          "kaynaklar_c": {
           "ecmwf_ens": -0.2,
-          "met_norway": 1.2,
+          "met_norway": -0.7,
           "noaa_gefs": 2.2
          },
          "ecmwf_aifs_anlik": 0.2,
-         "fark_c": 2.4,
+         "fark_c": 2.9,
          "guven": "orta",
          "celiski": false
         },
@@ -1965,19 +1965,19 @@
       ],
       "en_kotu": {
        "gece": "2026-12-18",
-       "en_dusuk_c": 1.2,
-       "saat": "03:00",
-       "bulut_yuzde": 0.8,
-       "ruzgar_ms": 4.1,
-       "nem_yuzde": 54.7,
-       "ciy_noktasi_c": -6.9,
+       "en_dusuk_c": -0.7,
+       "saat": "08:00",
+       "bulut_yuzde": 10.9,
+       "ruzgar_ms": 3.1,
+       "nem_yuzde": 64.7,
+       "ciy_noktasi_c": -6.5,
        "acik_sakin": false,
-       "cozunurluk_saat": 6.0,
+       "cozunurluk_saat": 1.0,
        "seviye": "yuksek",
        "urun_saat": {
-        "narenciye_meyve": null
+        "narenciye_meyve": 0
        },
-       "seviye_met": "orta",
+       "seviye_met": "yuksek",
        "ens": {
         "don_olasilik_yuzde": 57,
         "ayaz_olasilik_yuzde": 83,
@@ -1994,11 +1994,11 @@
        "uyum": {
         "kaynaklar_c": {
          "ecmwf_ens": -0.2,
-         "met_norway": 1.2,
+         "met_norway": -0.7,
          "noaa_gefs": 2.2
         },
         "ecmwf_aifs_anlik": 0.2,
-        "fark_c": 2.4,
+        "fark_c": 2.9,
         "guven": "orta",
         "celiski": false
        },
@@ -2021,44 +2021,44 @@
      },
      "yagis_7g_mm": 0.0,
      "anlik": {
-      "zaman": "2026-12-16T14:00",
-      "sicaklik_c": 15.5,
-      "nem_yuzde": 45.7,
-      "ruzgar_ms": 2.5,
-      "bulut_yuzde": 100.0
+      "zaman": "2026-12-16T18:00",
+      "sicaklik_c": 11.6,
+      "nem_yuzde": 39.9,
+      "ruzgar_ms": 7.1,
+      "bulut_yuzde": 75.8
      },
      "gunler": [
       {
        "gun": "2026-12-16",
-       "en_yuksek_c": 15.5,
-       "en_dusuk_c": 9.4,
-       "nem_ort_yuzde": 40,
+       "en_yuksek_c": 11.6,
+       "en_dusuk_c": 9.6,
+       "nem_ort_yuzde": 39,
        "nem_en_dusuk_yuzde": 38,
-       "adim": 10
+       "adim": 6
       },
       {
        "gun": "2026-12-17",
        "en_yuksek_c": 9.4,
-       "en_dusuk_c": 5.5,
+       "en_dusuk_c": 5.4,
        "nem_ort_yuzde": 36,
        "nem_en_dusuk_yuzde": 31,
        "adim": 24
       },
       {
        "gun": "2026-12-18",
-       "en_yuksek_c": 12.4,
-       "en_dusuk_c": 3.5,
-       "nem_ort_yuzde": 39,
-       "nem_en_dusuk_yuzde": 29,
+       "en_yuksek_c": 12.6,
+       "en_dusuk_c": 3.3,
+       "nem_ort_yuzde": 38,
+       "nem_en_dusuk_yuzde": 27,
        "adim": 24
       },
       {
        "gun": "2026-12-19",
        "en_yuksek_c": 12.9,
-       "en_dusuk_c": 1.2,
-       "nem_ort_yuzde": 54,
+       "en_dusuk_c": -0.7,
+       "nem_ort_yuzde": 58,
        "nem_en_dusuk_yuzde": 36,
-       "adim": 7
+       "adim": 12
       },
       {
        "gun": "2026-12-20",
@@ -2105,12 +2105,12 @@
       "geceler": [
        {
         "gece": "2026-12-16",
-        "en_dusuk_c": 6.0,
+        "en_dusuk_c": 5.9,
         "saat": "08:00",
-        "bulut_yuzde": 6.2,
-        "ruzgar_ms": 12.1,
-        "nem_yuzde": 34.3,
-        "ciy_noktasi_c": -8.6,
+        "bulut_yuzde": 4.7,
+        "ruzgar_ms": 12.0,
+        "nem_yuzde": 35.3,
+        "ciy_noktasi_c": -8.3,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
         "seviye": "dusuk",
@@ -2134,11 +2134,11 @@
         "uyum": {
          "kaynaklar_c": {
           "ecmwf_ens": 7.9,
-          "met_norway": 6.0,
+          "met_norway": 5.9,
           "noaa_gefs": 6.7
          },
          "ecmwf_aifs_anlik": 9.9,
-         "fark_c": 1.9,
+         "fark_c": 2.0,
          "guven": "yuksek",
          "celiski": false
         },
@@ -2160,12 +2160,12 @@
        },
        {
         "gece": "2026-12-17",
-        "en_dusuk_c": 5.2,
-        "saat": "08:00",
-        "bulut_yuzde": 0.8,
-        "ruzgar_ms": 7.5,
-        "nem_yuzde": 40.8,
-        "ciy_noktasi_c": -7.1,
+        "en_dusuk_c": 5.3,
+        "saat": "07:00",
+        "bulut_yuzde": 1.6,
+        "ruzgar_ms": 8.0,
+        "nem_yuzde": 41.0,
+        "ciy_noktasi_c": -6.9,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
         "seviye": "dusuk",
@@ -2189,7 +2189,7 @@
         "uyum": {
          "kaynaklar_c": {
           "ecmwf_ens": 7.2,
-          "met_norway": 5.2,
+          "met_norway": 5.3,
           "noaa_gefs": 4.4
          },
          "ecmwf_aifs_anlik": 7.9,
@@ -2215,19 +2215,19 @@
        },
        {
         "gece": "2026-12-18",
-        "en_dusuk_c": 2.3,
-        "saat": "03:00",
-        "bulut_yuzde": 0.0,
-        "ruzgar_ms": 3.7,
-        "nem_yuzde": 57.0,
-        "ciy_noktasi_c": -5.4,
+        "en_dusuk_c": 2.0,
+        "saat": "08:00",
+        "bulut_yuzde": 1.6,
+        "ruzgar_ms": 3.5,
+        "nem_yuzde": 61.2,
+        "ciy_noktasi_c": -4.7,
         "acik_sakin": false,
-        "cozunurluk_saat": 6.0,
+        "cozunurluk_saat": 1.0,
         "seviye": "dusuk",
         "urun_saat": {
-         "narenciye_meyve": null
+         "narenciye_meyve": 0
         },
-        "seviye_met": "dusuk",
+        "seviye_met": "orta",
         "ens": {
          "don_olasilik_yuzde": 2,
          "ayaz_olasilik_yuzde": 10,
@@ -2244,13 +2244,13 @@
         "uyum": {
          "kaynaklar_c": {
           "ecmwf_ens": 5.1,
-          "met_norway": 2.3,
+          "met_norway": 2.0,
           "noaa_gefs": 6.3
          },
          "ecmwf_aifs_anlik": 7.3,
-         "fark_c": 4.0,
-         "guven": "orta",
-         "celiski": false
+         "fark_c": 4.3,
+         "guven": "dusuk",
+         "celiski": true
         },
         "seviye_kaynagi": "ens_kalibre",
         "turler": {
@@ -2381,12 +2381,12 @@
       ],
       "en_kotu": {
        "gece": "2026-12-17",
-       "en_dusuk_c": 5.2,
-       "saat": "08:00",
-       "bulut_yuzde": 0.8,
-       "ruzgar_ms": 7.5,
-       "nem_yuzde": 40.8,
-       "ciy_noktasi_c": -7.1,
+       "en_dusuk_c": 5.3,
+       "saat": "07:00",
+       "bulut_yuzde": 1.6,
+       "ruzgar_ms": 8.0,
+       "nem_yuzde": 41.0,
+       "ciy_noktasi_c": -6.9,
        "acik_sakin": false,
        "cozunurluk_saat": 1.0,
        "seviye": "dusuk",
@@ -2410,7 +2410,7 @@
        "uyum": {
         "kaynaklar_c": {
          "ecmwf_ens": 7.2,
-         "met_norway": 5.2,
+         "met_norway": 5.3,
          "noaa_gefs": 4.4
         },
         "ecmwf_aifs_anlik": 7.9,
@@ -2437,44 +2437,44 @@
      },
      "yagis_7g_mm": 0.0,
      "anlik": {
-      "zaman": "2026-12-16T14:00",
-      "sicaklik_c": 15.7,
-      "nem_yuzde": 54.3,
-      "ruzgar_ms": 2.3,
-      "bulut_yuzde": 18.0
+      "zaman": "2026-12-16T18:00",
+      "sicaklik_c": 12.7,
+      "nem_yuzde": 53.1,
+      "ruzgar_ms": 5.2,
+      "bulut_yuzde": 60.2
      },
      "gunler": [
       {
        "gun": "2026-12-16",
-       "en_yuksek_c": 15.7,
-       "en_dusuk_c": 10.4,
-       "nem_ort_yuzde": 46,
+       "en_yuksek_c": 12.7,
+       "en_dusuk_c": 10.6,
+       "nem_ort_yuzde": 42,
        "nem_en_dusuk_yuzde": 38,
-       "adim": 10
+       "adim": 6
       },
       {
        "gun": "2026-12-17",
-       "en_yuksek_c": 11.1,
-       "en_dusuk_c": 6.0,
+       "en_yuksek_c": 11.0,
+       "en_dusuk_c": 5.9,
        "nem_ort_yuzde": 34,
-       "nem_en_dusuk_yuzde": 25,
+       "nem_en_dusuk_yuzde": 26,
        "adim": 24
       },
       {
        "gun": "2026-12-18",
        "en_yuksek_c": 13.2,
-       "en_dusuk_c": 5.0,
-       "nem_ort_yuzde": 40,
-       "nem_en_dusuk_yuzde": 27,
+       "en_dusuk_c": 4.4,
+       "nem_ort_yuzde": 42,
+       "nem_en_dusuk_yuzde": 26,
        "adim": 24
       },
       {
        "gun": "2026-12-19",
        "en_yuksek_c": 14.6,
-       "en_dusuk_c": 2.3,
-       "nem_ort_yuzde": 49,
+       "en_dusuk_c": 2.0,
+       "nem_ort_yuzde": 55,
        "nem_en_dusuk_yuzde": 26,
-       "adim": 7
+       "adim": 12
       },
       {
        "gun": "2026-12-20",
@@ -2521,12 +2521,12 @@
       "geceler": [
        {
         "gece": "2026-12-16",
-        "en_dusuk_c": 6.3,
+        "en_dusuk_c": 6.4,
         "saat": "08:00",
-        "bulut_yuzde": 9.4,
+        "bulut_yuzde": 12.5,
         "ruzgar_ms": 9.9,
         "nem_yuzde": 40.2,
-        "ciy_noktasi_c": -6.3,
+        "ciy_noktasi_c": -6.2,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
         "seviye": "dusuk",
@@ -2550,11 +2550,11 @@
         "uyum": {
          "kaynaklar_c": {
           "ecmwf_ens": 7.0,
-          "met_norway": 6.3,
+          "met_norway": 6.4,
           "noaa_gefs": 7.0
          },
          "ecmwf_aifs_anlik": 10.0,
-         "fark_c": 0.7,
+         "fark_c": 0.6,
          "guven": "yuksek",
          "celiski": false
         },
@@ -2576,12 +2576,12 @@
        },
        {
         "gece": "2026-12-17",
-        "en_dusuk_c": 2.7,
+        "en_dusuk_c": 3.0,
         "saat": "07:00",
         "bulut_yuzde": 0.0,
-        "ruzgar_ms": 4.8,
-        "nem_yuzde": 69.9,
-        "ciy_noktasi_c": -2.2,
+        "ruzgar_ms": 4.9,
+        "nem_yuzde": 65.6,
+        "ciy_noktasi_c": -2.8,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
         "seviye": "dusuk",
@@ -2605,11 +2605,11 @@
         "uyum": {
          "kaynaklar_c": {
           "ecmwf_ens": 3.6,
-          "met_norway": 2.7,
+          "met_norway": 3.0,
           "noaa_gefs": 5.3
          },
          "ecmwf_aifs_anlik": 8.0,
-         "fark_c": 2.6,
+         "fark_c": 2.3,
          "guven": "orta",
          "celiski": false
         },
@@ -2631,19 +2631,19 @@
        },
        {
         "gece": "2026-12-18",
-        "en_dusuk_c": 3.3,
-        "saat": "03:00",
-        "bulut_yuzde": 7.0,
-        "ruzgar_ms": 4.2,
-        "nem_yuzde": 71.7,
-        "ciy_noktasi_c": -1.3,
+        "en_dusuk_c": 2.0,
+        "saat": "08:00",
+        "bulut_yuzde": 2.3,
+        "ruzgar_ms": 4.4,
+        "nem_yuzde": 73.1,
+        "ciy_noktasi_c": -2.3,
         "acik_sakin": false,
-        "cozunurluk_saat": 6.0,
+        "cozunurluk_saat": 1.0,
         "seviye": "orta",
         "urun_saat": {
-         "narenciye_meyve": null
+         "narenciye_meyve": 0
         },
-        "seviye_met": "dusuk",
+        "seviye_met": "orta",
         "ens": {
          "don_olasilik_yuzde": 13,
          "ayaz_olasilik_yuzde": 37,
@@ -2660,13 +2660,13 @@
         "uyum": {
          "kaynaklar_c": {
           "ecmwf_ens": 2.8,
-          "met_norway": 3.3,
+          "met_norway": 2.0,
           "noaa_gefs": 6.4
          },
          "ecmwf_aifs_anlik": 7.7,
-         "fark_c": 3.6,
-         "guven": "orta",
-         "celiski": false
+         "fark_c": 4.4,
+         "guven": "dusuk",
+         "celiski": true
         },
         "seviye_kaynagi": "ens_kalibre",
         "turler": {
@@ -2797,19 +2797,19 @@
       ],
       "en_kotu": {
        "gece": "2026-12-18",
-       "en_dusuk_c": 3.3,
-       "saat": "03:00",
-       "bulut_yuzde": 7.0,
-       "ruzgar_ms": 4.2,
-       "nem_yuzde": 71.7,
-       "ciy_noktasi_c": -1.3,
+       "en_dusuk_c": 2.0,
+       "saat": "08:00",
+       "bulut_yuzde": 2.3,
+       "ruzgar_ms": 4.4,
+       "nem_yuzde": 73.1,
+       "ciy_noktasi_c": -2.3,
        "acik_sakin": false,
-       "cozunurluk_saat": 6.0,
+       "cozunurluk_saat": 1.0,
        "seviye": "orta",
        "urun_saat": {
-        "narenciye_meyve": null
+        "narenciye_meyve": 0
        },
-       "seviye_met": "dusuk",
+       "seviye_met": "orta",
        "ens": {
         "don_olasilik_yuzde": 13,
         "ayaz_olasilik_yuzde": 37,
@@ -2826,13 +2826,13 @@
        "uyum": {
         "kaynaklar_c": {
          "ecmwf_ens": 2.8,
-         "met_norway": 3.3,
+         "met_norway": 2.0,
          "noaa_gefs": 6.4
         },
         "ecmwf_aifs_anlik": 7.7,
-        "fark_c": 3.6,
-        "guven": "orta",
-        "celiski": false
+        "fark_c": 4.4,
+        "guven": "dusuk",
+        "celiski": true
        },
        "seviye_kaynagi": "ens_kalibre",
        "turler": {
@@ -2853,44 +2853,44 @@
      },
      "yagis_7g_mm": 0.0,
      "anlik": {
-      "zaman": "2026-12-16T14:00",
-      "sicaklik_c": 16.0,
-      "nem_yuzde": 50.8,
-      "ruzgar_ms": 2.5,
-      "bulut_yuzde": 37.5
+      "zaman": "2026-12-16T18:00",
+      "sicaklik_c": 12.6,
+      "nem_yuzde": 41.7,
+      "ruzgar_ms": 7.3,
+      "bulut_yuzde": 46.9
      },
      "gunler": [
       {
        "gun": "2026-12-16",
-       "en_yuksek_c": 16.1,
-       "en_dusuk_c": 10.4,
-       "nem_ort_yuzde": 47,
+       "en_yuksek_c": 12.6,
+       "en_dusuk_c": 10.3,
+       "nem_ort_yuzde": 45,
        "nem_en_dusuk_yuzde": 40,
-       "adim": 10
+       "adim": 6
       },
       {
        "gun": "2026-12-17",
        "en_yuksek_c": 12.3,
-       "en_dusuk_c": 5.6,
-       "nem_ort_yuzde": 38,
-       "nem_en_dusuk_yuzde": 28,
+       "en_dusuk_c": 5.7,
+       "nem_ort_yuzde": 39,
+       "nem_en_dusuk_yuzde": 29,
        "adim": 24
       },
       {
        "gun": "2026-12-18",
-       "en_yuksek_c": 12.8,
-       "en_dusuk_c": 2.7,
+       "en_yuksek_c": 12.7,
+       "en_dusuk_c": 3.0,
        "nem_ort_yuzde": 56,
-       "nem_en_dusuk_yuzde": 35,
+       "nem_en_dusuk_yuzde": 34,
        "adim": 24
       },
       {
        "gun": "2026-12-19",
        "en_yuksek_c": 14.4,
-       "en_dusuk_c": 3.3,
-       "nem_ort_yuzde": 66,
+       "en_dusuk_c": 2.0,
+       "nem_ort_yuzde": 68,
        "nem_en_dusuk_yuzde": 36,
-       "adim": 7
+       "adim": 12
       },
       {
        "gun": "2026-12-20",
@@ -2938,11 +2938,11 @@
        {
         "gece": "2026-12-16",
         "en_dusuk_c": 5.8,
-        "saat": "06:00",
-        "bulut_yuzde": 18.0,
-        "ruzgar_ms": 8.0,
-        "nem_yuzde": 40.6,
-        "ciy_noktasi_c": -6.6,
+        "saat": "07:00",
+        "bulut_yuzde": 7.8,
+        "ruzgar_ms": 8.7,
+        "nem_yuzde": 38.6,
+        "ciy_noktasi_c": -7.2,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
         "seviye": "dusuk",
@@ -2992,12 +2992,12 @@
        },
        {
         "gece": "2026-12-17",
-        "en_dusuk_c": 3.2,
-        "saat": "08:00",
+        "en_dusuk_c": 3.9,
+        "saat": "05:00",
         "bulut_yuzde": 0.8,
-        "ruzgar_ms": 4.7,
-        "nem_yuzde": 50.6,
-        "ciy_noktasi_c": -6.1,
+        "ruzgar_ms": 4.8,
+        "nem_yuzde": 49.5,
+        "ciy_noktasi_c": -5.7,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
         "seviye": "orta",
@@ -3021,7 +3021,7 @@
         "uyum": {
          "kaynaklar_c": {
           "ecmwf_ens": 4.0,
-          "met_norway": 3.2,
+          "met_norway": 3.9,
           "noaa_gefs": 2.1
          },
          "ecmwf_aifs_anlik": 4.9,
@@ -3047,17 +3047,17 @@
        },
        {
         "gece": "2026-12-18",
-        "en_dusuk_c": 1.1,
-        "saat": "03:00",
-        "bulut_yuzde": 0.8,
-        "ruzgar_ms": 2.5,
-        "nem_yuzde": 68.8,
-        "ciy_noktasi_c": -4.0,
+        "en_dusuk_c": 0.8,
+        "saat": "05:00",
+        "bulut_yuzde": 31.2,
+        "ruzgar_ms": 2.8,
+        "nem_yuzde": 66.9,
+        "ciy_noktasi_c": -4.7,
         "acik_sakin": false,
-        "cozunurluk_saat": 6.0,
+        "cozunurluk_saat": 1.0,
         "seviye": "yuksek",
         "urun_saat": {
-         "narenciye_meyve": null
+         "narenciye_meyve": 0
         },
         "seviye_met": "orta",
         "ens": {
@@ -3076,11 +3076,11 @@
         "uyum": {
          "kaynaklar_c": {
           "ecmwf_ens": 1.1,
-          "met_norway": 1.1,
+          "met_norway": 0.8,
           "noaa_gefs": 3.2
          },
          "ecmwf_aifs_anlik": 2.4,
-         "fark_c": 2.1,
+         "fark_c": 2.4,
          "guven": "orta",
          "celiski": false
         },
@@ -3213,17 +3213,17 @@
       ],
       "en_kotu": {
        "gece": "2026-12-18",
-       "en_dusuk_c": 1.1,
-       "saat": "03:00",
-       "bulut_yuzde": 0.8,
-       "ruzgar_ms": 2.5,
-       "nem_yuzde": 68.8,
-       "ciy_noktasi_c": -4.0,
+       "en_dusuk_c": 0.8,
+       "saat": "05:00",
+       "bulut_yuzde": 31.2,
+       "ruzgar_ms": 2.8,
+       "nem_yuzde": 66.9,
+       "ciy_noktasi_c": -4.7,
        "acik_sakin": false,
-       "cozunurluk_saat": 6.0,
+       "cozunurluk_saat": 1.0,
        "seviye": "yuksek",
        "urun_saat": {
-        "narenciye_meyve": null
+        "narenciye_meyve": 0
        },
        "seviye_met": "orta",
        "ens": {
@@ -3242,11 +3242,11 @@
        "uyum": {
         "kaynaklar_c": {
          "ecmwf_ens": 1.1,
-         "met_norway": 1.1,
+         "met_norway": 0.8,
          "noaa_gefs": 3.2
         },
         "ecmwf_aifs_anlik": 2.4,
-        "fark_c": 2.1,
+        "fark_c": 2.4,
         "guven": "orta",
         "celiski": false
        },
@@ -3269,33 +3269,33 @@
      },
      "yagis_7g_mm": 0.0,
      "anlik": {
-      "zaman": "2026-12-16T14:00",
-      "sicaklik_c": 15.5,
-      "nem_yuzde": 49.7,
-      "ruzgar_ms": 2.6,
-      "bulut_yuzde": 24.2
+      "zaman": "2026-12-16T18:00",
+      "sicaklik_c": 11.2,
+      "nem_yuzde": 51.7,
+      "ruzgar_ms": 5.6,
+      "bulut_yuzde": 56.2
      },
      "gunler": [
       {
        "gun": "2026-12-16",
-       "en_yuksek_c": 15.5,
+       "en_yuksek_c": 11.2,
        "en_dusuk_c": 9.4,
-       "nem_ort_yuzde": 47,
+       "nem_ort_yuzde": 45,
        "nem_en_dusuk_yuzde": 42,
-       "adim": 10
+       "adim": 6
       },
       {
        "gun": "2026-12-17",
-       "en_yuksek_c": 10.8,
-       "en_dusuk_c": 5.3,
+       "en_yuksek_c": 10.7,
+       "en_dusuk_c": 5.1,
        "nem_ort_yuzde": 38,
        "nem_en_dusuk_yuzde": 30,
        "adim": 24
       },
       {
        "gun": "2026-12-18",
-       "en_yuksek_c": 12.2,
-       "en_dusuk_c": 2.1,
+       "en_yuksek_c": 12.0,
+       "en_dusuk_c": 2.2,
        "nem_ort_yuzde": 51,
        "nem_en_dusuk_yuzde": 34,
        "adim": 24
@@ -3303,10 +3303,10 @@
       {
        "gun": "2026-12-19",
        "en_yuksek_c": 13.0,
-       "en_dusuk_c": 1.1,
-       "nem_ort_yuzde": 63,
+       "en_dusuk_c": 0.8,
+       "nem_ort_yuzde": 66,
        "nem_en_dusuk_yuzde": 37,
-       "adim": 7
+       "adim": 12
       },
       {
        "gun": "2026-12-20",
@@ -3355,8 +3355,8 @@
         "gece": "2026-12-16",
         "en_dusuk_c": 6.2,
         "saat": "07:00",
-        "bulut_yuzde": 25.0,
-        "ruzgar_ms": 8.9,
+        "bulut_yuzde": 28.1,
+        "ruzgar_ms": 9.5,
         "nem_yuzde": 35.3,
         "ciy_noktasi_c": -8.0,
         "acik_sakin": false,
@@ -3408,12 +3408,12 @@
        },
        {
         "gece": "2026-12-17",
-        "en_dusuk_c": 0.2,
-        "saat": "05:00",
-        "bulut_yuzde": 3.9,
-        "ruzgar_ms": 4.6,
-        "nem_yuzde": 79.9,
-        "ciy_noktasi_c": -2.9,
+        "en_dusuk_c": 1.3,
+        "saat": "04:00",
+        "bulut_yuzde": 5.5,
+        "ruzgar_ms": 5.8,
+        "nem_yuzde": 71.9,
+        "ciy_noktasi_c": -3.2,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
         "seviye": "yuksek",
@@ -3437,11 +3437,11 @@
         "uyum": {
          "kaynaklar_c": {
           "ecmwf_ens": 1.2,
-          "met_norway": 0.2,
+          "met_norway": 1.3,
           "noaa_gefs": 1.7
          },
          "ecmwf_aifs_anlik": 3.5,
-         "fark_c": 1.5,
+         "fark_c": 0.5,
          "guven": "yuksek",
          "celiski": false
         },
@@ -3463,17 +3463,17 @@
        },
        {
         "gece": "2026-12-18",
-        "en_dusuk_c": -1.0,
-        "saat": "03:00",
-        "bulut_yuzde": 1.6,
-        "ruzgar_ms": 2.5,
-        "nem_yuzde": 84.9,
-        "ciy_noktasi_c": -3.2,
-        "acik_sakin": false,
-        "cozunurluk_saat": 6.0,
+        "en_dusuk_c": -1.7,
+        "saat": "08:00",
+        "bulut_yuzde": 2.3,
+        "ruzgar_ms": 1.8,
+        "nem_yuzde": 79.3,
+        "ciy_noktasi_c": -4.8,
+        "acik_sakin": true,
+        "cozunurluk_saat": 1.0,
         "seviye": "yuksek",
         "urun_saat": {
-         "narenciye_meyve": null
+         "narenciye_meyve": 0
         },
         "seviye_met": "yuksek",
         "ens": {
@@ -3492,13 +3492,13 @@
         "uyum": {
          "kaynaklar_c": {
           "ecmwf_ens": -0.7,
-          "met_norway": -1.0,
+          "met_norway": -1.7,
           "noaa_gefs": 2.8
          },
          "ecmwf_aifs_anlik": 0.6,
-         "fark_c": 3.8,
-         "guven": "orta",
-         "celiski": false
+         "fark_c": 4.5,
+         "guven": "dusuk",
+         "celiski": true
         },
         "seviye_kaynagi": "ens_kalibre",
         "turler": {
@@ -3511,7 +3511,7 @@
           "ihtimal_yuzde": 86,
           "uyari": true,
           "kaynak": "ens_kalibre",
-          "acik_sakin": false
+          "acik_sakin": true
          },
          "bitki": []
         }
@@ -3629,17 +3629,17 @@
       ],
       "en_kotu": {
        "gece": "2026-12-18",
-       "en_dusuk_c": -1.0,
-       "saat": "03:00",
-       "bulut_yuzde": 1.6,
-       "ruzgar_ms": 2.5,
-       "nem_yuzde": 84.9,
-       "ciy_noktasi_c": -3.2,
-       "acik_sakin": false,
-       "cozunurluk_saat": 6.0,
+       "en_dusuk_c": -1.7,
+       "saat": "08:00",
+       "bulut_yuzde": 2.3,
+       "ruzgar_ms": 1.8,
+       "nem_yuzde": 79.3,
+       "ciy_noktasi_c": -4.8,
+       "acik_sakin": true,
+       "cozunurluk_saat": 1.0,
        "seviye": "yuksek",
        "urun_saat": {
-        "narenciye_meyve": null
+        "narenciye_meyve": 0
        },
        "seviye_met": "yuksek",
        "ens": {
@@ -3658,13 +3658,13 @@
        "uyum": {
         "kaynaklar_c": {
          "ecmwf_ens": -0.7,
-         "met_norway": -1.0,
+         "met_norway": -1.7,
          "noaa_gefs": 2.8
         },
         "ecmwf_aifs_anlik": 0.6,
-        "fark_c": 3.8,
-        "guven": "orta",
-        "celiski": false
+        "fark_c": 4.5,
+        "guven": "dusuk",
+        "celiski": true
        },
        "seviye_kaynagi": "ens_kalibre",
        "turler": {
@@ -3677,7 +3677,7 @@
          "ihtimal_yuzde": 86,
          "uyari": true,
          "kaynak": "ens_kalibre",
-         "acik_sakin": false
+         "acik_sakin": true
         },
         "bitki": []
        }
@@ -3685,44 +3685,44 @@
      },
      "yagis_7g_mm": 0.0,
      "anlik": {
-      "zaman": "2026-12-16T14:00",
-      "sicaklik_c": 16.2,
-      "nem_yuzde": 44.1,
-      "ruzgar_ms": 2.9,
-      "bulut_yuzde": 99.2
+      "zaman": "2026-12-16T18:00",
+      "sicaklik_c": 11.7,
+      "nem_yuzde": 40.4,
+      "ruzgar_ms": 7.0,
+      "bulut_yuzde": 60.2
      },
      "gunler": [
       {
        "gun": "2026-12-16",
-       "en_yuksek_c": 16.2,
-       "en_dusuk_c": 9.5,
-       "nem_ort_yuzde": 40,
+       "en_yuksek_c": 11.7,
+       "en_dusuk_c": 9.8,
+       "nem_ort_yuzde": 39,
        "nem_en_dusuk_yuzde": 38,
-       "adim": 10
+       "adim": 6
       },
       {
        "gun": "2026-12-17",
        "en_yuksek_c": 10.3,
-       "en_dusuk_c": 4.5,
+       "en_dusuk_c": 5.3,
        "nem_ort_yuzde": 36,
-       "nem_en_dusuk_yuzde": 28,
+       "nem_en_dusuk_yuzde": 29,
        "adim": 24
       },
       {
        "gun": "2026-12-18",
-       "en_yuksek_c": 13.0,
-       "en_dusuk_c": 0.2,
-       "nem_ort_yuzde": 57,
-       "nem_en_dusuk_yuzde": 28,
+       "en_yuksek_c": 13.4,
+       "en_dusuk_c": 1.3,
+       "nem_ort_yuzde": 52,
+       "nem_en_dusuk_yuzde": 25,
        "adim": 24
       },
       {
        "gun": "2026-12-19",
        "en_yuksek_c": 13.3,
-       "en_dusuk_c": -1.0,
-       "nem_ort_yuzde": 69,
+       "en_dusuk_c": -1.7,
+       "nem_ort_yuzde": 72,
        "nem_en_dusuk_yuzde": 28,
-       "adim": 7
+       "adim": 12
       },
       {
        "gun": "2026-12-20",
@@ -3776,12 +3776,12 @@
       "geceler": [
        {
         "gece": "2026-12-16",
-        "en_dusuk_c": 5.6,
+        "en_dusuk_c": 5.9,
         "saat": "08:00",
-        "bulut_yuzde": 41.4,
-        "ruzgar_ms": 6.5,
-        "nem_yuzde": 60.0,
-        "ciy_noktasi_c": -1.6,
+        "bulut_yuzde": 67.2,
+        "ruzgar_ms": 6.6,
+        "nem_yuzde": 62.0,
+        "ciy_noktasi_c": -0.8,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
         "seviye": "dusuk",
@@ -3805,11 +3805,11 @@
         "uyum": {
          "kaynaklar_c": {
           "ecmwf_ens": 5.7,
-          "met_norway": 5.6,
+          "met_norway": 5.9,
           "noaa_gefs": 5.2
          },
          "ecmwf_aifs_anlik": 7.7,
-         "fark_c": 0.5,
+         "fark_c": 0.7,
          "guven": "yuksek",
          "celiski": false
         },
@@ -3831,12 +3831,12 @@
        },
        {
         "gece": "2026-12-17",
-        "en_dusuk_c": 2.0,
+        "en_dusuk_c": 1.9,
         "saat": "08:00",
-        "bulut_yuzde": 5.5,
-        "ruzgar_ms": 4.4,
-        "nem_yuzde": 61.9,
-        "ciy_noktasi_c": -4.5,
+        "bulut_yuzde": 8.6,
+        "ruzgar_ms": 4.6,
+        "nem_yuzde": 64.3,
+        "ciy_noktasi_c": -4.1,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
         "seviye": "dusuk",
@@ -3860,11 +3860,11 @@
         "uyum": {
          "kaynaklar_c": {
           "ecmwf_ens": 3.4,
-          "met_norway": 2.0,
+          "met_norway": 1.9,
           "noaa_gefs": 4.4
          },
          "ecmwf_aifs_anlik": 5.9,
-         "fark_c": 2.4,
+         "fark_c": 2.5,
          "guven": "orta",
          "celiski": false
         },
@@ -3887,16 +3887,16 @@
        {
         "gece": "2026-12-18",
         "en_dusuk_c": 4.1,
-        "saat": "22:00",
-        "bulut_yuzde": 1.6,
-        "ruzgar_ms": 2.9,
-        "nem_yuzde": 64.9,
-        "ciy_noktasi_c": -1.9,
+        "saat": "06:00",
+        "bulut_yuzde": 3.1,
+        "ruzgar_ms": 3.9,
+        "nem_yuzde": 46.4,
+        "ciy_noktasi_c": -6.4,
         "acik_sakin": false,
-        "cozunurluk_saat": 6.0,
+        "cozunurluk_saat": 1.0,
         "seviye": "dusuk",
         "urun_saat": {
-         "narenciye_meyve": null
+         "narenciye_meyve": 0
         },
         "seviye_met": "dusuk",
         "ens": {
@@ -4052,12 +4052,12 @@
       ],
       "en_kotu": {
        "gece": "2026-12-17",
-       "en_dusuk_c": 2.0,
+       "en_dusuk_c": 1.9,
        "saat": "08:00",
-       "bulut_yuzde": 5.5,
-       "ruzgar_ms": 4.4,
-       "nem_yuzde": 61.9,
-       "ciy_noktasi_c": -4.5,
+       "bulut_yuzde": 8.6,
+       "ruzgar_ms": 4.6,
+       "nem_yuzde": 64.3,
+       "ciy_noktasi_c": -4.1,
        "acik_sakin": false,
        "cozunurluk_saat": 1.0,
        "seviye": "dusuk",
@@ -4081,11 +4081,11 @@
        "uyum": {
         "kaynaklar_c": {
          "ecmwf_ens": 3.4,
-         "met_norway": 2.0,
+         "met_norway": 1.9,
          "noaa_gefs": 4.4
         },
         "ecmwf_aifs_anlik": 5.9,
-        "fark_c": 2.4,
+        "fark_c": 2.5,
         "guven": "orta",
         "celiski": false
        },
@@ -4108,44 +4108,44 @@
      },
      "yagis_7g_mm": 0.0,
      "anlik": {
-      "zaman": "2026-12-16T14:00",
-      "sicaklik_c": 15.6,
-      "nem_yuzde": 54.5,
-      "ruzgar_ms": 3.2,
-      "bulut_yuzde": 99.2
+      "zaman": "2026-12-16T18:00",
+      "sicaklik_c": 12.4,
+      "nem_yuzde": 71.8,
+      "ruzgar_ms": 4.3,
+      "bulut_yuzde": 55.5
      },
      "gunler": [
       {
        "gun": "2026-12-16",
-       "en_yuksek_c": 15.6,
-       "en_dusuk_c": 8.4,
-       "nem_ort_yuzde": 63,
-       "nem_en_dusuk_yuzde": 54,
-       "adim": 10
+       "en_yuksek_c": 12.4,
+       "en_dusuk_c": 8.7,
+       "nem_ort_yuzde": 74,
+       "nem_en_dusuk_yuzde": 72,
+       "adim": 6
       },
       {
        "gun": "2026-12-17",
-       "en_yuksek_c": 12.0,
-       "en_dusuk_c": 4.7,
-       "nem_ort_yuzde": 58,
-       "nem_en_dusuk_yuzde": 45,
+       "en_yuksek_c": 12.2,
+       "en_dusuk_c": 4.8,
+       "nem_ort_yuzde": 60,
+       "nem_en_dusuk_yuzde": 46,
        "adim": 24
       },
       {
        "gun": "2026-12-18",
-       "en_yuksek_c": 11.3,
-       "en_dusuk_c": 2.0,
-       "nem_ort_yuzde": 61,
-       "nem_en_dusuk_yuzde": 54,
+       "en_yuksek_c": 11.2,
+       "en_dusuk_c": 1.9,
+       "nem_ort_yuzde": 62,
+       "nem_en_dusuk_yuzde": 52,
        "adim": 24
       },
       {
        "gun": "2026-12-19",
        "en_yuksek_c": 12.5,
-       "en_dusuk_c": 4.9,
-       "nem_ort_yuzde": 53,
+       "en_dusuk_c": 4.1,
+       "nem_ort_yuzde": 50,
        "nem_en_dusuk_yuzde": 44,
-       "adim": 7
+       "adim": 12
       },
       {
        "gun": "2026-12-20",
@@ -4192,12 +4192,12 @@
       "geceler": [
        {
         "gece": "2026-12-16",
-        "en_dusuk_c": 5.5,
-        "saat": "07:00",
-        "bulut_yuzde": 25.0,
-        "ruzgar_ms": 3.8,
-        "nem_yuzde": 59.3,
-        "ciy_noktasi_c": -1.8,
+        "en_dusuk_c": 5.9,
+        "saat": "08:00",
+        "bulut_yuzde": 13.3,
+        "ruzgar_ms": 4.5,
+        "nem_yuzde": 53.8,
+        "ciy_noktasi_c": -2.8,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
         "seviye": "dusuk",
@@ -4221,11 +4221,11 @@
         "uyum": {
          "kaynaklar_c": {
           "ecmwf_ens": 4.8,
-          "met_norway": 5.5,
+          "met_norway": 5.9,
           "noaa_gefs": 4.4
          },
          "ecmwf_aifs_anlik": 7.4,
-         "fark_c": 1.1,
+         "fark_c": 1.5,
          "guven": "yuksek",
          "celiski": false
         },
@@ -4247,11 +4247,11 @@
        },
        {
         "gece": "2026-12-17",
-        "en_dusuk_c": -0.6,
+        "en_dusuk_c": -0.5,
         "saat": "08:00",
         "bulut_yuzde": 0.0,
         "ruzgar_ms": 2.4,
-        "nem_yuzde": 86.7,
+        "nem_yuzde": 86.6,
         "ciy_noktasi_c": -2.5,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
@@ -4276,11 +4276,11 @@
         "uyum": {
          "kaynaklar_c": {
           "ecmwf_ens": 1.1,
-          "met_norway": -0.6,
+          "met_norway": -0.5,
           "noaa_gefs": 3.2
          },
          "ecmwf_aifs_anlik": 4.5,
-         "fark_c": 3.8,
+         "fark_c": 3.7,
          "guven": "orta",
          "celiski": false
         },
@@ -4302,17 +4302,17 @@
        },
        {
         "gece": "2026-12-18",
-        "en_dusuk_c": 0.5,
+        "en_dusuk_c": 0.8,
         "saat": "03:00",
-        "bulut_yuzde": 12.5,
-        "ruzgar_ms": 2.0,
-        "nem_yuzde": 80.9,
-        "ciy_noktasi_c": -2.4,
-        "acik_sakin": true,
-        "cozunurluk_saat": 6.0,
+        "bulut_yuzde": 11.7,
+        "ruzgar_ms": 2.3,
+        "nem_yuzde": 79.9,
+        "ciy_noktasi_c": -2.3,
+        "acik_sakin": false,
+        "cozunurluk_saat": 1.0,
         "seviye": "orta",
         "urun_saat": {
-         "narenciye_meyve": null
+         "narenciye_meyve": 0
         },
         "seviye_met": "orta",
         "ens": {
@@ -4331,11 +4331,11 @@
         "uyum": {
          "kaynaklar_c": {
           "ecmwf_ens": 2.6,
-          "met_norway": 0.5,
+          "met_norway": 0.8,
           "noaa_gefs": 4.1
          },
          "ecmwf_aifs_anlik": 4.0,
-         "fark_c": 3.6,
+         "fark_c": 3.3,
          "guven": "orta",
          "celiski": false
         },
@@ -4350,7 +4350,7 @@
           "ihtimal_yuzde": 43,
           "uyari": true,
           "kaynak": "ens_kalibre",
-          "acik_sakin": true
+          "acik_sakin": false
          },
          "bitki": []
         }
@@ -4468,11 +4468,11 @@
       ],
       "en_kotu": {
        "gece": "2026-12-17",
-       "en_dusuk_c": -0.6,
+       "en_dusuk_c": -0.5,
        "saat": "08:00",
        "bulut_yuzde": 0.0,
        "ruzgar_ms": 2.4,
-       "nem_yuzde": 86.7,
+       "nem_yuzde": 86.6,
        "ciy_noktasi_c": -2.5,
        "acik_sakin": false,
        "cozunurluk_saat": 1.0,
@@ -4497,11 +4497,11 @@
        "uyum": {
         "kaynaklar_c": {
          "ecmwf_ens": 1.1,
-         "met_norway": -0.6,
+         "met_norway": -0.5,
          "noaa_gefs": 3.2
         },
         "ecmwf_aifs_anlik": 4.5,
-        "fark_c": 3.8,
+        "fark_c": 3.7,
         "guven": "orta",
         "celiski": false
        },
@@ -4522,46 +4522,46 @@
        }
       }
      },
-     "yagis_7g_mm": 0.0,
+     "yagis_7g_mm": 0.4,
      "anlik": {
-      "zaman": "2026-12-16T14:00",
-      "sicaklik_c": 16.4,
-      "nem_yuzde": 48.4,
-      "ruzgar_ms": 3.1,
-      "bulut_yuzde": 93.7
+      "zaman": "2026-12-16T18:00",
+      "sicaklik_c": 12.1,
+      "nem_yuzde": 51.3,
+      "ruzgar_ms": 4.8,
+      "bulut_yuzde": 78.9
      },
      "gunler": [
       {
        "gun": "2026-12-16",
-       "en_yuksek_c": 16.5,
-       "en_dusuk_c": 10.0,
-       "nem_ort_yuzde": 50,
-       "nem_en_dusuk_yuzde": 46,
-       "adim": 10
+       "en_yuksek_c": 12.1,
+       "en_dusuk_c": 10.1,
+       "nem_ort_yuzde": 52,
+       "nem_en_dusuk_yuzde": 51,
+       "adim": 6
       },
       {
        "gun": "2026-12-17",
-       "en_yuksek_c": 13.0,
-       "en_dusuk_c": 3.5,
-       "nem_ort_yuzde": 50,
-       "nem_en_dusuk_yuzde": 29,
+       "en_yuksek_c": 13.3,
+       "en_dusuk_c": 3.6,
+       "nem_ort_yuzde": 49,
+       "nem_en_dusuk_yuzde": 28,
        "adim": 24
       },
       {
        "gun": "2026-12-18",
-       "en_yuksek_c": 12.6,
-       "en_dusuk_c": -0.6,
-       "nem_ort_yuzde": 68,
-       "nem_en_dusuk_yuzde": 41,
+       "en_yuksek_c": 12.4,
+       "en_dusuk_c": -0.5,
+       "nem_ort_yuzde": 70,
+       "nem_en_dusuk_yuzde": 37,
        "adim": 24
       },
       {
        "gun": "2026-12-19",
        "en_yuksek_c": 13.0,
-       "en_dusuk_c": 0.5,
-       "nem_ort_yuzde": 74,
+       "en_dusuk_c": 0.8,
+       "nem_ort_yuzde": 73,
        "nem_en_dusuk_yuzde": 52,
-       "adim": 7
+       "adim": 12
       },
       {
        "gun": "2026-12-20",
@@ -4608,12 +4608,12 @@
       "geceler": [
        {
         "gece": "2026-12-16",
-        "en_dusuk_c": 6.6,
+        "en_dusuk_c": 6.8,
         "saat": "08:00",
-        "bulut_yuzde": 28.9,
-        "ruzgar_ms": 7.2,
+        "bulut_yuzde": 39.8,
+        "ruzgar_ms": 7.5,
         "nem_yuzde": 40.2,
-        "ciy_noktasi_c": -6.0,
+        "ciy_noktasi_c": -5.8,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
         "seviye": "dusuk",
@@ -4637,11 +4637,11 @@
         "uyum": {
          "kaynaklar_c": {
           "ecmwf_ens": 6.3,
-          "met_norway": 6.6,
+          "met_norway": 6.8,
           "noaa_gefs": 6.3
          },
          "ecmwf_aifs_anlik": 9.5,
-         "fark_c": 0.3,
+         "fark_c": 0.5,
          "guven": "yuksek",
          "celiski": false
         },
@@ -4663,12 +4663,12 @@
        },
        {
         "gece": "2026-12-17",
-        "en_dusuk_c": 0.9,
+        "en_dusuk_c": 1.0,
         "saat": "08:00",
-        "bulut_yuzde": 0.0,
+        "bulut_yuzde": 1.6,
         "ruzgar_ms": 4.4,
-        "nem_yuzde": 71.8,
-        "ciy_noktasi_c": -3.6,
+        "nem_yuzde": 72.4,
+        "ciy_noktasi_c": -3.4,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
         "seviye": "orta",
@@ -4692,11 +4692,11 @@
         "uyum": {
          "kaynaklar_c": {
           "ecmwf_ens": 2.2,
-          "met_norway": 0.9,
+          "met_norway": 1.0,
           "noaa_gefs": 4.9
          },
          "ecmwf_aifs_anlik": 7.3,
-         "fark_c": 4.0,
+         "fark_c": 3.9,
          "guven": "orta",
          "celiski": false
         },
@@ -4718,17 +4718,17 @@
        },
        {
         "gece": "2026-12-18",
-        "en_dusuk_c": 0.4,
-        "saat": "03:00",
-        "bulut_yuzde": 14.8,
-        "ruzgar_ms": 3.4,
-        "nem_yuzde": 84.2,
-        "ciy_noktasi_c": -2.0,
+        "en_dusuk_c": 0.1,
+        "saat": "07:00",
+        "bulut_yuzde": 0.8,
+        "ruzgar_ms": 3.7,
+        "nem_yuzde": 74.2,
+        "ciy_noktasi_c": -3.9,
         "acik_sakin": false,
-        "cozunurluk_saat": 6.0,
+        "cozunurluk_saat": 1.0,
         "seviye": "orta",
         "urun_saat": {
-         "narenciye_meyve": null
+         "narenciye_meyve": 0
         },
         "seviye_met": "orta",
         "ens": {
@@ -4747,11 +4747,11 @@
         "uyum": {
          "kaynaklar_c": {
           "ecmwf_ens": 2.3,
-          "met_norway": 0.4,
+          "met_norway": 0.1,
           "noaa_gefs": 6.0
          },
          "ecmwf_aifs_anlik": 7.3,
-         "fark_c": 5.6,
+         "fark_c": 5.9,
          "guven": "dusuk",
          "celiski": true
         },
@@ -4884,17 +4884,17 @@
       ],
       "en_kotu": {
        "gece": "2026-12-18",
-       "en_dusuk_c": 0.4,
-       "saat": "03:00",
-       "bulut_yuzde": 14.8,
-       "ruzgar_ms": 3.4,
-       "nem_yuzde": 84.2,
-       "ciy_noktasi_c": -2.0,
+       "en_dusuk_c": 0.1,
+       "saat": "07:00",
+       "bulut_yuzde": 0.8,
+       "ruzgar_ms": 3.7,
+       "nem_yuzde": 74.2,
+       "ciy_noktasi_c": -3.9,
        "acik_sakin": false,
-       "cozunurluk_saat": 6.0,
+       "cozunurluk_saat": 1.0,
        "seviye": "orta",
        "urun_saat": {
-        "narenciye_meyve": null
+        "narenciye_meyve": 0
        },
        "seviye_met": "orta",
        "ens": {
@@ -4913,11 +4913,11 @@
        "uyum": {
         "kaynaklar_c": {
          "ecmwf_ens": 2.3,
-         "met_norway": 0.4,
+         "met_norway": 0.1,
          "noaa_gefs": 6.0
         },
         "ecmwf_aifs_anlik": 7.3,
-        "fark_c": 5.6,
+        "fark_c": 5.9,
         "guven": "dusuk",
         "celiski": true
        },
@@ -4940,44 +4940,44 @@
      },
      "yagis_7g_mm": 0.0,
      "anlik": {
-      "zaman": "2026-12-16T14:00",
-      "sicaklik_c": 16.2,
-      "nem_yuzde": 49.6,
-      "ruzgar_ms": 3.0,
-      "bulut_yuzde": 97.7
+      "zaman": "2026-12-16T18:00",
+      "sicaklik_c": 12.4,
+      "nem_yuzde": 43.2,
+      "ruzgar_ms": 5.9,
+      "bulut_yuzde": 82.8
      },
      "gunler": [
       {
        "gun": "2026-12-16",
-       "en_yuksek_c": 16.3,
+       "en_yuksek_c": 12.4,
        "en_dusuk_c": 10.3,
-       "nem_ort_yuzde": 45,
-       "nem_en_dusuk_yuzde": 41,
-       "adim": 10
+       "nem_ort_yuzde": 43,
+       "nem_en_dusuk_yuzde": 42,
+       "adim": 6
       },
       {
        "gun": "2026-12-17",
-       "en_yuksek_c": 12.6,
-       "en_dusuk_c": 5.3,
-       "nem_ort_yuzde": 40,
-       "nem_en_dusuk_yuzde": 28,
+       "en_yuksek_c": 12.9,
+       "en_dusuk_c": 5.6,
+       "nem_ort_yuzde": 39,
+       "nem_en_dusuk_yuzde": 27,
        "adim": 24
       },
       {
        "gun": "2026-12-18",
-       "en_yuksek_c": 12.0,
-       "en_dusuk_c": 0.9,
-       "nem_ort_yuzde": 61,
-       "nem_en_dusuk_yuzde": 43,
+       "en_yuksek_c": 11.8,
+       "en_dusuk_c": 1.0,
+       "nem_ort_yuzde": 62,
+       "nem_en_dusuk_yuzde": 40,
        "adim": 24
       },
       {
        "gun": "2026-12-19",
        "en_yuksek_c": 13.7,
-       "en_dusuk_c": 0.4,
-       "nem_ort_yuzde": 71,
+       "en_dusuk_c": 0.1,
+       "nem_ort_yuzde": 74,
        "nem_en_dusuk_yuzde": 50,
-       "adim": 7
+       "adim": 12
       },
       {
        "gun": "2026-12-20",
@@ -5024,12 +5024,12 @@
       "geceler": [
        {
         "gece": "2026-12-16",
-        "en_dusuk_c": 5.6,
+        "en_dusuk_c": 5.8,
         "saat": "08:00",
-        "bulut_yuzde": 2.3,
-        "ruzgar_ms": 7.3,
+        "bulut_yuzde": 3.1,
+        "ruzgar_ms": 7.1,
         "nem_yuzde": 42.5,
-        "ciy_noktasi_c": -6.2,
+        "ciy_noktasi_c": -6.0,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
         "seviye": "dusuk",
@@ -5053,11 +5053,11 @@
         "uyum": {
          "kaynaklar_c": {
           "ecmwf_ens": 5.7,
-          "met_norway": 5.6,
+          "met_norway": 5.8,
           "noaa_gefs": 5.8
          },
          "ecmwf_aifs_anlik": 9.1,
-         "fark_c": 0.2,
+         "fark_c": 0.1,
          "guven": "yuksek",
          "celiski": false
         },
@@ -5079,12 +5079,12 @@
        },
        {
         "gece": "2026-12-17",
-        "en_dusuk_c": 0.8,
-        "saat": "07:00",
+        "en_dusuk_c": 0.9,
+        "saat": "08:00",
         "bulut_yuzde": 0.0,
-        "ruzgar_ms": 2.5,
-        "nem_yuzde": 80.2,
-        "ciy_noktasi_c": -2.2,
+        "ruzgar_ms": 3.3,
+        "nem_yuzde": 78.9,
+        "ciy_noktasi_c": -2.3,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
         "seviye": "orta",
@@ -5108,11 +5108,11 @@
         "uyum": {
          "kaynaklar_c": {
           "ecmwf_ens": 1.8,
-          "met_norway": 0.8,
+          "met_norway": 0.9,
           "noaa_gefs": 4.1
          },
          "ecmwf_aifs_anlik": 6.4,
-         "fark_c": 3.3,
+         "fark_c": 3.2,
          "guven": "orta",
          "celiski": false
         },
@@ -5134,19 +5134,19 @@
        },
        {
         "gece": "2026-12-18",
-        "en_dusuk_c": 0.6,
-        "saat": "03:00",
-        "bulut_yuzde": 6.2,
-        "ruzgar_ms": 2.7,
-        "nem_yuzde": 84.3,
-        "ciy_noktasi_c": -1.7,
+        "en_dusuk_c": -0.7,
+        "saat": "07:00",
+        "bulut_yuzde": 5.5,
+        "ruzgar_ms": 2.9,
+        "nem_yuzde": 87.7,
+        "ciy_noktasi_c": -2.5,
         "acik_sakin": false,
-        "cozunurluk_saat": 6.0,
+        "cozunurluk_saat": 1.0,
         "seviye": "yuksek",
         "urun_saat": {
-         "narenciye_meyve": null
+         "narenciye_meyve": 0
         },
-        "seviye_met": "orta",
+        "seviye_met": "yuksek",
         "ens": {
          "don_olasilik_yuzde": 34,
          "ayaz_olasilik_yuzde": 65,
@@ -5163,11 +5163,11 @@
         "uyum": {
          "kaynaklar_c": {
           "ecmwf_ens": 1.1,
-          "met_norway": 0.6,
+          "met_norway": -0.7,
           "noaa_gefs": 5.1
          },
          "ecmwf_aifs_anlik": 5.7,
-         "fark_c": 4.5,
+         "fark_c": 5.8,
          "guven": "dusuk",
          "celiski": true
         },
@@ -5300,19 +5300,19 @@
       ],
       "en_kotu": {
        "gece": "2026-12-18",
-       "en_dusuk_c": 0.6,
-       "saat": "03:00",
-       "bulut_yuzde": 6.2,
-       "ruzgar_ms": 2.7,
-       "nem_yuzde": 84.3,
-       "ciy_noktasi_c": -1.7,
+       "en_dusuk_c": -0.7,
+       "saat": "07:00",
+       "bulut_yuzde": 5.5,
+       "ruzgar_ms": 2.9,
+       "nem_yuzde": 87.7,
+       "ciy_noktasi_c": -2.5,
        "acik_sakin": false,
-       "cozunurluk_saat": 6.0,
+       "cozunurluk_saat": 1.0,
        "seviye": "yuksek",
        "urun_saat": {
-        "narenciye_meyve": null
+        "narenciye_meyve": 0
        },
-       "seviye_met": "orta",
+       "seviye_met": "yuksek",
        "ens": {
         "don_olasilik_yuzde": 34,
         "ayaz_olasilik_yuzde": 65,
@@ -5329,11 +5329,11 @@
        "uyum": {
         "kaynaklar_c": {
          "ecmwf_ens": 1.1,
-         "met_norway": 0.6,
+         "met_norway": -0.7,
          "noaa_gefs": 5.1
         },
         "ecmwf_aifs_anlik": 5.7,
-        "fark_c": 4.5,
+        "fark_c": 5.8,
         "guven": "dusuk",
         "celiski": true
        },
@@ -5356,25 +5356,25 @@
      },
      "yagis_7g_mm": 0.0,
      "anlik": {
-      "zaman": "2026-12-16T14:00",
-      "sicaklik_c": 16.1,
-      "nem_yuzde": 50.6,
-      "ruzgar_ms": 2.7,
-      "bulut_yuzde": 85.2
+      "zaman": "2026-12-16T18:00",
+      "sicaklik_c": 12.4,
+      "nem_yuzde": 40.8,
+      "ruzgar_ms": 5.3,
+      "bulut_yuzde": 66.4
      },
      "gunler": [
       {
        "gun": "2026-12-16",
-       "en_yuksek_c": 16.3,
-       "en_dusuk_c": 9.9,
-       "nem_ort_yuzde": 46,
-       "nem_en_dusuk_yuzde": 39,
-       "adim": 10
+       "en_yuksek_c": 12.4,
+       "en_dusuk_c": 9.8,
+       "nem_ort_yuzde": 45,
+       "nem_en_dusuk_yuzde": 40,
+       "adim": 6
       },
       {
        "gun": "2026-12-17",
        "en_yuksek_c": 12.1,
-       "en_dusuk_c": 4.4,
+       "en_dusuk_c": 4.6,
        "nem_ort_yuzde": 40,
        "nem_en_dusuk_yuzde": 28,
        "adim": 24
@@ -5382,18 +5382,18 @@
       {
        "gun": "2026-12-18",
        "en_yuksek_c": 12.4,
-       "en_dusuk_c": 0.8,
+       "en_dusuk_c": 0.9,
        "nem_ort_yuzde": 63,
-       "nem_en_dusuk_yuzde": 37,
+       "nem_en_dusuk_yuzde": 35,
        "adim": 24
       },
       {
        "gun": "2026-12-19",
        "en_yuksek_c": 14.5,
-       "en_dusuk_c": 0.6,
-       "nem_ort_yuzde": 76,
+       "en_dusuk_c": -0.7,
+       "nem_ort_yuzde": 79,
        "nem_en_dusuk_yuzde": 40,
-       "adim": 7
+       "adim": 12
       },
       {
        "gun": "2026-12-20",
@@ -5440,12 +5440,12 @@
       "geceler": [
        {
         "gece": "2026-12-16",
-        "en_dusuk_c": 6.0,
+        "en_dusuk_c": 6.1,
         "saat": "08:00",
-        "bulut_yuzde": 5.5,
-        "ruzgar_ms": 6.7,
-        "nem_yuzde": 41.8,
-        "ciy_noktasi_c": -6.0,
+        "bulut_yuzde": 10.2,
+        "ruzgar_ms": 7.0,
+        "nem_yuzde": 42.2,
+        "ciy_noktasi_c": -5.8,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
         "seviye": "dusuk",
@@ -5469,11 +5469,11 @@
         "uyum": {
          "kaynaklar_c": {
           "ecmwf_ens": 5.8,
-          "met_norway": 6.0,
+          "met_norway": 6.1,
           "noaa_gefs": 5.8
          },
          "ecmwf_aifs_anlik": 8.9,
-         "fark_c": 0.2,
+         "fark_c": 0.3,
          "guven": "yuksek",
          "celiski": false
         },
@@ -5495,12 +5495,12 @@
        },
        {
         "gece": "2026-12-17",
-        "en_dusuk_c": -0.2,
+        "en_dusuk_c": 0.0,
         "saat": "08:00",
         "bulut_yuzde": 0.0,
-        "ruzgar_ms": 3.4,
-        "nem_yuzde": 82.3,
-        "ciy_noktasi_c": -2.9,
+        "ruzgar_ms": 3.7,
+        "nem_yuzde": 82.7,
+        "ciy_noktasi_c": -2.6,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
         "seviye": "orta",
@@ -5524,11 +5524,11 @@
         "uyum": {
          "kaynaklar_c": {
           "ecmwf_ens": 1.6,
-          "met_norway": -0.2,
+          "met_norway": 0.0,
           "noaa_gefs": 4.2
          },
          "ecmwf_aifs_anlik": 6.4,
-         "fark_c": 4.4,
+         "fark_c": 4.2,
          "guven": "dusuk",
          "celiski": true
         },
@@ -5550,17 +5550,17 @@
        },
        {
         "gece": "2026-12-18",
-        "en_dusuk_c": -0.3,
-        "saat": "03:00",
-        "bulut_yuzde": 11.7,
-        "ruzgar_ms": 3.0,
-        "nem_yuzde": 90.3,
-        "ciy_noktasi_c": -1.7,
+        "en_dusuk_c": -1.2,
+        "saat": "07:00",
+        "bulut_yuzde": 2.3,
+        "ruzgar_ms": 3.2,
+        "nem_yuzde": 86.4,
+        "ciy_noktasi_c": -3.2,
         "acik_sakin": false,
-        "cozunurluk_saat": 6.0,
+        "cozunurluk_saat": 1.0,
         "seviye": "orta",
         "urun_saat": {
-         "narenciye_meyve": null
+         "narenciye_meyve": 0
         },
         "seviye_met": "yuksek",
         "ens": {
@@ -5579,11 +5579,11 @@
         "uyum": {
          "kaynaklar_c": {
           "ecmwf_ens": 1.3,
-          "met_norway": -0.3,
+          "met_norway": -1.2,
           "noaa_gefs": 5.2
          },
          "ecmwf_aifs_anlik": 5.9,
-         "fark_c": 5.5,
+         "fark_c": 6.4,
          "guven": "dusuk",
          "celiski": true
         },
@@ -5716,17 +5716,17 @@
       ],
       "en_kotu": {
        "gece": "2026-12-18",
-       "en_dusuk_c": -0.3,
-       "saat": "03:00",
-       "bulut_yuzde": 11.7,
-       "ruzgar_ms": 3.0,
-       "nem_yuzde": 90.3,
-       "ciy_noktasi_c": -1.7,
+       "en_dusuk_c": -1.2,
+       "saat": "07:00",
+       "bulut_yuzde": 2.3,
+       "ruzgar_ms": 3.2,
+       "nem_yuzde": 86.4,
+       "ciy_noktasi_c": -3.2,
        "acik_sakin": false,
-       "cozunurluk_saat": 6.0,
+       "cozunurluk_saat": 1.0,
        "seviye": "orta",
        "urun_saat": {
-        "narenciye_meyve": null
+        "narenciye_meyve": 0
        },
        "seviye_met": "yuksek",
        "ens": {
@@ -5745,11 +5745,11 @@
        "uyum": {
         "kaynaklar_c": {
          "ecmwf_ens": 1.3,
-         "met_norway": -0.3,
+         "met_norway": -1.2,
          "noaa_gefs": 5.2
         },
         "ecmwf_aifs_anlik": 5.9,
-        "fark_c": 5.5,
+        "fark_c": 6.4,
         "guven": "dusuk",
         "celiski": true
        },
@@ -5772,44 +5772,44 @@
      },
      "yagis_7g_mm": 0.0,
      "anlik": {
-      "zaman": "2026-12-16T14:00",
-      "sicaklik_c": 16.4,
-      "nem_yuzde": 48.3,
-      "ruzgar_ms": 2.7,
-      "bulut_yuzde": 87.5
+      "zaman": "2026-12-16T18:00",
+      "sicaklik_c": 12.0,
+      "nem_yuzde": 42.8,
+      "ruzgar_ms": 5.7,
+      "bulut_yuzde": 78.9
      },
      "gunler": [
       {
        "gun": "2026-12-16",
-       "en_yuksek_c": 16.4,
-       "en_dusuk_c": 9.7,
-       "nem_ort_yuzde": 44,
-       "nem_en_dusuk_yuzde": 40,
-       "adim": 10
+       "en_yuksek_c": 12.0,
+       "en_dusuk_c": 9.9,
+       "nem_ort_yuzde": 45,
+       "nem_en_dusuk_yuzde": 41,
+       "adim": 6
       },
       {
        "gun": "2026-12-17",
        "en_yuksek_c": 12.4,
-       "en_dusuk_c": 4.2,
+       "en_dusuk_c": 4.5,
        "nem_ort_yuzde": 40,
        "nem_en_dusuk_yuzde": 27,
        "adim": 24
       },
       {
        "gun": "2026-12-18",
-       "en_yuksek_c": 12.4,
-       "en_dusuk_c": -0.2,
+       "en_yuksek_c": 12.3,
+       "en_dusuk_c": 0.0,
        "nem_ort_yuzde": 65,
-       "nem_en_dusuk_yuzde": 40,
+       "nem_en_dusuk_yuzde": 34,
        "adim": 24
       },
       {
        "gun": "2026-12-19",
        "en_yuksek_c": 14.6,
-       "en_dusuk_c": -0.3,
-       "nem_ort_yuzde": 78,
+       "en_dusuk_c": -1.2,
+       "nem_ort_yuzde": 81,
        "nem_en_dusuk_yuzde": 41,
-       "adim": 7
+       "adim": 12
       },
       {
        "gun": "2026-12-20",
@@ -5856,11 +5856,11 @@
       "geceler": [
        {
         "gece": "2026-12-16",
-        "en_dusuk_c": 6.0,
+        "en_dusuk_c": 6.2,
         "saat": "08:00",
-        "bulut_yuzde": 3.1,
-        "ruzgar_ms": 5.1,
-        "nem_yuzde": 43.3,
+        "bulut_yuzde": 3.9,
+        "ruzgar_ms": 4.9,
+        "nem_yuzde": 42.7,
         "ciy_noktasi_c": -5.6,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
@@ -5885,11 +5885,11 @@
         "uyum": {
          "kaynaklar_c": {
           "ecmwf_ens": 5.6,
-          "met_norway": 6.0,
+          "met_norway": 6.2,
           "noaa_gefs": 5.1
          },
          "ecmwf_aifs_anlik": 8.2,
-         "fark_c": 0.9,
+         "fark_c": 1.1,
          "guven": "yuksek",
          "celiski": false
         },
@@ -5911,13 +5911,13 @@
        },
        {
         "gece": "2026-12-17",
-        "en_dusuk_c": -0.5,
+        "en_dusuk_c": -0.4,
         "saat": "08:00",
         "bulut_yuzde": 0.0,
-        "ruzgar_ms": 1.9,
-        "nem_yuzde": 78.0,
-        "ciy_noktasi_c": -3.9,
-        "acik_sakin": true,
+        "ruzgar_ms": 2.2,
+        "nem_yuzde": 79.0,
+        "ciy_noktasi_c": -3.6,
+        "acik_sakin": false,
         "cozunurluk_saat": 1.0,
         "seviye": "yuksek",
         "urun_saat": {
@@ -5940,11 +5940,11 @@
         "uyum": {
          "kaynaklar_c": {
           "ecmwf_ens": 1.0,
-          "met_norway": -0.5,
+          "met_norway": -0.4,
           "noaa_gefs": 3.7
          },
          "ecmwf_aifs_anlik": 5.5,
-         "fark_c": 4.2,
+         "fark_c": 4.1,
          "guven": "dusuk",
          "celiski": true
         },
@@ -5959,24 +5959,24 @@
           "ihtimal_yuzde": 60,
           "uyari": true,
           "kaynak": "ens_kalibre",
-          "acik_sakin": true
+          "acik_sakin": false
          },
          "bitki": []
         }
        },
        {
         "gece": "2026-12-18",
-        "en_dusuk_c": 0.3,
+        "en_dusuk_c": 0.1,
         "saat": "03:00",
-        "bulut_yuzde": 8.6,
-        "ruzgar_ms": 1.8,
+        "bulut_yuzde": 10.9,
+        "ruzgar_ms": 1.9,
         "nem_yuzde": 74.6,
-        "ciy_noktasi_c": -3.7,
+        "ciy_noktasi_c": -3.9,
         "acik_sakin": true,
-        "cozunurluk_saat": 6.0,
+        "cozunurluk_saat": 1.0,
         "seviye": "orta",
         "urun_saat": {
-         "narenciye_meyve": null
+         "narenciye_meyve": 0
         },
         "seviye_met": "orta",
         "ens": {
@@ -5995,11 +5995,11 @@
         "uyum": {
          "kaynaklar_c": {
           "ecmwf_ens": 1.7,
-          "met_norway": 0.3,
+          "met_norway": 0.1,
           "noaa_gefs": 4.7
          },
          "ecmwf_aifs_anlik": 4.8,
-         "fark_c": 4.4,
+         "fark_c": 4.6,
          "guven": "dusuk",
          "celiski": true
         },
@@ -6132,13 +6132,13 @@
       ],
       "en_kotu": {
        "gece": "2026-12-17",
-       "en_dusuk_c": -0.5,
+       "en_dusuk_c": -0.4,
        "saat": "08:00",
        "bulut_yuzde": 0.0,
-       "ruzgar_ms": 1.9,
-       "nem_yuzde": 78.0,
-       "ciy_noktasi_c": -3.9,
-       "acik_sakin": true,
+       "ruzgar_ms": 2.2,
+       "nem_yuzde": 79.0,
+       "ciy_noktasi_c": -3.6,
+       "acik_sakin": false,
        "cozunurluk_saat": 1.0,
        "seviye": "yuksek",
        "urun_saat": {
@@ -6161,11 +6161,11 @@
        "uyum": {
         "kaynaklar_c": {
          "ecmwf_ens": 1.0,
-         "met_norway": -0.5,
+         "met_norway": -0.4,
          "noaa_gefs": 3.7
         },
         "ecmwf_aifs_anlik": 5.5,
-        "fark_c": 4.2,
+        "fark_c": 4.1,
         "guven": "dusuk",
         "celiski": true
        },
@@ -6180,7 +6180,7 @@
          "ihtimal_yuzde": 60,
          "uyari": true,
          "kaynak": "ens_kalibre",
-         "acik_sakin": true
+         "acik_sakin": false
         },
         "bitki": []
        }
@@ -6188,44 +6188,44 @@
      },
      "yagis_7g_mm": 0.0,
      "anlik": {
-      "zaman": "2026-12-16T14:00",
-      "sicaklik_c": 16.6,
-      "nem_yuzde": 47.5,
-      "ruzgar_ms": 3.1,
-      "bulut_yuzde": 75.0
+      "zaman": "2026-12-16T18:00",
+      "sicaklik_c": 12.0,
+      "nem_yuzde": 46.2,
+      "ruzgar_ms": 5.2,
+      "bulut_yuzde": 68.0
      },
      "gunler": [
       {
        "gun": "2026-12-16",
-       "en_yuksek_c": 16.7,
-       "en_dusuk_c": 10.1,
-       "nem_ort_yuzde": 45,
-       "nem_en_dusuk_yuzde": 42,
-       "adim": 10
+       "en_yuksek_c": 12.0,
+       "en_dusuk_c": 10.4,
+       "nem_ort_yuzde": 47,
+       "nem_en_dusuk_yuzde": 44,
+       "adim": 6
       },
       {
        "gun": "2026-12-17",
-       "en_yuksek_c": 12.4,
-       "en_dusuk_c": 4.1,
-       "nem_ort_yuzde": 43,
-       "nem_en_dusuk_yuzde": 29,
+       "en_yuksek_c": 12.5,
+       "en_dusuk_c": 4.5,
+       "nem_ort_yuzde": 42,
+       "nem_en_dusuk_yuzde": 28,
        "adim": 24
       },
       {
        "gun": "2026-12-18",
        "en_yuksek_c": 12.7,
-       "en_dusuk_c": -0.5,
-       "nem_ort_yuzde": 65,
-       "nem_en_dusuk_yuzde": 40,
+       "en_dusuk_c": -0.4,
+       "nem_ort_yuzde": 66,
+       "nem_en_dusuk_yuzde": 36,
        "adim": 24
       },
       {
        "gun": "2026-12-19",
        "en_yuksek_c": 13.7,
-       "en_dusuk_c": 0.3,
-       "nem_ort_yuzde": 70,
+       "en_dusuk_c": 0.1,
+       "nem_ort_yuzde": 71,
        "nem_en_dusuk_yuzde": 47,
-       "adim": 7
+       "adim": 12
       },
       {
        "gun": "2026-12-20",
@@ -6272,12 +6272,12 @@
       "geceler": [
        {
         "gece": "2026-12-16",
-        "en_dusuk_c": 6.6,
+        "en_dusuk_c": 6.8,
         "saat": "08:00",
-        "bulut_yuzde": 28.9,
-        "ruzgar_ms": 7.2,
+        "bulut_yuzde": 39.8,
+        "ruzgar_ms": 7.5,
         "nem_yuzde": 40.2,
-        "ciy_noktasi_c": -6.0,
+        "ciy_noktasi_c": -5.8,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
         "seviye": "dusuk",
@@ -6301,11 +6301,11 @@
         "uyum": {
          "kaynaklar_c": {
           "ecmwf_ens": 5.8,
-          "met_norway": 6.6,
+          "met_norway": 6.8,
           "noaa_gefs": 5.6
          },
          "ecmwf_aifs_anlik": 8.7,
-         "fark_c": 1.0,
+         "fark_c": 1.2,
          "guven": "yuksek",
          "celiski": false
         },
@@ -6327,12 +6327,12 @@
        },
        {
         "gece": "2026-12-17",
-        "en_dusuk_c": 0.9,
+        "en_dusuk_c": 1.0,
         "saat": "08:00",
-        "bulut_yuzde": 0.0,
+        "bulut_yuzde": 1.6,
         "ruzgar_ms": 4.4,
-        "nem_yuzde": 71.8,
-        "ciy_noktasi_c": -3.6,
+        "nem_yuzde": 72.4,
+        "ciy_noktasi_c": -3.4,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
         "seviye": "orta",
@@ -6356,11 +6356,11 @@
         "uyum": {
          "kaynaklar_c": {
           "ecmwf_ens": 2.2,
-          "met_norway": 0.9,
+          "met_norway": 1.0,
           "noaa_gefs": 4.3
          },
          "ecmwf_aifs_anlik": 6.2,
-         "fark_c": 3.4,
+         "fark_c": 3.3,
          "guven": "orta",
          "celiski": false
         },
@@ -6382,17 +6382,17 @@
        },
        {
         "gece": "2026-12-18",
-        "en_dusuk_c": 0.4,
-        "saat": "03:00",
-        "bulut_yuzde": 14.8,
-        "ruzgar_ms": 3.4,
-        "nem_yuzde": 84.2,
-        "ciy_noktasi_c": -2.0,
+        "en_dusuk_c": 0.1,
+        "saat": "07:00",
+        "bulut_yuzde": 0.8,
+        "ruzgar_ms": 3.7,
+        "nem_yuzde": 74.2,
+        "ciy_noktasi_c": -3.9,
         "acik_sakin": false,
-        "cozunurluk_saat": 6.0,
+        "cozunurluk_saat": 1.0,
         "seviye": "orta",
         "urun_saat": {
-         "narenciye_meyve": null
+         "narenciye_meyve": 0
         },
         "seviye_met": "orta",
         "ens": {
@@ -6411,11 +6411,11 @@
         "uyum": {
          "kaynaklar_c": {
           "ecmwf_ens": 3.0,
-          "met_norway": 0.4,
+          "met_norway": 0.1,
           "noaa_gefs": 5.3
          },
          "ecmwf_aifs_anlik": 6.1,
-         "fark_c": 4.9,
+         "fark_c": 5.2,
          "guven": "dusuk",
          "celiski": true
         },
@@ -6548,12 +6548,12 @@
       ],
       "en_kotu": {
        "gece": "2026-12-17",
-       "en_dusuk_c": 0.9,
+       "en_dusuk_c": 1.0,
        "saat": "08:00",
-       "bulut_yuzde": 0.0,
+       "bulut_yuzde": 1.6,
        "ruzgar_ms": 4.4,
-       "nem_yuzde": 71.8,
-       "ciy_noktasi_c": -3.6,
+       "nem_yuzde": 72.4,
+       "ciy_noktasi_c": -3.4,
        "acik_sakin": false,
        "cozunurluk_saat": 1.0,
        "seviye": "orta",
@@ -6577,11 +6577,11 @@
        "uyum": {
         "kaynaklar_c": {
          "ecmwf_ens": 2.2,
-         "met_norway": 0.9,
+         "met_norway": 1.0,
          "noaa_gefs": 4.3
         },
         "ecmwf_aifs_anlik": 6.2,
-        "fark_c": 3.4,
+        "fark_c": 3.3,
         "guven": "orta",
         "celiski": false
        },
@@ -6604,44 +6604,44 @@
      },
      "yagis_7g_mm": 0.0,
      "anlik": {
-      "zaman": "2026-12-16T14:00",
-      "sicaklik_c": 16.2,
-      "nem_yuzde": 49.6,
-      "ruzgar_ms": 3.0,
-      "bulut_yuzde": 97.7
+      "zaman": "2026-12-16T18:00",
+      "sicaklik_c": 12.4,
+      "nem_yuzde": 43.2,
+      "ruzgar_ms": 5.9,
+      "bulut_yuzde": 82.8
      },
      "gunler": [
       {
        "gun": "2026-12-16",
-       "en_yuksek_c": 16.3,
+       "en_yuksek_c": 12.4,
        "en_dusuk_c": 10.3,
-       "nem_ort_yuzde": 45,
-       "nem_en_dusuk_yuzde": 41,
-       "adim": 10
+       "nem_ort_yuzde": 43,
+       "nem_en_dusuk_yuzde": 42,
+       "adim": 6
       },
       {
        "gun": "2026-12-17",
-       "en_yuksek_c": 12.6,
-       "en_dusuk_c": 5.3,
-       "nem_ort_yuzde": 40,
-       "nem_en_dusuk_yuzde": 28,
+       "en_yuksek_c": 12.9,
+       "en_dusuk_c": 5.6,
+       "nem_ort_yuzde": 39,
+       "nem_en_dusuk_yuzde": 27,
        "adim": 24
       },
       {
        "gun": "2026-12-18",
-       "en_yuksek_c": 12.0,
-       "en_dusuk_c": 0.9,
-       "nem_ort_yuzde": 61,
-       "nem_en_dusuk_yuzde": 43,
+       "en_yuksek_c": 11.8,
+       "en_dusuk_c": 1.0,
+       "nem_ort_yuzde": 62,
+       "nem_en_dusuk_yuzde": 40,
        "adim": 24
       },
       {
        "gun": "2026-12-19",
        "en_yuksek_c": 13.7,
-       "en_dusuk_c": 0.4,
-       "nem_ort_yuzde": 71,
+       "en_dusuk_c": 0.1,
+       "nem_ort_yuzde": 74,
        "nem_en_dusuk_yuzde": 50,
-       "adim": 7
+       "adim": 12
       },
       {
        "gun": "2026-12-20",
@@ -6681,18 +6681,17 @@
        "istasyon": "Ali Efendioğlu",
        "uzaklik_km": 2.7,
        "rakim_m": 4.8,
-       "son_zaman": "2026-12-16T17:00:01+03:00",
+       "son_zaman": "2026-12-16T18:00:01+03:00",
        "olcum_geliyor": true,
        "son": {
-        "zaman": "2026-12-16T17:00:01+03:00",
-        "sicaklik_c": 15.1,
-        "nem_yuzde": 57.6,
+        "zaman": "2026-12-16T18:00:01+03:00",
+        "sicaklik_c": 12.7,
+        "nem_yuzde": 62.0,
         "ruzgar_kmsa": 0.0,
         "yagis_bugun_mm": 0.0,
         "yaprak_islakligi_dk": 0.0,
-        "toprak_kpa": 95.5
-       },
-       "son_gece": null
+        "toprak_kpa": 95.0
+       }
       }
      ]
     },
@@ -6708,12 +6707,12 @@
       "geceler": [
        {
         "gece": "2026-12-16",
-        "en_dusuk_c": 6.6,
+        "en_dusuk_c": 6.8,
         "saat": "08:00",
-        "bulut_yuzde": 28.9,
-        "ruzgar_ms": 7.2,
+        "bulut_yuzde": 39.8,
+        "ruzgar_ms": 7.5,
         "nem_yuzde": 40.2,
-        "ciy_noktasi_c": -6.0,
+        "ciy_noktasi_c": -5.8,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
         "seviye": "dusuk",
@@ -6737,11 +6736,11 @@
         "uyum": {
          "kaynaklar_c": {
           "ecmwf_ens": 6.2,
-          "met_norway": 6.6,
+          "met_norway": 6.8,
           "noaa_gefs": 6.0
          },
          "ecmwf_aifs_anlik": 9.1,
-         "fark_c": 0.6,
+         "fark_c": 0.8,
          "guven": "yuksek",
          "celiski": false
         },
@@ -6763,12 +6762,12 @@
        },
        {
         "gece": "2026-12-17",
-        "en_dusuk_c": 0.9,
+        "en_dusuk_c": 1.0,
         "saat": "08:00",
-        "bulut_yuzde": 0.0,
+        "bulut_yuzde": 1.6,
         "ruzgar_ms": 4.4,
-        "nem_yuzde": 71.8,
-        "ciy_noktasi_c": -3.6,
+        "nem_yuzde": 72.4,
+        "ciy_noktasi_c": -3.4,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
         "seviye": "orta",
@@ -6792,11 +6791,11 @@
         "uyum": {
          "kaynaklar_c": {
           "ecmwf_ens": 2.6,
-          "met_norway": 0.9,
+          "met_norway": 1.0,
           "noaa_gefs": 4.7
          },
          "ecmwf_aifs_anlik": 6.7,
-         "fark_c": 3.8,
+         "fark_c": 3.7,
          "guven": "orta",
          "celiski": false
         },
@@ -6818,17 +6817,17 @@
        },
        {
         "gece": "2026-12-18",
-        "en_dusuk_c": 0.4,
-        "saat": "03:00",
-        "bulut_yuzde": 14.8,
-        "ruzgar_ms": 3.4,
-        "nem_yuzde": 84.2,
-        "ciy_noktasi_c": -2.0,
+        "en_dusuk_c": 0.1,
+        "saat": "07:00",
+        "bulut_yuzde": 0.8,
+        "ruzgar_ms": 3.7,
+        "nem_yuzde": 74.2,
+        "ciy_noktasi_c": -3.9,
         "acik_sakin": false,
-        "cozunurluk_saat": 6.0,
+        "cozunurluk_saat": 1.0,
         "seviye": "orta",
         "urun_saat": {
-         "narenciye_meyve": null
+         "narenciye_meyve": 0
         },
         "seviye_met": "orta",
         "ens": {
@@ -6847,11 +6846,11 @@
         "uyum": {
          "kaynaklar_c": {
           "ecmwf_ens": 3.4,
-          "met_norway": 0.4,
+          "met_norway": 0.1,
           "noaa_gefs": 5.7
          },
          "ecmwf_aifs_anlik": 6.8,
-         "fark_c": 5.3,
+         "fark_c": 5.6,
          "guven": "dusuk",
          "celiski": true
         },
@@ -6984,12 +6983,12 @@
       ],
       "en_kotu": {
        "gece": "2026-12-17",
-       "en_dusuk_c": 0.9,
+       "en_dusuk_c": 1.0,
        "saat": "08:00",
-       "bulut_yuzde": 0.0,
+       "bulut_yuzde": 1.6,
        "ruzgar_ms": 4.4,
-       "nem_yuzde": 71.8,
-       "ciy_noktasi_c": -3.6,
+       "nem_yuzde": 72.4,
+       "ciy_noktasi_c": -3.4,
        "acik_sakin": false,
        "cozunurluk_saat": 1.0,
        "seviye": "orta",
@@ -7013,11 +7012,11 @@
        "uyum": {
         "kaynaklar_c": {
          "ecmwf_ens": 2.6,
-         "met_norway": 0.9,
+         "met_norway": 1.0,
          "noaa_gefs": 4.7
         },
         "ecmwf_aifs_anlik": 6.7,
-        "fark_c": 3.8,
+        "fark_c": 3.7,
         "guven": "orta",
         "celiski": false
        },
@@ -7040,44 +7039,44 @@
      },
      "yagis_7g_mm": 0.0,
      "anlik": {
-      "zaman": "2026-12-16T14:00",
-      "sicaklik_c": 16.2,
-      "nem_yuzde": 49.6,
-      "ruzgar_ms": 3.0,
-      "bulut_yuzde": 97.7
+      "zaman": "2026-12-16T18:00",
+      "sicaklik_c": 12.4,
+      "nem_yuzde": 43.2,
+      "ruzgar_ms": 5.9,
+      "bulut_yuzde": 82.8
      },
      "gunler": [
       {
        "gun": "2026-12-16",
-       "en_yuksek_c": 16.3,
+       "en_yuksek_c": 12.4,
        "en_dusuk_c": 10.3,
-       "nem_ort_yuzde": 45,
-       "nem_en_dusuk_yuzde": 41,
-       "adim": 10
+       "nem_ort_yuzde": 43,
+       "nem_en_dusuk_yuzde": 42,
+       "adim": 6
       },
       {
        "gun": "2026-12-17",
-       "en_yuksek_c": 12.6,
-       "en_dusuk_c": 5.3,
-       "nem_ort_yuzde": 40,
-       "nem_en_dusuk_yuzde": 28,
+       "en_yuksek_c": 12.9,
+       "en_dusuk_c": 5.6,
+       "nem_ort_yuzde": 39,
+       "nem_en_dusuk_yuzde": 27,
        "adim": 24
       },
       {
        "gun": "2026-12-18",
-       "en_yuksek_c": 12.0,
-       "en_dusuk_c": 0.9,
-       "nem_ort_yuzde": 61,
-       "nem_en_dusuk_yuzde": 43,
+       "en_yuksek_c": 11.8,
+       "en_dusuk_c": 1.0,
+       "nem_ort_yuzde": 62,
+       "nem_en_dusuk_yuzde": 40,
        "adim": 24
       },
       {
        "gun": "2026-12-19",
        "en_yuksek_c": 13.7,
-       "en_dusuk_c": 0.4,
-       "nem_ort_yuzde": 71,
+       "en_dusuk_c": 0.1,
+       "nem_ort_yuzde": 74,
        "nem_en_dusuk_yuzde": 50,
-       "adim": 7
+       "adim": 12
       },
       {
        "gun": "2026-12-20",
@@ -7124,12 +7123,12 @@
       "geceler": [
        {
         "gece": "2026-12-16",
-        "en_dusuk_c": 6.6,
+        "en_dusuk_c": 6.8,
         "saat": "08:00",
-        "bulut_yuzde": 28.9,
-        "ruzgar_ms": 7.2,
+        "bulut_yuzde": 39.8,
+        "ruzgar_ms": 7.5,
         "nem_yuzde": 40.2,
-        "ciy_noktasi_c": -6.0,
+        "ciy_noktasi_c": -5.8,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
         "seviye": "dusuk",
@@ -7153,11 +7152,11 @@
         "uyum": {
          "kaynaklar_c": {
           "ecmwf_ens": 6.7,
-          "met_norway": 6.6,
+          "met_norway": 6.8,
           "noaa_gefs": 6.5
          },
          "ecmwf_aifs_anlik": 9.6,
-         "fark_c": 0.2,
+         "fark_c": 0.3,
          "guven": "yuksek",
          "celiski": false
         },
@@ -7179,12 +7178,12 @@
        },
        {
         "gece": "2026-12-17",
-        "en_dusuk_c": 0.9,
+        "en_dusuk_c": 1.0,
         "saat": "08:00",
-        "bulut_yuzde": 0.0,
+        "bulut_yuzde": 1.6,
         "ruzgar_ms": 4.4,
-        "nem_yuzde": 71.8,
-        "ciy_noktasi_c": -3.6,
+        "nem_yuzde": 72.4,
+        "ciy_noktasi_c": -3.4,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
         "seviye": "dusuk",
@@ -7208,11 +7207,11 @@
         "uyum": {
          "kaynaklar_c": {
           "ecmwf_ens": 3.3,
-          "met_norway": 0.9,
+          "met_norway": 1.0,
           "noaa_gefs": 5.2
          },
          "ecmwf_aifs_anlik": 7.6,
-         "fark_c": 4.3,
+         "fark_c": 4.2,
          "guven": "dusuk",
          "celiski": true
         },
@@ -7234,17 +7233,17 @@
        },
        {
         "gece": "2026-12-18",
-        "en_dusuk_c": 0.4,
-        "saat": "03:00",
-        "bulut_yuzde": 14.8,
-        "ruzgar_ms": 3.4,
-        "nem_yuzde": 84.2,
-        "ciy_noktasi_c": -2.0,
+        "en_dusuk_c": 0.1,
+        "saat": "07:00",
+        "bulut_yuzde": 0.8,
+        "ruzgar_ms": 3.7,
+        "nem_yuzde": 74.2,
+        "ciy_noktasi_c": -3.9,
         "acik_sakin": false,
-        "cozunurluk_saat": 6.0,
+        "cozunurluk_saat": 1.0,
         "seviye": "dusuk",
         "urun_saat": {
-         "narenciye_meyve": null
+         "narenciye_meyve": 0
         },
         "seviye_met": "orta",
         "ens": {
@@ -7263,11 +7262,11 @@
         "uyum": {
          "kaynaklar_c": {
           "ecmwf_ens": 3.8,
-          "met_norway": 0.4,
+          "met_norway": 0.1,
           "noaa_gefs": 6.2
          },
          "ecmwf_aifs_anlik": 7.6,
-         "fark_c": 5.8,
+         "fark_c": 6.1,
          "guven": "dusuk",
          "celiski": true
         },
@@ -7400,17 +7399,17 @@
       ],
       "en_kotu": {
        "gece": "2026-12-18",
-       "en_dusuk_c": 0.4,
-       "saat": "03:00",
-       "bulut_yuzde": 14.8,
-       "ruzgar_ms": 3.4,
-       "nem_yuzde": 84.2,
-       "ciy_noktasi_c": -2.0,
+       "en_dusuk_c": 0.1,
+       "saat": "07:00",
+       "bulut_yuzde": 0.8,
+       "ruzgar_ms": 3.7,
+       "nem_yuzde": 74.2,
+       "ciy_noktasi_c": -3.9,
        "acik_sakin": false,
-       "cozunurluk_saat": 6.0,
+       "cozunurluk_saat": 1.0,
        "seviye": "dusuk",
        "urun_saat": {
-        "narenciye_meyve": null
+        "narenciye_meyve": 0
        },
        "seviye_met": "orta",
        "ens": {
@@ -7429,11 +7428,11 @@
        "uyum": {
         "kaynaklar_c": {
          "ecmwf_ens": 3.8,
-         "met_norway": 0.4,
+         "met_norway": 0.1,
          "noaa_gefs": 6.2
         },
         "ecmwf_aifs_anlik": 7.6,
-        "fark_c": 5.8,
+        "fark_c": 6.1,
         "guven": "dusuk",
         "celiski": true
        },
@@ -7456,44 +7455,44 @@
      },
      "yagis_7g_mm": 0.0,
      "anlik": {
-      "zaman": "2026-12-16T14:00",
-      "sicaklik_c": 16.2,
-      "nem_yuzde": 49.6,
-      "ruzgar_ms": 3.0,
-      "bulut_yuzde": 97.7
+      "zaman": "2026-12-16T18:00",
+      "sicaklik_c": 12.4,
+      "nem_yuzde": 43.2,
+      "ruzgar_ms": 5.9,
+      "bulut_yuzde": 82.8
      },
      "gunler": [
       {
        "gun": "2026-12-16",
-       "en_yuksek_c": 16.3,
+       "en_yuksek_c": 12.4,
        "en_dusuk_c": 10.3,
-       "nem_ort_yuzde": 45,
-       "nem_en_dusuk_yuzde": 41,
-       "adim": 10
+       "nem_ort_yuzde": 43,
+       "nem_en_dusuk_yuzde": 42,
+       "adim": 6
       },
       {
        "gun": "2026-12-17",
-       "en_yuksek_c": 12.6,
-       "en_dusuk_c": 5.3,
-       "nem_ort_yuzde": 40,
-       "nem_en_dusuk_yuzde": 28,
+       "en_yuksek_c": 12.9,
+       "en_dusuk_c": 5.6,
+       "nem_ort_yuzde": 39,
+       "nem_en_dusuk_yuzde": 27,
        "adim": 24
       },
       {
        "gun": "2026-12-18",
-       "en_yuksek_c": 12.0,
-       "en_dusuk_c": 0.9,
-       "nem_ort_yuzde": 61,
-       "nem_en_dusuk_yuzde": 43,
+       "en_yuksek_c": 11.8,
+       "en_dusuk_c": 1.0,
+       "nem_ort_yuzde": 62,
+       "nem_en_dusuk_yuzde": 40,
        "adim": 24
       },
       {
        "gun": "2026-12-19",
        "en_yuksek_c": 13.7,
-       "en_dusuk_c": 0.4,
-       "nem_ort_yuzde": 71,
+       "en_dusuk_c": 0.1,
+       "nem_ort_yuzde": 74,
        "nem_en_dusuk_yuzde": 50,
-       "adim": 7
+       "adim": 12
       },
       {
        "gun": "2026-12-20",
@@ -7540,12 +7539,12 @@
       "geceler": [
        {
         "gece": "2026-12-16",
-        "en_dusuk_c": 5.3,
+        "en_dusuk_c": 5.5,
         "saat": "08:00",
-        "bulut_yuzde": 3.1,
-        "ruzgar_ms": 4.1,
-        "nem_yuzde": 47.6,
-        "ciy_noktasi_c": -4.9,
+        "bulut_yuzde": 4.7,
+        "ruzgar_ms": 4.2,
+        "nem_yuzde": 46.2,
+        "ciy_noktasi_c": -5.2,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
         "seviye": "dusuk",
@@ -7569,11 +7568,11 @@
         "uyum": {
          "kaynaklar_c": {
           "ecmwf_ens": 5.3,
-          "met_norway": 5.3,
+          "met_norway": 5.5,
           "noaa_gefs": 4.1
          },
          "ecmwf_aifs_anlik": 7.2,
-         "fark_c": 1.2,
+         "fark_c": 1.4,
          "guven": "yuksek",
          "celiski": false
         },
@@ -7595,12 +7594,12 @@
        },
        {
         "gece": "2026-12-17",
-        "en_dusuk_c": -0.3,
-        "saat": "08:00",
+        "en_dusuk_c": 0.0,
+        "saat": "07:00",
         "bulut_yuzde": 0.0,
-        "ruzgar_ms": 1.9,
-        "nem_yuzde": 64.9,
-        "ciy_noktasi_c": -6.1,
+        "ruzgar_ms": 2.0,
+        "nem_yuzde": 63.8,
+        "ciy_noktasi_c": -6.0,
         "acik_sakin": true,
         "cozunurluk_saat": 1.0,
         "seviye": "yuksek",
@@ -7624,11 +7623,11 @@
         "uyum": {
          "kaynaklar_c": {
           "ecmwf_ens": 0.5,
-          "met_norway": -0.3,
+          "met_norway": 0.0,
           "noaa_gefs": 2.7
          },
          "ecmwf_aifs_anlik": 3.9,
-         "fark_c": 3.0,
+         "fark_c": 2.7,
          "guven": "orta",
          "celiski": false
         },
@@ -7650,17 +7649,17 @@
        },
        {
         "gece": "2026-12-18",
-        "en_dusuk_c": 1.9,
-        "saat": "02:00",
+        "en_dusuk_c": 1.7,
+        "saat": "01:00",
         "bulut_yuzde": 0.0,
-        "ruzgar_ms": 1.9,
-        "nem_yuzde": 53.8,
-        "ciy_noktasi_c": -6.5,
-        "acik_sakin": true,
-        "cozunurluk_saat": 6.0,
+        "ruzgar_ms": 2.1,
+        "nem_yuzde": 58.3,
+        "ciy_noktasi_c": -5.6,
+        "acik_sakin": false,
+        "cozunurluk_saat": 1.0,
         "seviye": "orta",
         "urun_saat": {
-         "narenciye_meyve": null
+         "narenciye_meyve": 0
         },
         "seviye_met": "orta",
         "ens": {
@@ -7679,11 +7678,11 @@
         "uyum": {
          "kaynaklar_c": {
           "ecmwf_ens": 2.0,
-          "met_norway": 1.9,
+          "met_norway": 1.7,
           "noaa_gefs": 3.5
          },
          "ecmwf_aifs_anlik": 2.5,
-         "fark_c": 1.6,
+         "fark_c": 1.8,
          "guven": "yuksek",
          "celiski": false
         },
@@ -7698,7 +7697,7 @@
           "ihtimal_yuzde": 49,
           "uyari": true,
           "kaynak": "ens_kalibre",
-          "acik_sakin": true
+          "acik_sakin": false
          },
          "bitki": []
         }
@@ -7816,12 +7815,12 @@
       ],
       "en_kotu": {
        "gece": "2026-12-17",
-       "en_dusuk_c": -0.3,
-       "saat": "08:00",
+       "en_dusuk_c": 0.0,
+       "saat": "07:00",
        "bulut_yuzde": 0.0,
-       "ruzgar_ms": 1.9,
-       "nem_yuzde": 64.9,
-       "ciy_noktasi_c": -6.1,
+       "ruzgar_ms": 2.0,
+       "nem_yuzde": 63.8,
+       "ciy_noktasi_c": -6.0,
        "acik_sakin": true,
        "cozunurluk_saat": 1.0,
        "seviye": "yuksek",
@@ -7845,11 +7844,11 @@
        "uyum": {
         "kaynaklar_c": {
          "ecmwf_ens": 0.5,
-         "met_norway": -0.3,
+         "met_norway": 0.0,
          "noaa_gefs": 2.7
         },
         "ecmwf_aifs_anlik": 3.9,
-        "fark_c": 3.0,
+        "fark_c": 2.7,
         "guven": "orta",
         "celiski": false
        },
@@ -7870,46 +7869,46 @@
        }
       }
      },
-     "yagis_7g_mm": 0.2,
+     "yagis_7g_mm": 0.1,
      "anlik": {
-      "zaman": "2026-12-16T14:00",
-      "sicaklik_c": 16.3,
-      "nem_yuzde": 45.4,
-      "ruzgar_ms": 3.4,
-      "bulut_yuzde": 50.0
+      "zaman": "2026-12-16T18:00",
+      "sicaklik_c": 11.7,
+      "nem_yuzde": 46.7,
+      "ruzgar_ms": 5.1,
+      "bulut_yuzde": 58.6
      },
      "gunler": [
       {
        "gun": "2026-12-16",
-       "en_yuksek_c": 16.3,
-       "en_dusuk_c": 9.4,
-       "nem_ort_yuzde": 46,
-       "nem_en_dusuk_yuzde": 41,
-       "adim": 10
+       "en_yuksek_c": 11.7,
+       "en_dusuk_c": 9.9,
+       "nem_ort_yuzde": 47,
+       "nem_en_dusuk_yuzde": 45,
+       "adim": 6
       },
       {
        "gun": "2026-12-17",
        "en_yuksek_c": 12.1,
-       "en_dusuk_c": 3.8,
-       "nem_ort_yuzde": 45,
+       "en_dusuk_c": 3.9,
+       "nem_ort_yuzde": 44,
        "nem_en_dusuk_yuzde": 28,
        "adim": 24
       },
       {
        "gun": "2026-12-18",
-       "en_yuksek_c": 12.1,
-       "en_dusuk_c": -0.3,
-       "nem_ort_yuzde": 56,
-       "nem_en_dusuk_yuzde": 38,
+       "en_yuksek_c": 12.2,
+       "en_dusuk_c": 0.0,
+       "nem_ort_yuzde": 57,
+       "nem_en_dusuk_yuzde": 37,
        "adim": 24
       },
       {
        "gun": "2026-12-19",
        "en_yuksek_c": 13.1,
-       "en_dusuk_c": 1.9,
+       "en_dusuk_c": 1.7,
        "nem_ort_yuzde": 52,
-       "nem_en_dusuk_yuzde": 45,
-       "adim": 7
+       "nem_en_dusuk_yuzde": 46,
+       "adim": 12
       },
       {
        "gun": "2026-12-20",
@@ -7949,18 +7948,17 @@
        "istasyon": "Camilimanda",
        "uzaklik_km": 4.3,
        "rakim_m": 54.6,
-       "son_zaman": "2026-12-16T16:00:01+03:00",
+       "son_zaman": "2026-12-16T18:00:01+03:00",
        "olcum_geliyor": true,
        "son": {
-        "zaman": "2026-12-16T16:00:01+03:00",
-        "sicaklik_c": 14.1,
-        "nem_yuzde": 46.5,
-        "ruzgar_kmsa": 1.9,
+        "zaman": "2026-12-16T18:00:01+03:00",
+        "sicaklik_c": 12.7,
+        "nem_yuzde": 48.9,
+        "ruzgar_kmsa": 2.3,
         "yagis_bugun_mm": 0.0,
         "yaprak_islakligi_dk": 0.0,
         "toprak_kpa": 87.0
-       },
-       "son_gece": null
+       }
       }
      ]
     },
@@ -7976,11 +7974,11 @@
       "geceler": [
        {
         "gece": "2026-12-16",
-        "en_dusuk_c": 6.0,
+        "en_dusuk_c": 6.2,
         "saat": "08:00",
-        "bulut_yuzde": 3.1,
-        "ruzgar_ms": 5.1,
-        "nem_yuzde": 43.3,
+        "bulut_yuzde": 3.9,
+        "ruzgar_ms": 4.9,
+        "nem_yuzde": 42.7,
         "ciy_noktasi_c": -5.6,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
@@ -8005,11 +8003,11 @@
         "uyum": {
          "kaynaklar_c": {
           "ecmwf_ens": 5.4,
-          "met_norway": 6.0,
+          "met_norway": 6.2,
           "noaa_gefs": 4.5
          },
          "ecmwf_aifs_anlik": 7.7,
-         "fark_c": 1.5,
+         "fark_c": 1.7,
          "guven": "yuksek",
          "celiski": false
         },
@@ -8031,13 +8029,13 @@
        },
        {
         "gece": "2026-12-17",
-        "en_dusuk_c": -0.5,
+        "en_dusuk_c": -0.4,
         "saat": "08:00",
         "bulut_yuzde": 0.0,
-        "ruzgar_ms": 1.9,
-        "nem_yuzde": 78.0,
-        "ciy_noktasi_c": -3.9,
-        "acik_sakin": true,
+        "ruzgar_ms": 2.2,
+        "nem_yuzde": 79.0,
+        "ciy_noktasi_c": -3.6,
+        "acik_sakin": false,
         "cozunurluk_saat": 1.0,
         "seviye": "yuksek",
         "urun_saat": {
@@ -8060,11 +8058,11 @@
         "uyum": {
          "kaynaklar_c": {
           "ecmwf_ens": 0.7,
-          "met_norway": -0.5,
+          "met_norway": -0.4,
           "noaa_gefs": 3.1
          },
          "ecmwf_aifs_anlik": 4.5,
-         "fark_c": 3.6,
+         "fark_c": 3.5,
          "guven": "orta",
          "celiski": false
         },
@@ -8079,24 +8077,24 @@
           "ihtimal_yuzde": 63,
           "uyari": true,
           "kaynak": "ens_kalibre",
-          "acik_sakin": true
+          "acik_sakin": false
          },
          "bitki": []
         }
        },
        {
         "gece": "2026-12-18",
-        "en_dusuk_c": 0.3,
+        "en_dusuk_c": 0.1,
         "saat": "03:00",
-        "bulut_yuzde": 8.6,
-        "ruzgar_ms": 1.8,
+        "bulut_yuzde": 10.9,
+        "ruzgar_ms": 1.9,
         "nem_yuzde": 74.6,
-        "ciy_noktasi_c": -3.7,
+        "ciy_noktasi_c": -3.9,
         "acik_sakin": true,
-        "cozunurluk_saat": 6.0,
+        "cozunurluk_saat": 1.0,
         "seviye": "orta",
         "urun_saat": {
-         "narenciye_meyve": null
+         "narenciye_meyve": 0
         },
         "seviye_met": "orta",
         "ens": {
@@ -8115,11 +8113,11 @@
         "uyum": {
          "kaynaklar_c": {
           "ecmwf_ens": 1.9,
-          "met_norway": 0.3,
+          "met_norway": 0.1,
           "noaa_gefs": 3.9
          },
          "ecmwf_aifs_anlik": 3.4,
-         "fark_c": 3.6,
+         "fark_c": 3.8,
          "guven": "orta",
          "celiski": false
         },
@@ -8252,13 +8250,13 @@
       ],
       "en_kotu": {
        "gece": "2026-12-17",
-       "en_dusuk_c": -0.5,
+       "en_dusuk_c": -0.4,
        "saat": "08:00",
        "bulut_yuzde": 0.0,
-       "ruzgar_ms": 1.9,
-       "nem_yuzde": 78.0,
-       "ciy_noktasi_c": -3.9,
-       "acik_sakin": true,
+       "ruzgar_ms": 2.2,
+       "nem_yuzde": 79.0,
+       "ciy_noktasi_c": -3.6,
+       "acik_sakin": false,
        "cozunurluk_saat": 1.0,
        "seviye": "yuksek",
        "urun_saat": {
@@ -8281,11 +8279,11 @@
        "uyum": {
         "kaynaklar_c": {
          "ecmwf_ens": 0.7,
-         "met_norway": -0.5,
+         "met_norway": -0.4,
          "noaa_gefs": 3.1
         },
         "ecmwf_aifs_anlik": 4.5,
-        "fark_c": 3.6,
+        "fark_c": 3.5,
         "guven": "orta",
         "celiski": false
        },
@@ -8300,7 +8298,7 @@
          "ihtimal_yuzde": 63,
          "uyari": true,
          "kaynak": "ens_kalibre",
-         "acik_sakin": true
+         "acik_sakin": false
         },
         "bitki": []
        }
@@ -8308,44 +8306,44 @@
      },
      "yagis_7g_mm": 0.0,
      "anlik": {
-      "zaman": "2026-12-16T14:00",
-      "sicaklik_c": 16.6,
-      "nem_yuzde": 47.5,
-      "ruzgar_ms": 3.1,
-      "bulut_yuzde": 75.0
+      "zaman": "2026-12-16T18:00",
+      "sicaklik_c": 12.0,
+      "nem_yuzde": 46.2,
+      "ruzgar_ms": 5.2,
+      "bulut_yuzde": 68.0
      },
      "gunler": [
       {
        "gun": "2026-12-16",
-       "en_yuksek_c": 16.7,
-       "en_dusuk_c": 10.1,
-       "nem_ort_yuzde": 45,
-       "nem_en_dusuk_yuzde": 42,
-       "adim": 10
+       "en_yuksek_c": 12.0,
+       "en_dusuk_c": 10.4,
+       "nem_ort_yuzde": 47,
+       "nem_en_dusuk_yuzde": 44,
+       "adim": 6
       },
       {
        "gun": "2026-12-17",
-       "en_yuksek_c": 12.4,
-       "en_dusuk_c": 4.1,
-       "nem_ort_yuzde": 43,
-       "nem_en_dusuk_yuzde": 29,
+       "en_yuksek_c": 12.5,
+       "en_dusuk_c": 4.5,
+       "nem_ort_yuzde": 42,
+       "nem_en_dusuk_yuzde": 28,
        "adim": 24
       },
       {
        "gun": "2026-12-18",
        "en_yuksek_c": 12.7,
-       "en_dusuk_c": -0.5,
-       "nem_ort_yuzde": 65,
-       "nem_en_dusuk_yuzde": 40,
+       "en_dusuk_c": -0.4,
+       "nem_ort_yuzde": 66,
+       "nem_en_dusuk_yuzde": 36,
        "adim": 24
       },
       {
        "gun": "2026-12-19",
        "en_yuksek_c": 13.7,
-       "en_dusuk_c": 0.3,
-       "nem_ort_yuzde": 70,
+       "en_dusuk_c": 0.1,
+       "nem_ort_yuzde": 71,
        "nem_en_dusuk_yuzde": 47,
-       "adim": 7
+       "adim": 12
       },
       {
        "gun": "2026-12-20",
@@ -8386,9 +8384,7 @@
        "uzaklik_km": 1.1,
        "rakim_m": 12.7,
        "son_zaman": "2026-12-16T05:45:16+03:00",
-       "olcum_geliyor": false,
-       "son": null,
-       "son_gece": null
+       "olcum_geliyor": false
       }
      ]
     },
@@ -8404,11 +8400,11 @@
       "geceler": [
        {
         "gece": "2026-12-16",
-        "en_dusuk_c": 6.0,
+        "en_dusuk_c": 6.2,
         "saat": "08:00",
-        "bulut_yuzde": 3.1,
-        "ruzgar_ms": 5.1,
-        "nem_yuzde": 43.3,
+        "bulut_yuzde": 3.9,
+        "ruzgar_ms": 4.9,
+        "nem_yuzde": 42.7,
         "ciy_noktasi_c": -5.6,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
@@ -8433,11 +8429,11 @@
         "uyum": {
          "kaynaklar_c": {
           "ecmwf_ens": 5.5,
-          "met_norway": 6.0,
+          "met_norway": 6.2,
           "noaa_gefs": 4.7
          },
          "ecmwf_aifs_anlik": 7.9,
-         "fark_c": 1.3,
+         "fark_c": 1.5,
          "guven": "yuksek",
          "celiski": false
         },
@@ -8459,13 +8455,13 @@
        },
        {
         "gece": "2026-12-17",
-        "en_dusuk_c": -0.5,
+        "en_dusuk_c": -0.4,
         "saat": "08:00",
         "bulut_yuzde": 0.0,
-        "ruzgar_ms": 1.9,
-        "nem_yuzde": 78.0,
-        "ciy_noktasi_c": -3.9,
-        "acik_sakin": true,
+        "ruzgar_ms": 2.2,
+        "nem_yuzde": 79.0,
+        "ciy_noktasi_c": -3.6,
+        "acik_sakin": false,
         "cozunurluk_saat": 1.0,
         "seviye": "yuksek",
         "urun_saat": {
@@ -8488,11 +8484,11 @@
         "uyum": {
          "kaynaklar_c": {
           "ecmwf_ens": 0.9,
-          "met_norway": -0.5,
+          "met_norway": -0.4,
           "noaa_gefs": 3.3
          },
          "ecmwf_aifs_anlik": 4.8,
-         "fark_c": 3.8,
+         "fark_c": 3.7,
          "guven": "orta",
          "celiski": false
         },
@@ -8507,24 +8503,24 @@
           "ihtimal_yuzde": 63,
           "uyari": true,
           "kaynak": "ens_kalibre",
-          "acik_sakin": true
+          "acik_sakin": false
          },
          "bitki": []
         }
        },
        {
         "gece": "2026-12-18",
-        "en_dusuk_c": 0.3,
+        "en_dusuk_c": 0.1,
         "saat": "03:00",
-        "bulut_yuzde": 8.6,
-        "ruzgar_ms": 1.8,
+        "bulut_yuzde": 10.9,
+        "ruzgar_ms": 1.9,
         "nem_yuzde": 74.6,
-        "ciy_noktasi_c": -3.7,
+        "ciy_noktasi_c": -3.9,
         "acik_sakin": true,
-        "cozunurluk_saat": 6.0,
+        "cozunurluk_saat": 1.0,
         "seviye": "orta",
         "urun_saat": {
-         "narenciye_meyve": null
+         "narenciye_meyve": 0
         },
         "seviye_met": "orta",
         "ens": {
@@ -8543,13 +8539,13 @@
         "uyum": {
          "kaynaklar_c": {
           "ecmwf_ens": 1.8,
-          "met_norway": 0.3,
+          "met_norway": 0.1,
           "noaa_gefs": 4.2
          },
          "ecmwf_aifs_anlik": 3.8,
-         "fark_c": 3.9,
-         "guven": "orta",
-         "celiski": false
+         "fark_c": 4.1,
+         "guven": "dusuk",
+         "celiski": true
         },
         "seviye_kaynagi": "ens_kalibre",
         "turler": {
@@ -8680,13 +8676,13 @@
       ],
       "en_kotu": {
        "gece": "2026-12-17",
-       "en_dusuk_c": -0.5,
+       "en_dusuk_c": -0.4,
        "saat": "08:00",
        "bulut_yuzde": 0.0,
-       "ruzgar_ms": 1.9,
-       "nem_yuzde": 78.0,
-       "ciy_noktasi_c": -3.9,
-       "acik_sakin": true,
+       "ruzgar_ms": 2.2,
+       "nem_yuzde": 79.0,
+       "ciy_noktasi_c": -3.6,
+       "acik_sakin": false,
        "cozunurluk_saat": 1.0,
        "seviye": "yuksek",
        "urun_saat": {
@@ -8709,11 +8705,11 @@
        "uyum": {
         "kaynaklar_c": {
          "ecmwf_ens": 0.9,
-         "met_norway": -0.5,
+         "met_norway": -0.4,
          "noaa_gefs": 3.3
         },
         "ecmwf_aifs_anlik": 4.8,
-        "fark_c": 3.8,
+        "fark_c": 3.7,
         "guven": "orta",
         "celiski": false
        },
@@ -8728,7 +8724,7 @@
          "ihtimal_yuzde": 63,
          "uyari": true,
          "kaynak": "ens_kalibre",
-         "acik_sakin": true
+         "acik_sakin": false
         },
         "bitki": []
        }
@@ -8736,44 +8732,44 @@
      },
      "yagis_7g_mm": 0.0,
      "anlik": {
-      "zaman": "2026-12-16T14:00",
-      "sicaklik_c": 16.6,
-      "nem_yuzde": 47.5,
-      "ruzgar_ms": 3.1,
-      "bulut_yuzde": 75.0
+      "zaman": "2026-12-16T18:00",
+      "sicaklik_c": 12.0,
+      "nem_yuzde": 46.2,
+      "ruzgar_ms": 5.2,
+      "bulut_yuzde": 68.0
      },
      "gunler": [
       {
        "gun": "2026-12-16",
-       "en_yuksek_c": 16.7,
-       "en_dusuk_c": 10.1,
-       "nem_ort_yuzde": 45,
-       "nem_en_dusuk_yuzde": 42,
-       "adim": 10
+       "en_yuksek_c": 12.0,
+       "en_dusuk_c": 10.4,
+       "nem_ort_yuzde": 47,
+       "nem_en_dusuk_yuzde": 44,
+       "adim": 6
       },
       {
        "gun": "2026-12-17",
-       "en_yuksek_c": 12.4,
-       "en_dusuk_c": 4.1,
-       "nem_ort_yuzde": 43,
-       "nem_en_dusuk_yuzde": 29,
+       "en_yuksek_c": 12.5,
+       "en_dusuk_c": 4.5,
+       "nem_ort_yuzde": 42,
+       "nem_en_dusuk_yuzde": 28,
        "adim": 24
       },
       {
        "gun": "2026-12-18",
        "en_yuksek_c": 12.7,
-       "en_dusuk_c": -0.5,
-       "nem_ort_yuzde": 65,
-       "nem_en_dusuk_yuzde": 40,
+       "en_dusuk_c": -0.4,
+       "nem_ort_yuzde": 66,
+       "nem_en_dusuk_yuzde": 36,
        "adim": 24
       },
       {
        "gun": "2026-12-19",
        "en_yuksek_c": 13.7,
-       "en_dusuk_c": 0.3,
-       "nem_ort_yuzde": 70,
+       "en_dusuk_c": 0.1,
+       "nem_ort_yuzde": 71,
        "nem_en_dusuk_yuzde": 47,
-       "adim": 7
+       "adim": 12
       },
       {
        "gun": "2026-12-20",
@@ -8820,12 +8816,12 @@
       "geceler": [
        {
         "gece": "2026-12-16",
-        "en_dusuk_c": 6.0,
+        "en_dusuk_c": 6.1,
         "saat": "08:00",
-        "bulut_yuzde": 5.5,
-        "ruzgar_ms": 6.7,
-        "nem_yuzde": 41.8,
-        "ciy_noktasi_c": -6.0,
+        "bulut_yuzde": 10.2,
+        "ruzgar_ms": 7.0,
+        "nem_yuzde": 42.2,
+        "ciy_noktasi_c": -5.8,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
         "seviye": "dusuk",
@@ -8849,11 +8845,11 @@
         "uyum": {
          "kaynaklar_c": {
           "ecmwf_ens": 6.1,
-          "met_norway": 6.0,
+          "met_norway": 6.1,
           "noaa_gefs": 6.2
          },
          "ecmwf_aifs_anlik": 9.4,
-         "fark_c": 0.2,
+         "fark_c": 0.1,
          "guven": "yuksek",
          "celiski": false
         },
@@ -8875,12 +8871,12 @@
        },
        {
         "gece": "2026-12-17",
-        "en_dusuk_c": -0.2,
+        "en_dusuk_c": 0.0,
         "saat": "08:00",
         "bulut_yuzde": 0.0,
-        "ruzgar_ms": 3.4,
-        "nem_yuzde": 82.3,
-        "ciy_noktasi_c": -2.9,
+        "ruzgar_ms": 3.7,
+        "nem_yuzde": 82.7,
+        "ciy_noktasi_c": -2.6,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
         "seviye": "orta",
@@ -8904,11 +8900,11 @@
         "uyum": {
          "kaynaklar_c": {
           "ecmwf_ens": 1.8,
-          "met_norway": -0.2,
+          "met_norway": 0.0,
           "noaa_gefs": 4.8
          },
          "ecmwf_aifs_anlik": 7.3,
-         "fark_c": 5.0,
+         "fark_c": 4.8,
          "guven": "dusuk",
          "celiski": true
         },
@@ -8930,17 +8926,17 @@
        },
        {
         "gece": "2026-12-18",
-        "en_dusuk_c": -0.3,
-        "saat": "03:00",
-        "bulut_yuzde": 11.7,
-        "ruzgar_ms": 3.0,
-        "nem_yuzde": 90.3,
-        "ciy_noktasi_c": -1.7,
+        "en_dusuk_c": -1.2,
+        "saat": "07:00",
+        "bulut_yuzde": 2.3,
+        "ruzgar_ms": 3.2,
+        "nem_yuzde": 86.4,
+        "ciy_noktasi_c": -3.2,
         "acik_sakin": false,
-        "cozunurluk_saat": 6.0,
+        "cozunurluk_saat": 1.0,
         "seviye": "orta",
         "urun_saat": {
-         "narenciye_meyve": null
+         "narenciye_meyve": 0
         },
         "seviye_met": "yuksek",
         "ens": {
@@ -8959,11 +8955,11 @@
         "uyum": {
          "kaynaklar_c": {
           "ecmwf_ens": 1.7,
-          "met_norway": -0.3,
+          "met_norway": -1.2,
           "noaa_gefs": 5.9
          },
          "ecmwf_aifs_anlik": 7.2,
-         "fark_c": 6.2,
+         "fark_c": 7.1,
          "guven": "dusuk",
          "celiski": true
         },
@@ -9096,17 +9092,17 @@
       ],
       "en_kotu": {
        "gece": "2026-12-18",
-       "en_dusuk_c": -0.3,
-       "saat": "03:00",
-       "bulut_yuzde": 11.7,
-       "ruzgar_ms": 3.0,
-       "nem_yuzde": 90.3,
-       "ciy_noktasi_c": -1.7,
+       "en_dusuk_c": -1.2,
+       "saat": "07:00",
+       "bulut_yuzde": 2.3,
+       "ruzgar_ms": 3.2,
+       "nem_yuzde": 86.4,
+       "ciy_noktasi_c": -3.2,
        "acik_sakin": false,
-       "cozunurluk_saat": 6.0,
+       "cozunurluk_saat": 1.0,
        "seviye": "orta",
        "urun_saat": {
-        "narenciye_meyve": null
+        "narenciye_meyve": 0
        },
        "seviye_met": "yuksek",
        "ens": {
@@ -9125,11 +9121,11 @@
        "uyum": {
         "kaynaklar_c": {
          "ecmwf_ens": 1.7,
-         "met_norway": -0.3,
+         "met_norway": -1.2,
          "noaa_gefs": 5.9
         },
         "ecmwf_aifs_anlik": 7.2,
-        "fark_c": 6.2,
+        "fark_c": 7.1,
         "guven": "dusuk",
         "celiski": true
        },
@@ -9152,44 +9148,44 @@
      },
      "yagis_7g_mm": 0.0,
      "anlik": {
-      "zaman": "2026-12-16T14:00",
-      "sicaklik_c": 16.4,
-      "nem_yuzde": 48.3,
-      "ruzgar_ms": 2.7,
-      "bulut_yuzde": 87.5
+      "zaman": "2026-12-16T18:00",
+      "sicaklik_c": 12.0,
+      "nem_yuzde": 42.8,
+      "ruzgar_ms": 5.7,
+      "bulut_yuzde": 78.9
      },
      "gunler": [
       {
        "gun": "2026-12-16",
-       "en_yuksek_c": 16.4,
-       "en_dusuk_c": 9.7,
-       "nem_ort_yuzde": 44,
-       "nem_en_dusuk_yuzde": 40,
-       "adim": 10
+       "en_yuksek_c": 12.0,
+       "en_dusuk_c": 9.9,
+       "nem_ort_yuzde": 45,
+       "nem_en_dusuk_yuzde": 41,
+       "adim": 6
       },
       {
        "gun": "2026-12-17",
        "en_yuksek_c": 12.4,
-       "en_dusuk_c": 4.2,
+       "en_dusuk_c": 4.5,
        "nem_ort_yuzde": 40,
        "nem_en_dusuk_yuzde": 27,
        "adim": 24
       },
       {
        "gun": "2026-12-18",
-       "en_yuksek_c": 12.4,
-       "en_dusuk_c": -0.2,
+       "en_yuksek_c": 12.3,
+       "en_dusuk_c": 0.0,
        "nem_ort_yuzde": 65,
-       "nem_en_dusuk_yuzde": 40,
+       "nem_en_dusuk_yuzde": 34,
        "adim": 24
       },
       {
        "gun": "2026-12-19",
        "en_yuksek_c": 14.6,
-       "en_dusuk_c": -0.3,
-       "nem_ort_yuzde": 78,
+       "en_dusuk_c": -1.2,
+       "nem_ort_yuzde": 81,
        "nem_en_dusuk_yuzde": 41,
-       "adim": 7
+       "adim": 12
       },
       {
        "gun": "2026-12-20",
@@ -9236,12 +9232,12 @@
       "geceler": [
        {
         "gece": "2026-12-16",
-        "en_dusuk_c": 6.0,
+        "en_dusuk_c": 6.1,
         "saat": "08:00",
-        "bulut_yuzde": 5.5,
-        "ruzgar_ms": 6.7,
-        "nem_yuzde": 41.8,
-        "ciy_noktasi_c": -6.0,
+        "bulut_yuzde": 10.2,
+        "ruzgar_ms": 7.0,
+        "nem_yuzde": 42.2,
+        "ciy_noktasi_c": -5.8,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
         "seviye": "dusuk",
@@ -9265,11 +9261,11 @@
         "uyum": {
          "kaynaklar_c": {
           "ecmwf_ens": 5.9,
-          "met_norway": 6.0,
+          "met_norway": 6.1,
           "noaa_gefs": 6.0
          },
          "ecmwf_aifs_anlik": 9.2,
-         "fark_c": 0.1,
+         "fark_c": 0.2,
          "guven": "yuksek",
          "celiski": false
         },
@@ -9291,12 +9287,12 @@
        },
        {
         "gece": "2026-12-17",
-        "en_dusuk_c": -0.2,
+        "en_dusuk_c": 0.0,
         "saat": "08:00",
         "bulut_yuzde": 0.0,
-        "ruzgar_ms": 3.4,
-        "nem_yuzde": 82.3,
-        "ciy_noktasi_c": -2.9,
+        "ruzgar_ms": 3.7,
+        "nem_yuzde": 82.7,
+        "ciy_noktasi_c": -2.6,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
         "seviye": "orta",
@@ -9320,11 +9316,11 @@
         "uyum": {
          "kaynaklar_c": {
           "ecmwf_ens": 1.6,
-          "met_norway": -0.2,
+          "met_norway": 0.0,
           "noaa_gefs": 4.6
          },
          "ecmwf_aifs_anlik": 6.9,
-         "fark_c": 4.8,
+         "fark_c": 4.6,
          "guven": "dusuk",
          "celiski": true
         },
@@ -9346,17 +9342,17 @@
        },
        {
         "gece": "2026-12-18",
-        "en_dusuk_c": -0.3,
-        "saat": "03:00",
-        "bulut_yuzde": 11.7,
-        "ruzgar_ms": 3.0,
-        "nem_yuzde": 90.3,
-        "ciy_noktasi_c": -1.7,
+        "en_dusuk_c": -1.2,
+        "saat": "07:00",
+        "bulut_yuzde": 2.3,
+        "ruzgar_ms": 3.2,
+        "nem_yuzde": 86.4,
+        "ciy_noktasi_c": -3.2,
         "acik_sakin": false,
-        "cozunurluk_saat": 6.0,
+        "cozunurluk_saat": 1.0,
         "seviye": "orta",
         "urun_saat": {
-         "narenciye_meyve": null
+         "narenciye_meyve": 0
         },
         "seviye_met": "yuksek",
         "ens": {
@@ -9375,11 +9371,11 @@
         "uyum": {
          "kaynaklar_c": {
           "ecmwf_ens": 1.7,
-          "met_norway": -0.3,
+          "met_norway": -1.2,
           "noaa_gefs": 5.6
          },
          "ecmwf_aifs_anlik": 6.7,
-         "fark_c": 5.9,
+         "fark_c": 6.8,
          "guven": "dusuk",
          "celiski": true
         },
@@ -9512,17 +9508,17 @@
       ],
       "en_kotu": {
        "gece": "2026-12-18",
-       "en_dusuk_c": -0.3,
-       "saat": "03:00",
-       "bulut_yuzde": 11.7,
-       "ruzgar_ms": 3.0,
-       "nem_yuzde": 90.3,
-       "ciy_noktasi_c": -1.7,
+       "en_dusuk_c": -1.2,
+       "saat": "07:00",
+       "bulut_yuzde": 2.3,
+       "ruzgar_ms": 3.2,
+       "nem_yuzde": 86.4,
+       "ciy_noktasi_c": -3.2,
        "acik_sakin": false,
-       "cozunurluk_saat": 6.0,
+       "cozunurluk_saat": 1.0,
        "seviye": "orta",
        "urun_saat": {
-        "narenciye_meyve": null
+        "narenciye_meyve": 0
        },
        "seviye_met": "yuksek",
        "ens": {
@@ -9541,11 +9537,11 @@
        "uyum": {
         "kaynaklar_c": {
          "ecmwf_ens": 1.7,
-         "met_norway": -0.3,
+         "met_norway": -1.2,
          "noaa_gefs": 5.6
         },
         "ecmwf_aifs_anlik": 6.7,
-        "fark_c": 5.9,
+        "fark_c": 6.8,
         "guven": "dusuk",
         "celiski": true
        },
@@ -9568,44 +9564,44 @@
      },
      "yagis_7g_mm": 0.0,
      "anlik": {
-      "zaman": "2026-12-16T14:00",
-      "sicaklik_c": 16.4,
-      "nem_yuzde": 48.3,
-      "ruzgar_ms": 2.7,
-      "bulut_yuzde": 87.5
+      "zaman": "2026-12-16T18:00",
+      "sicaklik_c": 12.0,
+      "nem_yuzde": 42.8,
+      "ruzgar_ms": 5.7,
+      "bulut_yuzde": 78.9
      },
      "gunler": [
       {
        "gun": "2026-12-16",
-       "en_yuksek_c": 16.4,
-       "en_dusuk_c": 9.7,
-       "nem_ort_yuzde": 44,
-       "nem_en_dusuk_yuzde": 40,
-       "adim": 10
+       "en_yuksek_c": 12.0,
+       "en_dusuk_c": 9.9,
+       "nem_ort_yuzde": 45,
+       "nem_en_dusuk_yuzde": 41,
+       "adim": 6
       },
       {
        "gun": "2026-12-17",
        "en_yuksek_c": 12.4,
-       "en_dusuk_c": 4.2,
+       "en_dusuk_c": 4.5,
        "nem_ort_yuzde": 40,
        "nem_en_dusuk_yuzde": 27,
        "adim": 24
       },
       {
        "gun": "2026-12-18",
-       "en_yuksek_c": 12.4,
-       "en_dusuk_c": -0.2,
+       "en_yuksek_c": 12.3,
+       "en_dusuk_c": 0.0,
        "nem_ort_yuzde": 65,
-       "nem_en_dusuk_yuzde": 40,
+       "nem_en_dusuk_yuzde": 34,
        "adim": 24
       },
       {
        "gun": "2026-12-19",
        "en_yuksek_c": 14.6,
-       "en_dusuk_c": -0.3,
-       "nem_ort_yuzde": 78,
+       "en_dusuk_c": -1.2,
+       "nem_ort_yuzde": 81,
        "nem_en_dusuk_yuzde": 41,
-       "adim": 7
+       "adim": 12
       },
       {
        "gun": "2026-12-20",
@@ -9652,12 +9648,12 @@
       "geceler": [
        {
         "gece": "2026-12-16",
-        "en_dusuk_c": 4.2,
+        "en_dusuk_c": 4.6,
         "saat": "08:00",
-        "bulut_yuzde": 8.6,
-        "ruzgar_ms": 4.1,
-        "nem_yuzde": 61.4,
-        "ciy_noktasi_c": -2.6,
+        "bulut_yuzde": 10.2,
+        "ruzgar_ms": 4.2,
+        "nem_yuzde": 62.8,
+        "ciy_noktasi_c": -1.9,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
         "seviye": "orta",
@@ -9681,12 +9677,12 @@
         "uyum": {
          "kaynaklar_c": {
           "ecmwf_ens": 3.4,
-          "met_norway": 4.2,
+          "met_norway": 4.6,
           "noaa_gefs": 2.5
          },
          "ecmwf_aifs_anlik": 5.7,
-         "fark_c": 1.7,
-         "guven": "yuksek",
+         "fark_c": 2.1,
+         "guven": "orta",
          "celiski": false
         },
         "seviye_kaynagi": "ens_kalibre",
@@ -9707,12 +9703,12 @@
        },
        {
         "gece": "2026-12-17",
-        "en_dusuk_c": -0.4,
-        "saat": "07:00",
+        "en_dusuk_c": -0.3,
+        "saat": "06:00",
         "bulut_yuzde": 0.0,
-        "ruzgar_ms": 1.8,
-        "nem_yuzde": 76.0,
-        "ciy_noktasi_c": -4.1,
+        "ruzgar_ms": 1.9,
+        "nem_yuzde": 77.7,
+        "ciy_noktasi_c": -3.7,
         "acik_sakin": true,
         "cozunurluk_saat": 1.0,
         "seviye": "yuksek",
@@ -9736,7 +9732,7 @@
         "uyum": {
          "kaynaklar_c": {
           "ecmwf_ens": -0.4,
-          "met_norway": -0.4,
+          "met_norway": -0.3,
           "noaa_gefs": 1.5
          },
          "ecmwf_aifs_anlik": 2.4,
@@ -9762,17 +9758,17 @@
        },
        {
         "gece": "2026-12-18",
-        "en_dusuk_c": 2.2,
-        "saat": "01:00",
+        "en_dusuk_c": 2.5,
+        "saat": "21:00",
         "bulut_yuzde": 0.0,
-        "ruzgar_ms": 1.6,
-        "nem_yuzde": 56.5,
-        "ciy_noktasi_c": -5.6,
+        "ruzgar_ms": 2.0,
+        "nem_yuzde": 73.4,
+        "ciy_noktasi_c": -1.8,
         "acik_sakin": true,
-        "cozunurluk_saat": 6.0,
+        "cozunurluk_saat": 1.0,
         "seviye": "yuksek",
         "urun_saat": {
-         "narenciye_meyve": null
+         "narenciye_meyve": 0
         },
         "seviye_met": "dusuk",
         "ens": {
@@ -9791,7 +9787,7 @@
         "uyum": {
          "kaynaklar_c": {
           "ecmwf_ens": 1.5,
-          "met_norway": 2.2,
+          "met_norway": 2.5,
           "noaa_gefs": 2.5
          },
          "ecmwf_aifs_anlik": 1.1,
@@ -9928,12 +9924,12 @@
       ],
       "en_kotu": {
        "gece": "2026-12-17",
-       "en_dusuk_c": -0.4,
-       "saat": "07:00",
+       "en_dusuk_c": -0.3,
+       "saat": "06:00",
        "bulut_yuzde": 0.0,
-       "ruzgar_ms": 1.8,
-       "nem_yuzde": 76.0,
-       "ciy_noktasi_c": -4.1,
+       "ruzgar_ms": 1.9,
+       "nem_yuzde": 77.7,
+       "ciy_noktasi_c": -3.7,
        "acik_sakin": true,
        "cozunurluk_saat": 1.0,
        "seviye": "yuksek",
@@ -9957,7 +9953,7 @@
        "uyum": {
         "kaynaklar_c": {
          "ecmwf_ens": -0.4,
-         "met_norway": -0.4,
+         "met_norway": -0.3,
          "noaa_gefs": 1.5
         },
         "ecmwf_aifs_anlik": 2.4,
@@ -9982,46 +9978,46 @@
        }
       }
      },
-     "yagis_7g_mm": 0.4,
+     "yagis_7g_mm": 0.2,
      "anlik": {
-      "zaman": "2026-12-16T14:00",
-      "sicaklik_c": 15.8,
-      "nem_yuzde": 45.9,
-      "ruzgar_ms": 3.2,
-      "bulut_yuzde": 72.7
+      "zaman": "2026-12-16T18:00",
+      "sicaklik_c": 11.3,
+      "nem_yuzde": 56.5,
+      "ruzgar_ms": 4.1,
+      "bulut_yuzde": 62.5
      },
      "gunler": [
       {
        "gun": "2026-12-16",
-       "en_yuksek_c": 15.9,
-       "en_dusuk_c": 8.9,
-       "nem_ort_yuzde": 54,
-       "nem_en_dusuk_yuzde": 42,
-       "adim": 10
+       "en_yuksek_c": 11.3,
+       "en_dusuk_c": 9.4,
+       "nem_ort_yuzde": 58,
+       "nem_en_dusuk_yuzde": 52,
+       "adim": 6
       },
       {
        "gun": "2026-12-17",
-       "en_yuksek_c": 12.7,
-       "en_dusuk_c": 2.3,
+       "en_yuksek_c": 12.8,
+       "en_dusuk_c": 2.4,
        "nem_ort_yuzde": 54,
        "nem_en_dusuk_yuzde": 26,
        "adim": 24
       },
       {
        "gun": "2026-12-18",
-       "en_yuksek_c": 11.8,
-       "en_dusuk_c": -0.4,
-       "nem_ort_yuzde": 61,
-       "nem_en_dusuk_yuzde": 38,
+       "en_yuksek_c": 11.9,
+       "en_dusuk_c": -0.3,
+       "nem_ort_yuzde": 62,
+       "nem_en_dusuk_yuzde": 37,
        "adim": 24
       },
       {
        "gun": "2026-12-19",
        "en_yuksek_c": 12.4,
-       "en_dusuk_c": 2.2,
-       "nem_ort_yuzde": 53,
-       "nem_en_dusuk_yuzde": 46,
-       "adim": 7
+       "en_dusuk_c": 2.5,
+       "nem_ort_yuzde": 52,
+       "nem_en_dusuk_yuzde": 47,
+       "adim": 12
       },
       {
        "gun": "2026-12-20",
@@ -10068,11 +10064,11 @@
       "geceler": [
        {
         "gece": "2026-12-16",
-        "en_dusuk_c": 6.0,
+        "en_dusuk_c": 6.2,
         "saat": "08:00",
-        "bulut_yuzde": 3.1,
-        "ruzgar_ms": 5.1,
-        "nem_yuzde": 43.3,
+        "bulut_yuzde": 3.9,
+        "ruzgar_ms": 4.9,
+        "nem_yuzde": 42.7,
         "ciy_noktasi_c": -5.6,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
@@ -10097,11 +10093,11 @@
         "uyum": {
          "kaynaklar_c": {
           "ecmwf_ens": 5.5,
-          "met_norway": 6.0,
+          "met_norway": 6.2,
           "noaa_gefs": 4.9
          },
          "ecmwf_aifs_anlik": 8.1,
-         "fark_c": 1.1,
+         "fark_c": 1.3,
          "guven": "yuksek",
          "celiski": false
         },
@@ -10123,13 +10119,13 @@
        },
        {
         "gece": "2026-12-17",
-        "en_dusuk_c": -0.5,
+        "en_dusuk_c": -0.4,
         "saat": "08:00",
         "bulut_yuzde": 0.0,
-        "ruzgar_ms": 1.9,
-        "nem_yuzde": 78.0,
-        "ciy_noktasi_c": -3.9,
-        "acik_sakin": true,
+        "ruzgar_ms": 2.2,
+        "nem_yuzde": 79.0,
+        "ciy_noktasi_c": -3.6,
+        "acik_sakin": false,
         "cozunurluk_saat": 1.0,
         "seviye": "yuksek",
         "urun_saat": {
@@ -10152,11 +10148,11 @@
         "uyum": {
          "kaynaklar_c": {
           "ecmwf_ens": 1.1,
-          "met_norway": -0.5,
+          "met_norway": -0.4,
           "noaa_gefs": 3.5
          },
          "ecmwf_aifs_anlik": 5.2,
-         "fark_c": 4.0,
+         "fark_c": 3.9,
          "guven": "orta",
          "celiski": false
         },
@@ -10171,24 +10167,24 @@
           "ihtimal_yuzde": 61,
           "uyari": true,
           "kaynak": "ens_kalibre",
-          "acik_sakin": true
+          "acik_sakin": false
          },
          "bitki": []
         }
        },
        {
         "gece": "2026-12-18",
-        "en_dusuk_c": 0.3,
+        "en_dusuk_c": 0.1,
         "saat": "03:00",
-        "bulut_yuzde": 8.6,
-        "ruzgar_ms": 1.8,
+        "bulut_yuzde": 10.9,
+        "ruzgar_ms": 1.9,
         "nem_yuzde": 74.6,
-        "ciy_noktasi_c": -3.7,
+        "ciy_noktasi_c": -3.9,
         "acik_sakin": true,
-        "cozunurluk_saat": 6.0,
+        "cozunurluk_saat": 1.0,
         "seviye": "orta",
         "urun_saat": {
-         "narenciye_meyve": null
+         "narenciye_meyve": 0
         },
         "seviye_met": "orta",
         "ens": {
@@ -10207,11 +10203,11 @@
         "uyum": {
          "kaynaklar_c": {
           "ecmwf_ens": 1.7,
-          "met_norway": 0.3,
+          "met_norway": 0.1,
           "noaa_gefs": 4.4
          },
          "ecmwf_aifs_anlik": 4.3,
-         "fark_c": 4.1,
+         "fark_c": 4.3,
          "guven": "dusuk",
          "celiski": true
         },
@@ -10344,13 +10340,13 @@
       ],
       "en_kotu": {
        "gece": "2026-12-17",
-       "en_dusuk_c": -0.5,
+       "en_dusuk_c": -0.4,
        "saat": "08:00",
        "bulut_yuzde": 0.0,
-       "ruzgar_ms": 1.9,
-       "nem_yuzde": 78.0,
-       "ciy_noktasi_c": -3.9,
-       "acik_sakin": true,
+       "ruzgar_ms": 2.2,
+       "nem_yuzde": 79.0,
+       "ciy_noktasi_c": -3.6,
+       "acik_sakin": false,
        "cozunurluk_saat": 1.0,
        "seviye": "yuksek",
        "urun_saat": {
@@ -10373,11 +10369,11 @@
        "uyum": {
         "kaynaklar_c": {
          "ecmwf_ens": 1.1,
-         "met_norway": -0.5,
+         "met_norway": -0.4,
          "noaa_gefs": 3.5
         },
         "ecmwf_aifs_anlik": 5.2,
-        "fark_c": 4.0,
+        "fark_c": 3.9,
         "guven": "orta",
         "celiski": false
        },
@@ -10392,7 +10388,7 @@
          "ihtimal_yuzde": 61,
          "uyari": true,
          "kaynak": "ens_kalibre",
-         "acik_sakin": true
+         "acik_sakin": false
         },
         "bitki": []
        }
@@ -10400,44 +10396,44 @@
      },
      "yagis_7g_mm": 0.0,
      "anlik": {
-      "zaman": "2026-12-16T14:00",
-      "sicaklik_c": 16.6,
-      "nem_yuzde": 47.5,
-      "ruzgar_ms": 3.1,
-      "bulut_yuzde": 75.0
+      "zaman": "2026-12-16T18:00",
+      "sicaklik_c": 12.0,
+      "nem_yuzde": 46.2,
+      "ruzgar_ms": 5.2,
+      "bulut_yuzde": 68.0
      },
      "gunler": [
       {
        "gun": "2026-12-16",
-       "en_yuksek_c": 16.7,
-       "en_dusuk_c": 10.1,
-       "nem_ort_yuzde": 45,
-       "nem_en_dusuk_yuzde": 42,
-       "adim": 10
+       "en_yuksek_c": 12.0,
+       "en_dusuk_c": 10.4,
+       "nem_ort_yuzde": 47,
+       "nem_en_dusuk_yuzde": 44,
+       "adim": 6
       },
       {
        "gun": "2026-12-17",
-       "en_yuksek_c": 12.4,
-       "en_dusuk_c": 4.1,
-       "nem_ort_yuzde": 43,
-       "nem_en_dusuk_yuzde": 29,
+       "en_yuksek_c": 12.5,
+       "en_dusuk_c": 4.5,
+       "nem_ort_yuzde": 42,
+       "nem_en_dusuk_yuzde": 28,
        "adim": 24
       },
       {
        "gun": "2026-12-18",
        "en_yuksek_c": 12.7,
-       "en_dusuk_c": -0.5,
-       "nem_ort_yuzde": 65,
-       "nem_en_dusuk_yuzde": 40,
+       "en_dusuk_c": -0.4,
+       "nem_ort_yuzde": 66,
+       "nem_en_dusuk_yuzde": 36,
        "adim": 24
       },
       {
        "gun": "2026-12-19",
        "en_yuksek_c": 13.7,
-       "en_dusuk_c": 0.3,
-       "nem_ort_yuzde": 70,
+       "en_dusuk_c": 0.1,
+       "nem_ort_yuzde": 71,
        "nem_en_dusuk_yuzde": 47,
-       "adim": 7
+       "adim": 12
       },
       {
        "gun": "2026-12-20",
@@ -10484,12 +10480,12 @@
       "geceler": [
        {
         "gece": "2026-12-16",
-        "en_dusuk_c": 7.4,
+        "en_dusuk_c": 7.6,
         "saat": "08:00",
-        "bulut_yuzde": 32.0,
-        "ruzgar_ms": 9.7,
-        "nem_yuzde": 33.2,
-        "ciy_noktasi_c": -7.8,
+        "bulut_yuzde": 52.3,
+        "ruzgar_ms": 9.2,
+        "nem_yuzde": 36.2,
+        "ciy_noktasi_c": -6.5,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
         "seviye": "dusuk",
@@ -10513,7 +10509,7 @@
         "uyum": {
          "kaynaklar_c": {
           "ecmwf_ens": 7.6,
-          "met_norway": 7.4,
+          "met_norway": 7.6,
           "noaa_gefs": 5.6
          },
          "ecmwf_aifs_anlik": 6.8,
@@ -10540,11 +10536,11 @@
        {
         "gece": "2026-12-17",
         "en_dusuk_c": 5.1,
-        "saat": "07:00",
-        "bulut_yuzde": 6.2,
-        "ruzgar_ms": 6.4,
-        "nem_yuzde": 44.7,
-        "ciy_noktasi_c": -6.0,
+        "saat": "05:00",
+        "bulut_yuzde": 14.8,
+        "ruzgar_ms": 6.9,
+        "nem_yuzde": 41.3,
+        "ciy_noktasi_c": -7.0,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
         "seviye": "dusuk",
@@ -10594,17 +10590,17 @@
        },
        {
         "gece": "2026-12-18",
-        "en_dusuk_c": 3.1,
-        "saat": "02:00",
-        "bulut_yuzde": 22.7,
-        "ruzgar_ms": 2.5,
-        "nem_yuzde": 48.4,
+        "en_dusuk_c": 2.8,
+        "saat": "01:00",
+        "bulut_yuzde": 0.8,
+        "ruzgar_ms": 2.4,
+        "nem_yuzde": 49.4,
         "ciy_noktasi_c": -6.8,
         "acik_sakin": false,
-        "cozunurluk_saat": 6.0,
+        "cozunurluk_saat": 1.0,
         "seviye": "dusuk",
         "urun_saat": {
-         "narenciye_meyve": null
+         "narenciye_meyve": 0
         },
         "seviye_met": "dusuk",
         "ens": {
@@ -10623,11 +10619,11 @@
         "uyum": {
          "kaynaklar_c": {
           "ecmwf_ens": 6.7,
-          "met_norway": 3.1,
+          "met_norway": 2.8,
           "noaa_gefs": 5.9
          },
          "ecmwf_aifs_anlik": 6.4,
-         "fark_c": 3.6,
+         "fark_c": 3.9,
          "guven": "orta",
          "celiski": false
         },
@@ -10761,11 +10757,11 @@
       "en_kotu": {
        "gece": "2026-12-17",
        "en_dusuk_c": 5.1,
-       "saat": "07:00",
-       "bulut_yuzde": 6.2,
-       "ruzgar_ms": 6.4,
-       "nem_yuzde": 44.7,
-       "ciy_noktasi_c": -6.0,
+       "saat": "05:00",
+       "bulut_yuzde": 14.8,
+       "ruzgar_ms": 6.9,
+       "nem_yuzde": 41.3,
+       "ciy_noktasi_c": -7.0,
        "acik_sakin": false,
        "cozunurluk_saat": 1.0,
        "seviye": "dusuk",
@@ -10814,46 +10810,46 @@
        }
       }
      },
-     "yagis_7g_mm": 0.0,
+     "yagis_7g_mm": 0.3,
      "anlik": {
-      "zaman": "2026-12-16T14:00",
-      "sicaklik_c": 14.8,
-      "nem_yuzde": 54.7,
-      "ruzgar_ms": 4.8,
-      "bulut_yuzde": 63.3
+      "zaman": "2026-12-16T18:00",
+      "sicaklik_c": 11.5,
+      "nem_yuzde": 43.9,
+      "ruzgar_ms": 9.4,
+      "bulut_yuzde": 47.7
      },
      "gunler": [
       {
        "gun": "2026-12-16",
-       "en_yuksek_c": 14.8,
-       "en_dusuk_c": 10.4,
-       "nem_ort_yuzde": 46,
-       "nem_en_dusuk_yuzde": 41,
-       "adim": 10
+       "en_yuksek_c": 11.5,
+       "en_dusuk_c": 10.3,
+       "nem_ort_yuzde": 44,
+       "nem_en_dusuk_yuzde": 43,
+       "adim": 6
       },
       {
        "gun": "2026-12-17",
        "en_yuksek_c": 12.0,
-       "en_dusuk_c": 5.7,
-       "nem_ort_yuzde": 40,
-       "nem_en_dusuk_yuzde": 31,
+       "en_dusuk_c": 5.8,
+       "nem_ort_yuzde": 41,
+       "nem_en_dusuk_yuzde": 34,
        "adim": 24
       },
       {
        "gun": "2026-12-18",
-       "en_yuksek_c": 11.4,
-       "en_dusuk_c": 4.7,
-       "nem_ort_yuzde": 54,
+       "en_yuksek_c": 11.3,
+       "en_dusuk_c": 3.9,
+       "nem_ort_yuzde": 52,
        "nem_en_dusuk_yuzde": 40,
        "adim": 24
       },
       {
        "gun": "2026-12-19",
        "en_yuksek_c": 12.8,
-       "en_dusuk_c": 3.1,
-       "nem_ort_yuzde": 54,
-       "nem_en_dusuk_yuzde": 44,
-       "adim": 7
+       "en_dusuk_c": 2.8,
+       "nem_ort_yuzde": 47,
+       "nem_en_dusuk_yuzde": 38,
+       "adim": 12
       },
       {
        "gun": "2026-12-20",
@@ -10900,12 +10896,12 @@
       "geceler": [
        {
         "gece": "2026-12-16",
-        "en_dusuk_c": 5.6,
+        "en_dusuk_c": 6.1,
         "saat": "08:00",
-        "bulut_yuzde": 27.3,
-        "ruzgar_ms": 10.4,
-        "nem_yuzde": 43.3,
-        "ciy_noktasi_c": -5.9,
+        "bulut_yuzde": 35.9,
+        "ruzgar_ms": 9.9,
+        "nem_yuzde": 42.8,
+        "ciy_noktasi_c": -5.6,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
         "seviye": "dusuk",
@@ -10929,11 +10925,11 @@
         "uyum": {
          "kaynaklar_c": {
           "ecmwf_ens": 4.7,
-          "met_norway": 5.6,
+          "met_norway": 6.1,
           "noaa_gefs": 4.3
          },
          "ecmwf_aifs_anlik": 6.2,
-         "fark_c": 1.3,
+         "fark_c": 1.8,
          "guven": "yuksek",
          "celiski": false
         },
@@ -10956,11 +10952,11 @@
        {
         "gece": "2026-12-17",
         "en_dusuk_c": 3.0,
-        "saat": "06:00",
-        "bulut_yuzde": 3.9,
+        "saat": "08:00",
+        "bulut_yuzde": 5.5,
         "ruzgar_ms": 5.3,
-        "nem_yuzde": 53.2,
-        "ciy_noktasi_c": -5.6,
+        "nem_yuzde": 53.6,
+        "ciy_noktasi_c": -5.5,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
         "seviye": "dusuk",
@@ -11010,17 +11006,17 @@
        },
        {
         "gece": "2026-12-18",
-        "en_dusuk_c": 1.3,
-        "saat": "21:00",
-        "bulut_yuzde": 0.0,
-        "ruzgar_ms": 2.8,
-        "nem_yuzde": 63.2,
-        "ciy_noktasi_c": -4.9,
+        "en_dusuk_c": 1.5,
+        "saat": "04:00",
+        "bulut_yuzde": 0.8,
+        "ruzgar_ms": 3.9,
+        "nem_yuzde": 53.0,
+        "ciy_noktasi_c": -7.1,
         "acik_sakin": false,
-        "cozunurluk_saat": 6.0,
+        "cozunurluk_saat": 1.0,
         "seviye": "dusuk",
         "urun_saat": {
-         "narenciye_meyve": null
+         "narenciye_meyve": 0
         },
         "seviye_met": "orta",
         "ens": {
@@ -11039,11 +11035,11 @@
         "uyum": {
          "kaynaklar_c": {
           "ecmwf_ens": 4.1,
-          "met_norway": 1.3,
+          "met_norway": 1.5,
           "noaa_gefs": 5.0
          },
          "ecmwf_aifs_anlik": 4.7,
-         "fark_c": 3.7,
+         "fark_c": 3.5,
          "guven": "orta",
          "celiski": false
         },
@@ -11177,11 +11173,11 @@
       "en_kotu": {
        "gece": "2026-12-17",
        "en_dusuk_c": 3.0,
-       "saat": "06:00",
-       "bulut_yuzde": 3.9,
+       "saat": "08:00",
+       "bulut_yuzde": 5.5,
        "ruzgar_ms": 5.3,
-       "nem_yuzde": 53.2,
-       "ciy_noktasi_c": -5.6,
+       "nem_yuzde": 53.6,
+       "ciy_noktasi_c": -5.5,
        "acik_sakin": false,
        "cozunurluk_saat": 1.0,
        "seviye": "dusuk",
@@ -11232,44 +11228,44 @@
      },
      "yagis_7g_mm": 0.0,
      "anlik": {
-      "zaman": "2026-12-16T14:00",
-      "sicaklik_c": 13.7,
-      "nem_yuzde": 42.8,
-      "ruzgar_ms": 6.5,
-      "bulut_yuzde": 32.8
+      "zaman": "2026-12-16T18:00",
+      "sicaklik_c": 9.7,
+      "nem_yuzde": 50.5,
+      "ruzgar_ms": 8.6,
+      "bulut_yuzde": 37.5
      },
      "gunler": [
       {
        "gun": "2026-12-16",
-       "en_yuksek_c": 13.7,
-       "en_dusuk_c": 8.8,
-       "nem_ort_yuzde": 50,
-       "nem_en_dusuk_yuzde": 43,
-       "adim": 10
+       "en_yuksek_c": 9.7,
+       "en_dusuk_c": 8.7,
+       "nem_ort_yuzde": 53,
+       "nem_en_dusuk_yuzde": 50,
+       "adim": 6
       },
       {
        "gun": "2026-12-17",
-       "en_yuksek_c": 10.1,
-       "en_dusuk_c": 4.6,
+       "en_yuksek_c": 10.0,
+       "en_dusuk_c": 4.8,
        "nem_ort_yuzde": 45,
-       "nem_en_dusuk_yuzde": 36,
+       "nem_en_dusuk_yuzde": 37,
        "adim": 24
       },
       {
        "gun": "2026-12-18",
        "en_yuksek_c": 12.4,
-       "en_dusuk_c": 1.3,
-       "nem_ort_yuzde": 53,
-       "nem_en_dusuk_yuzde": 38,
+       "en_dusuk_c": 2.8,
+       "nem_ort_yuzde": 50,
+       "nem_en_dusuk_yuzde": 39,
        "adim": 24
       },
       {
        "gun": "2026-12-19",
        "en_yuksek_c": 13.4,
-       "en_dusuk_c": 2.1,
-       "nem_ort_yuzde": 61,
-       "nem_en_dusuk_yuzde": 44,
-       "adim": 7
+       "en_dusuk_c": 1.5,
+       "nem_ort_yuzde": 53,
+       "nem_en_dusuk_yuzde": 45,
+       "adim": 12
       },
       {
        "gun": "2026-12-20",
@@ -11316,12 +11312,12 @@
       "geceler": [
        {
         "gece": "2026-12-16",
-        "en_dusuk_c": 4.2,
+        "en_dusuk_c": 4.4,
         "saat": "08:00",
-        "bulut_yuzde": 21.9,
-        "ruzgar_ms": 5.1,
-        "nem_yuzde": 46.5,
-        "ciy_noktasi_c": -6.3,
+        "bulut_yuzde": 25.8,
+        "ruzgar_ms": 5.6,
+        "nem_yuzde": 47.0,
+        "ciy_noktasi_c": -5.9,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
         "seviye": "yuksek",
@@ -11345,11 +11341,11 @@
         "uyum": {
          "kaynaklar_c": {
           "ecmwf_ens": -1.4,
-          "met_norway": 4.2,
+          "met_norway": 4.4,
           "noaa_gefs": -2.9
          },
          "ecmwf_aifs_anlik": 0.6,
-         "fark_c": 7.1,
+         "fark_c": 7.3,
          "guven": "dusuk",
          "celiski": true
         },
@@ -11371,12 +11367,12 @@
        },
        {
         "gece": "2026-12-17",
-        "en_dusuk_c": 0.2,
+        "en_dusuk_c": 0.5,
         "saat": "08:00",
-        "bulut_yuzde": 3.9,
+        "bulut_yuzde": 4.7,
         "ruzgar_ms": 3.1,
-        "nem_yuzde": 59.8,
-        "ciy_noktasi_c": -6.7,
+        "nem_yuzde": 59.2,
+        "ciy_noktasi_c": -6.5,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
         "seviye": "yuksek",
@@ -11400,11 +11396,11 @@
         "uyum": {
          "kaynaklar_c": {
           "ecmwf_ens": -2.3,
-          "met_norway": 0.2,
+          "met_norway": 0.5,
           "noaa_gefs": -3.2
          },
          "ecmwf_aifs_anlik": -0.6,
-         "fark_c": 3.4,
+         "fark_c": 3.7,
          "guven": "orta",
          "celiski": false
         },
@@ -11426,17 +11422,17 @@
        },
        {
         "gece": "2026-12-18",
-        "en_dusuk_c": 0.7,
-        "saat": "02:00",
-        "bulut_yuzde": 8.6,
-        "ruzgar_ms": 1.0,
-        "nem_yuzde": 56.7,
-        "ciy_noktasi_c": -6.9,
+        "en_dusuk_c": 0.2,
+        "saat": "01:00",
+        "bulut_yuzde": 6.2,
+        "ruzgar_ms": 1.2,
+        "nem_yuzde": 59.5,
+        "ciy_noktasi_c": -6.8,
         "acik_sakin": true,
-        "cozunurluk_saat": 6.0,
+        "cozunurluk_saat": 1.0,
         "seviye": "yuksek",
         "urun_saat": {
-         "narenciye_meyve": null
+         "narenciye_meyve": 0
         },
         "seviye_met": "orta",
         "ens": {
@@ -11455,12 +11451,12 @@
         "uyum": {
          "kaynaklar_c": {
           "ecmwf_ens": -1.2,
-          "met_norway": 0.7,
+          "met_norway": 0.2,
           "noaa_gefs": -1.5
          },
          "ecmwf_aifs_anlik": -1.1,
-         "fark_c": 2.2,
-         "guven": "orta",
+         "fark_c": 1.7,
+         "guven": "yuksek",
          "celiski": false
         },
         "seviye_kaynagi": "ens_kalibre",
@@ -11592,12 +11588,12 @@
       ],
       "en_kotu": {
        "gece": "2026-12-17",
-       "en_dusuk_c": 0.2,
+       "en_dusuk_c": 0.5,
        "saat": "08:00",
-       "bulut_yuzde": 3.9,
+       "bulut_yuzde": 4.7,
        "ruzgar_ms": 3.1,
-       "nem_yuzde": 59.8,
-       "ciy_noktasi_c": -6.7,
+       "nem_yuzde": 59.2,
+       "ciy_noktasi_c": -6.5,
        "acik_sakin": false,
        "cozunurluk_saat": 1.0,
        "seviye": "yuksek",
@@ -11621,11 +11617,11 @@
        "uyum": {
         "kaynaklar_c": {
          "ecmwf_ens": -2.3,
-         "met_norway": 0.2,
+         "met_norway": 0.5,
          "noaa_gefs": -3.2
         },
         "ecmwf_aifs_anlik": -0.6,
-        "fark_c": 3.4,
+        "fark_c": 3.7,
         "guven": "orta",
         "celiski": false
        },
@@ -11648,44 +11644,44 @@
      },
      "yagis_7g_mm": 0.0,
      "anlik": {
-      "zaman": "2026-12-16T14:00",
-      "sicaklik_c": 10.4,
-      "nem_yuzde": 43.9,
-      "ruzgar_ms": 6.4,
-      "bulut_yuzde": 72.7
+      "zaman": "2026-12-16T18:00",
+      "sicaklik_c": 7.8,
+      "nem_yuzde": 51.3,
+      "ruzgar_ms": 5.5,
+      "bulut_yuzde": 67.2
      },
      "gunler": [
       {
        "gun": "2026-12-16",
-       "en_yuksek_c": 10.4,
+       "en_yuksek_c": 7.8,
        "en_dusuk_c": 7.6,
-       "nem_ort_yuzde": 49,
-       "nem_en_dusuk_yuzde": 44,
-       "adim": 10
+       "nem_ort_yuzde": 51,
+       "nem_en_dusuk_yuzde": 51,
+       "adim": 6
       },
       {
        "gun": "2026-12-17",
-       "en_yuksek_c": 8.1,
-       "en_dusuk_c": 3.1,
-       "nem_ort_yuzde": 42,
-       "nem_en_dusuk_yuzde": 33,
+       "en_yuksek_c": 8.0,
+       "en_dusuk_c": 3.3,
+       "nem_ort_yuzde": 43,
+       "nem_en_dusuk_yuzde": 34,
        "adim": 24
       },
       {
        "gun": "2026-12-18",
-       "en_yuksek_c": 13.0,
-       "en_dusuk_c": 0.2,
-       "nem_ort_yuzde": 47,
-       "nem_en_dusuk_yuzde": 25,
+       "en_yuksek_c": 12.3,
+       "en_dusuk_c": 0.5,
+       "nem_ort_yuzde": 49,
+       "nem_en_dusuk_yuzde": 26,
        "adim": 24
       },
       {
        "gun": "2026-12-19",
        "en_yuksek_c": 10.5,
-       "en_dusuk_c": 0.7,
-       "nem_ort_yuzde": 51,
+       "en_dusuk_c": 0.2,
+       "nem_ort_yuzde": 52,
        "nem_en_dusuk_yuzde": 30,
-       "adim": 7
+       "adim": 12
       },
       {
        "gun": "2026-12-20",
@@ -11732,12 +11728,12 @@
       "geceler": [
        {
         "gece": "2026-12-16",
-        "en_dusuk_c": -1.3,
+        "en_dusuk_c": -1.2,
         "saat": "08:00",
-        "bulut_yuzde": 6.2,
-        "ruzgar_ms": 13.0,
-        "nem_yuzde": 56.5,
-        "ciy_noktasi_c": -8.8,
+        "bulut_yuzde": 10.9,
+        "ruzgar_ms": 12.8,
+        "nem_yuzde": 57.7,
+        "ciy_noktasi_c": -8.5,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
         "seviye": "yuksek",
@@ -11761,11 +11757,11 @@
         "uyum": {
          "kaynaklar_c": {
           "ecmwf_ens": 1.1,
-          "met_norway": -1.3,
+          "met_norway": -1.2,
           "noaa_gefs": 0.6
          },
          "ecmwf_aifs_anlik": 3.6,
-         "fark_c": 2.4,
+         "fark_c": 2.3,
          "guven": "orta",
          "celiski": false
         },
@@ -11787,12 +11783,12 @@
        },
        {
         "gece": "2026-12-17",
-        "en_dusuk_c": -0.4,
-        "saat": "23:00",
+        "en_dusuk_c": -0.6,
+        "saat": "00:00",
         "bulut_yuzde": 0.8,
-        "ruzgar_ms": 9.1,
-        "nem_yuzde": 52.6,
-        "ciy_noktasi_c": -8.9,
+        "ruzgar_ms": 9.2,
+        "nem_yuzde": 54.8,
+        "ciy_noktasi_c": -8.6,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
         "seviye": "yuksek",
@@ -11816,11 +11812,11 @@
         "uyum": {
          "kaynaklar_c": {
           "ecmwf_ens": 1.2,
-          "met_norway": -0.4,
+          "met_norway": -0.6,
           "noaa_gefs": 0.3
          },
          "ecmwf_aifs_anlik": 3.2,
-         "fark_c": 1.6,
+         "fark_c": 1.8,
          "guven": "yuksek",
          "celiski": false
         },
@@ -11842,17 +11838,17 @@
        },
        {
         "gece": "2026-12-18",
-        "en_dusuk_c": -0.3,
+        "en_dusuk_c": -1.5,
         "saat": "03:00",
         "bulut_yuzde": 0.0,
-        "ruzgar_ms": 3.0,
-        "nem_yuzde": 47.6,
-        "ciy_noktasi_c": -10.1,
-        "acik_sakin": false,
-        "cozunurluk_saat": 6.0,
+        "ruzgar_ms": 1.8,
+        "nem_yuzde": 49.9,
+        "ciy_noktasi_c": -10.6,
+        "acik_sakin": true,
+        "cozunurluk_saat": 1.0,
         "seviye": "yuksek",
         "urun_saat": {
-         "narenciye_meyve": null
+         "narenciye_meyve": 0
         },
         "seviye_met": "yuksek",
         "ens": {
@@ -11871,12 +11867,12 @@
         "uyum": {
          "kaynaklar_c": {
           "ecmwf_ens": 0.4,
-          "met_norway": -0.3,
+          "met_norway": -1.5,
           "noaa_gefs": 1.6
          },
          "ecmwf_aifs_anlik": 2.8,
-         "fark_c": 1.9,
-         "guven": "yuksek",
+         "fark_c": 3.1,
+         "guven": "orta",
          "celiski": false
         },
         "seviye_kaynagi": "ens_kalibre",
@@ -11890,7 +11886,7 @@
           "ihtimal_yuzde": 73,
           "uyari": true,
           "kaynak": "ens_kalibre",
-          "acik_sakin": false
+          "acik_sakin": true
          },
          "bitki": []
         }
@@ -12008,17 +12004,17 @@
       ],
       "en_kotu": {
        "gece": "2026-12-18",
-       "en_dusuk_c": -0.3,
+       "en_dusuk_c": -1.5,
        "saat": "03:00",
        "bulut_yuzde": 0.0,
-       "ruzgar_ms": 3.0,
-       "nem_yuzde": 47.6,
-       "ciy_noktasi_c": -10.1,
-       "acik_sakin": false,
-       "cozunurluk_saat": 6.0,
+       "ruzgar_ms": 1.8,
+       "nem_yuzde": 49.9,
+       "ciy_noktasi_c": -10.6,
+       "acik_sakin": true,
+       "cozunurluk_saat": 1.0,
        "seviye": "yuksek",
        "urun_saat": {
-        "narenciye_meyve": null
+        "narenciye_meyve": 0
        },
        "seviye_met": "yuksek",
        "ens": {
@@ -12037,12 +12033,12 @@
        "uyum": {
         "kaynaklar_c": {
          "ecmwf_ens": 0.4,
-         "met_norway": -0.3,
+         "met_norway": -1.5,
          "noaa_gefs": 1.6
         },
         "ecmwf_aifs_anlik": 2.8,
-        "fark_c": 1.9,
-        "guven": "yuksek",
+        "fark_c": 3.1,
+        "guven": "orta",
         "celiski": false
        },
        "seviye_kaynagi": "ens_kalibre",
@@ -12056,7 +12052,7 @@
          "ihtimal_yuzde": 73,
          "uyari": true,
          "kaynak": "ens_kalibre",
-         "acik_sakin": false
+         "acik_sakin": true
         },
         "bitki": []
        }
@@ -12064,44 +12060,44 @@
      },
      "yagis_7g_mm": 0.0,
      "anlik": {
-      "zaman": "2026-12-16T14:00",
-      "sicaklik_c": 5.6,
-      "nem_yuzde": 53.4,
-      "ruzgar_ms": 9.9,
-      "bulut_yuzde": 87.5
+      "zaman": "2026-12-16T18:00",
+      "sicaklik_c": 3.2,
+      "nem_yuzde": 61.1,
+      "ruzgar_ms": 10.8,
+      "bulut_yuzde": 69.5
      },
      "gunler": [
       {
        "gun": "2026-12-16",
-       "en_yuksek_c": 5.6,
+       "en_yuksek_c": 3.2,
        "en_dusuk_c": 2.1,
-       "nem_ort_yuzde": 59,
-       "nem_en_dusuk_yuzde": 53,
-       "adim": 10
+       "nem_ort_yuzde": 63,
+       "nem_en_dusuk_yuzde": 61,
+       "adim": 6
       },
       {
        "gun": "2026-12-17",
        "en_yuksek_c": 3.3,
-       "en_dusuk_c": -1.3,
-       "nem_ort_yuzde": 50,
-       "nem_en_dusuk_yuzde": 37,
+       "en_dusuk_c": -1.2,
+       "nem_ort_yuzde": 51,
+       "nem_en_dusuk_yuzde": 38,
        "adim": 24
       },
       {
        "gun": "2026-12-18",
-       "en_yuksek_c": 9.2,
-       "en_dusuk_c": -0.4,
-       "nem_ort_yuzde": 40,
-       "nem_en_dusuk_yuzde": 29,
+       "en_yuksek_c": 8.5,
+       "en_dusuk_c": -0.6,
+       "nem_ort_yuzde": 41,
+       "nem_en_dusuk_yuzde": 31,
        "adim": 24
       },
       {
        "gun": "2026-12-19",
        "en_yuksek_c": 8.0,
-       "en_dusuk_c": -0.3,
-       "nem_ort_yuzde": 53,
-       "nem_en_dusuk_yuzde": 43,
-       "adim": 7
+       "en_dusuk_c": -1.5,
+       "nem_ort_yuzde": 50,
+       "nem_en_dusuk_yuzde": 40,
+       "adim": 12
       },
       {
        "gun": "2026-12-20",
@@ -12148,10 +12144,10 @@
       "geceler": [
        {
         "gece": "2026-12-16",
-        "en_dusuk_c": 7.9,
-        "saat": "07:00",
-        "bulut_yuzde": 20.3,
-        "ruzgar_ms": 5.9,
+        "en_dusuk_c": 7.8,
+        "saat": "08:00",
+        "bulut_yuzde": 30.5,
+        "ruzgar_ms": 7.7,
         "nem_yuzde": 32.6,
         "ciy_noktasi_c": -7.6,
         "acik_sakin": false,
@@ -12177,11 +12173,11 @@
         "uyum": {
          "kaynaklar_c": {
           "ecmwf_ens": 7.5,
-          "met_norway": 7.9,
+          "met_norway": 7.8,
           "noaa_gefs": 6.4
          },
          "ecmwf_aifs_anlik": 7.4,
-         "fark_c": 1.5,
+         "fark_c": 1.4,
          "guven": "yuksek",
          "celiski": false
         },
@@ -12203,12 +12199,12 @@
        },
        {
         "gece": "2026-12-17",
-        "en_dusuk_c": 4.6,
-        "saat": "02:00",
-        "bulut_yuzde": 2.3,
-        "ruzgar_ms": 3.2,
-        "nem_yuzde": 47.7,
-        "ciy_noktasi_c": -5.6,
+        "en_dusuk_c": 5.2,
+        "saat": "01:00",
+        "bulut_yuzde": 8.6,
+        "ruzgar_ms": 4.2,
+        "nem_yuzde": 44.1,
+        "ciy_noktasi_c": -6.0,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
         "seviye": "dusuk",
@@ -12232,11 +12228,11 @@
         "uyum": {
          "kaynaklar_c": {
           "ecmwf_ens": 7.7,
-          "met_norway": 4.6,
+          "met_norway": 5.2,
           "noaa_gefs": 7.1
          },
          "ecmwf_aifs_anlik": 6.9,
-         "fark_c": 3.1,
+         "fark_c": 2.5,
          "guven": "orta",
          "celiski": false
         },
@@ -12258,17 +12254,17 @@
        },
        {
         "gece": "2026-12-18",
-        "en_dusuk_c": 6.8,
-        "saat": "00:00",
-        "bulut_yuzde": 7.0,
-        "ruzgar_ms": 4.4,
-        "nem_yuzde": 70.9,
-        "ciy_noktasi_c": 1.9,
+        "en_dusuk_c": 6.4,
+        "saat": "08:00",
+        "bulut_yuzde": 78.1,
+        "ruzgar_ms": 3.2,
+        "nem_yuzde": 55.0,
+        "ciy_noktasi_c": -2.0,
         "acik_sakin": false,
-        "cozunurluk_saat": 6.0,
+        "cozunurluk_saat": 1.0,
         "seviye": "dusuk",
         "urun_saat": {
-         "narenciye_meyve": null
+         "narenciye_meyve": 0
         },
         "seviye_met": "dusuk",
         "ens": {
@@ -12287,11 +12283,11 @@
         "uyum": {
          "kaynaklar_c": {
           "ecmwf_ens": 8.4,
-          "met_norway": 6.8,
+          "met_norway": 6.4,
           "noaa_gefs": 8.1
          },
          "ecmwf_aifs_anlik": 7.6,
-         "fark_c": 1.6,
+         "fark_c": 2.0,
          "guven": "yuksek",
          "celiski": false
         },
@@ -12424,12 +12420,12 @@
       ],
       "en_kotu": {
        "gece": "2026-12-17",
-       "en_dusuk_c": 4.6,
-       "saat": "02:00",
-       "bulut_yuzde": 2.3,
-       "ruzgar_ms": 3.2,
-       "nem_yuzde": 47.7,
-       "ciy_noktasi_c": -5.6,
+       "en_dusuk_c": 5.2,
+       "saat": "01:00",
+       "bulut_yuzde": 8.6,
+       "ruzgar_ms": 4.2,
+       "nem_yuzde": 44.1,
+       "ciy_noktasi_c": -6.0,
        "acik_sakin": false,
        "cozunurluk_saat": 1.0,
        "seviye": "dusuk",
@@ -12453,11 +12449,11 @@
        "uyum": {
         "kaynaklar_c": {
          "ecmwf_ens": 7.7,
-         "met_norway": 4.6,
+         "met_norway": 5.2,
          "noaa_gefs": 7.1
         },
         "ecmwf_aifs_anlik": 6.9,
-        "fark_c": 3.1,
+        "fark_c": 2.5,
         "guven": "orta",
         "celiski": false
        },
@@ -12480,44 +12476,44 @@
      },
      "yagis_7g_mm": 0.0,
      "anlik": {
-      "zaman": "2026-12-16T14:00",
-      "sicaklik_c": 16.5,
-      "nem_yuzde": 41.4,
-      "ruzgar_ms": 3.4,
-      "bulut_yuzde": 45.3
+      "zaman": "2026-12-16T18:00",
+      "sicaklik_c": 11.4,
+      "nem_yuzde": 52.9,
+      "ruzgar_ms": 4.2,
+      "bulut_yuzde": 24.2
      },
      "gunler": [
       {
        "gun": "2026-12-16",
-       "en_yuksek_c": 16.5,
-       "en_dusuk_c": 10.2,
-       "nem_ort_yuzde": 45,
-       "nem_en_dusuk_yuzde": 36,
-       "adim": 10
+       "en_yuksek_c": 11.4,
+       "en_dusuk_c": 9.8,
+       "nem_ort_yuzde": 44,
+       "nem_en_dusuk_yuzde": 40,
+       "adim": 6
       },
       {
        "gun": "2026-12-17",
-       "en_yuksek_c": 15.6,
-       "en_dusuk_c": 6.0,
-       "nem_ort_yuzde": 43,
-       "nem_en_dusuk_yuzde": 26,
+       "en_yuksek_c": 15.3,
+       "en_dusuk_c": 6.2,
+       "nem_ort_yuzde": 41,
+       "nem_en_dusuk_yuzde": 28,
        "adim": 24
       },
       {
        "gun": "2026-12-18",
-       "en_yuksek_c": 14.6,
-       "en_dusuk_c": 4.6,
-       "nem_ort_yuzde": 62,
-       "nem_en_dusuk_yuzde": 42,
+       "en_yuksek_c": 14.5,
+       "en_dusuk_c": 5.2,
+       "nem_ort_yuzde": 61,
+       "nem_en_dusuk_yuzde": 43,
        "adim": 24
       },
       {
        "gun": "2026-12-19",
        "en_yuksek_c": 14.8,
-       "en_dusuk_c": 6.8,
-       "nem_ort_yuzde": 67,
-       "nem_en_dusuk_yuzde": 57,
-       "adim": 7
+       "en_dusuk_c": 6.4,
+       "nem_ort_yuzde": 63,
+       "nem_en_dusuk_yuzde": 52,
+       "adim": 12
       },
       {
        "gun": "2026-12-20",
@@ -12571,12 +12567,12 @@
       "geceler": [
        {
         "gece": "2026-12-16",
-        "en_dusuk_c": 4.5,
+        "en_dusuk_c": 5.0,
         "saat": "08:00",
         "bulut_yuzde": 0.8,
-        "ruzgar_ms": 1.9,
-        "nem_yuzde": 78.5,
-        "ciy_noktasi_c": 1.1,
+        "ruzgar_ms": 1.8,
+        "nem_yuzde": 81.4,
+        "ciy_noktasi_c": 2.1,
         "acik_sakin": true,
         "cozunurluk_saat": 1.0,
         "seviye": "orta",
@@ -12600,7 +12596,7 @@
         "uyum": {
          "kaynaklar_c": {
           "ecmwf_ens": 3.5,
-          "met_norway": 4.5,
+          "met_norway": 5.0,
           "noaa_gefs": 5.8
          },
          "ecmwf_aifs_anlik": 7.5,
@@ -12626,12 +12622,12 @@
        },
        {
         "gece": "2026-12-17",
-        "en_dusuk_c": 0.5,
+        "en_dusuk_c": 0.3,
         "saat": "05:00",
         "bulut_yuzde": 0.0,
-        "ruzgar_ms": 2.4,
-        "nem_yuzde": 64.6,
-        "ciy_noktasi_c": -5.4,
+        "ruzgar_ms": 2.3,
+        "nem_yuzde": 67.6,
+        "ciy_noktasi_c": -5.0,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
         "seviye": "yuksek",
@@ -12655,11 +12651,11 @@
         "uyum": {
          "kaynaklar_c": {
           "ecmwf_ens": 0.7,
-          "met_norway": 0.5,
+          "met_norway": 0.3,
           "noaa_gefs": 2.0
          },
          "ecmwf_aifs_anlik": 3.0,
-         "fark_c": 1.5,
+         "fark_c": 1.7,
          "guven": "yuksek",
          "celiski": false
         },
@@ -12681,17 +12677,17 @@
        },
        {
         "gece": "2026-12-18",
-        "en_dusuk_c": 2.8,
-        "saat": "03:00",
-        "bulut_yuzde": 0.0,
-        "ruzgar_ms": 1.3,
-        "nem_yuzde": 49.9,
-        "ciy_noktasi_c": -6.6,
+        "en_dusuk_c": 2.2,
+        "saat": "08:00",
+        "bulut_yuzde": 1.6,
+        "ruzgar_ms": 1.5,
+        "nem_yuzde": 47.6,
+        "ciy_noktasi_c": -7.8,
         "acik_sakin": true,
-        "cozunurluk_saat": 6.0,
+        "cozunurluk_saat": 1.0,
         "seviye": "orta",
         "urun_saat": {
-         "narenciye_meyve": null
+         "narenciye_meyve": 0
         },
         "seviye_met": "dusuk",
         "ens": {
@@ -12710,7 +12706,7 @@
         "uyum": {
          "kaynaklar_c": {
           "ecmwf_ens": 2.2,
-          "met_norway": 2.8,
+          "met_norway": 2.2,
           "noaa_gefs": 2.8
          },
          "ecmwf_aifs_anlik": 3.1,
@@ -12847,12 +12843,12 @@
       ],
       "en_kotu": {
        "gece": "2026-12-17",
-       "en_dusuk_c": 0.5,
+       "en_dusuk_c": 0.3,
        "saat": "05:00",
        "bulut_yuzde": 0.0,
-       "ruzgar_ms": 2.4,
-       "nem_yuzde": 64.6,
-       "ciy_noktasi_c": -5.4,
+       "ruzgar_ms": 2.3,
+       "nem_yuzde": 67.6,
+       "ciy_noktasi_c": -5.0,
        "acik_sakin": false,
        "cozunurluk_saat": 1.0,
        "seviye": "yuksek",
@@ -12876,11 +12872,11 @@
        "uyum": {
         "kaynaklar_c": {
          "ecmwf_ens": 0.7,
-         "met_norway": 0.5,
+         "met_norway": 0.3,
          "noaa_gefs": 2.0
         },
         "ecmwf_aifs_anlik": 3.0,
-        "fark_c": 1.5,
+        "fark_c": 1.7,
         "guven": "yuksek",
         "celiski": false
        },
@@ -12901,46 +12897,46 @@
        }
       }
      },
-     "yagis_7g_mm": 0.0,
+     "yagis_7g_mm": 0.9,
      "anlik": {
-      "zaman": "2026-12-16T14:00",
-      "sicaklik_c": 11.9,
-      "nem_yuzde": 72.8,
-      "ruzgar_ms": 3.3,
-      "bulut_yuzde": 60.2
+      "zaman": "2026-12-16T18:00",
+      "sicaklik_c": 10.1,
+      "nem_yuzde": 80.0,
+      "ruzgar_ms": 1.4,
+      "bulut_yuzde": 39.1
      },
      "gunler": [
       {
        "gun": "2026-12-16",
-       "en_yuksek_c": 12.3,
-       "en_dusuk_c": 5.8,
-       "nem_ort_yuzde": 80,
-       "nem_en_dusuk_yuzde": 70,
-       "adim": 10
+       "en_yuksek_c": 10.1,
+       "en_dusuk_c": 6.4,
+       "nem_ort_yuzde": 84,
+       "nem_en_dusuk_yuzde": 80,
+       "adim": 6
       },
       {
        "gun": "2026-12-17",
        "en_yuksek_c": 10.7,
        "en_dusuk_c": 1.9,
-       "nem_ort_yuzde": 68,
-       "nem_en_dusuk_yuzde": 37,
+       "nem_ort_yuzde": 69,
+       "nem_en_dusuk_yuzde": 38,
        "adim": 24
       },
       {
        "gun": "2026-12-18",
-       "en_yuksek_c": 11.7,
-       "en_dusuk_c": 0.5,
-       "nem_ort_yuzde": 54,
-       "nem_en_dusuk_yuzde": 37,
+       "en_yuksek_c": 11.0,
+       "en_dusuk_c": 0.3,
+       "nem_ort_yuzde": 55,
+       "nem_en_dusuk_yuzde": 41,
        "adim": 24
       },
       {
        "gun": "2026-12-19",
        "en_yuksek_c": 11.5,
-       "en_dusuk_c": 2.8,
-       "nem_ort_yuzde": 52,
-       "nem_en_dusuk_yuzde": 45,
-       "adim": 7
+       "en_dusuk_c": 2.2,
+       "nem_ort_yuzde": 47,
+       "nem_en_dusuk_yuzde": 43,
+       "adim": 12
       },
       {
        "gun": "2026-12-20",
@@ -12987,12 +12983,12 @@
       "geceler": [
        {
         "gece": "2026-12-16",
-        "en_dusuk_c": 4.9,
+        "en_dusuk_c": 5.1,
         "saat": "08:00",
-        "bulut_yuzde": 23.4,
-        "ruzgar_ms": 7.6,
-        "nem_yuzde": 83.5,
-        "ciy_noktasi_c": 2.3,
+        "bulut_yuzde": 24.2,
+        "ruzgar_ms": 7.4,
+        "nem_yuzde": 82.5,
+        "ciy_noktasi_c": 2.4,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
         "seviye": "dusuk",
@@ -13016,7 +13012,7 @@
         "uyum": {
          "kaynaklar_c": {
           "ecmwf_ens": 4.3,
-          "met_norway": 4.9,
+          "met_norway": 5.1,
           "noaa_gefs": 6.1
          },
          "ecmwf_aifs_anlik": 7.5,
@@ -13043,11 +13039,11 @@
        {
         "gece": "2026-12-17",
         "en_dusuk_c": 4.1,
-        "saat": "04:00",
+        "saat": "05:00",
         "bulut_yuzde": 0.0,
-        "ruzgar_ms": 2.7,
-        "nem_yuzde": 59.1,
-        "ciy_noktasi_c": -3.2,
+        "ruzgar_ms": 2.8,
+        "nem_yuzde": 60.1,
+        "ciy_noktasi_c": -3.0,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
         "seviye": "dusuk",
@@ -13097,17 +13093,17 @@
        },
        {
         "gece": "2026-12-18",
-        "en_dusuk_c": 5.3,
+        "en_dusuk_c": 5.9,
         "saat": "22:00",
         "bulut_yuzde": 0.0,
-        "ruzgar_ms": 1.5,
-        "nem_yuzde": 62.3,
-        "ciy_noktasi_c": -1.3,
+        "ruzgar_ms": 1.7,
+        "nem_yuzde": 62.6,
+        "ciy_noktasi_c": -0.7,
         "acik_sakin": true,
-        "cozunurluk_saat": 6.0,
+        "cozunurluk_saat": 1.0,
         "seviye": "dusuk",
         "urun_saat": {
-         "narenciye_meyve": null
+         "narenciye_meyve": 0
         },
         "seviye_met": "dusuk",
         "ens": {
@@ -13126,11 +13122,11 @@
         "uyum": {
          "kaynaklar_c": {
           "ecmwf_ens": 4.7,
-          "met_norway": 5.3,
+          "met_norway": 5.9,
           "noaa_gefs": 4.9
          },
          "ecmwf_aifs_anlik": 5.5,
-         "fark_c": 0.6,
+         "fark_c": 1.2,
          "guven": "yuksek",
          "celiski": false
         },
@@ -13264,11 +13260,11 @@
       "en_kotu": {
        "gece": "2026-12-17",
        "en_dusuk_c": 4.1,
-       "saat": "04:00",
+       "saat": "05:00",
        "bulut_yuzde": 0.0,
-       "ruzgar_ms": 2.7,
-       "nem_yuzde": 59.1,
-       "ciy_noktasi_c": -3.2,
+       "ruzgar_ms": 2.8,
+       "nem_yuzde": 60.1,
+       "ciy_noktasi_c": -3.0,
        "acik_sakin": false,
        "cozunurluk_saat": 1.0,
        "seviye": "dusuk",
@@ -13319,24 +13315,24 @@
      },
      "yagis_7g_mm": 0.1,
      "anlik": {
-      "zaman": "2026-12-16T14:00",
-      "sicaklik_c": 14.9,
-      "nem_yuzde": 60.8,
-      "ruzgar_ms": 2.6,
-      "bulut_yuzde": 25.0
+      "zaman": "2026-12-16T18:00",
+      "sicaklik_c": 11.1,
+      "nem_yuzde": 89.1,
+      "ruzgar_ms": 1.5,
+      "bulut_yuzde": 45.3
      },
      "gunler": [
       {
        "gun": "2026-12-16",
-       "en_yuksek_c": 14.9,
-       "en_dusuk_c": 9.3,
-       "nem_ort_yuzde": 82,
-       "nem_en_dusuk_yuzde": 61,
-       "adim": 10
+       "en_yuksek_c": 11.1,
+       "en_dusuk_c": 9.1,
+       "nem_ort_yuzde": 90,
+       "nem_en_dusuk_yuzde": 88,
+       "adim": 6
       },
       {
        "gun": "2026-12-17",
-       "en_yuksek_c": 9.8,
+       "en_yuksek_c": 10.0,
        "en_dusuk_c": 4.7,
        "nem_ort_yuzde": 69,
        "nem_en_dusuk_yuzde": 43,
@@ -13344,19 +13340,19 @@
       },
       {
        "gun": "2026-12-18",
-       "en_yuksek_c": 11.0,
+       "en_yuksek_c": 10.8,
        "en_dusuk_c": 4.1,
-       "nem_ort_yuzde": 55,
-       "nem_en_dusuk_yuzde": 38,
+       "nem_ort_yuzde": 59,
+       "nem_en_dusuk_yuzde": 46,
        "adim": 24
       },
       {
        "gun": "2026-12-19",
        "en_yuksek_c": 14.8,
-       "en_dusuk_c": 5.4,
-       "nem_ort_yuzde": 55,
-       "nem_en_dusuk_yuzde": 47,
-       "adim": 7
+       "en_dusuk_c": 6.0,
+       "nem_ort_yuzde": 51,
+       "nem_en_dusuk_yuzde": 45,
+       "adim": 12
       },
       {
        "gun": "2026-12-20",
@@ -13403,12 +13399,12 @@
       "geceler": [
        {
         "gece": "2026-12-16",
-        "en_dusuk_c": 4.2,
+        "en_dusuk_c": 4.5,
         "saat": "08:00",
-        "bulut_yuzde": 41.4,
-        "ruzgar_ms": 8.6,
-        "nem_yuzde": 56.9,
-        "ciy_noktasi_c": -3.6,
+        "bulut_yuzde": 44.5,
+        "ruzgar_ms": 8.4,
+        "nem_yuzde": 58.1,
+        "ciy_noktasi_c": -3.0,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
         "seviye": "orta",
@@ -13432,12 +13428,12 @@
         "uyum": {
          "kaynaklar_c": {
           "ecmwf_ens": 2.2,
-          "met_norway": 4.2,
+          "met_norway": 4.5,
           "noaa_gefs": 4.2
          },
          "ecmwf_aifs_anlik": 4.7,
-         "fark_c": 2.0,
-         "guven": "yuksek",
+         "fark_c": 2.3,
+         "guven": "orta",
          "celiski": false
         },
         "seviye_kaynagi": "ens_kalibre",
@@ -13458,12 +13454,12 @@
        },
        {
         "gece": "2026-12-17",
-        "en_dusuk_c": 3.1,
+        "en_dusuk_c": 3.2,
         "saat": "07:00",
         "bulut_yuzde": 0.0,
-        "ruzgar_ms": 2.9,
-        "nem_yuzde": 44.3,
-        "ciy_noktasi_c": -7.9,
+        "ruzgar_ms": 4.1,
+        "nem_yuzde": 43.5,
+        "ciy_noktasi_c": -8.0,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
         "seviye": "orta",
@@ -13487,11 +13483,11 @@
         "uyum": {
          "kaynaklar_c": {
           "ecmwf_ens": 1.4,
-          "met_norway": 3.1,
+          "met_norway": 3.2,
           "noaa_gefs": 2.6
          },
          "ecmwf_aifs_anlik": 2.0,
-         "fark_c": 1.7,
+         "fark_c": 1.8,
          "guven": "yuksek",
          "celiski": false
         },
@@ -13514,16 +13510,16 @@
        {
         "gece": "2026-12-18",
         "en_dusuk_c": 5.4,
-        "saat": "00:00",
+        "saat": "03:00",
         "bulut_yuzde": 0.0,
-        "ruzgar_ms": 3.5,
-        "nem_yuzde": 40.6,
-        "ciy_noktasi_c": -6.9,
+        "ruzgar_ms": 4.5,
+        "nem_yuzde": 42.0,
+        "ciy_noktasi_c": -6.5,
         "acik_sakin": false,
-        "cozunurluk_saat": 6.0,
+        "cozunurluk_saat": 1.0,
         "seviye": "dusuk",
         "urun_saat": {
-         "narenciye_meyve": null
+         "narenciye_meyve": 0
         },
         "seviye_met": "dusuk",
         "ens": {
@@ -13679,12 +13675,12 @@
       ],
       "en_kotu": {
        "gece": "2026-12-17",
-       "en_dusuk_c": 3.1,
+       "en_dusuk_c": 3.2,
        "saat": "07:00",
        "bulut_yuzde": 0.0,
-       "ruzgar_ms": 2.9,
-       "nem_yuzde": 44.3,
-       "ciy_noktasi_c": -7.9,
+       "ruzgar_ms": 4.1,
+       "nem_yuzde": 43.5,
+       "ciy_noktasi_c": -8.0,
        "acik_sakin": false,
        "cozunurluk_saat": 1.0,
        "seviye": "orta",
@@ -13708,11 +13704,11 @@
        "uyum": {
         "kaynaklar_c": {
          "ecmwf_ens": 1.4,
-         "met_norway": 3.1,
+         "met_norway": 3.2,
          "noaa_gefs": 2.6
         },
         "ecmwf_aifs_anlik": 2.0,
-        "fark_c": 1.7,
+        "fark_c": 1.8,
         "guven": "yuksek",
         "celiski": false
        },
@@ -13735,44 +13731,44 @@
      },
      "yagis_7g_mm": 0.0,
      "anlik": {
-      "zaman": "2026-12-16T14:00",
-      "sicaklik_c": 14.6,
-      "nem_yuzde": 59.2,
-      "ruzgar_ms": 2.6,
-      "bulut_yuzde": 40.6
+      "zaman": "2026-12-16T18:00",
+      "sicaklik_c": 12.6,
+      "nem_yuzde": 71.3,
+      "ruzgar_ms": 2.4,
+      "bulut_yuzde": 46.1
      },
      "gunler": [
       {
        "gun": "2026-12-16",
-       "en_yuksek_c": 14.6,
-       "en_dusuk_c": 9.2,
-       "nem_ort_yuzde": 66,
-       "nem_en_dusuk_yuzde": 59,
-       "adim": 10
+       "en_yuksek_c": 12.6,
+       "en_dusuk_c": 9.1,
+       "nem_ort_yuzde": 75,
+       "nem_en_dusuk_yuzde": 71,
+       "adim": 6
       },
       {
        "gun": "2026-12-17",
-       "en_yuksek_c": 10.8,
-       "en_dusuk_c": 4.2,
-       "nem_ort_yuzde": 49,
-       "nem_en_dusuk_yuzde": 33,
+       "en_yuksek_c": 10.9,
+       "en_dusuk_c": 3.9,
+       "nem_ort_yuzde": 50,
+       "nem_en_dusuk_yuzde": 34,
        "adim": 24
       },
       {
        "gun": "2026-12-18",
-       "en_yuksek_c": 11.6,
-       "en_dusuk_c": 3.1,
-       "nem_ort_yuzde": 46,
-       "nem_en_dusuk_yuzde": 39,
+       "en_yuksek_c": 11.4,
+       "en_dusuk_c": 3.2,
+       "nem_ort_yuzde": 45,
+       "nem_en_dusuk_yuzde": 36,
        "adim": 24
       },
       {
        "gun": "2026-12-19",
        "en_yuksek_c": 14.1,
        "en_dusuk_c": 5.4,
-       "nem_ort_yuzde": 39,
+       "nem_ort_yuzde": 40,
        "nem_en_dusuk_yuzde": 33,
-       "adim": 7
+       "adim": 12
       },
       {
        "gun": "2026-12-20",
@@ -13819,12 +13815,12 @@
       "geceler": [
        {
         "gece": "2026-12-16",
-        "en_dusuk_c": 7.1,
-        "saat": "08:00",
-        "bulut_yuzde": 17.2,
+        "en_dusuk_c": 7.3,
+        "saat": "07:00",
+        "bulut_yuzde": 71.1,
         "ruzgar_ms": 3.0,
-        "nem_yuzde": 82.7,
-        "ciy_noktasi_c": 4.4,
+        "nem_yuzde": 86.8,
+        "ciy_noktasi_c": 5.2,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
         "seviye": "dusuk",
@@ -13848,11 +13844,11 @@
         "uyum": {
          "kaynaklar_c": {
           "ecmwf_ens": 4.4,
-          "met_norway": 7.1,
+          "met_norway": 7.3,
           "noaa_gefs": 6.8
          },
          "ecmwf_aifs_anlik": 7.9,
-         "fark_c": 2.7,
+         "fark_c": 2.9,
          "guven": "orta",
          "celiski": false
         },
@@ -13874,12 +13870,12 @@
        },
        {
         "gece": "2026-12-17",
-        "en_dusuk_c": 3.5,
-        "saat": "03:00",
-        "bulut_yuzde": 0.0,
+        "en_dusuk_c": 3.3,
+        "saat": "05:00",
+        "bulut_yuzde": 7.8,
         "ruzgar_ms": 3.9,
-        "nem_yuzde": 66.7,
-        "ciy_noktasi_c": -2.1,
+        "nem_yuzde": 66.6,
+        "ciy_noktasi_c": -2.3,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
         "seviye": "orta",
@@ -13903,7 +13899,7 @@
         "uyum": {
          "kaynaklar_c": {
           "ecmwf_ens": 2.7,
-          "met_norway": 3.5,
+          "met_norway": 3.3,
           "noaa_gefs": 3.8
          },
          "ecmwf_aifs_anlik": 4.6,
@@ -13929,17 +13925,17 @@
        },
        {
         "gece": "2026-12-18",
-        "en_dusuk_c": 5.3,
-        "saat": "03:00",
-        "bulut_yuzde": 3.9,
-        "ruzgar_ms": 3.9,
-        "nem_yuzde": 47.8,
-        "ciy_noktasi_c": -4.9,
+        "en_dusuk_c": 4.9,
+        "saat": "08:00",
+        "bulut_yuzde": 0.0,
+        "ruzgar_ms": 4.9,
+        "nem_yuzde": 40.8,
+        "ciy_noktasi_c": -7.3,
         "acik_sakin": false,
-        "cozunurluk_saat": 6.0,
+        "cozunurluk_saat": 1.0,
         "seviye": "dusuk",
         "urun_saat": {
-         "narenciye_meyve": null
+         "narenciye_meyve": 0
         },
         "seviye_met": "dusuk",
         "ens": {
@@ -13958,11 +13954,11 @@
         "uyum": {
          "kaynaklar_c": {
           "ecmwf_ens": 4.3,
-          "met_norway": 5.3,
+          "met_norway": 4.9,
           "noaa_gefs": 4.5
          },
          "ecmwf_aifs_anlik": 4.4,
-         "fark_c": 1.0,
+         "fark_c": 0.6,
          "guven": "yuksek",
          "celiski": false
         },
@@ -14095,12 +14091,12 @@
       ],
       "en_kotu": {
        "gece": "2026-12-17",
-       "en_dusuk_c": 3.5,
-       "saat": "03:00",
-       "bulut_yuzde": 0.0,
+       "en_dusuk_c": 3.3,
+       "saat": "05:00",
+       "bulut_yuzde": 7.8,
        "ruzgar_ms": 3.9,
-       "nem_yuzde": 66.7,
-       "ciy_noktasi_c": -2.1,
+       "nem_yuzde": 66.6,
+       "ciy_noktasi_c": -2.3,
        "acik_sakin": false,
        "cozunurluk_saat": 1.0,
        "seviye": "orta",
@@ -14124,7 +14120,7 @@
        "uyum": {
         "kaynaklar_c": {
          "ecmwf_ens": 2.7,
-         "met_norway": 3.5,
+         "met_norway": 3.3,
          "noaa_gefs": 3.8
         },
         "ecmwf_aifs_anlik": 4.6,
@@ -14149,46 +14145,46 @@
        }
       }
      },
-     "yagis_7g_mm": 0.4,
+     "yagis_7g_mm": 1.2,
      "anlik": {
-      "zaman": "2026-12-16T14:00",
-      "sicaklik_c": 13.5,
-      "nem_yuzde": 69.0,
-      "ruzgar_ms": 6.4,
-      "bulut_yuzde": 60.2
+      "zaman": "2026-12-16T18:00",
+      "sicaklik_c": 11.2,
+      "nem_yuzde": 86.1,
+      "ruzgar_ms": 4.5,
+      "bulut_yuzde": 62.5
      },
      "gunler": [
       {
        "gun": "2026-12-16",
-       "en_yuksek_c": 13.6,
-       "en_dusuk_c": 8.2,
-       "nem_ort_yuzde": 81,
-       "nem_en_dusuk_yuzde": 69,
-       "adim": 10
+       "en_yuksek_c": 11.2,
+       "en_dusuk_c": 8.5,
+       "nem_ort_yuzde": 88,
+       "nem_en_dusuk_yuzde": 86,
+       "adim": 6
       },
       {
        "gun": "2026-12-17",
-       "en_yuksek_c": 12.6,
+       "en_yuksek_c": 12.7,
        "en_dusuk_c": 4.6,
-       "nem_ort_yuzde": 68,
-       "nem_en_dusuk_yuzde": 40,
+       "nem_ort_yuzde": 70,
+       "nem_en_dusuk_yuzde": 41,
        "adim": 24
       },
       {
        "gun": "2026-12-18",
-       "en_yuksek_c": 14.7,
-       "en_dusuk_c": 3.5,
-       "nem_ort_yuzde": 51,
-       "nem_en_dusuk_yuzde": 36,
+       "en_yuksek_c": 14.0,
+       "en_dusuk_c": 3.3,
+       "nem_ort_yuzde": 52,
+       "nem_en_dusuk_yuzde": 37,
        "adim": 24
       },
       {
        "gun": "2026-12-19",
        "en_yuksek_c": 14.2,
-       "en_dusuk_c": 5.3,
-       "nem_ort_yuzde": 48,
-       "nem_en_dusuk_yuzde": 43,
-       "adim": 7
+       "en_dusuk_c": 4.9,
+       "nem_ort_yuzde": 42,
+       "nem_en_dusuk_yuzde": 40,
+       "adim": 12
       },
       {
        "gun": "2026-12-20",
@@ -14242,12 +14238,12 @@
       "geceler": [
        {
         "gece": "2026-12-16",
-        "en_dusuk_c": 2.2,
+        "en_dusuk_c": 2.6,
         "saat": "08:00",
-        "bulut_yuzde": 2.3,
-        "ruzgar_ms": 3.0,
-        "nem_yuzde": 48.0,
-        "ciy_noktasi_c": -7.7,
+        "bulut_yuzde": 3.1,
+        "ruzgar_ms": 3.4,
+        "nem_yuzde": 47.5,
+        "ciy_noktasi_c": -7.5,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
         "seviye": "orta",
@@ -14271,9 +14267,9 @@
         "uyum": {
          "kaynaklar_c": {
           "ecmwf_ens": 3.4,
-          "met_norway": 2.2
+          "met_norway": 2.6
          },
-         "fark_c": 1.2,
+         "fark_c": 0.8,
          "guven": "yuksek",
          "celiski": false
         },
@@ -14295,12 +14291,12 @@
        },
        {
         "gece": "2026-12-17",
-        "en_dusuk_c": -0.2,
-        "saat": "08:00",
-        "bulut_yuzde": 0.8,
-        "ruzgar_ms": 3.3,
-        "nem_yuzde": 58.6,
-        "ciy_noktasi_c": -7.3,
+        "en_dusuk_c": -0.1,
+        "saat": "07:00",
+        "bulut_yuzde": 3.1,
+        "ruzgar_ms": 3.6,
+        "nem_yuzde": 57.3,
+        "ciy_noktasi_c": -7.5,
         "acik_sakin": false,
         "cozunurluk_saat": 1.0,
         "seviye": "yuksek",
@@ -14324,9 +14320,9 @@
         "uyum": {
          "kaynaklar_c": {
           "ecmwf_ens": 2.2,
-          "met_norway": -0.2
+          "met_norway": -0.1
          },
-         "fark_c": 2.4,
+         "fark_c": 2.3,
          "guven": "orta",
          "celiski": false
         },
@@ -14348,17 +14344,17 @@
        },
        {
         "gece": "2026-12-18",
-        "en_dusuk_c": -0.1,
-        "saat": "00:00",
-        "bulut_yuzde": 0.0,
-        "ruzgar_ms": 2.3,
-        "nem_yuzde": 61.6,
-        "ciy_noktasi_c": -6.6,
-        "acik_sakin": false,
-        "cozunurluk_saat": 6.0,
+        "en_dusuk_c": -1.4,
+        "saat": "07:00",
+        "bulut_yuzde": 24.2,
+        "ruzgar_ms": 1.2,
+        "nem_yuzde": 64.7,
+        "ciy_noktasi_c": -7.2,
+        "acik_sakin": true,
+        "cozunurluk_saat": 1.0,
         "seviye": "yuksek",
         "urun_saat": {
-         "narenciye_meyve": null
+         "narenciye_meyve": 0
         },
         "seviye_met": "yuksek",
         "ens": {
@@ -14377,9 +14373,9 @@
         "uyum": {
          "kaynaklar_c": {
           "ecmwf_ens": 0.6,
-          "met_norway": -0.1
+          "met_norway": -1.4
          },
-         "fark_c": 0.7,
+         "fark_c": 2.0,
          "guven": "yuksek",
          "celiski": false
         },
@@ -14394,7 +14390,7 @@
           "ihtimal_yuzde": 73,
           "uyari": true,
           "kaynak": "ens_kalibre",
-          "acik_sakin": false
+          "acik_sakin": true
          },
          "bitki": []
         }
@@ -14508,17 +14504,17 @@
       ],
       "en_kotu": {
        "gece": "2026-12-18",
-       "en_dusuk_c": -0.1,
-       "saat": "00:00",
-       "bulut_yuzde": 0.0,
-       "ruzgar_ms": 2.3,
-       "nem_yuzde": 61.6,
-       "ciy_noktasi_c": -6.6,
-       "acik_sakin": false,
-       "cozunurluk_saat": 6.0,
+       "en_dusuk_c": -1.4,
+       "saat": "07:00",
+       "bulut_yuzde": 24.2,
+       "ruzgar_ms": 1.2,
+       "nem_yuzde": 64.7,
+       "ciy_noktasi_c": -7.2,
+       "acik_sakin": true,
+       "cozunurluk_saat": 1.0,
        "seviye": "yuksek",
        "urun_saat": {
-        "narenciye_meyve": null
+        "narenciye_meyve": 0
        },
        "seviye_met": "yuksek",
        "ens": {
@@ -14537,9 +14533,9 @@
        "uyum": {
         "kaynaklar_c": {
          "ecmwf_ens": 0.6,
-         "met_norway": -0.1
+         "met_norway": -1.4
         },
-        "fark_c": 0.7,
+        "fark_c": 2.0,
         "guven": "yuksek",
         "celiski": false
        },
@@ -14554,7 +14550,7 @@
          "ihtimal_yuzde": 73,
          "uyari": true,
          "kaynak": "ens_kalibre",
-         "acik_sakin": false
+         "acik_sakin": true
         },
         "bitki": []
        }
@@ -14562,44 +14558,44 @@
      },
      "yagis_7g_mm": 0.0,
      "anlik": {
-      "zaman": "2026-12-16T14:00",
-      "sicaklik_c": 15.3,
-      "nem_yuzde": 46.4,
-      "ruzgar_ms": 1.8,
-      "bulut_yuzde": 73.4
+      "zaman": "2026-12-16T18:00",
+      "sicaklik_c": 10.2,
+      "nem_yuzde": 69.8,
+      "ruzgar_ms": 4.2,
+      "bulut_yuzde": 60.9
      },
      "gunler": [
       {
        "gun": "2026-12-16",
-       "en_yuksek_c": 15.3,
+       "en_yuksek_c": 10.2,
        "en_dusuk_c": 8.8,
-       "nem_ort_yuzde": 59,
-       "nem_en_dusuk_yuzde": 46,
-       "adim": 10
+       "nem_ort_yuzde": 64,
+       "nem_en_dusuk_yuzde": 52,
+       "adim": 6
       },
       {
        "gun": "2026-12-17",
        "en_yuksek_c": 9.8,
-       "en_dusuk_c": 2.1,
-       "nem_ort_yuzde": 45,
-       "nem_en_dusuk_yuzde": 31,
+       "en_dusuk_c": 2.3,
+       "nem_ort_yuzde": 46,
+       "nem_en_dusuk_yuzde": 32,
        "adim": 24
       },
       {
        "gun": "2026-12-18",
-       "en_yuksek_c": 11.5,
-       "en_dusuk_c": -0.2,
+       "en_yuksek_c": 11.0,
+       "en_dusuk_c": -0.1,
        "nem_ort_yuzde": 51,
-       "nem_en_dusuk_yuzde": 30,
+       "nem_en_dusuk_yuzde": 33,
        "adim": 24
       },
       {
        "gun": "2026-12-19",
        "en_yuksek_c": 13.1,
-       "en_dusuk_c": -0.1,
-       "nem_ort_yuzde": 56,
+       "en_dusuk_c": -1.4,
+       "nem_ort_yuzde": 58,
        "nem_en_dusuk_yuzde": 30,
-       "adim": 7
+       "adim": 12
       },
       {
        "gun": "2026-12-20",
@@ -15107,7 +15103,7 @@
   "kuraklik": "NASA POWER yaklaşık 0,5° × 0,625° (~50 km) hücre: aynı hücredeki ilçe ve köyler aynı değeri alır, bu yüzden kuraklık köy değil bölge göstergesidir (kuraklik_bolgeleri)"
  },
  "kaynak_yasi": {
-  "ens": 12.0,
+  "ens": 15.4,
   "esik_saat": 30
  },
  "mikroklima": {
@@ -15191,7 +15187,7 @@
  },
  "dogrulanmis_bilgi": null,
  "bilgi_bankasi": {
-  "guncellendi": "2026-12-16T11:57Z",
+  "guncellendi": "2026-12-16T14:45Z",
   "sayilar": {
    "dogrulandi": 0,
    "aday": 5,
@@ -15241,48 +15237,40 @@
    }
   ]
  },
- "topluluk": {
-  "kosu": "2026-12-16T00Z",
-  "gece": 175,
-  "kural": "0 °C altı olasılığı ≥ %30 yüksek; 2 °C altı olasılığı ≥ %30 orta"
- },
- "uyari_notu": "Bu bülten model tahminine ve uydu/yeniden analiz verisine dayanır; tarladaki ölçümün yerini tutmaz. Don seviyesi 2 metredeki hava sıcaklığı içindir, bitki seviyesi daha soğuk olabilir. Topluluk verisi varken seviye olasılığa göredir: 0 °C altı olasılığı %30 ve üstü yüksek, 2 °C altı olasılığı %30 ve üstü orta. Bu kural iki kışlık geriye dönük testte donların yaklaşık 10'da 7'sini yakaladı; uyarıların yaklaşık 10'da 4'ü boş çıktı. Kuraklık seviyesi son 30 günün su açığının 2001–2025 aynı dönemine göre yüzdeliğidir (75 ve 90 sınırları modelleme seçimidir); resmî kuraklık ilanı değildir. NASA POWER yaklaşık 50 km'lik ızgara kullanır; yakın ilçeler (örneğin Adana ile Ceyhan) aynı kuraklık değerini alabilir.",
- "hatalar": [],
- "olcum_guncelleme": "2026-12-16T17:51+03:00",
  "istasyon_durumu": {
   "kaynak": "https://www.tarsustb.org.tr/akilli_tarim.php",
-  "guncelleme": "2026-12-16T14:21Z",
+  "guncelleme": "2026-12-16T15:13Z",
   "istasyonlar": [
    {
     "id": "00204B2B",
     "ad": "Ali Efendioğlu",
-    "son_olcum": "2026-12-16T17:00:01+03:00",
-    "yas_saat": 0.9,
+    "son_olcum": "2026-12-16T18:00:01+03:00",
+    "yas_saat": 0.4,
     "durum": "tamam",
-    "son_24s_saat": 6,
-    "en_uzun_bosluk_saat": 14.6,
+    "son_24s_saat": 7,
+    "en_uzun_bosluk_saat": 3.0,
     "kesinti_sayisi": 0,
     "suren_kesinti_baslangic": null
    },
    {
     "id": "00204B86",
     "ad": "Camilimanda",
-    "son_olcum": "2026-12-16T16:00:01+03:00",
-    "yas_saat": 1.9,
+    "son_olcum": "2026-12-16T18:00:01+03:00",
+    "yas_saat": 0.4,
     "durum": "tamam",
-    "son_24s_saat": 6,
-    "en_uzun_bosluk_saat": 14.6,
+    "son_24s_saat": 7,
+    "en_uzun_bosluk_saat": 3.0,
     "kesinti_sayisi": 0,
     "suren_kesinti_baslangic": null
    },
    {
     "id": "00204BA6",
     "ad": "Deliminnet",
-    "son_olcum": "2026-12-16T17:00:16+03:00",
-    "yas_saat": 0.9,
+    "son_olcum": "2026-12-16T18:00:15+03:00",
+    "yas_saat": 0.4,
     "durum": "tamam",
-    "son_24s_saat": 7,
-    "en_uzun_bosluk_saat": 14.6,
+    "son_24s_saat": 8,
+    "en_uzun_bosluk_saat": 3.0,
     "kesinti_sayisi": 0,
     "suren_kesinti_baslangic": null
    },
@@ -15290,35 +15278,42 @@
     "id": "00204B79",
     "ad": "Hacıbozan",
     "son_olcum": "2026-12-16T05:45:16+03:00",
-    "yas_saat": 12.1,
+    "yas_saat": 12.6,
     "durum": "ölçüm gelmiyor",
     "son_24s_saat": 1,
-    "en_uzun_bosluk_saat": 12.4,
-    "kesinti_sayisi": 0,
-    "suren_kesinti_baslangic": null
+    "en_uzun_bosluk_saat": 12.5,
+    "kesinti_sayisi": 1,
+    "suren_kesinti_baslangic": "2026-12-16T05:45:16+03:00"
    },
    {
     "id": "00212B8D",
     "ad": "Verimli İklim İstasyonu",
-    "son_olcum": "2026-12-16T17:00:01+03:00",
-    "yas_saat": 0.9,
+    "son_olcum": "2026-12-16T18:00:01+03:00",
+    "yas_saat": 0.4,
     "durum": "tamam",
-    "son_24s_saat": 7,
-    "en_uzun_bosluk_saat": 14.6,
+    "son_24s_saat": 8,
+    "en_uzun_bosluk_saat": 2.0,
     "kesinti_sayisi": 0,
     "suren_kesinti_baslangic": null
    },
    {
     "id": "00204D62",
     "ad": "Özlüce",
-    "son_olcum": "2026-12-16T17:00:09+03:00",
-    "yas_saat": 0.9,
+    "son_olcum": "2026-12-16T18:00:09+03:00",
+    "yas_saat": 0.4,
     "durum": "tamam",
-    "son_24s_saat": 7,
-    "en_uzun_bosluk_saat": 14.6,
+    "son_24s_saat": 8,
+    "en_uzun_bosluk_saat": 3.0,
     "kesinti_sayisi": 0,
     "suren_kesinti_baslangic": null
    }
   ]
- }
+ },
+ "topluluk": {
+  "kosu": "2026-12-16T00Z",
+  "gece": 175,
+  "kural": "0 °C altı olasılığı ≥ %30 yüksek; 2 °C altı olasılığı ≥ %30 orta"
+ },
+ "uyari_notu": "Bu bülten model tahminine ve uydu/yeniden analiz verisine dayanır; tarladaki ölçümün yerini tutmaz. Don seviyesi 2 metredeki hava sıcaklığı içindir, bitki seviyesi daha soğuk olabilir. Topluluk verisi varken seviye olasılığa göredir: 0 °C altı olasılığı %30 ve üstü yüksek, 2 °C altı olasılığı %30 ve üstü orta. Bu kural iki kışlık geriye dönük testte donların yaklaşık 10'da 7'sini yakaladı; uyarıların yaklaşık 10'da 4'ü boş çıktı. Kuraklık seviyesi son 30 günün su açığının 2001–2025 aynı dönemine göre yüzdeliğidir (75 ve 90 sınırları modelleme seçimidir); resmî kuraklık ilanı değildir. NASA POWER yaklaşık 50 km'lik ızgara kullanır; yakın ilçeler (örneğin Adana ile Ceyhan) aynı kuraklık değerini alabilir.",
+ "hatalar": []
 }
