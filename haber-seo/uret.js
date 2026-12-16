@@ -602,6 +602,10 @@
     { id: 'narenciye', ad: 'Narenciye', baslik: 'Narenciye: fiyat, ihracat ve üreticinin son durumu',
       re: /narenciye|turunçgil|portakal|limon|mandalina|greyfurt/i,
       ozet: 'Çukurova ve Akdeniz narenciyesinde son durum: dalda kalan ürün, tarla ile market arasındaki fiyat farkı, Rusya ve Karadeniz ihracatı, ihracat desteği, meyve sineği ve diğer zararlılarla mücadele.' },
+    { id: 'tarim', ad: 'Tarım', baslik: 'Tarım haberleri: ürün, tarla, fiyat ve üreticinin son durumu',
+      re: /tarım|tarim|tarla|çiftçi|üretici|hasat|ekim|rekolte|buğday|mısır|pamuk|arpa|soya|ayçiçeği|narenciye|limon|portakal|mandalina|sebze|meyve|domates|biber|zeytin|üzüm|fındık|gübre|ilaç|tohum|sulama|zirai|don |kuraklık|sera|toprak|hal |borsa/i,
+      haric: function (y) { return /hayvan|büyükbaş|küçükbaş|çiğ süt|besici|sığır|koyun|keçi|tavuk|yumurta|kanatlı/i.test(y.baslik) && !/tarla|ürün|bitki/i.test(y.baslik); },
+      ozet: 'Bitkisel üretimde son durum: buğday, mısır, pamuk, narenciye ve sebze-meyvede ekim, hasat ve rekolte; girdi maliyetleri, hal ve borsa fiyatları, don ve kuraklık, sulama, tohum ve ilaç kararları. Türkiye\'den ve Çukurova\'dan, kaynağıyla.' },
     { id: 'hayvancilik', ad: 'Hayvancılık', baslik: 'Hayvancılık: destekler, çiğ süt, hastalıklar ve maliyetler',
       re: /hayvan|büyükbaş|küçükbaş|çiğ süt|\bsüt\b|besici|şap |kuş gribi|kanatlı|sığır|koyun|keçi|küspe|tavuk|yumurta/i,
       ozet: 'Hayvancılık destekleri ve şartları, çiğ süt fiyatı, yem ve küspe maliyeti, şap, kuş gribi ve koyun-keçi çiçeği gibi salgınlar, karantina ve pazar kararları; Türkiye\'den ve dünyadan.' },
@@ -1219,7 +1223,7 @@
     return { dosyalar: cikti, indexNow: { anahtar: INDEXNOW_ANAHTAR, adresler: siteHaritasi(hepsi, icerik.borsa).trim().split('\n') }, ozet: { yazi: hepsi.length, kategori: Object.keys(KATAD).length, dosya: Object.keys(cikti).length, surum: surum } };
   }
 
-  var disa = { uret: uret, kisaAciklama: kisaAciklama, kisaTitle: kisaTitle, arsivdeMi: arsivdeMi, KATAD: KATAD };
+  var disa = { uret: uret, kisaAciklama: kisaAciklama, kisaTitle: kisaTitle, arsivdeMi: arsivdeMi, KATAD: KATAD, KONULAR: KONULAR };
   if (typeof module !== 'undefined' && module.exports) module.exports = disa;
   else kok.HaberSeo = disa;
 })(typeof globalThis !== 'undefined' ? globalThis : this);

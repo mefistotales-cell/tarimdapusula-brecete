@@ -57,6 +57,8 @@ try {
   writeFileSync(join(kok, 'sitemap.xml'), sm);
   writeFileSync(join(kok, 'haber/statik.js'), st);
   console.log('eklendi: ' + yeni.map((y) => y.id).join(', '));
+  /* Konu sayfaları (Tarım, Hayvancılık…) yeni yazıyı listelesin. */
+  execFileSync('node', [join(dirname(fileURLToPath(import.meta.url)), 'konu-sayfa.mjs')], { stdio: 'inherit' });
 } catch (e) {
   writeFileSync(ip, eskiIcerik);
   console.error('Hata, icerik.json geri alındı: ' + e.message);
