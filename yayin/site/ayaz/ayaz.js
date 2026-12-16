@@ -82,7 +82,7 @@
   function olcumSatir(n) {
     return (n.olcum || []).map(function (o) {
       var p = [];
-      if (o.son && o.son.sicaklik_c != null) p.push("şimdi " + sayi(o.son.sicaklik_c) + "°");
+      if (o.son && o.son.sicaklik_c != null) p.push(o.son.zaman.slice(11, 16) + "’de " + sayi(o.son.sicaklik_c) + "°");
       if (o.son_gece) p.push("son gece en düşük " + sayi(o.son_gece.en_dusuk_c) + "°");
       if (!p.length) return "";
       var t = "Tarsus Ticaret Borsası " + o.istasyon + " istasyonunun ölçümü (" + sayi(o.uzaklik_km) + " km uzakta" +

@@ -1,0 +1,73 @@
+name: Ayaz istasyon ölçümü (saatlik)
+
+# Yayındaki Ayaz bültenine yalnız Tarsus Ticaret Borsası istasyonlarının son ölçümünü işler (kod: ayasiz-erken-uyari,
+# ayaz/olcum_guncelle.py). Tahmin ve kuraklık değişmez; bülten günde iki kez ayaz-bulten.yml ile üretilir.
+# Ölçümler ayasiz-erken-uyari veri dalına saatin 4. dakikasında yazılır; bu iş 14. dakikada okur.
+on:
+  schedule:
+    - cron: '14 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: site-veri-yazimi
+  cancel-in-progress: false
+
+jobs:
+  olcum:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/checkout@v4
+        with:
+          repository: mefistotales-cell/ayasiz-erken-uyari
+          ref: main
+          path: .ayaz-kod
+          persist-credentials: false
+
+      - uses: actions/checkout@v4
+        with:
+          repository: mefistotales-cell/ayasiz-erken-uyari
+          ref: veri
+          path: .ayaz-veri
+          sparse-checkout: gozlem
+          persist-credentials: false
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Ölçümü işle
+        run: |
+          cd .ayaz-kod
+          python3 -E -s -B -m ayaz.olcum_guncelle "$GITHUB_WORKSPACE/yayin/site/ayaz/gunluk.json" --topluluk "$GITHUB_WORKSPACE/.ayaz-veri"
+          cd "$GITHUB_WORKSPACE"
+          node yayin/araclar/ayaz-sayfa.mjs
+
+      - name: Testler
+        run: |
+          for f in test/*.test.mjs test/*.test.js; do node --test "$f" || exit 1; done
+          (cd yayin && node denetim.mjs)
+
+      - name: İşle ve gönder
+        run: |
+          if git diff --quiet; then echo "Değişiklik yok."; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A yayin/site
+          git commit -q -m "Ayaz istasyon ölçümü $(TZ=Europe/Istanbul date '+%F %H:%M') (otomatik)"
+          for i in 1 2 3; do
+            git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0
+            sleep $((i * 10))
+          done
+          exit 1
