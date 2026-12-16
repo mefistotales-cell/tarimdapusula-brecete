@@ -181,3 +181,5 @@
   .ayz-ik-7::before { content: "7 gün: "; color: var(--soluk); font-weight: 500; }
 }
 .ayz-sic small.ayz-celiski { color: #8a4b00; font-weight: 700; }
+.ayz-yer small.ayz-olcum { display: block; color: #1f5a37; font-weight: 600; }
+.ayz-sic.yuksek small.ayz-celiski { color: #fff4e5; text-decoration: underline dotted; }

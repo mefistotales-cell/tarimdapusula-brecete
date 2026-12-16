@@ -78,6 +78,19 @@
     return ' title="' + e(t) + '"';
   }
 
+  /* Tarsus Ticaret Borsası istasyonu (ölçüm): yakındaki istasyonun son ölçümü ve son gece en düşüğü. Tahmini değiştirmez. */
+  function olcumSatir(n) {
+    return (n.olcum || []).map(function (o) {
+      var p = [];
+      if (o.son && o.son.sicaklik_c != null) p.push("şimdi " + sayi(o.son.sicaklik_c) + "°");
+      if (o.son_gece) p.push("son gece en düşük " + sayi(o.son_gece.en_dusuk_c) + "°");
+      if (!p.length) return "";
+      var t = "Tarsus Ticaret Borsası " + o.istasyon + " istasyonunun ölçümü (" + sayi(o.uzaklik_km) + " km uzakta" +
+        (o.son ? ", " + o.son.zaman.slice(11, 16) : "") + "). Tahmin değil, gerçek ölçüm.";
+      return '<small class="ayz-olcum" title="' + e(t) + '">◉ ' + e(o.istasyon) + " istasyonu: " + p.join(", ") + "</small>";
+    }).join("");
+  }
+
   function satir(n, geceler, ek) {
     var a = n.anlik || {};
     var gecemap = {};
@@ -85,7 +98,7 @@
     var yarin = (n.gunler || []).filter(function (g) { return g.adim >= 6; })[0];
     return '<tr class="' + (ek || "") + '" data-il="' + e(n.il) + '" data-seviye="' + e(enKotuSeviye(n)) + '">' +
       '<th scope="row"><span class="ayz-yer"' + yerBaslik(n) + ">" + e(n.ad) +
-      (n.tur === "koy" ? "<small>" + e(n.ilce) + " köyü</small>" : "") + "</span>" + (n._koyDugme || "") + "</th>" +
+      (n.tur === "koy" ? "<small>" + e(n.ilce) + " köyü</small>" : "") + olcumSatir(n) + "</span>" + (n._koyDugme || "") + "</th>" +
       '<td data-simdi="' + e(n.id) + '"><span class="ayz-simdi">' + sayi(a.sicaklik_c) + "°<small>nem %" + (a.nem_yuzde != null ? Math.round(a.nem_yuzde) : "–") + "</small></span></td>" +
       geceler.map(function (d) { return hucre(gecemap[d]); }).join("") +
       '<td><span class="ayz-simdi">' + (yarin ? sayi(yarin.en_yuksek_c) + "°" : "–") + "<small>" +
