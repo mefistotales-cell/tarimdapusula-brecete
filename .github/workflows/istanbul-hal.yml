@@ -1,0 +1,64 @@
+# İstanbul hali: İBB sayfası yalnızca Türkiye'den açılıyor. Sayfa, kullanıcının Türkiye'deki Windows
+# bilgisayarına kurulu GitHub çalıştırıcısında (etiket: turkiye) indirilir; işleme GitHub'ın kendi sunucusunda yapılır.
+# Çalıştırıcıda yalnızca PowerShell ile sayfa indirilir: depo kodu orada çalıştırılmaz, anahtar kullanılmaz.
+# Şimdilik yalnız okur: sayfanın metni günlüğe yazılır, siteye bir şey işlenmez.
+name: İstanbul hali (Türkiye çalıştırıcısı)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: istanbul-hal
+  cancel-in-progress: false
+
+jobs:
+  indir:
+    runs-on: [self-hosted, Windows, turkiye]
+    timeout-minutes: 10
+    steps:
+      - name: İBB hal fiyatları sayfasını indir
+        shell: powershell
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $u = 'https://tarim.ibb.istanbul/avrupa-yakasi-hal-mudurlugu/hal-fiyatlari.html'
+          New-Item -ItemType Directory -Force -Path ibb | Out-Null
+          $r = Invoke-WebRequest -Uri $u -UseBasicParsing -TimeoutSec 60 -UserAgent 'Mozilla/5.0 (compatible; CukurovaDefteri)'
+          Write-Host ("HTTP " + $r.StatusCode + ", " + $r.Content.Length + " karakter")
+          [IO.File]::WriteAllText((Join-Path (Get-Location) 'ibb\sayfa.html'), $r.Content, [Text.Encoding]::UTF8)
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ibb-sayfa
+          path: ibb/
+          retention-days: 3
+
+  incele:
+    needs: indir
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: ibb-sayfa
+          path: ibb
+      - name: Sayfanın yapısını günlüğe yaz
+        run: |
+          python3 -I - <<'EOF'
+          import re, html
+          s = open('ibb/sayfa.html', encoding='utf-8', errors='replace').read()
+          print('uzunluk', len(s))
+          print('--- formlar ve select')
+          for m in re.findall(r'<(?:form|select|input)\b[^>]*>', s)[:40]:
+              print(m[:300])
+          print('--- betik adresleri ve ajax ipuçları')
+          for m in sorted(set(re.findall(r'(?:src|href|url|action)\s*[:=]\s*["\']([^"\']+)["\']', s)))[:120]:
+              if re.search(r'\.js|ajax|api|fiyat|hal|json|asmx|ashx|aspx', m, re.I):
+                  print(m)
+          print('--- tablolar')
+          for t in re.findall(r'<table.*?</table>', s, re.S)[:3]:
+              print(re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', ' | ', t)))[:3000])
+          print('--- metin')
+          t = re.sub(r'<script.*?</script>|<style.*?</style>', ' ', s, flags=re.S)
+          print(re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', ' ', t)))[:6000])
+          EOF
