@@ -3,6 +3,7 @@
  * Canlı sayfanın kendi kalıbı korunur (eski üreteç haber-seo/uret.js bütün siteye çalıştırılmaz):
  *  - kategori/*.html: #kat-liste kartları, JSON-LD ItemList, #guncel
  *  - arsiv.html: arşiv kuralına göre (haber yayımlandığı günün ertesinde arşive geçer) #arsiv-ozet, #arsiv-liste, #guncel
+ *  - son-dakika.html: Ayaz son dakika uyarısı + bugünün haberleri
  *  - llms.txt: toplam yazı, son güncelleme, "Son yazılar" bölümü, Ayaz satırı
  * Gün sınırı Türkiye saatidir; tarih verilmezse bugün kullanılır.
  * Kullanım: node yayin/araclar/liste-sayfa.mjs [YYYY-AA-GG] */
@@ -112,5 +113,50 @@ for (const ad of readdirSync(join(kok, 'kategori')).filter((f) => f.endsWith('.h
     writeFileSync(yol, t);
     ozet.push('llms.txt: ' + hepsi.length + ' yazı');
   }
+}
+
+/* 4) Son dakika sayfası: Ayaz son dakika uyarısı + bugünün bütün haberleri (dünkü haber arşive geçer).
+ * Kalıp canlı kategori sayfasıdır (kategori/dunyadan.html); başlık, açıklama, adres ve liste bu sayfaya göre yazılır. */
+{
+  const yol = join(kok, 'son-dakika.html'), url = SITE + '/son-dakika.html';
+  let html = readFileSync(join(kok, 'kategori/dunyadan.html'), 'utf8');
+  const title = 'Son dakika tarım haberleri: Çukurova, ayaz ve don uyarıları';
+  const aciklama = 'Bugün yayımlanan tarım ve hayvancılık haberleri, Ayaz don ve kuraklık uyarıları. Haberler yayımlandığı günün ertesinde Arşiv\'e geçer.';
+  const rep = (re, yeni, ad) => { if (!re.test(html)) throw new Error('son-dakika kalıbı: ' + ad); html = html.replace(re, () => yeni); };
+  rep(/<title>[^<]*<\/title>/, '<title>' + esc(title) + '</title>', 'title');
+  rep(/<meta name="description" content="[^"]*">/, '<meta name="description" content="' + esc(aciklama) + '">', 'description');
+  rep(/<meta property="og:title" content="[^"]*">/, '<meta property="og:title" content="' + esc(title) + '">', 'og:title');
+  rep(/<meta property="og:description" content="[^"]*">/, '<meta property="og:description" content="' + esc(aciklama) + '">', 'og:description');
+  rep(/<link rel="canonical" href="[^"]*">/, '<link rel="canonical" href="' + url + '">', 'canonical');
+  rep(/<meta property="og:url" content="[^"]*">/, '<meta property="og:url" content="' + url + '">', 'og:url');
+  html = doldur(html, 'kat-yol', '<a href="/">Ana sayfa</a> · Son dakika', 'son-dakika');
+  html = doldur(html, 'kat-baslik', 'Son dakika', 'son-dakika');
+  html = doldur(html, 'kat-ozet', 'Bugün (' + esc(tarih(bugun)) + ') yayımlanan haberler ve Ayaz don uyarıları. Her haber yayımlandığı günün ertesinde <a href="/arsiv.html">Arşiv</a>\'e geçer.', 'son-dakika');
+  const ana = readFileSync(join(kok, 'index.html'), 'utf8');
+  const ayaz = (/<!-- ayaz-sondakika -->([\s\S]*?)<!-- \/ayaz-sondakika -->/.exec(ana) || [])[1] || '';
+  const taze = hepsi.filter((y) => !arsivdeMi(y, bugun));
+  const kart = (y) => '<article class="haber"><h3><a href="' + yaziYolu(y) + '">' + esc(y.baslik) + '</a></h3><p class="ozet">' + esc(y.ozet) +
+    '</p><p class="ara"><span class="etiket"><a href="' + katLink(y) + '">' + esc(katAd(y)) + '</a></span> · ' + esc(tarih(y.tarih)) + (y.yer ? ' · ' + esc(y.yer) : '') + '</p></article>';
+  const liste = taze.length ? taze : hepsi.slice(0, 6);
+  html = doldur(html, 'kat-liste', ayaz + (taze.length ? '' : '<p class="yer-tutucu" style="grid-column:1/-1">Bugün henüz yeni haber yayımlanmadı. Son yazılar:</p>') + liste.map(kart).join(''), 'son-dakika');
+  html = varsaDoldur(html, 'guncel', guncel);
+  const ldRe = /<script type="application\/ld\+json">\{"@context":"https:\/\/schema.org","@graph":\[\{"@type":"CollectionPage"[\s\S]*?<\/script>/;
+  const ld = { '@context': 'https://schema.org', '@graph': [
+    { '@type': 'CollectionPage', '@id': url, url, name: title + ' | ' + SITE_ADI, description: aciklama, inLanguage: 'tr-TR', dateModified: bugun, isPartOf: { '@id': SITE + '/#site' },
+      mainEntity: { '@type': 'ItemList', numberOfItems: liste.length, itemListElement: liste.map((y, i) => ({ '@type': 'ListItem', position: i + 1, url: SITE + yaziYolu(y), name: y.baslik })) } },
+    { '@type': 'BreadcrumbList', itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Ana sayfa', item: SITE + '/' },
+      { '@type': 'ListItem', position: 2, name: 'Son dakika', item: url }] }] };
+  rep(ldRe, '<script type="application/ld+json">' + JSON.stringify(ld).replace(/</g, '\\u003c') + '</script>', 'JSON-LD');
+  html = html.replace(/(<nav class="menu" aria-label="Bölümler">[\s\S]*?<\/nav>)/, (m) =>
+    m.replace(/ aria-current="page"/g, '').split('<a href="/son-dakika.html"').join('<a href="/son-dakika.html" aria-current="page"'));
+  writeFileSync(yol, html);
+  const haritaYol = join(kok, 'sitemap.xml');
+  let harita = readFileSync(haritaYol, 'utf8');
+  harita = harita.includes('<loc>' + url + '</loc>')
+    ? harita.replace(new RegExp('(<loc>' + url.replace(/[.\/]/g, '\\$&') + '</loc>\\s*<lastmod>)[^<]*'), '$1' + bugun)
+    : harita.replace('</urlset>', '  <url><loc>' + url + '</loc><lastmod>' + bugun + '</lastmod></url>\n</urlset>');
+  writeFileSync(haritaYol, harita);
+  ozet.push('son-dakika: ' + taze.length + ' bugünün haberi' + (ayaz ? ' + Ayaz uyarısı' : ''));
 }
 console.log(ozet.join('\n'));
