@@ -9475,10 +9475,59 @@
       },
       {
         "ad": "Ankara",
-        "tarih": "",
-        "kaynak": "",
+        "tarih": "Günlük hal listesi, 16 Aralık 2026",
+        "kaynak": "https://www.ankara.bel.tr/hal-fiyatlari",
         "kaynakAd": "Ankara Büyükşehir Belediyesi",
-        "satirlar": []
+        "satirlar": [
+          {
+            "urun": "Domates (Beef)",
+            "enAz": "85,00",
+            "enCok": "110,00",
+            "birim": "kg"
+          },
+          {
+            "urun": "Salatalık",
+            "enAz": "65,00",
+            "enCok": "110,00",
+            "birim": "kg"
+          },
+          {
+            "urun": "Biber Çarliston",
+            "enAz": "40,00",
+            "enCok": "60,00",
+            "birim": "kg"
+          },
+          {
+            "urun": "Patlıcan",
+            "enAz": "55,00",
+            "enCok": "120,00",
+            "birim": "kg"
+          },
+          {
+            "urun": "Kabak",
+            "enAz": "45,00",
+            "enCok": "105,00",
+            "birim": "kg"
+          },
+          {
+            "urun": "Limon (Enter)",
+            "enAz": "20,00",
+            "enCok": "40,00",
+            "birim": "kg"
+          },
+          {
+            "urun": "Portakal (Sıkmalık)",
+            "enAz": "15,00",
+            "enCok": "30,00",
+            "birim": "kg"
+          },
+          {
+            "urun": "Mandalina",
+            "enAz": "10,00",
+            "enCok": "40,00",
+            "birim": "kg"
+          }
+        ]
       }
     ]
   }
