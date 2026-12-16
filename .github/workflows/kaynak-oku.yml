@@ -1,0 +1,32 @@
+name: Kaynak oku (yalnız okuma)
+
+# Elle güncellenen fiyat kartlarının resmî kaynaklarını okur ve metnini iş günlüğüne yazar. Hiçbir dosya yazmaz,
+# main'e işlemez. Bu ortamdan erişilemeyen kurum sitelerini (ESK, USK, borsalar) okumak içindir.
+on:
+  workflow_dispatch:
+    inputs:
+      adresler:
+        description: 'Boşlukla ayrılmış adresler'
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  oku:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Hazırlık
+        run: |
+          sudo apt-get install -y -qq poppler-utils >/dev/null
+          npm install --no-save --silent playwright
+          npx --yes playwright install --with-deps chromium >/dev/null
+      - name: Oku
+        env:
+          ADRESLER: ${{ inputs.adresler }}
+        run: node yayin/araclar/kaynak-oku.mjs $ADRESLER
