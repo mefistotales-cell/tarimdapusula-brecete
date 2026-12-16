@@ -661,3 +661,15 @@ article.haber p.ozet { max-width: 32rem; }
 @media (min-width: 961px) {
   .akis-izgara > #koseler-bolum { position: sticky; top: var(--b5); }
 }
+
+/* Ayaz son dakika kartı (yayin/araclar/ayaz-haber.mjs yazar) */
+.haber.ayaz-sondakika { border-left: 4px solid #a32a1f; padding: var(--b3) 0 var(--b3) var(--b4); margin-bottom: var(--b5); background: rgba(163, 42, 31, 0.05); }
+.ayaz-sd-etiket { margin: 0 0 var(--b2); font: 700 0.75rem/1.2 var(--f-arayuz); letter-spacing: 0.06em; text-transform: uppercase; color: #a32a1f; }
+.ayaz-sd-etiket time { color: var(--soluk, #5a5a50); font-weight: 600; margin-left: 0.4em; text-transform: none; letter-spacing: 0; }
+.haber.ayaz-sondakika h3 { margin-top: 0; }
+.govde table.ayaz-tablo { width: 100%; border-collapse: collapse; font: 500 0.875rem/1.3 var(--f-arayuz); margin: var(--b3) 0 var(--b4); display: block; overflow-x: auto; }
+.ayaz-tablo th, .ayaz-tablo td { padding: 0.4rem 0.5rem; border-bottom: 1px solid var(--cizgi, #d8d2c2); text-align: left; white-space: nowrap; }
+.ayaz-tablo thead th { font-weight: 700; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.04em; }
+.ayaz-tablo td.yuksek { background: #a32a1f; color: #fff; }
+.ayaz-tablo td.orta { background: #f1dfb8; color: #4a3200; }
+.govde > p.ayaz-aciklama:first-of-type::first-letter { float: none; font: inherit; padding: 0; color: inherit; }

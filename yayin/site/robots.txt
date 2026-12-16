@@ -4,3 +4,5 @@ Allow: /
 Sitemap: https://www.cukurovadefteri.com/sitemap.xml
 Sitemap: https://www.cukurovadefteri.com/haber/rss.xml
 Sitemap: https://www.cukurovadefteri.com/haber/haber-haritasi.xml
+Sitemap: https://www.cukurovadefteri.com/ayaz/uyari/site-haritasi.xml
+Sitemap: https://www.cukurovadefteri.com/ayaz/uyari/haber-haritasi.xml

@@ -56,7 +56,9 @@ jobs:
           { echo '### Ayaz bülteni'; echo '```'; cat "$RUNNER_TEMP/ayaz.log"; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
 
       - name: Siteye yaz
-        run: node yayin/araclar/ayaz-sayfa.mjs "$RUNNER_TEMP/ayaz/cikti/gunluk.json"
+        run: |
+          node yayin/araclar/ayaz-sayfa.mjs "$RUNNER_TEMP/ayaz/cikti/gunluk.json"
+          node yayin/araclar/ayaz-haber.mjs
 
       - name: Testler
         run: |

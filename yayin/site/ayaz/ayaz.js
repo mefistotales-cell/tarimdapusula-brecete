@@ -134,7 +134,7 @@
       return html;
     }).join("");
     return '<section class="ayz-bolum"><div class="kap"><div class="ayz-bolum-bas"><div><h2>Önümüzdeki 5 gece</h2>' +
-      '<p class="ayz-bolum-alt">Her kutu o gecenin 18.00 ile ertesi sabah 09.00 arasındaki en düşük hava sıcaklığıdır (MET Norway). Renk don riskini gösterir: ' + (b.topluluk ? "ECMWF’nin 50 senaryolu tahmininden, iki kışlık ölçümle ayarlanmış don ihtimali; ihtimal %10’u geçince kutuda yazar. " : "sıcaklığa göre. ") + '' +
+      '<p class="ayz-bolum-alt">Her kutu o gecenin 18.00 ile ertesi sabah 09.00 arasındaki en düşük hava sıcaklığıdır. ' + (b.topluluk ? "Birden çok kaynak birlikte kullanılır: renk ve don ihtimali Avrupa’nın ECMWF modelinin 50 senaryosundan gelir ve iki kışlık havalimanı ölçümüyle ayarlanmıştır (ihtimal %10’u geçince kutuda yazar); kutudaki sayı MET Norway’in nokta tahminidir; ABD’nin GEFS modeli karşılaştırılır ve modeller ayrışırsa kutuda yazar; köy satırlarında Tarsus Ticaret Borsası istasyonlarının gerçek ölçümü görünür. " : "Sayı MET Norway nokta tahminidir, renk sıcaklığa göredir. ") + '' +
       "Ayrıntı için kutunun üstüne gelin.</p></div>" +
       '<div class="ayz-suz" role="group" aria-label="İl seçimi">' +
       ["Tümü"].concat(b.iller.map(function (il) { return il.il; })).map(function (x, i) {

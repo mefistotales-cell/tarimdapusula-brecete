@@ -1089,7 +1089,7 @@
       }).join('\n') + '\n</urlset>\n';
   }
   function robotsTxt() {
-    return ['User-agent: *', 'Allow: /', '', 'Sitemap: ' + SITE + '/sitemap.xml', 'Sitemap: ' + SITE + RSS_YOLU, 'Sitemap: ' + SITE + '/haber/haber-haritasi.xml', ''].join('\n');
+    return ['User-agent: *', 'Allow: /', '', 'Sitemap: ' + SITE + '/sitemap.xml', 'Sitemap: ' + SITE + RSS_YOLU, 'Sitemap: ' + SITE + '/haber/haber-haritasi.xml', 'Sitemap: ' + SITE + '/ayaz/uyari/site-haritasi.xml', 'Sitemap: ' + SITE + '/ayaz/uyari/haber-haritasi.xml', ''].join('\n');
   }
 
   function xmlEsc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&apos;' }[c]; }); }
