@@ -25,7 +25,7 @@ else if (a.length === 2 && !/^0+$/.test(a[0])) {
 
 const gecerli = [];
 for (const y of yollar) {
-  const dosya = join(kok, y.replace(/^\//, ''));
+  const dosya = join(kok, y.replace(/^\//, '').replace(/(^|\/)$/, '$1index.html'));
   if (!existsSync(dosya)) continue;
   const h = readFileSync(dosya, 'utf8');
   if (/<meta name="robots" content="[^"]*noindex/i.test(h)) continue;
