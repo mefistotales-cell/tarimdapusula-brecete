@@ -3,7 +3,7 @@
    sayfalarını (ve varsa paylaşım görsellerini) alır; sitenin geri kalanına dokunmaz.
    Kullanım: node yayin/araclar/yazi-ekle.mjs <yeni-yazilar.json>
    yeni-yazilar.json: {"yazilar":[{id,tur,tarih,yer,etiket,kategori,baslik,seoBaslik,ozet,govde[],kaynaklar[{ad,url}]}]} */
-import { readFileSync, writeFileSync, copyFileSync, existsSync, mkdtempSync, rmSync } from 'node:fs';
+import { readFileSync, writeFileSync, copyFileSync, existsSync, mkdtempSync, rmSync, readdirSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { tmpdir } from 'node:os';
 import { fileURLToPath } from 'node:url';
@@ -55,10 +55,21 @@ try {
     if (!st.includes('"' + y.id + '":1')) st = st.replace('"yazi":{', '"yazi":{"' + y.id + '":1,');
   }
   writeFileSync(join(kok, 'sitemap.xml'), sm);
+  /* RSS ve Google Haberler site haritası yalnızca yazı listesinden oluşur: üretilen hali doğrudan alınır. */
+  for (const f of ['haber/rss.xml', 'haber/haber-haritasi.xml']) if (existsSync(join(gecici, f))) copyFileSync(join(gecici, f), join(kok, f));
   writeFileSync(join(kok, 'haber/statik.js'), st);
+  /* statik.js değişti: bütün sayfalar yeni sürümü istesin (eski önbellek yeni yazıyı tanımaz). */
+  const surum = 'statik-' + bugun.replace(/-/g, '');
+  const sayfalar = (d0) => readdirSync(d0, { withFileTypes: true }).flatMap((e) => e.isDirectory() ? sayfalar(join(d0, e.name)) : e.name.endsWith('.html') ? [join(d0, e.name)] : []);
+  for (const f of sayfalar(kok)) {
+    const h = readFileSync(f, 'utf8'), h2 = h.replace(/haber\/statik\.js\?v=statik-\d{8}/g, 'haber/statik.js?v=' + surum);
+    if (h2 !== h) writeFileSync(f, h2);
+  }
   console.log('eklendi: ' + yeni.map((y) => y.id).join(', '));
   /* Konu sayfaları (Tarım, Hayvancılık…) yeni yazıyı listelesin. */
   execFileSync('node', [join(dirname(fileURLToPath(import.meta.url)), 'konu-sayfa.mjs')], { stdio: 'inherit' });
+  /* Kategori sayfaları, arşiv ve llms.txt de yeni yazıyı listelesin. */
+  execFileSync('node', [join(dirname(fileURLToPath(import.meta.url)), 'liste-sayfa.mjs')], { stdio: 'inherit' });
 } catch (e) {
   writeFileSync(ip, eskiIcerik);
   console.error('Hata, icerik.json geri alındı: ' + e.message);

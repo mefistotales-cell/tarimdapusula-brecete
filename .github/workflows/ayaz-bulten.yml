@@ -58,6 +58,8 @@ jobs:
         run: |
           node yayin/araclar/ayaz-sayfa.mjs "$RUNNER_TEMP/ayaz/cikti/gunluk.json"
           node yayin/araclar/ayaz-haber.mjs
+          # Gün dönünce dünün haberleri arşive geçsin (ham HTML listeleri)
+          node yayin/araclar/liste-sayfa.mjs
 
       - name: Testler
         run: |

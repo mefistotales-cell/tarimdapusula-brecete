@@ -207,13 +207,12 @@ test('meta açıklama 160 karakteri geçmez, sayılardaki noktada bölünmez', (
   assert.strictEqual(kisaAciklama('Kısa.'), 'Kısa.');
 });
 
-test('arşiv kuralı haber/arsiv-kural.js ile aynı: yayın gününden önce ya da 7 günden eski', () => {
-  assert.strictEqual(arsivdeMi({ tarih: '2026-11-23' }, '2026-11-25'), true);
-  assert.strictEqual(arsivdeMi({ tarih: '2026-11-24' }, '2026-11-25'), false);
-  assert.strictEqual(arsivdeMi({ tarih: '2026-11-23' }, '2026-11-29'), true, 'yayın gününden önceki yazı her zaman arşivde');
-  assert.strictEqual(arsivdeMi({ tarih: '2026-11-22' }, '2026-11-29'), true);
-  assert.strictEqual(arsivdeMi({ tarih: '2026-11-24' }, '2026-11-30'), false);
-  assert.strictEqual(arsivdeMi({ tarih: '2026-11-24' }, '2026-12-01'), true);
+test('arşiv kuralı haber/arsiv-kural.js ile aynı: yayın gününden önce ya da yayımlandığı günün ertesinde arşivde', () => {
+  assert.strictEqual(arsivdeMi({ tarih: '2026-11-23' }, '2026-11-25'), true, 'yayın gününden önceki yazı her zaman arşivde');
+  assert.strictEqual(arsivdeMi({ tarih: '2026-11-25' }, '2026-11-25'), false, 'bugünün yazısı ana sayfada');
+  assert.strictEqual(arsivdeMi({ tarih: '2026-11-24' }, '2026-11-25'), true, 'dünkü yazı arşivde');
+  assert.strictEqual(arsivdeMi({ tarih: '2026-12-16' }, '2026-12-16'), false);
+  assert.strictEqual(arsivdeMi({ tarih: '2026-12-15' }, '2026-12-16'), true);
 });
 
 test('ürün fiyat sayfaları ve konu sayfaları üretilir, yazılardan ve haritadan bağlanır', () => {

@@ -31,7 +31,7 @@
     'dunyadan': 'Amerika, Güney Amerika, Avrupa ve Çin\'de tarım ve hayvancılıktaki yeni teknolojiler, planlar ve araştırmalar. Yedi günden eski haberler Arşiv\'e geçer ama burada listelenmeye devam eder.'
   };
   /* Arşiv kuralı haber/arsiv-kural.js ile aynıdır. */
-  var ANA_SAYFA_GUN = 7;
+  var ANA_SAYFA_GUN = 1; /* haber yayımlandığı günün ertesinde arşive geçer */
   var ANA_SAYFA_EN_AZ = 6;
   var YAYIN_GUNU = '2026-11-24';
   var OK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
@@ -1000,7 +1000,7 @@
     });
     if (sonAy) parca += '</div>';
     var html = sablon;
-    html = kabiDoldur(html, 'arsiv-ozet', liste.length ? 'Ana sayfada son 7 günün yazıları durur. Daha eski ' + liste.length + ' yazı burada, ay ay sıralıdır.' : 'Şu an arşive düşmüş yazı yok. Ana sayfada son 7 günün yazıları duruyor.');
+    html = kabiDoldur(html, 'arsiv-ozet', liste.length ? 'Her haber yayımlandığı günün ertesinde arşive geçer. Daha eski ' + liste.length + ' yazı burada, ay ay ve gün gün sıralıdır.' : 'Şu an arşive geçmiş yazı yok. Bugünün yazıları ana sayfada duruyor.');
     html = kabiDoldur(html, 'arsiv-liste', parca || '<p class="yer-tutucu">Bu süzgeçte yazı yok.</p>');
     html = kabiDoldur(html, 'guncel', 'İçerik son güncelleme: ' + esc(tarih(guncelleme)));
     html = html.replace(/\s*<noscript><p>Yazıları görmek için tarayıcınızda JavaScript'i açın\.<\/p><\/noscript>/, '');
@@ -1129,6 +1129,7 @@
       }).join('\n') + '\n</urlset>\n';
   }
 
+  var AYAZ_LLMS = 'Adana, Mersin, Hatay ve Kadirli (Osmaniye) için 35 noktada günde iki kez güncellenen don ve kuraklık bülteni: her bültende önümüzdeki 5 gece baştan değerlendirilir; en düşük sıcaklık, don ihtimali, nem, 7 günlük yağış ve son 30 günün su açığı (MET Norway, ECMWF ENS, NOAA GEFS, NASA POWER, FAO-56; havalimanı ölçümüyle doğrulanır).';
   function llmsTxt(hepsi, guncelleme, bo) {
     var arastirma = hepsi.filter(function (y) { return y.dizi; });
     var satir = function (y) { return '- [' + y.baslik + '](' + SITE + yaziYolu(y) + '): ' + kisaAciklama(y.ozet, 200); };
@@ -1138,7 +1139,7 @@
       'Son güncelleme: ' + guncelleme + '. Toplam ' + hepsi.length + ' yazı. Yazıların tamamı ' + SITE + '/yazi/<kimlik>.html adreslerinde, düz HTML olarak durur.', '',
       '## Bölümler', '',
       Object.keys(KATAD).map(function (id) { return '- [' + KATAD[id] + '](' + SITE + katYolu(id) + '): ' + KATOZET[id]; }).join('\n'),
-      '- [Ayaz: Don ve Kuraklık Bülteni](' + SITE + '/ayaz.html): Adana, Mersin ve Hatay\'da 32 nokta için günde iki kez güncellenen don ve kuraklık bülteni: önümüzdeki 5 gecenin en düşük sıcaklığı, nem, 7 günlük yağış ve son 30 günün su açığı (MET Norway, NASA POWER, FAO-56).', '',
+      '- [Ayaz: Don ve Kuraklık Bülteni](' + SITE + '/ayaz.html): ' + AYAZ_LLMS, '',
       '## Çiftçinin sık sorduğu', '',
       REHBERLER.map(function (r) { var y = hepsi.filter(function (x) { return x.id === r.id; })[0]; return y ? '- [' + r.soru + '](' + SITE + yaziYolu(y) + '): ' + kisaAciklama(y.ozet, 200) : ''; }).filter(Boolean).join('\n'), '',
       '## Araştırma dizileri', '',

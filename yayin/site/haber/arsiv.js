@@ -26,8 +26,8 @@
     var hepsi = (kural ? kural.arsivYazilari(d.yazilar || []) : []);
     if ($('arsiv-ozet')) {
       $('arsiv-ozet').textContent = hepsi.length
-        ? 'Ana sayfada son 7 günün yazıları durur. Daha eski ' + hepsi.length + ' yazı burada, ay ay sıralıdır.'
-        : 'Şu an arşive düşmüş yazı yok. Ana sayfada son 7 günün yazıları duruyor.';
+        ? 'Her haber yayımlandığı günün ertesinde arşive geçer. Daha eski ' + hepsi.length + ' yazı burada, ay ay ve gün gün sıralıdır.'
+        : 'Şu an arşive geçmiş yazı yok. Bugünün yazıları ana sayfada duruyor.';
     }
     var etiketler = ['Tümü'];
     hepsi.forEach(function (y) {

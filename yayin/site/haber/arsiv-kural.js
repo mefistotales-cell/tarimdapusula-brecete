@@ -2,10 +2,12 @@
  * icerik.json dosyasına arşiv alanı yazılmaz. */
 (function (g) {
   'use strict';
-  var ANA_SAYFA_GUN = 7;
+  /* Bir yazı (son dakika ya da başka herhangi bir haber) yayımlandığı günün ertesinde arşive geçer.
+   * ANA_SAYFA_GUN = 1: yalnızca bugünün (Türkiye saatiyle) yazıları "taze" sayılır. */
+  var ANA_SAYFA_GUN = 1;
   var ANA_SAYFA_EN_AZ = 6;
   /* Haber sitesinin açıldığı gün. Bu tarihten önceki yazılar arşive alınır.
-   * Yedi günlük pencere, sonraki günlerde kendiliğinden devralır. */
+   * Bir günlük pencere, sonraki günlerde kendiliğinden devralır. */
   var YAYIN_GUNU = '2026-11-24';
 
   function gunTarihi(t) {
@@ -16,7 +18,13 @@
     return new Date(yil, ay - 1, gun);
   }
 
+  /* Gün sınırı ziyaretçinin saatine değil Türkiye saatine göre çizilir. */
   function bugununGunu() {
+    try {
+      var iso = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Istanbul' }).format(new Date());
+      var g = gunTarihi(iso);
+      if (g) return g;
+    } catch (e) {}
     var d = new Date();
     return new Date(d.getFullYear(), d.getMonth(), d.getDate());
   }
