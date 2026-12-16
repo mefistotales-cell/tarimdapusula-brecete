@@ -196,6 +196,52 @@ def izmir(gun):
     return dict(tarih=gun, kaynak=url, satirlar=satir) if satir else None
 
 
+def ankara(gun):
+    """Ankara Büyükşehir Belediyesi hal fiyatları: sayfadaki form (tarih + ürün türü) tarayıcıyla gönderilir.
+    Sebze ve meyve listeleri okunur; balık ve ithal dahil edilmez."""
+    tarih = dt.date.fromisoformat(gun).strftime('%d.%m.%Y')
+    js = r"""const { chromium } = require('playwright');
+(async () => { const b = await chromium.launch(); const p = await b.newPage({userAgent: '%s'}); const out = {};
+ for (const tur of ['vegetable', 'fruit']) {
+  await p.goto('https://www.ankara.bel.tr/hal-fiyatlari', { waitUntil: 'domcontentloaded', timeout: 60000 });
+  await p.waitForSelector('form.inner-form select[name=type]', { timeout: 30000 });
+  await p.fill('form.inner-form input[name=date]', '%s');
+  await p.selectOption('form.inner-form select[name=type]', tur);
+  await Promise.all([p.waitForNavigation({ waitUntil: 'domcontentloaded', timeout: 60000 }).catch(() => {}), p.click('form.inner-form button[type=submit]')]);
+  await p.waitForTimeout(2000);
+  out[tur] = await p.$$eval('table tr', tr => tr.map(r => [...r.querySelectorAll('th,td')].map(c => c.innerText.trim())));
+ }
+ console.log(JSON.stringify(out)); await b.close(); })();""" % (UA, tarih)
+    with tempfile.NamedTemporaryFile('w', suffix='.js', delete=False) as f:
+        f.write(js)
+    r = subprocess.run(['node', f.name], capture_output=True, text=True, timeout=240)
+    try:
+        veri = json.loads(r.stdout.strip().splitlines()[-1])
+    except Exception:
+        print('hal ankara: okunamadı', r.stderr[-300:])
+        return None
+
+    def sayi(v):
+        v = re.sub(r'[^\d,.]', '', v or '')
+        if not v:
+            return None
+        return float(v.replace('.', '').replace(',', '.')) if ',' in v else float(v)
+    satir = []
+    for tur, rows in veri.items():
+        bas_ = rows[0] if rows else []
+        print('hal ankara', tur, len(rows), 'satır; başlık:', bas_)
+        for c in rows[1:]:
+            n = [sayi(x) for x in c[1:]]
+            n = [x for x in n if x is not None]
+            if len(c) < 3 or len(n) < 2:
+                continue
+            ad = bas(' '.join(c[0].split()))
+            birim = next((x for x in c[1:] if re.fullmatch(r'(?i)kg|adet|bağ|demet|kasa', x.strip())), 'kg').lower()
+            ad += '' if birim == 'kg' else ' (%s)' % birim
+            satir.append([ad, aralik(n[0], n[1])] + ([tl(n[2])] if len(n) > 2 else []))
+    return dict(tarih=gun, kaynak='https://www.ankara.bel.tr/hal-fiyatlari', satirlar=satir) if satir else None
+
+
 SECILI = {'mersin': ['Domates', 'Salatalık', 'Biber Çarliston', 'Patlıcan', 'Kabak', 'Limon (Enter)', 'Portakal', 'Mandalina'],
           'adana': ['Domates (Antalya)', 'Salatalık', 'Biber (Sivri Sera)', 'Patlıcan (Topak)', 'Kabak', 'Limon (Enter)', 'Portakal', 'Mandalina'],
           'antalya': ['Domates', 'Biber (Dolma)', 'Patlıcan', 'Kabak (Bal)', 'Limon', 'Portakal (Sıkmalık)', 'Mandalina', 'Elma (Golden)'],
@@ -430,13 +476,15 @@ def main():
     p.add_argument('--kuru', action='store_true', help='yalnız oku ve özetle, dosya yazma')
     a = p.parse_args()
     hal, borsa = {}, {}
-    for ad, fn in [('mersin', mersin), ('adana', adana), ('antalya', antalya), ('izmir', izmir)]:
+    for ad, fn in [('mersin', mersin), ('adana', adana), ('antalya', antalya), ('izmir', izmir), ('ankara', ankara)]:
         try:
             v = fn(a.tarih)
         except Exception as e:
             v = None
             print('hal', ad, 'okunamadı:', e)
-        if v and v['satirlar']:
+        if v and v['satirlar'] and 'id="%s"' % ad not in open(a.site + '/haller.html', encoding='utf-8').read():
+            print('hal', ad, len(v['satirlar']), 'kayıt okundu; sitede kartı henüz yok, yazılmadı. İlk satırlar:', v['satirlar'][:6])
+        elif v and v['satirlar']:
             hal[ad] = v
         else:
             print('hal', ad, a.tarih, 'listesi yok; eski veri kalır')
