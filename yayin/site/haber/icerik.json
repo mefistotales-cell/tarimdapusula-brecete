@@ -2,6 +2,72 @@
   "guncelleme": "2026-12-16",
   "yazilar": [
     {
+      "id": "2026-12-16-ortu-bitkisi-kuru-tarim-bugday-su-arastirma",
+      "tur": "haber",
+      "tarih": "2026-12-16",
+      "yer": "ABD",
+      "etiket": "Dünyadan",
+      "kategori": "dunyadan",
+      "baslik": "Kuru tarım buğdayında örtü bitkisi: ABD'deki iki araştırma, nadas yerine ekilen bitkinin toprak suyunu tüketebildiğini gösteriyor",
+      "seoBaslik": "Örtü bitkisi ve buğday: su dengesi araştırması",
+      "ozet": "ABD'nin Kansas ve Kuzeybatı Pasifik bölgelerindeki iki çalışma, nadas döneminde ekilen örtü bitkilerinin yağışı az yerlerde buğday ekimi öncesi toprak suyunu azaltabildiğini buldu. Biçilmeden tarlada bırakılan örtü bitkisi, biçilene göre yüzde 4 ile 27 daha fazla su korudu.",
+      "govde": [
+        "Nadas döneminde tarlayı boş bırakmak yerine örtü bitkisi ekmek, toprağı erozyona karşı korumak ve organik maddeyi artırmak için öneriliyor. Ancak yağışın az olduğu kuru tarım alanlarında asıl soru, bu bitkinin bir sonraki buğdaya kalacak suyu tüketip tüketmediği. ABD'de yayımlanan iki hakemli çalışma bu soruya yanıt arıyor.",
+        "Kansas State Üniversitesi'nden Holman ve arkadaşlarının 2021'de Crop Science dergisinde yayımladığı çalışma, Yüksek Ovalar'daki buğday-nadas ekim nöbetinde örtü bitkilerinin su kullanımını inceledi. Su kullanımı ve verimlilik en yüksek, tek başına kışlık tritikalede ve baklagil-tritikale karışımlarında çıktı. Buğday ekiminde toprak suyu, örtü bitkisi tarlada ayakta bırakıldığında, ot olarak biçildiğine göre yüzde 4 ile 27 daha yüksekti. Yazarlar, ota biçmenin yine de yem geliri sağlayabileceğini not ediyor.",
+        "Barroso ve arkadaşlarının 2025'te Agronomy Journal'da yayımladığı çalışma ise Kuzeybatı Pasifik'in iç kesimlerinde, düşük ve orta yağışlı iki bölgede, 2020-2022 arasında dokuz farklı sonbahar ve ilkbahar ekimli örtü bitkisini denedi. Sonbaharda ekilen bitkiler daha fazla biyokütle üretti; en verimlileri kışlık bezelye ve sonbahar karışımıydı. Ortalamadan yağışlı bir yılın ardından, sonbahar ekimli örtü bitkileri orta yağışlı bölgede toprak nemini düşürmedi, ancak düşük yağışlı bölgede düşürdü. İlkbaharda ekilen örtü bitkileri yabancı otu kontrol edemedi; sonbahar ekimlilerin yabancı ota etkisi konusunda ise çalışmanın özetleri farklı sonuçlar aktarıyor.",
+        "İki çalışmanın ortak mesajı, örtü bitkisinin kuru tarımda kendiliğinden su kazandırmadığı. Sonucu yağış miktarı, bitki türü, ekim zamanı ve bitkinin nasıl sonlandırıldığı belirliyor. Türkiye'de de İç Anadolu başta olmak üzere kuru tarım buğdayının nadasla dönüşümlü yetiştirildiği geniş alanlar var. Bu bulgular ABD'nin iklim ve toprak koşullarından elde edildi; Türkiye'ye uyarlanması için yerel deneme sonuçları gerekiyor."
+      ],
+      "kaynaklar": [
+        {
+          "ad": "Holman ve ark. (2021), Cover-crop water use and productivity in the high plains wheat–fallow crop rotation, Crop Science 61: 1374–1385",
+          "url": "https://doi.org/10.1002/csc2.20365"
+        },
+        {
+          "ad": "Barroso ve ark. (2025), Biomass production, weed suppression, and soil water use of cover crops in dryland wheat production systems, Agronomy Journal 117: e70053",
+          "url": "https://doi.org/10.1002/agj2.70053"
+        },
+        {
+          "ad": "RealAgriculture, Wheat Pete's Word, 2 Aralık 2026",
+          "url": "https://www.realagriculture.com/2026/12/yellow-wheat-worries-cover-crops-that-save-water-ip-soybean-economics-wheat-petes-word-dec-2/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-16-brezilya-tarim-kredisi-2027-secici-conab-hasat",
+      "tur": "haber",
+      "tarih": "2026-12-16",
+      "yer": "Brezilya",
+      "etiket": "Dünyadan",
+      "kategori": "dunyadan",
+      "baslik": "Brezilya'da tarım kredisi 2027'de daralıyor: bankalar teminat ve geri ödeme gücüne bakacak, hasat tahmini ise El Niño nedeniyle düşürüldü",
+      "seoBaslik": "Brezilya'da tarım kredisi 2027'de seçici",
+      "ozet": "Brezilyalı tarım finansmanı uzmanları 2027'de çiftçi kredisinin daha seçici olacağını, nakit üretimi ve borçluluğun belirleyici olacağını öngörüyor. Devletin tarım kurumu Conab, 2026/27 tahıl hasadı tahminini 365,3 milyon tona indirdi; verim yüzde 1,1 düşüyor.",
+      "govde": [
+        "Brezilya'da tarım kredisinin 2027'de daha seçici olması bekleniyor. Agrolink'in 7 Aralık'ta yayımladığı habere göre Banco Safra'nın eski icra müdürü, tarım stratejisti Ricardo Leite, kredi verilirken çiftçinin nakit üretimi, geri ödeme gücü ve toplam borcunun daha çok ağırlık taşıyacağını söylüyor. Leite'ye göre daralan kâr marjları üreticileri yatırımı ertelemeye ve borç vadesini uzatmaya itecek.",
+        "Başka sektör temsilcileri de aynı eğilime işaret ediyor. Brezilya basınına yansıyan değerlendirmelerde daha fazla teminat istenmesi ve girdi alımlarında vadelerin kısalması bekleniyor; arazisinin büyük kısmını kiralayarak üretim yapan çiftçilerin krediye erişimde daha çok zorlanacağı belirtiliyor.",
+        "Kredi koşulları, üretim tahmininin düştüğü bir döneme denk geliyor. Brezilya Ulusal Tedarik Şirketi Conab, 15 Aralık'ta yayımladığı üçüncü tahminde 2026/27 tahıl hasadını 365,33 milyon ton olarak öngördü. Bu, bir önceki sezona göre yüzde 1,2 artış, ancak Kasım tahmini olan 366,1 milyon tonun altında. Ekim alanı yüzde 2,3 artışla 85,33 milyon hektara çıkarken ortalama verim yüzde 1,1 düşüşle hektarda 4.281 kilograma iniyor. Conab, verim kaybını El Niño'ya bağlıyor. Soya hasadı tahmini 181,6 milyon ton.",
+        "Brezilya, dünyanın en büyük soya ve önde gelen mısır ihracatçılarından biri. Bu nedenle oradaki kredi ve hasat koşulları, Türkiye'nin yem sanayisinin ithal ettiği soya ve mısırın dünya fiyatlarını etkileyebiliyor."
+      ],
+      "kaynaklar": [
+        {
+          "ad": "Agrolink, Crédito rural deve ficar mais seletivo em 2027, 7 Aralık 2026",
+          "url": "https://www.agrolink.com.br/noticias/credito-rural-deve-ficar-mais-seletivo-em-2027_521971.html"
+        },
+        {
+          "ad": "Portal do Agronegócio, Crédito para o agronegócio em 2027 deve ficar mais seletivo e exigir mais garantias",
+          "url": "https://www.portaldoagronegocio.com.br/politica-rural/credito-rural/noticias/credito-para-o-agronegocio-em-2027-deve-ficar-mais-seletivo-e-exigir-mais-garantias"
+        },
+        {
+          "ad": "Conab, 2026/27 tahıl hasadı tahmini (Kasım: 366,1 milyon ton)",
+          "url": "https://www.gov.br/conab/pt-br/assuntos/noticias/nova-estimativa-da-conab-para-safra-de-graos-2026-27-e-de-366-1-milhoes-de-toneladas"
+        },
+        {
+          "ad": "Money Times, Conab 3. tahmin: 365,3 milyon ton, 15 Aralık 2026",
+          "url": "https://www.moneytimes.com.br/safra-de-graos-2026-27-conab-reduz-previsao-para-3653-milhoes-de-toneladas-em-meio-ao-el-nino/"
+        }
+      ]
+    },
+    {
       "id": "2026-12-16-soya-turkiye-ithalat-bagimliligi-adana-payi",
       "tur": "haber",
       "tarih": "2026-12-16",
