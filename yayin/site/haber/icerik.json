@@ -2,6 +2,43 @@
   "guncelleme": "2026-12-16",
   "yazilar": [
     {
+      "id": "2026-12-16-soya-turkiye-ithalat-bagimliligi-adana-payi",
+      "tur": "haber",
+      "tarih": "2026-12-16",
+      "yer": "Türkiye",
+      "etiket": "Araştırma",
+      "kategori": "arastirma",
+      "baslik": "Soyada dışa bağımlılık sürüyor: Türkiye kullandığı soyanın yalnız yüzde 4'ünü üretiyor, üretimin yarıdan fazlası Adana'dan",
+      "seoBaslik": "Soya: Türkiye yüzde 4 yeterli, Adana önde",
+      "ozet": "Bakanlığın TEPGE raporuna göre Türkiye 2024/25 sezonunda 180 bin ton soya üretti, 4 milyon 183 bin ton ithal etti; yeterlilik yüzde 4,2. 2025/26'da üretim 149 bin tona indi, 2026 için ilk tahmin 130 bin ton. TÜİK verisinde üretimin yüzde 57'si Adana'da.",
+      "govde": [
+        "Tarım ve Orman Bakanlığı'na bağlı Tarımsal Ekonomi ve Politika Geliştirme Enstitüsü'nün (TEPGE) Temmuz 2026 soya piyasa raporuna göre Türkiye 2024/25 pazarlama yılında 180 bin ton soya üretti, 4 milyon 183 bin ton ithal etti. Yurt içi kullanım 4 milyon 207 bin ton oldu. Böylece yeterlilik derecesi yüzde 4,2'de kaldı. Bu oran 2020/21'de yüzde 5,4, 2021/22'de yüzde 6,0, 2022/23'te yüzde 5,2, 2023/24'te yüzde 4,1'di.",
+        "Aynı rapora göre 2025/26 sezonunda soya 370 bin dekarda ekildi, üretim 149 bin ton oldu. TÜİK'in 2026 için ilk tahmini ise yüzde 12,7 düşüşle 130 bin ton. TEPGE raporu, Türkiye'nin soya üretiminin iç talebi karşılayamadığını belirtiyor.",
+        "Uzun dönemde üretim dalgalı seyrediyor. FAO'nun FAOSTAT veritabanında, resmî olarak işaretlenen değerlere göre Türkiye'nin soya üretimi takvim yılı bazında 2019'da 150 bin, 2020'de 155 bin, 2021'de 182 bin, 2022'de 155 bin, 2023'te 137,5 bin, 2024'te 180 bin ton. Hasat alanı aynı dönemde 33 bin ile 44 bin hektar arasında değişti; verim hektarda 4,1 ile 4,4 ton arasında, dekarda 410 ile 440 kilogram arasında kaldı. FAOSTAT takvim yılını, TEPGE pazarlama yılını esas aldığı için iki seri birebir örtüşmez.",
+        "Üretimin ağırlığı Çukurova'da. Adana Ticaret Borsası'nın yayımladığı TÜİK tablosunda Adana'nın soya üretimi 84.415 ton, Türkiye toplamı 148.750 ton; Adana'nın payı yüzde 56,8. Adana İl Tarım ve Orman Müdürlüğü de kentte yaklaşık 195 bin dekarda soya ekildiğini açıklamıştı.",
+        "Yeni üretim alanları da deneniyor. Diyarbakır İl Tarım ve Orman Müdürlüğü'nün açıklamalarına göre ilde soya ekim alanı 2023'teki yaklaşık 9 bin dekardan 2024'te yaklaşık 33 bin dekara çıktı; çiftçilere yüzde 75 hibeyle 127 ton sertifikalı tohum dağıtıldı. Basına yansıyan açıklamalarda dekar ve tohum miktarları kaynaktan kaynağa farklılık gösteriyor; resmî il verisi yayımlandığında bu rakamlar netleşecek.",
+        "Dünya tarafında belirleyici alıcı Çin. ABD Tarım Bakanlığı (USDA) Çin'in soya ithalatını 2025/26 için 113 milyon, 2026/27 için 115 milyon ton tahmin ediyor. Tahminler arasında fark büyük: USDA'nın Pekin ofisi 110 milyon ton, Çin Tarım ve Köylü İşleri Bakanlığı 95,5 milyon ton öngörüyor. Çin'in alımı dünya soya fiyatını, dolayısıyla Türkiye'nin yem sanayisinin ithalat faturasını doğrudan etkiliyor."
+      ],
+      "kaynaklar": [
+        {
+          "ad": "TEPGE, Tarım Ürünleri Piyasaları: Soya, Temmuz 2026 (İSTİB kopyası)",
+          "url": "https://www.istib.org.tr/Assets/raporpdf/e53544d6-4930-4f5a-b59e-228360c3552e.pdf"
+        },
+        {
+          "ad": "FAOSTAT, Production: Crops and livestock products (QCL), toplu veri dosyası, FAO güncellemesi 31 Aralık 2025",
+          "url": "https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip"
+        },
+        {
+          "ad": "Adana Ticaret Borsası, Adana TÜİK verileri",
+          "url": "https://www.adanatb.org.tr/tuik/web/"
+        },
+        {
+          "ad": "USDA FAS, Oilseeds: World Markets and Trade",
+          "url": "https://www.fas.usda.gov/data/oilseeds-world-markets-and-trade"
+        }
+      ]
+    },
+    {
       "id": "2026-12-16-misir-verimi-turkiye-2024-italya-yunanistan-fransa",
       "tur": "haber",
       "tarih": "2026-12-16",

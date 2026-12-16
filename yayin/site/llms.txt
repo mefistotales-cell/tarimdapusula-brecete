@@ -2,7 +2,7 @@
 
 > Tarımdaki sorunları ve hayata geçmesi gereken konuları kaynağıyla yazan bağımsız tarım yayını. Tarsus, Mersin merkezli; Çukurova ve Türkiye çiftçisinin destek, mevzuat, maliyet, vergi, B-Reçete, iklim ve teknoloji gündemini izler. Her haberin sonunda kaynak listesi vardır.
 
-Son güncelleme: 2026-12-16. Toplam 219 yazı. Yazıların tamamı https://www.cukurovadefteri.com/yazi/<kimlik>.html adreslerinde, düz HTML olarak durur.
+Son güncelleme: 2026-12-16. Toplam 220 yazı. Yazıların tamamı https://www.cukurovadefteri.com/yazi/<kimlik>.html adreslerinde, düz HTML olarak durur.
 
 ## Bölümler
 
@@ -46,6 +46,7 @@ Son güncelleme: 2026-12-16. Toplam 219 yazı. Yazıların tamamı https://www.c
 
 - [Tarım-ÜFE kasımda yıllık yüzde 14,16 arttı: Sebze yüzde 75 pahalandı, meyve ve narenciyenin girdiği grup bir ayda yüzde 11,68 geriledi](https://www.cukurovadefteri.com/yazi/2026-12-16-tarim-ufe-kasim-sebze-yuzde-75-cok-yillik-bitkisel-dustu.html): TÜİK’e göre tarım ürünlerinde üretici fiyatları kasımda aylık yüzde 2,46, yıllık yüzde 14,16 arttı.
 - [Tarım ve Orman Bakanlığı 128 sözleşmeli personel alıyor: Mülakat yok, başvuru 20 Aralık'ta bitiyor, en büyük kadro veteriner hekim](https://www.cukurovadefteri.com/yazi/2026-12-16-tarim-orman-bakanligi-128-sozlesmeli-personel-basvuru-20-aralik.html): Tarım ve Orman Bakanlığı taşra birimleri için 128 sözleşmeli personel alıyor. Yerleştirme mülakatsız, 2026 KPSS puan sırasına göre yapılacak.
+- [Soyada dışa bağımlılık sürüyor: Türkiye kullandığı soyanın yalnız yüzde 4'ünü üretiyor, üretimin yarıdan fazlası Adana'dan](https://www.cukurovadefteri.com/yazi/2026-12-16-soya-turkiye-ithalat-bagimliligi-adana-payi.html): Bakanlığın TEPGE raporuna göre Türkiye 2024/25 sezonunda 180 bin ton soya üretti, 4 milyon 183 bin ton ithal etti; yeterlilik yüzde 4,2.
 - [Seyhan Ziraat Odası Başkanı Özkan: Mısır, ayçiçeği, buğday, soya ve pamuk üreticisi destek ödemelerini bekliyor](https://www.cukurovadefteri.com/yazi/2026-12-16-seyhan-ziraat-odasi-ozkan-destek-odemeleri-bekleniyor.html): Seyhan Ziraat Odası Başkanı Yaşar Özkan, Çukurova'da beş ürünün üreticisinin tarımsal destekleme ödemelerini beklediğini söyledi.
 - [Mısırda verim: Türkiye 2024'te hektarda 10,3 tonla İtalya, Yunanistan ve Fransa'yı geçti, İspanya ve ABD'nin gerisinde kaldı; hasat alanı ise yüzde 18 daraldı](https://www.cukurovadefteri.com/yazi/2026-12-16-misir-verimi-turkiye-2024-italya-yunanistan-fransa.html): FAO verilerine göre Türkiye'de dane mısır verimi 2024'te hektarda 10.261 kilograma, dekarda 1.026 kilograma çıktı. Bu, İtalya, Yunanistan ve Fransa'nın üzerinde; İspanya ve ABD'nin altında.
 - [Ziraat Odaları ve Ticaret Borsaları: Üreticinin Yanında Olmak Yeterli mi?](https://www.cukurovadefteri.com/yazi/2026-12-16-kose-ziraat-odalari-ticaret-borsalari.html): Ziraat odaları sorunları yalnızca iletiyor mu, çözümü de takip ediyor mu? Ticaret borsalarında ise fiyat listesi var, doğru düzgün veri akışı yok.
@@ -68,7 +69,6 @@ Son güncelleme: 2026-12-16. Toplam 219 yazı. Yazıların tamamı https://www.c
 - [2027 TARSİM kararı yayımlandı: Narenciyede don riski primine yüzde 70 destek](https://www.cukurovadefteri.com/yazi/2026-12-13-tarsim-2027-narenciye-don-prim-destegi.html): 2027 TARSİM kararında açık alanda yetiştirilen meyvelerin don riski primine yüzde 70 destek öngörülüyor. Karar 1 Ocak’ta yürürlüğe giriyor.
 - [Türkiye’nin su ürünleri ihracatı 11 ayda 2,39 milyar dolarla 2025’in tamamını geçti](https://www.cukurovadefteri.com/yazi/2026-12-13-su-urunleri-ihracati-2026-kasim-rekor.html): Türkiye, ocak-kasım 2026’da 294 bin 432 ton su ürünü ihraç etti. İhracat geliri yüzde 19,8 artarak 2,39 milyar dolara çıktı. Levrek ilk sırada.
 - [İngiltere’de Driffield yakınındaki altıncı ticari kanatlı işletmesinde H5N1 doğrulandı](https://www.cukurovadefteri.com/yazi/2026-12-13-ingiltere-driffield-kus-gribi-altinci-isletme.html): İngiltere, Driffield yakınındaki altıncı ticari kanatlı işletmesinde H5N1’i doğruladı. 3 km koruma ve 10 km gözetim bölgesi ilan edildi.
-- [Güney Afrika’nın Batı Kap bölgesi şapla mücadele için 200 bin ek doz temin etti](https://www.cukurovadefteri.com/yazi/2026-12-13-bati-kap-sap-asisi-200-bin-ek-doz.html): Güney Afrika’da Batı Kap yönetimi 200 bin ek şap aşısı dozu temin etti. 9 Aralık verisinde aşılama kapsamı bölge sürüsünün yüzde 90’ına ulaştı.
 
 ## Konu sayfaları
 
