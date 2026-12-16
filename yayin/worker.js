@@ -89,7 +89,33 @@ async function isle(istek, env) {
   if (!/\.[a-z0-9]+$/i.test(yol) && VARLIKLAR[yol + ".html"]) return yonlendir(url, yol + ".html" + url.search);
   return sun("/404.html", istek, 404);
 }
+/* Yedek zamanlayıcı: GitHub'ın kendi zamanlaması (schedule) tetiklenmezse diye Cloudflare cron'u (wrangler.toml [triggers])
+ * 30 dakikada bir iki deponun "Zamanlayıcı" iş akışını başlatır. Ne zaman neyin çalışacağına zamanlayici.sh karar verir;
+ * çift tetikleme zararsızdır (süren ya da yakın zamanda başarılı çalışan iş yeniden başlatılmaz).
+ * Anahtar: GH_ZAMANLAYICI (yalnızca bu iki depoda "Actions: Read and write" izinli GitHub ince ayarlı token);
+ * Cloudflare panelinden gizli değişken olarak konur, kodda ve depoda durmaz. Yoksa hiçbir şey yapılmaz. */
+const ZAMANLAYICI_DEPOLAR = ["mefistotales-cell/tarimdapusula-brecete", "mefistotales-cell/ayasiz-erken-uyari"];
+async function zamanlayiciTetikle(env) {
+  if (!env.GH_ZAMANLAYICI) { console.log("zamanlayici: GH_ZAMANLAYICI yok, atlandı"); return; }
+  for (const depo of ZAMANLAYICI_DEPOLAR) {
+    try {
+      const r = await fetch("https://api.github.com/repos/" + depo + "/actions/workflows/zamanlayici.yml/dispatches", {
+        method: "POST",
+        headers: { "Authorization": "Bearer " + env.GH_ZAMANLAYICI, "Accept": "application/vnd.github+json", "X-GitHub-Api-Version": "2022-11-28", "User-Agent": "cukurovadefteri-zamanlayici", "Content-Type": "application/json" },
+        body: JSON.stringify({ ref: "main" }),
+        signal: AbortSignal.timeout(10000)
+      });
+      console.log("zamanlayici " + depo + ": " + r.status);
+    } catch (e) {
+      console.log("zamanlayici " + depo + ": hata " + (e && e.message));
+    }
+  }
+}
+
 export default {
+  async scheduled(olay, env, ctx) {
+    ctx.waitUntil(zamanlayiciTetikle(env));
+  },
   async fetch(istek, env) {
     const yanit2 = await isle(istek, env);
     if (new URL(istek.url).hostname.endsWith(".workers.dev")) {
