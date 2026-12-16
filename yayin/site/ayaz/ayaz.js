@@ -222,6 +222,28 @@
       "Tarsus TB istasyonları yeterli gece biriktirince listeye eklenir.</p></div></section>";
   }
 
+  function ogrendikleri(b) {
+    var k = b.bilgi_bankasi;
+    if (!k || !k.bulgular) return "";
+    var uyg = {};
+    ((b.dogrulanmis_bilgi && b.dogrulanmis_bilgi.bulgular) || []).forEach(function (i) { uyg[i] = 1; });
+    var gerek = k.gereken_gece || 30;
+    var durum = function (x) {
+      if (x.durum === "dogrulandi") return '<span class="ayz-ogr ayz-ogr-dog">' + (uyg[x.id] ? "Doğrulandı, bültene uygulanıyor" : "Doğrulandı") + "</span>";
+      return '<span class="ayz-ogr">Sınanıyor: ' + x.sinama_n + "/" + gerek + " yeni gece</span>";
+    };
+    var satir = k.bulgular.map(function (x) {
+      return "<li>" + durum(x) + " " + e(x.ifade) + " <small>(keşif " + x.kesif_n + " gece)</small></li>";
+    }).join("");
+    var s = k.sayilar || {};
+    return '<section class="ayz-bolum"><div class="kap"><div class="ayz-bolum-bas"><h2>Ayaz’ın öğrendikleri</h2></div>' +
+      "<p>Ayaz kendi ölçüm ve tahmin kayıtlarından bulgu çıkarır, sonra her bulguyu keşifte hiç kullanmadığı yeni gecelerle sınar. " +
+      "En az " + gerek + " yeni gecede tutan bulgu doğrulanır ve bültendeki sayılara kendiliğinden uygulanır; tutmayan silinir ve uygulaması kalkar.</p>" +
+      (satir ? '<ul class="ayz-ogr-liste">' + satir + "</ul>" : "<p>Şu an sınanan bulgu yok.</p>") +
+      '<p class="ayz-dip">' + (s.dogrulandi || 0) + " doğrulanmış, " + (s.aday || 0) + " sınanan bulgu; bugüne dek " + (s.silinen_toplam || 0) + " bulgu tutmadığı için silindi." +
+      (b.dogrulanmis_bilgi ? "" : " Şu an bültene uygulanan öğrenilmiş bilgi yok; sayılar yayımlanan kalibrasyon kuralıyla hesaplanıyor.") + "</p></div></section>";
+  }
+
   function anahtar(b) {
     return '<section class="ayz-bolum"><div class="kap"><div class="ayz-bolum-bas"><h2>Nasıl okunur?</h2></div><div class="ayz-anahtar">' +
       "<div>" + rozet("yuksek") + "<p><strong>Don</strong>: hava sıcaklığının 0 °C altına düşme ihtimali %30 veya üstü. Önlem alın.</p></div>" +
@@ -267,7 +289,7 @@
     uygula();
   }
 
-  function ciz(b) { return eskiUyari(b) + bas(b) + donTablosu(b) + kuraklik(b) + yerelFark(b) + anahtar(b); }
+  function ciz(b) { return eskiUyari(b) + bas(b) + donTablosu(b) + kuraklik(b) + yerelFark(b) + ogrendikleri(b) + anahtar(b); }
 
   /* Bülten 36 saatten eskiyse okuru uyar (sunucu ya da aktarım durmuş olabilir). Uyarı her zaman yazılır, taze bültende
      gizli durur; böylece önceden işlenmiş sayfada gunluk.json yüklenemese de tarayıcı yaşı yeniden ölçüp gösterebilir. */

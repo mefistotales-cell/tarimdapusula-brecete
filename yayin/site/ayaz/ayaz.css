@@ -188,3 +188,8 @@
 .ayz-sic.yuksek small.ayz-bitki { color: #f1e6ff; }
 .ayz-roz.ayz-bitki-roz { background: #5b3a8c; color: #fff; }
 .ayz-roz.ayz-bitki-roz::before { background: #fff; }
+
+.ayz-ogr-liste{list-style:none;padding:0;margin:.6rem 0}
+.ayz-ogr-liste li{padding:.45rem 0;border-bottom:1px solid rgba(0,0,0,.08);line-height:1.5}
+.ayz-ogr{display:inline-block;font-size:.78rem;font-weight:600;padding:.1rem .5rem;border-radius:999px;background:#eef1f4;color:#44505c;margin-right:.35rem}
+.ayz-ogr-dog{background:#e3f4e8;color:#1f6b3a}
