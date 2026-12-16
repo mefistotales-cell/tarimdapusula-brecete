@@ -183,3 +183,8 @@
 .ayz-sic small.ayz-celiski { color: #8a4b00; font-weight: 700; }
 .ayz-yer small.ayz-olcum { display: block; color: #1f5a37; font-weight: 600; }
 .ayz-sic.yuksek small.ayz-celiski { color: #fff4e5; text-decoration: underline dotted; }
+/* Bitki stresi (kaynaklı ürün eşiği): don/ayaz seviyesinden ayrı işaret */
+.ayz-sic small.ayz-bitki { color: #5b3a8c; font-weight: 700; }
+.ayz-sic.yuksek small.ayz-bitki { color: #f1e6ff; }
+.ayz-roz.ayz-bitki-roz { background: #5b3a8c; color: #fff; }
+.ayz-roz.ayz-bitki-roz::before { background: #fff; }

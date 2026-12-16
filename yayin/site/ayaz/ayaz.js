@@ -54,8 +54,12 @@
   function hucre(g) {
     if (!g) return '<td class="ayz-hucre">–</td>';
     var en = g.ens;
+    var tr = g.turler || {};
     var alt = en && en.don_olasilik_yuzde >= 10 ? "<small>don %" + en.don_olasilik_yuzde + "</small>" :
+      en && en.ayaz_olasilik_yuzde >= 30 ? "<small>ayaz %" + en.ayaz_olasilik_yuzde + "</small>" :
       g.acik_sakin ? '<small>☾ açık, sakin</small>' : (g.nem_yuzde != null ? "<small>nem %" + Math.round(g.nem_yuzde) + "</small>" : "");
+    var bitki = (tr.bitki || []).filter(function (x) { return x.uyari; });
+    if (bitki.length) alt += '<small class="ayz-bitki">narenciye ' + sayi(bitki[0].esik_c) + "° " + bitki[0].tahmin_saat + " sa</small>";
     var baslik = "En düşük " + sayi(g.en_dusuk_c) + " °C, saat " + g.saat +
       (g.nem_yuzde != null ? ", nem %" + Math.round(g.nem_yuzde) : "") +
       (g.ciy_noktasi_c != null ? ", çiy noktası " + sayi(g.ciy_noktasi_c) + " °C" : "") +
@@ -63,7 +67,8 @@
       (g.ruzgar_ms != null ? ", rüzgâr " + sayi(g.ruzgar_ms) + " m/s" : "") +
       (en ? ". 50 senaryolu tahmin: don (0 °C altı) ihtimali %" + en.don_olasilik_yuzde + ", 2 °C altı %" + en.ayaz_olasilik_yuzde +
         "; büyük olasılıkla " + sayi(en.p10_c) + " ile " + sayi(en.p90_c) + " °C arası" : "") +
-      (g.uyum && g.uyum.fark_c != null ? ". Modeller arası fark " + sayi(g.uyum.fark_c) + " °C (güven: " + GUVEN_AD[g.uyum.guven] + ")" : "");
+      (g.uyum && g.uyum.fark_c != null ? ". Modeller arası fark " + sayi(g.uyum.fark_c) + " °C (güven: " + GUVEN_AD[g.uyum.guven] + ")" : "") +
+      (tr.bitki || []).map(function (x) { return ". Bitki stresi, " + x.ad + ": " + sayi(x.esik_c) + " °C altında tahmini " + x.tahmin_saat + " saat (eşik " + x.sure_saat + " saat; " + x.dayanak + ")"; }).join("");
     if (g.uyum && g.uyum.celiski) alt += '<small class="ayz-celiski">modeller ayrışıyor</small>';
     return '<td class="ayz-hucre"><span class="ayz-sic ' + e(g.seviye) + '" title="' + e(baslik) + '">' +
       sayi(g.en_dusuk_c) + "°" + alt + "</span></td>";
@@ -219,9 +224,10 @@
 
   function anahtar(b) {
     return '<section class="ayz-bolum"><div class="kap"><div class="ayz-bolum-bas"><h2>Nasıl okunur?</h2></div><div class="ayz-anahtar">' +
-      "<div>" + rozet("yuksek") + "<p>Don ihtimali %30 veya üstü (0 °C altı). Önlem alın.</p></div>" +
-      "<div>" + rozet("orta") + "<p>2 °C altına düşme ihtimali %30 veya üstü. Açık ve rüzgârsız gecede bitki üstünde don olabilir.</p></div>" +
-      "<div>" + rozet("dusuk") + "<p>Don beklenmiyor. Kutudaki sayı en olası gece en düşük sıcaklığıdır.</p></div>" +
+      "<div>" + rozet("yuksek") + "<p><strong>Don</strong>: hava sıcaklığının 0 °C altına düşme ihtimali %30 veya üstü. Önlem alın.</p></div>" +
+      "<div>" + rozet("orta") + "<p><strong>Ayaz</strong>: 2 °C altına düşme ihtimali %30 veya üstü. Hava 0 °C üstünde kalsa da açık ve rüzgârsız gecede (☾) bitki üstünde kırağı ve don olabilir.</p></div>" +
+      "<div>" + rozet("dusuk") + "<p>Don ve ayaz beklenmiyor. Kutudaki sayı en olası gece en düşük sıcaklığıdır.</p></div>" +
+      '<div><span class="ayz-roz ayz-bitki-roz">Bitki stresi</span><p><strong>Narenciye meyvesi</strong>: hava −2,2 °C veya altında 4 saat ve daha uzun kalırsa meyvede donma hasarı başlar (UF/IFAS EDIS CH182; portakal için Florida eşiği, mandarin ve limonda farklı olabilir). Kutuda “narenciye −2,2° 5 sa” gibi yazar; don ve ayaz seviyesini değiştirmez.</p></div>' +
       "</div></div></section>" +
       '<section class="ayz-bolum"><div class="kap ayz-kaynak"><div><h3>Kaynaklar ve yöntem</h3><ul>' +
       b.kaynaklar.map(function (k) { return '<li><a href="' + e(k.url) + '" rel="noopener" target="_blank">' + e(k.ad) + "</a> (" + e(k.lisans) + "): " + e(k.kullanim) + "</li>"; }).join("") +
