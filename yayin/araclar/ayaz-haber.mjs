@@ -176,10 +176,19 @@ if (!sablonAd) { console.error('Şablon yazı sayfası bulunamadı'); process.ex
 const sablon = readFileSync(join(yaziDizin, sablonAd), 'utf8');
 const anaSablon = readFileSync(join(kok, 'index.html'), 'utf8');
 
+/* Belge başlığı markayla birlikte 60 karakteri geçmesin; og:title tam başlıkta kalır. */
+function aramaBasligi(baslikT) {
+  const ek = ' | Çukurova Defteri';
+  if (baslikT.length + ek.length <= 60) return baslikT + ek;
+  let govde = baslikT.slice(0, 60 - ek.length - 1).replace(/\s+\S*$/, '');
+  if (!govde || govde.length + 1 + ek.length > 60) govde = baslikT.slice(0, 60 - ek.length - 1);
+  return govde + '…' + ek;
+}
 function sayfa({ yol, baslikT, aciklama, bas, govdeHtml, ldJson, tur = 'article' }) {
   const url = SITE + yol;
+  const gorsel = SITE + '/assets/og.jpg';
   let h = sablon;
-  h = h.replace(/<title>[^<]*<\/title>/, '<title>' + esc(baslikT.length > 58 ? baslikT.slice(0, 57) + '…' : baslikT) + ' | Çukurova Defteri</title>');
+  h = h.replace(/<title>[^<]*<\/title>/, '<title>' + esc(aramaBasligi(baslikT)) + '</title>');
   h = h.replace(/<meta name="description" content="[^"]*">/, '<meta name="description" content="' + esc(aciklama) + '">');
   h = h.replace(/<meta property="og:type" content="[^"]*">/, '<meta property="og:type" content="' + tur + '">');
   h = h.replace(/<meta property="og:title" content="[^"]*">/, '<meta property="og:title" content="' + esc(baslikT) + '">');
@@ -187,6 +196,9 @@ function sayfa({ yol, baslikT, aciklama, bas, govdeHtml, ldJson, tur = 'article'
   const a = h.indexOf('<!-- statik-sayfa -->'), z = h.indexOf('<!-- /statik-sayfa -->');
   h = h.slice(0, a) + '<!-- statik-sayfa -->\n' + bas + '\n<script type="application/ld+json">' + JSON.stringify(ldJson).replace(/</g, '\\u003c') + '</script>\n' +
     '<link rel="canonical" href="' + url + '">\n<meta property="og:url" content="' + url + '">\n' +
+    '<meta property="og:image" content="' + gorsel + '">\n<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">\n' +
+    '<meta property="og:image:alt" content="' + esc(baslikT) + '">\n' +
+    '<meta name="twitter:card" content="summary_large_image">\n<meta name="twitter:image" content="' + gorsel + '">\n' +
     '<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">\n' +
     '<script>document.documentElement.classList.add(\'js\');document.addEventListener(\'DOMContentLoaded\',function(){if(window.CD_REKLAM&&CD_REKLAM.yaziyaKoy)CD_REKLAM.yaziyaKoy();var b=document.getElementById(\'kopyala\');if(b)b.addEventListener(\'click\',function(){try{navigator.clipboard.writeText(location.href);b.textContent=\'Kopyalandı\';}catch(e){}});});</script>\n' +
     h.slice(z);
