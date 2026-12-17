@@ -9188,7 +9188,7 @@
     }
   ],
   "borsa": {
-    "guncelleme": "2026-12-16",
+    "guncelleme": "2026-12-17",
     "borsalar": [
       {
         "ad": "Adana Ticaret Borsası",
@@ -9387,33 +9387,33 @@
       },
       {
         "ad": "Gaziantep Ticaret Borsası",
-        "tarih": "Salon satış fiyatları, 16 Aralık 2026",
+        "tarih": "Salon satış fiyatları, 17 Aralık 2026",
         "kaynak": "https://www.gtb.org.tr/salon-satis-fiyatlari",
         "satirlar": [
           {
             "urun": "Sert buğday (Güneydoğu - baklavalık)",
-            "enAz": "19,50",
-            "enCok": "19,70"
+            "enAz": "19,70",
+            "enCok": "20,00"
           },
           {
             "urun": "Sert buğday (Güneydoğu - 1. grup)",
-            "enAz": "18,90",
-            "enCok": "19,20"
+            "enAz": "19,20",
+            "enCok": "19,50"
           },
           {
             "urun": "Sert buğday (Güneydoğu - 2. grup)",
-            "enAz": "18,20",
-            "enCok": "18,40"
+            "enAz": "18,50",
+            "enCok": "18,70"
           },
           {
             "urun": "Ekmeklik buğday (1. grup)",
-            "enAz": "19,00",
-            "enCok": "19,50"
+            "enAz": "19,20",
+            "enCok": "19,70"
           },
           {
             "urun": "Ekmeklik buğday (2. grup)",
             "enAz": "18,60",
-            "enCok": "18,80"
+            "enCok": "18,90"
           },
           {
             "urun": "Ekmeklik buğday (3. grup)",
@@ -9433,7 +9433,7 @@
           {
             "urun": "Beyaz arpa (İç Anadolu)",
             "enAz": "16,00",
-            "enCok": "16,05"
+            "enCok": "16,10"
           },
           {
             "urun": "Kırmızı kabuklu mercimek",
@@ -9447,8 +9447,8 @@
           },
           {
             "urun": "Mısır (3. grup - rutubetli)",
-            "enAz": "14,30",
-            "enCok": "14,50"
+            "enAz": "14,10",
+            "enCok": "14,20"
           }
         ],
         "not": "Gaziantep Ticaret Borsası salon satış fiyatları."
@@ -9588,68 +9588,68 @@
     ]
   },
   "hal": {
-    "guncelleme": "2026-12-16",
+    "guncelleme": "2026-12-17",
     "sehirler": [
       {
         "ad": "Mersin",
-        "tarih": "Günlük hal listesi, 16 Aralık 2026",
+        "tarih": "Günlük hal listesi, 17 Aralık 2026",
         "kaynak": "https://www.mersin.bel.tr/hal-fiyatlari",
         "kaynakAd": "Mersin Büyükşehir Belediyesi",
         "satirlar": [
           {
             "urun": "Domates",
-            "enAz": "6,00",
-            "enCok": "100,00",
-            "ort": "34,84",
+            "enAz": "7,00",
+            "enCok": "80,00",
+            "ort": "28,48",
             "birim": "kg"
           },
           {
             "urun": "Salatalık",
-            "enAz": "10,00",
-            "enCok": "120,00",
-            "ort": "71,46",
+            "enAz": "15,00",
+            "enCok": "110,00",
+            "ort": "59,91",
             "birim": "kg"
           },
           {
             "urun": "Biber Çarliston",
-            "enAz": "13,00",
-            "enCok": "396,00",
-            "ort": "55,93",
+            "enAz": "10,00",
+            "enCok": "70,00",
+            "ort": "29,97",
             "birim": "kg"
           },
           {
             "urun": "Patlıcan",
-            "enAz": "10,00",
-            "enCok": "110,00",
-            "ort": "49,44",
+            "enAz": "21,00",
+            "enCok": "120,00",
+            "ort": "65,70",
             "birim": "kg"
           },
           {
             "urun": "Kabak",
-            "enAz": "10,00",
-            "enCok": "50,00",
-            "ort": "26,63",
+            "enAz": "18,00",
+            "enCok": "95,00",
+            "ort": "49,86",
             "birim": "kg"
           },
           {
             "urun": "Limon (Enter)",
-            "enAz": "10,00",
-            "enCok": "15,00",
-            "ort": "12,97",
+            "enAz": "4,00",
+            "enCok": "18,00",
+            "ort": "12,65",
             "birim": "kg"
           },
           {
             "urun": "Portakal",
-            "enAz": "3,00",
-            "enCok": "25,00",
-            "ort": "10,27",
+            "enAz": "2,80",
+            "enCok": "30,00",
+            "ort": "10,46",
             "birim": "kg"
           },
           {
             "urun": "Mandalina",
             "enAz": "2,50",
-            "enCok": "36,00",
-            "ort": "12,03",
+            "enCok": "23,00",
+            "ort": "7,07",
             "birim": "kg"
           }
         ],
@@ -9657,8 +9657,8 @@
       },
       {
         "ad": "Adana",
-        "tarih": "Günlük hal listesi, 16 Aralık 2026",
-        "kaynak": "https://www.adana.bel.tr/tr/hal-detay/2808",
+        "tarih": "Günlük hal listesi, 17 Aralık 2026",
+        "kaynak": "https://www.adana.bel.tr/tr/hal-detay/2809",
         "kaynakAd": "Adana Büyükşehir Belediyesi",
         "satirlar": [
           {
@@ -9765,22 +9765,22 @@
       },
       {
         "ad": "İzmir",
-        "tarih": "Günlük hal listesi, 16 Aralık 2026",
-        "kaynak": "https://openapi.izmir.bel.tr/api/ibb/halfiyatlari/sebzemeyve/2026-12-16",
+        "tarih": "Günlük hal listesi, 17 Aralık 2026",
+        "kaynak": "https://openapi.izmir.bel.tr/api/ibb/halfiyatlari/sebzemeyve/2026-12-17",
         "kaynakAd": "İzmir Büyükşehir Belediyesi",
         "satirlar": [
           {
             "urun": "Domates (Sera)",
             "enAz": "50,00",
-            "enCok": "90,00",
-            "ort": "70,00",
+            "enCok": "100,00",
+            "ort": "75,00",
             "birim": "kg"
           },
           {
             "urun": "Salatalık",
-            "enAz": "70,00",
-            "enCok": "130,00",
-            "ort": "100,00",
+            "enAz": "60,00",
+            "enCok": "110,00",
+            "ort": "85,00",
             "birim": "kg"
           },
           {
@@ -9829,14 +9829,14 @@
       },
       {
         "ad": "Ankara",
-        "tarih": "Günlük hal listesi, 16 Aralık 2026",
+        "tarih": "Günlük hal listesi, 17 Aralık 2026",
         "kaynak": "https://www.ankara.bel.tr/hal-fiyatlari",
         "kaynakAd": "Ankara Büyükşehir Belediyesi",
         "satirlar": [
           {
             "urun": "Domates (Beef)",
-            "enAz": "85,00",
-            "enCok": "110,00",
+            "enAz": "100,00",
+            "enCok": "130,00",
             "birim": "kg"
           },
           {
@@ -9847,14 +9847,14 @@
           },
           {
             "urun": "Biber Çarliston",
-            "enAz": "40,00",
-            "enCok": "60,00",
+            "enAz": "45,00",
+            "enCok": "75,00",
             "birim": "kg"
           },
           {
             "urun": "Patlıcan",
-            "enAz": "55,00",
-            "enCok": "120,00",
+            "enAz": "75,00",
+            "enCok": "140,00",
             "birim": "kg"
           },
           {
