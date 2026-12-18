@@ -2,7 +2,7 @@
 
 > Tarımdaki sorunları ve hayata geçmesi gereken konuları kaynağıyla yazan bağımsız tarım yayını. Tarsus, Mersin merkezli; Çukurova ve Türkiye çiftçisinin destek, mevzuat, maliyet, vergi, B-Reçete, iklim ve teknoloji gündemini izler. Her haberin sonunda kaynak listesi vardır.
 
-Son güncelleme: 2026-12-16. Toplam 224 yazı. Yazıların tamamı https://www.cukurovadefteri.com/yazi/<kimlik>.html adreslerinde, düz HTML olarak durur.
+Son güncelleme: 2026-12-18. Toplam 226 yazı. Yazıların tamamı https://www.cukurovadefteri.com/yazi/<kimlik>.html adreslerinde, düz HTML olarak durur.
 
 ## Bölümler
 
@@ -44,6 +44,8 @@ Son güncelleme: 2026-12-16. Toplam 224 yazı. Yazıların tamamı https://www.c
 
 ## Son yazılar
 
+- [Tahıl tohumluğunda üretim beyannamesi Bakanlık kayıtlarıyla uyumlu olacak: ön bitki şartı da yeniden yazıldı](https://www.cukurovadefteri.com/yazi/2026-12-18-tahil-tohumu-sertifikasyonu-yonetmelik-degisikligi.html): Tarım ve Orman Bakanlığının Tahıl Tohumu Sertifikasyonu ve Pazarlaması Yönetmeliğinde yaptığı değişiklik 18 Aralık 2026 tarihli Resmî Gazete'de yayımlandı ve aynı gün yürürlüğe girdi.
+- [Doğal çiçek soğanlarının 2027 ihracat listesi yayımlandı: kardelen ve siklamenin üç türü doğadan toplanamayacak](https://www.cukurovadefteri.com/yazi/2026-12-18-dogal-cicek-soganlari-2027-ihracat-listesi.html): Tarım ve Orman Bakanlığının 2026/32 sayılı tebliği 17 Aralık 2026 tarihli Resmî Gazete'de yayımlandı.
 - [Tarım-ÜFE kasımda yıllık yüzde 14,16 arttı: Sebze yüzde 75 pahalandı, meyve ve narenciyenin girdiği grup bir ayda yüzde 11,68 geriledi](https://www.cukurovadefteri.com/yazi/2026-12-16-tarim-ufe-kasim-sebze-yuzde-75-cok-yillik-bitkisel-dustu.html): TÜİK’e göre tarım ürünlerinde üretici fiyatları kasımda aylık yüzde 2,46, yıllık yüzde 14,16 arttı.
 - [Tarım ve Orman Bakanlığı 128 sözleşmeli personel alıyor: Mülakat yok, başvuru 20 Aralık'ta bitiyor, en büyük kadro veteriner hekim](https://www.cukurovadefteri.com/yazi/2026-12-16-tarim-orman-bakanligi-128-sozlesmeli-personel-basvuru-20-aralik.html): Tarım ve Orman Bakanlığı taşra birimleri için 128 sözleşmeli personel alıyor. Yerleştirme mülakatsız, 2026 KPSS puan sırasına göre yapılacak.
 - [Soyada dışa bağımlılık sürüyor: Türkiye kullandığı soyanın yalnız yüzde 4'ünü üretiyor, üretimin yarıdan fazlası Adana'dan](https://www.cukurovadefteri.com/yazi/2026-12-16-soya-turkiye-ithalat-bagimliligi-adana-payi.html): Bakanlığın TEPGE raporuna göre Türkiye 2024/25 sezonunda 180 bin ton soya üretti, 4 milyon 183 bin ton ithal etti; yeterlilik yüzde 4,2.
@@ -67,8 +69,6 @@ Son güncelleme: 2026-12-16. Toplam 224 yazı. Yazıların tamamı https://www.c
 - [TÜİK ekim verileri: Toplanan inek sütü yüzde 7,1 arttı, tavuk eti üretimi yüzde 3,9 azaldı, yumurta yüzde 13,4 arttı](https://www.cukurovadefteri.com/yazi/2026-12-14-tuik-ekim-sut-tavuk-yumurta.html): TÜİK’e göre ekimde ticari süt işletmelerinin topladığı inek sütü 959.603 tona çıktı. Tavuk eti üretimi yüzde 3,9 azalırken yumurta üretimi yüzde 13,4 arttı.
 - [Ticaret Bakanlığı: Muş’taki lisanslı depoda TMO’ya ait 13 bin 100 ton buğday eksik çıktı, ölçüm strafor düzenekle yanıltılmış](https://www.cukurovadefteri.com/yazi/2026-12-14-tmo-lisansli-depo-13-bin-ton-bugday-eksik.html): Ticaret Bakanlığı, Muş Bulanık’taki lisanslı depoda TMO’ya ait 13.100 ton buğdayın eksik çıktığını ve ölçümün buğdayın altına kurulan strafor düzenekle engellendiğini açıkladı.
 - [Muş’taki 13 bin tonluk buğday açığı ne gösteriyor? Lisanslı depoda ürünü olan üreticinin güvencesi ve sistemin zayıf noktası](https://www.cukurovadefteri.com/yazi/2026-12-14-lisansli-depo-bugday-acigi-uretici-guvencesi.html): Muş’taki lisanslı depoda TMO’ya ait 13.100 ton buğday aylarca ölçüme yakalanmadı. Sistem 15,4 milyon tona büyüdü; üreticinin yasal güvencesi ve denetimin açığı ne?
-- [Türkiye’nin limon ihracatı 11 ayda yüzde 7,2 geriledi, Güney Afrika rekor kırdı: Mersin halinde limon 3 ile 21 lira arasında](https://www.cukurovadefteri.com/yazi/2026-12-14-limon-ihracati-geriledi-guney-afrika-rekor.html): Türkiye 2026’nın ilk 11 ayında 287.548 ton limon ihraç etti, geçen yıldan yüzde 7,2 az. Güney Afrika ise 48,5 milyon koliyle rekor kırdı.
-- [ABD Temsilciler Meclisi beş yıllık tarım yasasını 376’ya 43 oyla kabul etti: Son söz Senato’da](https://www.cukurovadefteri.com/yazi/2026-12-14-abd-tarim-yasasi-temsilciler-meclisi-376-43.html): ABD Temsilciler Meclisi 11 Aralık’ta beş yıllık tarım yasasını 376’ya karşı 43 oyla kabul etti. 2018’den beri ilk kapsamlı yasa, şimdi Senato oylamasını bekliyor.
 
 ## Konu sayfaları
 
