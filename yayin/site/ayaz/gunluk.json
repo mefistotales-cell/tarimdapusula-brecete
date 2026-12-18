@@ -15295,7 +15295,7 @@
     "id": "00204BA6",
     "ad": "Deliminnet",
     "son_olcum": "2026-12-18T19:00:15+03:00",
-    "yas_saat": 1.1,
+    "yas_saat": 1.2,
     "durum": "tamam",
     "son_24s_saat": 24,
     "en_uzun_bosluk_saat": 1.0,
@@ -15352,5 +15352,6 @@
   "kural": "0 °C altı olasılığı ≥ %30 yüksek; 2 °C altı olasılığı ≥ %30 orta"
  },
  "uyari_notu": "Bu bülten model tahminine ve uydu/yeniden analiz verisine dayanır; tarladaki ölçümün yerini tutmaz. Don seviyesi 2 metredeki hava sıcaklığı içindir, bitki seviyesi daha soğuk olabilir. Topluluk verisi varken seviye olasılığa göredir: 0 °C altı olasılığı %30 ve üstü yüksek, 2 °C altı olasılığı %30 ve üstü orta. Bu kural iki kışlık geriye dönük testte donların yaklaşık 10'da 7'sini yakaladı; uyarıların yaklaşık 10'da 4'ü boş çıktı. Kuraklık seviyesi son 30 günün su açığının 2001–2025 aynı dönemine göre yüzdeliğidir (75 ve 90 sınırları modelleme seçimidir); resmî kuraklık ilanı değildir. NASA POWER yaklaşık 50 km'lik ızgara kullanır; yakın ilçeler (örneğin Adana ile Ceyhan) aynı kuraklık değerini alabilir.",
- "hatalar": []
+ "hatalar": [],
+ "olcum_guncelleme": "2026-12-18T20:11+03:00"
 }
