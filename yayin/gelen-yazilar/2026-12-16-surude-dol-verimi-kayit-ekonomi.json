@@ -1,0 +1,60 @@
+{
+  "yazilar": [
+    {
+      "id": "2026-12-16-suru-dol-verimi-kayit-ekonomi",
+      "tur": "arastirma",
+      "tarih": "2026-12-16",
+      "yer": "Türkiye ve dünya",
+      "etiket": "Hayvancılık Araştırması",
+      "kategori": "arastirma",
+      "yazar": "Çukurova Defteri",
+      "baslik": "Sürüde döl verimi: Buzağılama aralığı, gebelik kayıtları ve işletme ekonomisi",
+      "seoBaslik": "Sığır sürüsünde döl verimi ve kayıt yönetimi",
+      "ozet": "Döl verimi yalnızca doğan buzağı sayısı değildir. Tohumlama, gebelik, doğum ve buzağı yaşama kayıtları birlikte okunduğunda sürünün verim ve maliyet sorunları daha erken görülebilir.",
+      "govde": [
+        "Bir süt veya et sığırcılığı işletmesinde sürünün geleceği yalnızca bugünkü süt miktarıyla ya da ahırdaki hayvan sayısıyla ölçülemez. Damızlık dişilerin ne zaman tohumlandığı, gebeliğin doğrulanıp doğrulanmadığı, doğumların ne zaman gerçekleştiği ve doğan buzağıların yaşama durumu da işletmenin üretim kapasitesini belirler. Bu kayıtlar birbirinden kopuk tutulduğunda, sorun çoğu zaman ancak buzağı sayısı azaldığında veya boş hayvanların sayısı yükseldiğinde fark edilir.",
+        "Döl verimi, birden fazla aşamanın birlikte değerlendirilmesini gerektirir: kızgınlığın fark edilmesi, uygun zamanda tohumlama veya aşım, gebeliğin veteriner hekim tarafından doğrulanması, gebeliğin sürdürülmesi, canlı doğum ve buzağının yaşama gücü. Bu nedenle yalnızca tohumlama sayısı veya doğum sayısı üzerinden işletmenin başarısı hakkında kesin hüküm verilmemelidir.",
+        "Buzağılama aralığı, birbirini izleyen iki doğum arasındaki gün sayısıdır. Tarım ve Orman Bakanlığına bağlı araştırma enstitüsünün yetiştirici broşürü, süt sığırcılığında yaklaşık 12 aylık aralığı hedef olarak ele alır; ortalamanın 13 ayı aşması hâlinde nedenlerin araştırılmasını önerir. Bu değer her hayvana uygulanacak değişmez bir reçete değildir. Irk, verim düzeyi, sağlık, besleme, çevre ve işletmenin üretim sistemi dikkate alınmalıdır.",
+        "Tek bir ortalama da sürünün tamamını anlatmaz. Örneğin 50 ineklik bir işletmede ortalama buzağılama aralığı 390 gün görünürken bazı inekler düzenli doğum yapıyor, bir grup hayvan ise çok daha uzun süre boş kalıyor olabilir. İşletme yalnızca genel ortalamaya bakarsa sorunlu alt grubu göremez. Hayvan bazında dağılım, son doğum tarihi ve son tohumlama bilgisi birlikte incelenmelidir.",
+        "Temel kayıt kartında en azından hayvanın küpe numarası, doğum tarihi, doğum sırası, kızgınlık gözlemi, tohumlama veya aşım tarihi, uygulayıcı bilgisi, gebelik kontrol tarihi ve sonucu, tahmini doğum tarihi, gerçek doğum tarihi, doğum şekli ve buzağının canlılık durumu bulunmalıdır. Bakanlığın sürü sağlığı ve üreme yönetimi dokümanı; ırk, anne-baba bilgisi, tohumlama sayısı, sağlık problemleri, uygulamalar, süt verimi ve laboratuvar sonuçları gibi verilerin de düzenli izlenmesini vurgular.",
+        "Bu kayıtlardan birkaç gösterge hesaplanabilir. Buzağılama aralığı iki doğum tarihi arasındaki gün farkıdır. Gebelik başına tohumlama sayısı, belirli dönemdeki toplam tohumlama sayısının doğrulanmış gebelik sayısına oranı olarak raporlanabilir; kullanılan payda ve dönem raporda açıkça yazılmalıdır. Gebelik oranı ise hangi hayvanların hangi zaman aralığında değerlendirmeye alındığı belirtilmeden karşılaştırılmamalıdır. Uluslararası Hayvan Kayıt Komitesi ICAR, döl verimini tek ölçüte indirgemek yerine doğumdan ilk tohumlamaya süre, gebelik oranı ve tohumlama aralıkları gibi birden fazla özelliğin birlikte ele alınmasını önerir.",
+        "Ekonomik etkiyi de yalnızca buzağı satış fiyatıyla ölçmek eksik olur. Gebeliğin gecikmesi; hayvanın bakım ve besleme giderlerinin sürmesi, laktasyon ve kuru dönem planının değişmesi, beklenen buzağının daha geç doğması ve iş gücü planının bozulması gibi sonuçlar doğurabilir. FAO, 60 ineklik bir sürüde ortalama buzağılama aralığının 18 gün kısalmasının iki ila üç ilave buzağı ve ek süt üretimi anlamına gelebileceğini örneklemektedir. Bu, her işletmede aynı sonucu garanti eden bir tahmin değil; düzenli kayıtların ekonomik önemini gösteren bir açıklamadır.",
+        "Örnek bir yönetim raporu şu soruları yanıtlamalıdır: Bu ay kaç hayvan tohumlandı? Kaçının gebeliği doğrulandı? Kaç hayvan yeniden kızgınlık gösterdi? Kaç gebelik kaybı veya abortus kaydı var? Önümüzdeki 90 günde kaç doğum bekleniyor? Bu soruların yanıtları tarih ve hayvan kimliğiyle izlenebilirse veteriner hekim, işletme yöneticisi ve bakım ekibi aynı bilgi üzerinden çalışabilir.",
+        "Türkiye'deki işletmelerde TÜRKVET ve ilgili resmî bildirim süreçleri, işletmenin kendi ayrıntılı sürü kayıtlarının yerine geçmez. Resmî bildirim yükümlülükleri güncel mevzuata göre yerine getirilmeli; işletme içi kayıtlar ise karar verme, veteriner hekimle iletişim ve ekonomik analiz için tutulmalıdır. Kişisel veya işletmeye ait verilerin erişimi de görev bazında sınırlandırılmalıdır.",
+        "Çukurova gibi sıcak yaz koşullarının görüldüğü bölgelerde döl verimi kayıtlarını çevresel koşullardan ayrı okumamak gerekir. Sıcaklık stresi, yem tüketimindeki değişim, suya erişim ve barınak koşulları aynı dönemde değerlendirilmelidir. Ancak bir gebelik gecikmesinin nedenini yalnızca hava sıcaklığına bağlamak doğru değildir; klinik değerlendirme ve işletme kayıtları birlikte ele alınmalıdır.",
+        "TarımPusula için olası geliştirme hedefi, hayvan bazında üreme takvimi ve yaklaşan işlem listesi oluşturmaktır: beklenen gebelik kontrolü, tahmini doğum, yeniden kontrol gerektiren kayıt ve eksik veri uyarıları. İleride bu kayıtlar süt verimi, yem tüketimi ve buzağı büyüme verileriyle ilişkilendirilebilir. Bunlar ürün yol haritası önerileridir; mevcut sistemde çalıştığı doğrulanmış özellikler değildir.",
+        "Sonuç olarak iyi sürü yönetimi, yalnızca daha fazla tohumlama yapmak değil; her hayvanın üreme geçmişini doğru kaydetmek, göstergeleri doğru tanımlamak ve sapmaları veteriner hekimle birlikte araştırmaktır. Çukurova Defteri'nin önerisi, işletmelerin aylık sürü raporunda ortalama değerlerin yanında hayvan bazındaki dağılımı, eksik kayıtları ve yaklaşan doğumları da göstermesidir."
+      ],
+      "kaynaklar": [
+        {
+          "ad": "Tarım ve Orman Bakanlığı, Süt Sığırcılığı Sürü Sağlığı ve Üreme Yönetimi",
+          "url": "https://www.tarimorman.gov.tr/HAYGEM/Belgeler/Hayvanc%C4%B1l%C4%B1k/B%C3%BCy%C3%BCkba%C5%9F%20Hayvanc%C4%B1l%C4%B1k/S%C3%BCt%20S%C4%B1%C4%9F%C4%B1rc%C4%B1l%C4%B1%C4%9F%C4%B1%20S%C3%BCr%C3%BC%20Sa%C4%9Fl%C4%B1%C4%9F%C4%B1%20ve%20%C3%9Creme%20Y%C3%B6netimi.pdf"
+        },
+        {
+          "ad": "Ege Tarımsal Araştırma Enstitüsü, Çiftçi Broşürü No. 114",
+          "url": "https://arastirma.tarimorman.gov.tr/etae/Belgeler/EgitimBrosur/114-ciftcibro.pdf"
+        },
+        {
+          "ad": "ICAR, Guidelines for Female Fertility in Dairy Cattle",
+          "url": "https://www.icar.org/wp-content/uploads/2016/12/Guidelines-for-female-fertility-in-dairy-cattle.pdf"
+        },
+        {
+          "ad": "FAO, Milk and Dairy Products: Production and Processing Costs — Average Interval Between Calvings",
+          "url": "https://www.fao.org/4/x6931e/X6931E02.htm"
+        },
+        {
+          "ad": "FAO, Measures of Reproductive Performance",
+          "url": "https://www.fao.org/4/x5442e/x5442e06.htm"
+        },
+        {
+          "ad": "University of Florida IFAS Extension, Reproductive Efficiency: The Economics of Calving Intervals and Distributions",
+          "url": "https://ask.ifas.ufl.edu/publication/AN407"
+        },
+        {
+          "ad": "Merck Veterinary Manual, Overview of Management of Reproduction: Cattle",
+          "url": "https://www.merckvetmanual.com/management-and-nutrition/management-of-reproduction-cattle/overview-of-management-of-reproduction-cattle"
+        }
+      ]
+    }
+  ]
+}
