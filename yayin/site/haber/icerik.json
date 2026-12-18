@@ -9238,8 +9238,8 @@
     "borsalar": [
       {
         "ad": "Adana Ticaret Borsası",
-        "tarih": "Günlük işlem fiyatları, 17 Aralık 2026",
-        "kaynak": "https://adanatb.org.tr/wp-content/uploads/2026/12/17122026.pdf",
+        "tarih": "Günlük işlem fiyatları, 18 Aralık 2026",
+        "kaynak": "https://adanatb.org.tr/wp-content/uploads/2026/12/18122026.pdf",
         "satirlar": [
           {
             "urun": "Buğday (1. sınıf Serbest Piyasa Fiyatı)",
@@ -9258,8 +9258,8 @@
           },
           {
             "urun": "Mısır (1. sınıf TÜRİB Ort. Fiyatı)",
-            "enAz": "İşlem yok",
-            "enCok": "İşlem yok"
+            "enAz": "14,58",
+            "enCok": "14,58"
           },
           {
             "urun": "Soya Fasulyesi",
@@ -9875,7 +9875,7 @@
       },
       {
         "ad": "Ankara",
-        "tarih": "Günlük hal listesi, 17 Aralık 2026",
+        "tarih": "Günlük hal listesi, 18 Aralık 2026",
         "kaynak": "https://www.ankara.bel.tr/hal-fiyatlari",
         "kaynakAd": "Ankara Büyükşehir Belediyesi",
         "satirlar": [
