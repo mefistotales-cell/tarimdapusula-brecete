@@ -23,18 +23,76 @@ Bazı ABD Tarım Bakanlığı sayfaları otomatik istekte 403 verebilir; tarayı
 
 ## Güney Amerika
 
+Her ülke için tarım bakanlığı (resmi kararlar), istatistik ya da piyasa kurumu (fiyat, rekolte, hayvan sayısı) ve hayvan ve bitki sağlığı otoritesi (şap, kuş gribi, zararlılar, ihracat sertifikası) yazılır. Brezilya, Arjantin, Paraguay ve Uruguay soya, mısır, et ve narenciyede Türkiye'nin rakibi ve tedarikçisidir; fiyat ve rekolte haberleri için önceliklidir. Adreslerin bir kısmı kurumun ana sayfasıdır; haber alt sayfası ilk kullanımda bulunup buraya işlenir. Venezuela ve Bolivya tarım bakanlıklarının resmi adresi 18 Aralık 2026'da doğrulanamadı; ilk kullanımda eklenir.
+
 | Ülke ve kurum | Adres | Ne için |
 |---|---|---|
-| Brezilya Tarım ve Hayvancılık Bakanlığı (MAPA) | https://www.gov.br/agricultura/pt-br/assuntos/noticias | Bakanlık kararları, iklim riski, ihracat |
+| Brezilya Tarım ve Hayvancılık Bakanlığı (MAPA) | https://www.gov.br/agricultura/pt-br/assuntos/noticias | Bakanlık kararları, iklim riski, ihracat, hayvan ve bitki sağlığı |
 | Brezilya CONAB | https://www.gov.br/conab/pt-br | Rekolte tahminleri |
+| Brezilya İstatistik Enstitüsü (IBGE) | https://www.ibge.gov.br | Üretim ve hayvan sayısı istatistikleri |
+| Brezilya CEPEA (ESALQ/USP) | https://www.cepea.org.br | Günlük fiyat göstergeleri: besi sığırı, soya, mısır, kahve, şeker, portakal |
+| Brezilya ABPA | https://abpa-br.org | Tavuk ve domuz eti üretimi ve ihracatı; ikinci kaynak |
+| Brezilya ABIEC | https://www.abiec.com.br | Sığır eti ihracatı; ikinci kaynak |
 | Agência Brasil | https://agenciabrasil.ebc.com.br | İkinci kaynak |
 | Arjantin SAGyP | https://www.argentina.gob.ar/economia/agricultura | Resmi kararlar |
-| Arjantin INTA | https://www.argentina.gob.ar/inta/noticias | Tarım teknolojisi araştırmaları |
 | Arjantin SENASA | https://www.argentina.gob.ar/senasa | Bitki ve hayvan sağlığı |
+| Arjantin İstatistik Enstitüsü (INDEC) | https://www.indec.gob.ar | Tarım istatistikleri |
+| Arjantin Buenos Aires Tahıl Borsası | https://www.bolsadecereales.com | Haftalık ekim ve hasat ilerlemesi, rekolte tahmini |
+| Arjantin Rosario Ticaret Borsası (BCR) | https://www.bcr.com.ar | Tahıl ve yağlı tohum fiyatları, rekolte tahmini |
+| Arjantin Cañuelas Hayvan Pazarı (MAG) | https://www.mercadoagroganadero.com.ar | Günlük canlı hayvan fiyatları |
+| Şili Tarım Bakanlığı | https://www.minagri.gob.cl | Resmi kararlar |
+| Şili ODEPA | https://www.odepa.gob.cl | Tarım politikası ve piyasa fiyatları |
+| Şili Tarım ve Hayvancılık Servisi (SAG) | https://www.sag.gob.cl | Bitki ve hayvan sağlığı |
+| Şili İstatistik Enstitüsü (INE) | https://www.ine.gob.cl | Tarım istatistikleri |
+| Uruguay Hayvancılık, Tarım ve Balıkçılık Bakanlığı (MGAP) | https://www.gub.uy/ministerio-ganaderia-agricultura-pesca/ | Resmi kararlar, hayvan sağlığı, tarım istatistikleri (DIEA) |
+| Uruguay Ulusal Et Enstitüsü (INAC) | https://www.inac.uy | Sığır ve koyun eti fiyatları ve ihracatı |
+| Uruguay Ulusal Süt Enstitüsü (INALE) | https://www.inale.org | Süt fiyatları ve üretimi |
+| Paraguay Tarım ve Hayvancılık Bakanlığı (MAG) | https://www.mag.gov.py | Resmi kararlar (adres kontrol edilir) |
+| Paraguay Ulusal Hayvan Kalitesi ve Sağlığı Servisi (SENACSA) | https://www.senacsa.gov.py | Hayvan sağlığı, şap, et ihracatı |
+| Paraguay Ulusal Bitki ve Tohum Kalitesi Servisi (SENAVE) | https://www.senave.gov.py | Bitki sağlığı, tohum |
+| Paraguay İstatistik Enstitüsü (INE) | https://www.ine.gov.py | Tarım istatistikleri |
+| Bolivya Ulusal Tarım Sağlığı ve Gıda Güvenliği Servisi (SENASAG) | https://www.senasag.gob.bo | Bitki ve hayvan sağlığı |
+| Bolivya İstatistik Enstitüsü (INE) | https://www.ine.gob.bo | Tarım istatistikleri |
+| Peru Tarımsal Kalkınma ve Sulama Bakanlığı (MIDAGRI) | https://www.gob.pe/midagri | Resmi kararlar, sulama |
+| Peru Ulusal Tarım Sağlığı Servisi (SENASA) | https://www.gob.pe/senasa | Bitki ve hayvan sağlığı, ihracat sertifikası |
+| Peru İstatistik Enstitüsü (INEI) | https://www.inei.gob.pe | Tarım istatistikleri |
+| Ekvador Tarım ve Hayvancılık Bakanlığı | https://www.agricultura.gob.ec | Resmi kararlar |
+| Ekvador Agrocalidad | https://www.agrocalidad.gob.ec | Bitki ve hayvan sağlığı |
+| Ekvador İstatistik Enstitüsü (INEC) | https://www.ecuadorencifras.gob.ec | Tarım istatistikleri |
+| Kolombiya Tarım ve Kırsal Kalkınma Bakanlığı | https://www.minagricultura.gov.co | Resmi kararlar |
+| Kolombiya Tarım Enstitüsü (ICA) | https://www.ica.gov.co | Bitki ve hayvan sağlığı |
+| Kolombiya İstatistik Dairesi (DANE) | https://www.dane.gov.co | Tarım istatistikleri; SIPSA toptan gıda fiyatları |
+| Venezuela Bütünleşik Tarım Sağlığı Enstitüsü (INSAI) | https://www.insai.gob.ve | Bitki ve hayvan sağlığı (adres kontrol edilir) |
+| Guyana Tarım Bakanlığı | https://agriculture.gov.gy | Resmi kararlar; hayvancılık (GLDA) ve araştırma (NAREI) ajansları |
+| Surinam Tarım, Hayvancılık ve Balıkçılık Bakanlığı (LVV) | https://gov.sr/ministeries/ministerie-van-landbouw-veeteelt-visserij/ | Resmi kararlar, bitki koruma |
+
+### Güney Amerika: araştırma, tarım teknolojisi ve biyoloji
+
+| Ülke ve kurum | Adres | Ne için |
+|---|---|---|
+| Brezilya Embrapa | https://www.embrapa.br | Ulusal tarım araştırması: tropikal tarım, hayvancılık, biyoteknoloji |
+| Brezilya Fundecitrus | https://www.fundecitrus.com.br | Narenciye hastalıkları (yeşillenme/HLB), portakal rekolte tahmini |
+| Brezilya Campinas Tarım Enstitüsü (IAC) | https://www.iac.sp.gov.br | Bitki ıslahı, kahve ve narenciye |
+| Arjantin INTA | https://www.argentina.gob.ar/inta/noticias | Tarım teknolojisi araştırmaları |
 | Şili INIA | https://www.inia.cl | Tarımsal araştırma |
-| Şili ODEPA | https://www.odepa.gob.cl | Tarım politikası ve piyasa |
+| Şili Tarımsal Yenilik Vakfı (FIA) | https://www.fia.cl | Tarım teknolojisi ve yenilik projeleri |
 | Uruguay INIA | https://www.inia.uy | Tarımsal araştırma |
-| Uruguay Hayvancılık, Tarım ve Balıkçılık Bakanlığı | https://www.gub.uy/ministerio-ganaderia-agricultura-pesca/ | Resmi kararlar |
+| Uruguay Plan Agropecuario | https://www.planagropecuario.org.uy | Hayvancılık yayımı ve teknik bilgi |
+| Paraguay Tarım Teknolojisi Enstitüsü (IPTA) | https://www.ipta.gov.py | Tarımsal araştırma |
+| Bolivya Tarım ve Ormancılık Yenilik Enstitüsü (INIAF) | https://www.iniaf.gob.bo | Tarımsal araştırma, tohum |
+| Peru Ulusal Tarım Yenilik Enstitüsü (INIA) | https://www.gob.pe/inia | Tarımsal araştırma |
+| Ekvador Tarımsal Araştırma Enstitüsü (INIAP) | https://www.iniap.gob.ec | Tarımsal araştırma |
+| Kolombiya AGROSAVIA | https://www.agrosavia.co | Ulusal tarım araştırması |
+| Venezuela Ulusal Tarım Araştırma Enstitüsü (INIA) | https://www.inia.gob.ve | Tarımsal araştırma bültenleri |
+| Uluslararası Patates Merkezi (CIP), Lima | https://cipotato.org | Patates ve tatlı patates ıslahı |
+| Bioversity-CIAT İttifakı, Cali | https://alliancebioversityciat.org | Fasulye, manyok, tropikal mera, gen bankası |
+
+### Güney Amerika: bölgesel kurumlar
+
+| Kurum | Adres | Ne için |
+|---|---|---|
+| Amerikalar Arası Tarım İşbirliği Enstitüsü (IICA) | https://iica.int | Bölgesel tarım politikası ve projeler |
+| Pan Amerikan Şap Merkezi (PANAFTOSA) | https://www.paho.org/en/panaftosa | Şap ve hayvan kaynaklı hastalıklar |
 
 ## Avrupa
 
@@ -258,6 +316,7 @@ Türkiye'ye yansıyan hayvan veya bitki sağlığı gelişmelerinde Türkçe res
 ## Editörün öncelikli tarama listesi (15 Aralık 2026)
 
 - Uluslararası kurum: FAO, FAOSTAT, FAO AGRIS, Dünya Bankası, WOAH, EPPO, CGIAR, CIMMYT, ILRI
+- Güney Amerika (18 Aralık 2026): haftalık olarak Brezilya (MAPA, CONAB, CEPEA), Arjantin (Buenos Aires ve Rosario borsaları, SENASA), Paraguay ve Uruguay et ve tahıl kaynakları; narenciye için Fundecitrus; şap için PANAFTOSA
 - Avrupa ülkeleri (18 Aralık 2026): her turda AB Tarım-Gıda Veri Portalı ve ADIS; haftalık olarak Akdeniz ülkeleri (İtalya, İspanya, Yunanistan, Portekiz, Kıbrıs) ve Hollanda, Almanya, Fransa, Polonya, Ukrayna bakanlık ve piyasa sayfaları; ayda bir JRC MARS bülteni; araştırma kurumları (IVIA, CIRAD, Rothamsted, Roslin, Pirbright, IZS Venezie, BioSense) yeni çeşit, aşı ve teknoloji duyuruları için
 - Ülke kurumları ve araştırma: USDA, Wageningen University & Research, INRAE, Embrapa, Teagasc, AHDB, GRDC, CORDIS (AB projeleri)
 - Basın ve meslek: Farm Progress, Husfarm, ASABE, AgGateway
