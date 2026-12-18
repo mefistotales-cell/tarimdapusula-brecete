@@ -9296,13 +9296,13 @@
       },
       {
         "ad": "Mersin Ticaret Borsası",
-        "tarih": "Mersin teslimi fiyatlar, 16 Aralık 2026",
+        "tarih": "Mersin teslimi fiyatlar, 18 Aralık 2026",
         "kaynak": "https://mersintb.org.tr/gunlukFiyatlar/GUNLUK_FIYAT_LISTESI",
         "satirlar": [
           {
             "urun": "Buğday (Konya malları)",
-            "enAz": "18,00",
-            "enCok": "18,00"
+            "enAz": "18,50",
+            "enCok": "18,50"
           },
           {
             "urun": "Buğday (Doğu malları)",
@@ -9311,8 +9311,8 @@
           },
           {
             "urun": "Kırmızı mercimek (%6 yabancı madde)",
-            "enAz": "41,00",
-            "enCok": "41,00"
+            "enAz": "40,00",
+            "enCok": "40,00"
           },
           {
             "urun": "Nohut",
@@ -9703,8 +9703,8 @@
       },
       {
         "ad": "Adana",
-        "tarih": "Günlük hal listesi, 17 Aralık 2026",
-        "kaynak": "https://www.adana.bel.tr/tr/hal-detay/2809",
+        "tarih": "Günlük hal listesi, 18 Aralık 2026",
+        "kaynak": "https://www.adana.bel.tr/tr/hal-detay/2810",
         "kaynakAd": "Adana Büyükşehir Belediyesi",
         "satirlar": [
           {
@@ -9754,8 +9754,8 @@
       },
       {
         "ad": "Antalya",
-        "tarih": "Günlük hal listesi, 17 Aralık 2026",
-        "kaynak": "https://gezipanel.antalya.bel.tr/Hal/Uploads/GunlukFiyatlar/25a389d5-ed6b-4663-9631-2bbf98d91cbe_17.12.2026.pdf",
+        "tarih": "Günlük hal listesi, 18 Aralık 2026",
+        "kaynak": "https://gezipanel.antalya.bel.tr/Hal/Uploads/GunlukFiyatlar/67d604cb-68cd-4af0-a6c2-2b3d79c457c2_18.12.2026.pdf",
         "kaynakAd": "Antalya Büyükşehir Belediyesi",
         "satirlar": [
           {
@@ -9778,8 +9778,8 @@
           },
           {
             "urun": "Kabak (Bal)",
-            "enAz": "10,00",
-            "enCok": "20,00",
+            "enAz": "15,00",
+            "enCok": "30,00",
             "birim": "kg"
           },
           {

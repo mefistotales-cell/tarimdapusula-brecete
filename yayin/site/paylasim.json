@@ -1,7 +1,7 @@
 {
  "surum": 1,
  "uretici": "site",
- "uretim": "2026-12-18T07:25Z",
+ "uretim": "2026-12-18T10:55Z",
  "dosyalar": [
   {
    "yol": "yayin/site/ayaz/gunluk.json",
@@ -35,9 +35,9 @@
    "tur": "fiyat",
    "sema": 1,
    "aciklama": "Adana hal fiyatları",
-   "degisti": "2026-12-17T07:53Z",
-   "sha256": "b359ede2625d62d16ea22d5ce81112d12500b29b02e4bfa713180dcb7db0fad0",
-   "boyut": 7935
+   "degisti": "2026-12-18T10:55Z",
+   "sha256": "0fe183ad303def95679782be2ad7d89b926623b845d05b77c545c7c704077976",
+   "boyut": 8044
   },
   {
    "yol": "yayin/site/haber/piyasa.json",
