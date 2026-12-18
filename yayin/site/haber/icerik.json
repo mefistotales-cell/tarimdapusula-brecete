@@ -9234,7 +9234,7 @@
     }
   ],
   "borsa": {
-    "guncelleme": "2026-12-17",
+    "guncelleme": "2026-12-18",
     "borsalar": [
       {
         "ad": "Adana Ticaret Borsası",
@@ -9433,7 +9433,7 @@
       },
       {
         "ad": "Gaziantep Ticaret Borsası",
-        "tarih": "Salon satış fiyatları, 17 Aralık 2026",
+        "tarih": "Salon satış fiyatları, 18 Aralık 2026",
         "kaynak": "https://www.gtb.org.tr/salon-satis-fiyatlari",
         "satirlar": [
           {
@@ -9634,68 +9634,68 @@
     ]
   },
   "hal": {
-    "guncelleme": "2026-12-17",
+    "guncelleme": "2026-12-18",
     "sehirler": [
       {
         "ad": "Mersin",
-        "tarih": "Günlük hal listesi, 17 Aralık 2026",
+        "tarih": "Günlük hal listesi, 18 Aralık 2026",
         "kaynak": "https://www.mersin.bel.tr/hal-fiyatlari",
         "kaynakAd": "Mersin Büyükşehir Belediyesi",
         "satirlar": [
           {
             "urun": "Domates",
             "enAz": "7,00",
-            "enCok": "80,00",
-            "ort": "28,48",
+            "enCok": "130,00",
+            "ort": "35,14",
             "birim": "kg"
           },
           {
             "urun": "Salatalık",
             "enAz": "15,00",
-            "enCok": "110,00",
-            "ort": "59,91",
+            "enCok": "118,00",
+            "ort": "54,56",
             "birim": "kg"
           },
           {
             "urun": "Biber Çarliston",
             "enAz": "10,00",
             "enCok": "70,00",
-            "ort": "29,97",
+            "ort": "32,65",
             "birim": "kg"
           },
           {
             "urun": "Patlıcan",
-            "enAz": "21,00",
-            "enCok": "120,00",
-            "ort": "65,70",
+            "enAz": "13,00",
+            "enCok": "130,00",
+            "ort": "67,51",
             "birim": "kg"
           },
           {
             "urun": "Kabak",
-            "enAz": "18,00",
-            "enCok": "95,00",
-            "ort": "49,86",
+            "enAz": "10,00",
+            "enCok": "90,00",
+            "ort": "27,31",
             "birim": "kg"
           },
           {
             "urun": "Limon (Enter)",
-            "enAz": "4,00",
-            "enCok": "18,00",
-            "ort": "12,65",
+            "enAz": "15,20",
+            "enCok": "15,20",
+            "ort": "15,20",
             "birim": "kg"
           },
           {
             "urun": "Portakal",
             "enAz": "2,80",
-            "enCok": "30,00",
-            "ort": "10,46",
+            "enCok": "28,00",
+            "ort": "11,15",
             "birim": "kg"
           },
           {
             "urun": "Mandalina",
-            "enAz": "2,50",
-            "enCok": "23,00",
-            "ort": "7,07",
+            "enAz": "2,60",
+            "enCok": "25,00",
+            "ort": "8,86",
             "birim": "kg"
           }
         ],
@@ -9811,8 +9811,8 @@
       },
       {
         "ad": "İzmir",
-        "tarih": "Günlük hal listesi, 17 Aralık 2026",
-        "kaynak": "https://openapi.izmir.bel.tr/api/ibb/halfiyatlari/sebzemeyve/2026-12-17",
+        "tarih": "Günlük hal listesi, 18 Aralık 2026",
+        "kaynak": "https://openapi.izmir.bel.tr/api/ibb/halfiyatlari/sebzemeyve/2026-12-18",
         "kaynakAd": "İzmir Büyükşehir Belediyesi",
         "satirlar": [
           {
