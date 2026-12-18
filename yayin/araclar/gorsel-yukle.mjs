@@ -7,6 +7,7 @@ import { mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { kvGorselleri, yukluAnahtarlar, LISTE, YAYIN } from './gorsel-kv.mjs';
+import { canliYazmaIzni } from './canli-yazma.mjs';
 
 const ayar = readFileSync(join(YAYIN, 'wrangler.toml'), 'utf8');
 const kimlik = (ayar.match(/binding\s*=\s*"GORSEL"\s*\nid\s*=\s*"([0-9a-f]+)"/) || [])[1];
@@ -17,6 +18,12 @@ const yuklu = yukluAnahtarlar();
 const eksik = [...new Map(gorseller.filter(g => !yuklu.has(g.anahtar)).map(g => [g.anahtar, g])).values()];
 if (!eksik.length) {
   console.log('gorsel-yukle: ' + gorseller.length + ' görselin hepsi KV\'de');
+  process.exit(0);
+}
+const izin = canliYazmaIzni();
+if (!izin.izin) {
+  // Önizleme canlı KV'ye yazmaz. Eksik görsel varsa paketle.mjs yayını durdurur; bu önizleme için istenen sonuçtur.
+  console.warn('gorsel-yukle: ' + izin.neden + '; ' + eksik.length + ' görsel yüklenmedi: ' + eksik.map(g => g.yol).join(', '));
   process.exit(0);
 }
 const gecici = mkdtempSync(join(tmpdir(), 'gorsel-kv-'));

@@ -6,6 +6,7 @@ import { readFileSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { aramaMetni, normallestir } from '../functions/api/arama-ortak.js';
+import { canliYazmaIzni } from './canli-yazma.mjs';
 
 const HESAP = 'a48b67cc313c48d75bdcb3893d543a25';
 const VT = 'e73f990f-5240-462f-a561-0d65dc323986';
@@ -45,5 +46,7 @@ async function esitle() {
   console.log(`d1-esitle: ${yazilar.length - hata}/${yazilar.length} yazı D1'de` + (hata ? ` (${hata} hata)` : ''));
 }
 
-if (!ANAHTAR) console.warn('d1-esitle: CLOUDFLARE_API_TOKEN yok, D1 eşitlenmedi (arama eski verilerle çalışır).');
+const izin = canliYazmaIzni();
+if (!izin.izin) console.warn('d1-esitle: ' + izin.neden + '; D1 eşitlenmedi.');
+else if (!ANAHTAR) console.warn('d1-esitle: CLOUDFLARE_API_TOKEN yok, D1 eşitlenmedi (arama eski verilerle çalışır).');
 else await esitle().catch((e) => console.warn('d1-esitle: eşitlenemedi, yayın sürüyor: ' + e.message));
