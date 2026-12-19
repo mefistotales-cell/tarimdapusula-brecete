@@ -1,7 +1,7 @@
 {
  "surum": 1,
  "uretici": "site",
- "uretim": "2026-12-19T07:52Z",
+ "uretim": "2026-12-19T07:53Z",
  "dosyalar": [
   {
    "yol": "yayin/site/ayaz/gunluk.json",
@@ -35,8 +35,8 @@
    "tur": "fiyat",
    "sema": 1,
    "aciklama": "Adana hal fiyatları",
-   "degisti": "2026-12-18T10:55Z",
-   "sha256": "0fe183ad303def95679782be2ad7d89b926623b845d05b77c545c7c704077976",
+   "degisti": "2026-12-19T07:53Z",
+   "sha256": "c6981d69f7e89e1d3fba170655d88ad7c52b40c31a7bc365cd89445e09fdfc97",
    "boyut": 8044
   },
   {
@@ -53,9 +53,9 @@
    "tur": "fiyat",
    "sema": 1,
    "aciklama": "Borsa fiyat geçmişi",
-   "degisti": "2026-12-18T07:25Z",
-   "sha256": "3c6400f9905249991c5f57ab3a6b574faea78874ad6b3c6f40ff1be1f95a65a8",
-   "boyut": 4505
+   "degisti": "2026-12-19T07:53Z",
+   "sha256": "3a38be2803578c64b90045d4d31f45ab22c5fae66c73684be5aa9a7c662bf6d3",
+   "boyut": 4870
   }
  ]
 }
