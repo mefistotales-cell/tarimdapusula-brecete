@@ -9238,8 +9238,8 @@
     "borsalar": [
       {
         "ad": "Adana Ticaret Borsası",
-        "tarih": "Günlük işlem fiyatları, 18 Aralık 2026",
-        "kaynak": "https://adanatb.org.tr/wp-content/uploads/2026/12/18122026.pdf",
+        "tarih": "Günlük işlem fiyatları, 21 Aralık 2026",
+        "kaynak": "https://adanatb.org.tr/wp-content/uploads/2026/12/21122026.pdf",
         "satirlar": [
           {
             "urun": "Buğday (1. sınıf Serbest Piyasa Fiyatı)",
@@ -9258,8 +9258,8 @@
           },
           {
             "urun": "Mısır (1. sınıf TÜRİB Ort. Fiyatı)",
-            "enAz": "14,58",
-            "enCok": "14,58"
+            "enAz": "14,60",
+            "enCok": "15,20"
           },
           {
             "urun": "Soya Fasulyesi",
@@ -9907,6 +9907,24 @@
             "urun": "Kabak",
             "enAz": "45,00",
             "enCok": "105,00",
+            "birim": "kg"
+          },
+          {
+            "urun": "Limon (Enter)",
+            "enAz": "20,00",
+            "enCok": "40,00",
+            "birim": "kg"
+          },
+          {
+            "urun": "Portakal (Sıkmalık)",
+            "enAz": "15,00",
+            "enCok": "30,00",
+            "birim": "kg"
+          },
+          {
+            "urun": "Mandalina",
+            "enAz": "10,00",
+            "enCok": "40,00",
             "birim": "kg"
           }
         ]
