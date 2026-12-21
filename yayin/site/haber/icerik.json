@@ -9754,8 +9754,8 @@
       },
       {
         "ad": "Antalya",
-        "tarih": "Günlük hal listesi, 19 Aralık 2026",
-        "kaynak": "https://gezipanel.antalya.bel.tr/Hal/Uploads/GunlukFiyatlar/f95819fc-8af7-45f4-9216-58fe5109d23c_19.12.2026.pdf",
+        "tarih": "Günlük hal listesi, 21 Aralık 2026",
+        "kaynak": "https://gezipanel.antalya.bel.tr/Hal/Uploads/GunlukFiyatlar/1d1df950-c2d7-481d-bfb5-68910c38a9a0_21.12.2026.pdf",
         "kaynakAd": "Antalya Büyükşehir Belediyesi",
         "satirlar": [
           {
@@ -9772,8 +9772,8 @@
           },
           {
             "urun": "Patlıcan",
-            "enAz": "50,00",
-            "enCok": "130,00",
+            "enAz": "80,00",
+            "enCok": "140,00",
             "birim": "kg"
           },
           {
