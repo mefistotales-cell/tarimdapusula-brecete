@@ -1,64 +1,64 @@
 {
-  "guncelleme": "2026-12-19",
+  "guncelleme": "2026-12-21",
   "ad": "Adana Büyükşehir Belediyesi hal fiyatları",
   "kaynak": "https://www.adana.bel.tr/tr/hal-fiyat-listesi",
-  "bulten": "https://www.adana.bel.tr/tr/hal-detay/2811",
-  "bultenBaslik": "19/12/2026 Tarihli Günlük Raiç Bedeli",
+  "bulten": "https://www.adana.bel.tr/tr/hal-detay/2813",
+  "bultenBaslik": "21/12/2026 Tarihli Günlük Raiç Bedeli",
   "not": "Haldeki toptan rayiç bedeller, belediyenin günlük bülteninden alındı. Perakende fiyat değildir.",
   "satirlar": [
     {
       "urun": "BİBER(SİVRİ SERA)",
       "birim": "KG",
-      "enAz": 40,
-      "enCok": 60
+      "enAz": 30,
+      "enCok": 40
     },
     {
       "urun": "BİBER(ÜÇ BURUN KÖY)",
       "birim": "KG",
       "enAz": 40,
-      "enCok": 60
+      "enCok": 50
     },
     {
       "urun": "BİBER(ÇARLİSTON)",
       "birim": "KG",
       "enAz": 30,
-      "enCok": 35
+      "enCok": 40
     },
     {
       "urun": "BİBER KAPYA",
       "birim": "KG",
-      "enAz": 35,
-      "enCok": 70
+      "enAz": 50,
+      "enCok": 80
     },
     {
       "urun": "BİBER ( DOLMALIK )",
       "birim": "KG",
-      "enAz": 35,
-      "enCok": 50
+      "enAz": 40,
+      "enCok": 60
     },
     {
       "urun": "BİBER(JALAPENO)",
       "birim": "KG",
-      "enAz": 25,
-      "enCok": 30
+      "enAz": 60,
+      "enCok": 80
     },
     {
       "urun": "DOMATES(ANTALYA)",
       "birim": "KG",
-      "enAz": 60,
-      "enCok": 70
+      "enAz": 75,
+      "enCok": 90
     },
     {
       "urun": "DOMATES(CHERRY)",
       "birim": "KG",
-      "enAz": 60,
-      "enCok": 75
+      "enAz": 90,
+      "enCok": 110
     },
     {
       "urun": "DOMATES(SALKIM)",
       "birim": "KG",
-      "enAz": 60,
-      "enCok": 70
+      "enAz": 80,
+      "enCok": 100
     },
     {
       "urun": "DOMATES (YAYLA)",
@@ -255,8 +255,8 @@
     {
       "urun": "SÜS BİBERİ (KIRMIZI)",
       "birim": "KG",
-      "enAz": 30,
-      "enCok": 40
+      "enAz": 65,
+      "enCok": 85
     },
     {
       "urun": "KEREVİZ",
