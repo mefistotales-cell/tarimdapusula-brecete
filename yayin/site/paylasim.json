@@ -1,16 +1,16 @@
 {
  "surum": 1,
  "uretici": "site",
- "uretim": "2026-12-21T10:55Z",
+ "uretim": "2026-12-21T11:52Z",
  "dosyalar": [
   {
    "yol": "yayin/site/ayaz/gunluk.json",
    "tur": "tahmin",
    "sema": 1,
    "aciklama": "Ayaz don ve kuraklık bülteni (yayımlanan)",
-   "degisti": "2026-12-21T10:52Z",
-   "sha256": "b835d2b81326dfdade2692750c4eaec54713da235a1aee5a769db7949d9f6f6e",
-   "boyut": 372812
+   "degisti": "2026-12-21T11:52Z",
+   "sha256": "7e4c1ad6e93605841d48137677b8295320f94dd4b793c95d370f1d65a497fe30",
+   "boyut": 372965
   },
   {
    "yol": "yayin/site/ayaz/uyari/liste.json",
