@@ -12,8 +12,12 @@ Kaynaklar (robots.txt izinli, saniyede en çok 1 istek):
 - Adana Ticaret Borsası günlük işlem PDF'i (/wp-content/uploads/YYYY/MM/DDMMYYYY.pdf)
 - Mersin Ticaret Borsası Mersin teslimi fiyatlar
 - Gaziantep Ticaret Borsası salon satış fiyatları
+- Konya ve Polatlı: TR Hububat Bülteni (polatliborsa.org.tr; bültenin kendi tarihi o güne eşitse)
+- Polatlı Ticaret Borsası günlük bülteni (bulten.polatliborsa.org.tr/BultenGunluk.ashx, JSON)
+- Kızıltepe Ticaret Borsası "Online İşlem Fiyatları" kutusu (Playwright; sayfa yönlendirmesi beklenir)
 Kural: o günün listesi yoksa ya da okunamazsa o kaynağın eski verisi tarihiyle kalır; tahmini fiyat yazılmaz.
-Konya/Polatlı TR Hububat bülteni ile Et ve Süt Kurumu, Ulusal Süt Konseyi kartları bu betiğe dahil değildir.
+Sayfaların üstündeki "Son güncelleme" ve sayfa adındaki tarih her yazımda o günün tarih ve saatiyle yenilenir.
+Et ve Süt Kurumu ile Ulusal Süt Konseyi kartları (aylık/seyrek değişen listeler) bu betiğe dahil değildir.
 """
 import argparse
 import datetime as dt
@@ -46,6 +50,10 @@ def al(url, veri=None, ikili=False):
 def tarih_yaz(iso):
     y, a, g = iso.split('-')
     return '%d %s %s' % (int(g), AY[int(a) - 1], y)
+
+
+def saat_tsi():
+    return dt.datetime.now(dt.timezone(dt.timedelta(hours=3))).strftime('%H.%M')
 
 
 def tl(x):
@@ -325,6 +333,7 @@ def haller_yaz(kok, veri):
     hl = re.sub(r'(Hal güncelleme: )[^<]*', lambda m: m.group(1) + tarih_yaz(son), hl)
     hl = re.sub(r'"dateModified":"[^"]*"', '"dateModified":"%s"' % son, hl)
     hl = re.sub(r'(Hal fiyatları bugün: [^(<"]*\()\d{1,2} \w+ \d{4}\)', lambda m: m.group(1) + tarih_yaz(son) + ')', hl)
+    hl = re.sub(r'(Son güncelleme: )\d{1,2} \w+ \d{4}, saat \d{1,2}\.\d{2}', lambda m: m.group(1) + '%s, saat %s' % (tarih_yaz(son), saat_tsi()), hl, count=1)
     open(kok + '/haller.html', 'w', encoding='utf-8').write(hl)
     ic['hal']['guncelleme'] = max(son, ic['hal'].get('guncelleme', ''))
     open(kok + '/haber/icerik.json', 'w', encoding='utf-8').write(json.dumps(ic, ensure_ascii=False, indent=2) + '\n')
@@ -419,6 +428,91 @@ def b_gaziantep(gun, eski_adlar):
 
 AYLAR = ['ocak', 'şubat', 'mart', 'nisan', 'mayıs', 'haziran', 'temmuz', 'ağustos', 'eylül', 'ekim', 'kasım', 'aralık']
 
+TR_HUBUBAT = 'https://www.polatliborsa.org.tr/tr-hububat-bulteni/'
+TR_HUBUBAT_SUTUN = {'polatli': 'POLATLI', 'konya': 'KONYA'}
+
+
+def tr_hububat_tablosu(s):
+    """TR Hububat Bülteni sayfası → (tarih ISO ya da None, {borsa anahtarı: [(ürün, en az, en çok, ort)]}).
+    Değerler sayfada yazıldığı gibi alınır (TL/kg); fiyatı olmayan satır ve grup başlıkları atlanır."""
+    i = s.find('GÜNLÜK FİYAT BÜLTENİ')
+    if i < 0:
+        return None, {}
+    duz = H.unescape(re.sub(r'<[^>]+>', ' ', s[i:i + 3000]))
+    m = re.search(r'Tarih\s*:\s*(\d{1,2})\s+(\w+)\s+(\d{4})', duz)
+    tarih = None
+    if m and m.group(2).lower().replace('I', 'ı') in AYLAR:
+        tarih = '%s-%02d-%02d' % (m.group(3), AYLAR.index(m.group(2).lower().replace('I', 'ı')) + 1, int(m.group(1)))
+    t = re.search(r'<table.*?</table>', s[i:], re.S)
+    if not t:
+        return tarih, {}
+    satirlar = [[re.sub(r'\s+', ' ', H.unescape(re.sub(r'<[^>]+>', ' ', c))).strip() for c in re.findall(r'<td[^>]*>(.*?)</td>', tr, re.S)]
+                for tr in re.findall(r'<tr.*?</tr>', t.group(0), re.S)]
+    if not satirlar:
+        return tarih, {}
+    borsalar = satirlar[0][1:]  # ÜRÜN CİNSİ'nden sonra, her biri 4 sütun (en az, en çok, ort., miktar)
+    out = {}
+    for k, ad in TR_HUBUBAT_SUTUN.items():
+        sira = next((n for n, b in enumerate(borsalar) if b.upper().startswith(ad)), None)
+        if sira is None:
+            continue
+        rows = []
+        for r in satirlar[2:]:
+            if len(r) < 1 + 4 * (sira + 1):
+                continue
+            az, cok, ort = r[1 + 4 * sira:4 + 4 * sira]
+            if not (cok or ort):
+                continue
+            rows.append((r[0], az or cok, cok or az, ort))
+        out[k] = rows
+    return tarih, out
+
+
+def b_tr_hububat(gun):
+    """Konya ve Polatlı sütunları; bültenin tarihi o güne eşit değilse None (eski veri tarihiyle kalır)."""
+    tarih, tablo = tr_hububat_tablosu(al(TR_HUBUBAT))
+    if tarih != gun:
+        print('borsa tr-hububat: bülten tarihi %s, istenen %s; eski veri kalır' % (tarih, gun))
+        return {}
+    ad = {'konya': 'Konya', 'polatli': 'Polatlı'}
+    return {k: ('TR Hububat Bülteni (%s sütunu), %s' % (ad[k], tarih_yaz(gun)), TR_HUBUBAT, rows)
+            for k, rows in tablo.items() if rows}
+
+
+PTB_GUNLUK = 'https://bulten.polatliborsa.org.tr/BultenGunluk.ashx?tarih=%s'
+PTB_SAYFA = 'https://bulten.polatliborsa.org.tr/gunluk-bulten.html'
+
+
+def _ptb_ad(u):
+    u = bas(u.strip().replace('STANDARD', 'STANDART'))
+    u = u[:1] + u[1:].lower() if u else u
+    return re.sub(r'\((\d)\.\s*(grup|derece)\)', lambda m: '(%s. %s)' % (m.group(1), m.group(2)), u)
+
+
+def polatli_gunluk_satirlari(veri):
+    """BultenGunluk JSON → [(ürün, en az, en çok, ort, miktar kg)]. Fiyatı 0 olan grup toplamları atlanır."""
+    out, gorulen = [], set()
+    for r in veri.get('Bulten') or []:
+        mn, mx, ort = (str(r.get(k) or '0').strip() for k in ('MinFiyat', 'MaxFiyat', 'OrtFiyat'))
+        if mn in ('0', '') and mx in ('0', ''):
+            continue
+        ad = _ptb_ad(str(r.get('UrunAdi') or ''))
+        if not ad or ad in gorulen:
+            continue
+        gorulen.add(ad)
+        try:
+            kg = float(str(r.get('Miktar') or '0').replace(',', '.'))
+        except ValueError:
+            kg = 0.0
+        out.append((ad, mn, mx, ort, kg))
+    return out
+
+
+def b_polatli_gunluk(gun):
+    d = dt.date.fromisoformat(gun)
+    satirlar = polatli_gunluk_satirlari(json.loads(al(PTB_GUNLUK % d.strftime('%d.%m.%Y'))))
+    return ('Günlük bülten, ' + tarih_yaz(gun), PTB_SAYFA, satirlar) if satirlar else None
+
 
 def b_kiziltepe(gun):
     """Kızıltepe TB ana sayfasındaki "Online İşlem Fiyatları" kutusu. Kutunun kendi tarihi kullanılır;
@@ -428,9 +522,14 @@ def b_kiziltepe(gun):
     js = r"""const { chromium } = require('playwright');
 (async () => { const b = await chromium.launch(); const p = await b.newPage({userAgent: '%s'});
  await p.goto('%s', { waitUntil: 'load', timeout: 60000 });
- await p.waitForFunction(() => document.body && document.body.innerText.includes('Online İşlem Fiyatları'), null, { timeout: 30000 }).catch(() => {});
- await p.waitForTimeout(1500);
- console.log(JSON.stringify(await p.evaluate(() => document.body.innerText))); await b.close(); })();""" % (UA, url)
+ let metin = '';
+ // Sayfa yüklendikten sonra kendini yeniden yönlendirebilir ("Execution context was destroyed"): bekle, yeniden dene.
+ for (let i = 0; i < 4 && !metin.includes('Online İşlem Fiyatları'); i++) {
+   await p.waitForLoadState('networkidle', { timeout: 20000 }).catch(() => {});
+   await p.waitForTimeout(1500);
+   try { metin = await p.evaluate(() => document.body ? document.body.innerText : ''); } catch (e) { metin = ''; }
+ }
+ console.log(JSON.stringify(metin)); await b.close(); })();""" % (UA, url)
     with tempfile.NamedTemporaryFile('w', suffix='.js', delete=False) as f:
         f.write(js)
     r = subprocess.run(['node', f.name], capture_output=True, text=True, timeout=150)
@@ -471,25 +570,44 @@ def borsa_yaz(kok, gun, yeni):
         i = s.index('<div class="borsa-kart" id="%s">' % k)
         return i, s.index('<div class="borsa-kart"', i + 10)
     ic = json.load(open(kok + '/haber/icerik.json', encoding='utf-8'))
-    AD = {'adana': 'Adana Ticaret Borsası', 'mersin': 'Mersin Ticaret Borsası', 'gaziantep': 'Gaziantep Ticaret Borsası', 'kiziltepe': 'Kızıltepe Ticaret Borsası'}
+    AD = {'adana': 'Adana Ticaret Borsası', 'mersin': 'Mersin Ticaret Borsası', 'gaziantep': 'Gaziantep Ticaret Borsası', 'kiziltepe': 'Kızıltepe Ticaret Borsası',
+          'konya': 'Konya Ticaret Borsası', 'polatli': 'Polatlı Ticaret Borsası'}
+
+    def satir(r):
+        a, b, d = r[0], r[1], r[2]
+        ort = '<td class="sayi"><b>%s</b></td>' % r[3] if len(r) > 3 else ''
+        return '<tr><td>%s</td><td class="sayi">%s</td><td class="sayi">%s</td>%s</tr>' % (H.escape(a, False), b, d, ort)
     for k, (baslik, url, rows) in yeni.items():
         i, j = kart(k)
         c = s[i:j]
         tb = re.search(r'<tbody>.*?</tbody>', c, re.S).group(0)
-        c = c.replace(tb, '<tbody>' + ''.join('<tr><td>%s</td><td class="sayi">%s</td><td class="sayi">%s</td></tr>' % (H.escape(a, False), b, d) for a, b, d in rows) + '</tbody>', 1)
+        c = c.replace(tb, '<tbody>' + ''.join(satir(r) for r in rows) + '</tbody>', 1)
         c = re.sub(r'<p class="ara">[^<]*</p>', '<p class="ara">%s</p>' % baslik, c, count=1)
         if url:
             c = re.sub(r'(<p class="borsa-kaynak">TL/kg · Kaynak: <a href=")[^"]*', lambda m: m.group(1) + url, c, count=1)
         c = re.sub(r'<p class="yok-not">[^<]*henüz[^<]*</p>', '', c)
+        if k == 'polatli-gunluk':
+            enbuyuk = sorted(rows, key=lambda r: -r[4])[:2]
+            ek = ' ve '.join('%s (%d ton)' % (r[0][:1].lower() + r[0][1:], round(r[4] / 1000)) for r in enbuyuk if r[4] > 0)
+            not_ = 'Fiyatlar borsanın resmi günlük bültenindendir (%s).%s' % (tarih_yaz(gun), (' Miktarların en yükseği: %s.' % ek) if ek else '')
+            c = re.sub(r'(rel="noopener nofollow">Polatlı Ticaret Borsası</a> · )[^<]*', lambda m: m.group(1) + not_, c, count=1)
         s = s[:i] + c + s[j:]
+        print('borsa', k, baslik, len(rows), 'satır')
+        if k not in AD:  # yalnız sayfada olan kart (ör. Polatlı günlük); icerik.json'da kaydı yok
+            continue
         b = [x for x in ic['borsa']['borsalar'] if x['ad'] == AD[k]][0]
         b['tarih'] = baslik
         if url:
             b['kaynak'] = url
-        b['satirlar'] = [dict(urun=a, enAz=x, enCok=y) for a, x, y in rows]
-        print('borsa', k, baslik, len(rows), 'satır')
+        b['satirlar'] = [dict(urun=r[0], enAz=r[1], enCok=r[2], **({'ort': r[3]} if len(r) > 3 else {})) for r in rows]
+        if k in ('konya', 'polatli'):
+            g = dt.date.fromisoformat(gun)
+            b['not'] = '%d %s bülteninde fiyat bildirilen %s kalemleri.' % (g.day, AY[g.month - 1], 'Konya' if k == 'konya' else 'Polatlı')
     s = re.sub(r'(Borsa güncelleme: )[^<]*', lambda m: m.group(1) + tarih_yaz(gun), s)
     s = re.sub(r'"dateModified":"[^"]*"', '"dateModified":"%s"' % gun, s)
+    # Sayfanın üstündeki tarih (16 Aralık'ta takılı kalmıştı): her yazımda o günün tarihi ve saati
+    s = re.sub(r'(Son güncelleme: )\d{1,2} \w+ \d{4}, saat \d{1,2}\.\d{2}', lambda m: m.group(1) + '%s, saat %s' % (tarih_yaz(gun), saat_tsi()), s, count=1)
+    s = re.sub(r'("name":"Borsa fiyatları bugün:[^"(]*\()\d{1,2} \w+ \d{4}\)', lambda m: m.group(1) + tarih_yaz(gun) + ')', s)
     open(kok + '/borsa.html', 'w', encoding='utf-8').write(s)
     ic['borsa']['guncelleme'] = gun
     open(kok + '/haber/icerik.json', 'w', encoding='utf-8').write(json.dumps(ic, ensure_ascii=False, indent=2) + '\n')
@@ -517,7 +635,12 @@ def main():
     s = open(a.site + '/borsa.html', encoding='utf-8').read()
     i = s.index('<div class="borsa-kart" id="gaziantep">')
     eski_g = [H.unescape(x) for x in re.findall(r'<tr><td>(.*?)</td>', s[i:s.index('<div class="borsa-kart"', i + 10)])]
-    for ad, fn in [('adana', lambda g: b_adana(g)), ('mersin', lambda g: b_mersin(g)), ('gaziantep', lambda g: b_gaziantep(g, eski_g)), ('kiziltepe', b_kiziltepe)]:
+    try:
+        borsa.update(b_tr_hububat(a.tarih))
+    except Exception as e:
+        print('borsa tr-hububat okunamadı:', e)
+    for ad, fn in [('adana', lambda g: b_adana(g)), ('mersin', lambda g: b_mersin(g)), ('gaziantep', lambda g: b_gaziantep(g, eski_g)),
+                   ('kiziltepe', b_kiziltepe), ('polatli-gunluk', b_polatli_gunluk)]:
         try:
             v = fn(a.tarih)
         except Exception as e:
