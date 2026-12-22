@@ -80,6 +80,14 @@ jobs:
           python3 -I yayin/araclar/borsa_bulten.py yayin/site
           find yayin -name __pycache__ -type d -prune -exec rm -rf {} +
 
+      # Dört borsanın bülten arşivi (yayin/veri/borsa-arsivi, sitede yayımlanmaz). Hatası fiyat yayınını durdurmaz.
+      - name: Borsa arşivi
+        if: steps.cek.outputs.kod == '0' && inputs.kuru != true
+        continue-on-error: true
+        run: |
+          set -o pipefail
+          python3 -I yayin/araclar/borsa_arsivi.py yayin/veri/borsa-arsivi | tee -a "$GITHUB_STEP_SUMMARY"
+
       - name: Testler
         if: steps.cek.outputs.kod == '0' && inputs.kuru != true
         run: |
@@ -95,7 +103,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           node yayin/araclar/paylasim.mjs
-          git add -A yayin/site
+          git add -A yayin/site yayin/veri/borsa-arsivi
           BASLIK="Fiyatlar $(TZ=Europe/Istanbul date '+%F %H:%M') (otomatik)"
           git commit -q -m "$BASLIK"
           # main'e doğrudan push yok: otomatik dal → PR → main kurallarıyla birleştirme

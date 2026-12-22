@@ -11,6 +11,7 @@ Kaynaklar (robots.txt izinli, saniyede en çok 1 istek):
 - İzmir Büyükşehir açık veri servisi, sebze-meyve hali günlük bülteni (openapi.izmir.bel.tr, JSON)
 - Adana Ticaret Borsası günlük işlem PDF'i (/wp-content/uploads/YYYY/MM/DDMMYYYY.pdf)
 - Mersin Ticaret Borsası Mersin teslimi fiyatlar
+- Mersin Ticaret Borsası günlük bülteni (POST /SecilenTarih/GG-AA-YYYY; karttakinden yeniyse, kendi tarihiyle)
 - Gaziantep Ticaret Borsası salon satış fiyatları
 - Konya ve Polatlı: TR Hububat Bülteni (polatliborsa.org.tr; bülten karttakinden yeniyse, kendi tarihiyle)
 - Polatlı Ticaret Borsası günlük bülteni (bulten.polatliborsa.org.tr/BultenGunluk.ashx, JSON)
@@ -30,20 +31,23 @@ import tempfile
 import time
 import urllib.parse
 import urllib.request
+from decimal import Decimal
 
 UA = 'Mozilla/5.0 (compatible; CukurovaDefteri)'
 AY = ['Ocak', 'Şubat', 'Mart', 'Nisan', 'Mayıs', 'Haziran', 'Temmuz', 'Ağustos', 'Eylül', 'Ekim', 'Kasım', 'Aralık']
-_son = [0.0]
+_son = {}  # site → son isteğin zamanı
 
 
 def al(url, veri=None, ikili=False):
-    bekle = 1.0 - (time.time() - _son[0])
+    """Aynı siteye saniyede en çok 1 istek. veri verilirse POST ({} = gövdesiz POST)."""
+    site = urllib.parse.urlsplit(url).netloc
+    bekle = 1.0 - (time.time() - _son.get(site, 0.0))
     if bekle > 0:
         time.sleep(bekle)
-    istek = urllib.request.Request(url, data=urllib.parse.urlencode(veri).encode() if veri else None, headers={'User-Agent': UA})
+    istek = urllib.request.Request(url, data=urllib.parse.urlencode(veri).encode() if veri is not None else None, headers={'User-Agent': UA})
     with urllib.request.urlopen(istek, timeout=40) as y:
         b = y.read()
-    _son[0] = time.time()
+    _son[site] = time.time()
     return b if ikili else b.decode('utf-8', 'replace')
 
 
@@ -412,6 +416,102 @@ def b_mersin(gun):
     return ('Mersin teslimi fiyatlar, ' + tarih_yaz(gun), None, out) if out else None
 
 
+MTB_GUNLUK = 'https://mersintb.org.tr/SecilenTarih/%s'
+MTB_SAYFA = 'https://mersintb.org.tr/bulten/GUNLUK_BULTEN'
+# Kartta yalnız anlamı açık satış türleri gösterilir (sıra: çiftçinin satışı önce). Bültendeki M.G.T, T.G.T, İ.G.T
+# kısaltmaları sayfada açıklanmadığı için kartta yer almaz; arşivde (borsa_arsivi.py) hepsi durur.
+MTB_SATIS = [('MÜSTAHSIL', 'üretici satışı'), ('TACİR', 'tüccar satışı'), ('İTHAL', 'ithal')]
+
+
+def sayi_tr(v):
+    """Türkçe biçim: nokta binlik, virgül ondalık ("4.078.500,00" → 4078500.00); sayı değilse None."""
+    v = str(v).strip()
+    return Decimal(v.replace('.', '').replace(',', '.')) if re.match(r'^(\d{1,3}(\.\d{3})+|\d+)(,\d+)?$', v) else None
+
+
+def sayi_binlik(v):
+    """Virgülü binlik ayracı sayan okuma ("79,233" → 79233); biçim uymazsa None."""
+    v = str(v).strip()
+    return Decimal(v.replace(',', '')) if re.match(r'^\d{1,3}(,\d{3})+$', v) else None
+
+
+def fiyat_okumasi(ort, miktar, tutar):
+    """Ortalama fiyatın hangi okuması bültendeki satış tutarını veriyor: sayi_tr, sayi_binlik ya da None.
+    Ölçüt: |ortalama × miktar − tutar| ≤ tutarın %1'i (en az 1 TL). Yanlış okunan ayraç ve sütun burada yakalanır."""
+    m, t = sayi_tr(miktar), sayi_tr(tutar)
+    if not m or not t:
+        return None
+    for oku in (sayi_tr, sayi_binlik):
+        o = oku(ort)
+        if o is not None and abs(o * m - t) <= max(1, t / 100):
+            return oku
+    return None
+
+
+def mersin_gunluk_kayitlari(s, gun):
+    """Mersin günlük bülten tablosu (HTML parçası) → satırlar, değerler bültende yazıldığı gibi. Bültendeki tarih istenen
+    gün değilse boş liste. Birimi ya da satış türü boş satır grup toplamıdır, alınmaz."""
+    m = re.search(r"Export\('(\d{2})-(\d{2})-(20\d\d)'\)", s)
+    if not m or '%s-%s-%s' % (m.group(3), m.group(2), m.group(1)) != gun:
+        return []
+    out = []
+    for r in hucreler(s):
+        h = [re.sub(r'\s+', ' ', x).strip() for x in r]
+        if len(h) < 9 or not h[0] or not h[5] or not h[7]:
+            continue
+        az, cok, ort, tutar = (re.sub(r'\s*TL$', '', v) for v in (h[1], h[2], h[3], h[6]))
+        if None not in (sayi_tr(az), sayi_tr(cok), sayi_tr(ort)):
+            out.append(dict(urun=h[0], satis=h[7], az=az, cok=cok, ort=ort, miktar=h[4], birim=h[5].upper().rstrip('.'), tutar=tutar))
+    return out
+
+
+MTB_KISALTMA = ((r'\bKIR\.\s*', 'KIRMIZI '), (r'\bKAB\.\s*', 'KABUKLU '), (r'\bMERC?\.\s*', 'MERCİMEK '), (r'\bİÇ\.\s*', 'İÇ '),
+                (r'\bİTH\.\s*', 'İTHAL '), (r'\bAŞUR\.\s*', 'AŞURELİK '))
+MTB_EN_AZ_KG = 1000
+
+
+def _mtb_ad(u):
+    """Bültendeki büyük harfli ad → okunur ad; yalnız açık kısaltmalar açılır (KIR.KAB.MERC. → Kırmızı kabuklu mercimek)."""
+    for a, b in MTB_KISALTMA:
+        u = re.sub(a, b, u)
+    u = re.sub(r'\s+', ' ', re.sub(r'(?<=\S)\(', ' (', u)).replace('( ', '(').replace(' )', ')').strip()
+    u = u[:1] + u[1:].replace('I', 'ı').replace('İ', 'i').lower()
+    for a, b in (('(diib)', '(dahilde işleme izniyle)'), ('chıa', 'chia'), ('Chıa', 'Chia'), ('washıngton', 'Washington')):
+        u = u.replace(a, b)
+    return u
+
+
+def mersin_gunluk_satirlari(kayitlar):
+    """Kayıtlar → kart satırları [(ürün, en az, en çok, ort, miktar kg)]. Kartta: kg fiyatı, satış tutarıyla tutan, satış
+    türü açık, en az 1 tonluk kalemler. Kartta olmayan: "muhtelif" (birçok ürünün toplamı) ve paketli ürün. Aynı ad iki
+    kez geçerse miktarı büyük olan kalır."""
+    out = {}
+    for kod, ad in MTB_SATIS:
+        for k in kayitlar:
+            oku, kg = fiyat_okumasi(k['ort'], k['miktar'], k['tutar']), sayi_tr(k['miktar'])
+            if k['satis'] != kod or not oku or k['birim'] != 'KG' or kg < MTB_EN_AZ_KG or re.search(r'MUHTELİF|PAKETLİ', k['urun']):
+                continue
+            u = _mtb_ad(k['urun'])
+            u = u if ad in u else '%s, %s' % (u, ad)
+            if u not in out or kg > out[u][4]:
+                out[u] = (u, tl(oku(k['az'])), tl(oku(k['cok'])), tl(oku(k['ort'])), kg)
+    return list(out.values())
+
+
+def b_mersin_gunluk(gun, sayfa='', geri=6):
+    """Bülten çoğu gün akşam yayımlanır: istenen günden geriye ilk dolu bülten kendi tarihiyle yazılır; karttakinden eskiyse
+    yazılmaz. Karttakiyle aynı günün bülteni yeniden yazılır (gün içinde tamamlanır)."""
+    karttaki, d = kart_tarihi(sayfa, 'mersin-gunluk'), dt.date.fromisoformat(gun)
+    for n in range(geri):
+        g = (d - dt.timedelta(days=n)).isoformat()
+        if karttaki and g < karttaki:
+            break
+        rows = mersin_gunluk_satirlari(mersin_gunluk_kayitlari(al(MTB_GUNLUK % dt.date.fromisoformat(g).strftime('%d-%m-%Y'), {}), g))
+        if rows:
+            return ('Günlük bülten, ' + tarih_yaz(g), MTB_SAYFA, rows)
+    return None
+
+
 def b_gaziantep(gun, eski_adlar):
     s = al('https://www.gtb.org.tr/salon-satis-fiyatlari')
     if dt.date.fromisoformat(gun).strftime('%d.%m.%Y') not in s:
@@ -578,6 +678,11 @@ def b_kiziltepe(gun):
     return ('Online işlem fiyatları, ' + tarih_yaz(tarih), None, out) if out else None
 
 
+# Yalnız sayfada olan günlük bülten kartları (icerik.json'da kaydı yok): kart → (kaynak bağlantısındaki ad, not eki)
+GUNLUK_KART = {'polatli-gunluk': ('Polatlı Ticaret Borsası', ''),
+               'mersin-gunluk': ('Mersin Ticaret Borsası', ' Bir tonun altındaki işlemler ve paketli ürünler tabloya alınmadı.')}
+
+
 def borsa_yaz(kok, gun, yeni):
     s = open(kok + '/borsa.html', encoding='utf-8').read()
 
@@ -601,14 +706,15 @@ def borsa_yaz(kok, gun, yeni):
         if url:
             c = re.sub(r'(<p class="borsa-kaynak">TL/kg · Kaynak: <a href=")[^"]*', lambda m: m.group(1) + url, c, count=1)
         c = re.sub(r'<p class="yok-not">[^<]*henüz[^<]*</p>', '', c)
-        if k == 'polatli-gunluk':
-            enbuyuk = sorted(rows, key=lambda r: -r[4])[:2]
-            ek = ' ve '.join('%s (%d ton)' % (r[0][:1].lower() + r[0][1:], round(r[4] / 1000)) for r in enbuyuk if r[4] > 0)
-            not_ = 'Fiyatlar borsanın resmi günlük bültenindendir (%s).%s' % (tarih_yaz(gun), (' Miktarların en yükseği: %s.' % ek) if ek else '')
-            c = re.sub(r'(rel="noopener nofollow">Polatlı Ticaret Borsası</a> · )[^<]*', lambda m: m.group(1) + not_, c, count=1)
+        if k in GUNLUK_KART:
+            enbuyuk = sorted(rows, key=lambda r: -(r[4] or 0))[:2]
+            ek = ' ve '.join('%s (%s ton)' % (r[0][:1].lower() + r[0][1:], '{:,}'.format(round(r[4] / 1000)).replace(',', '.')) for r in enbuyuk if r[4])
+            not_ = 'Fiyatlar borsanın resmi günlük bültenindendir (%s).%s%s' % (
+                baslik.rsplit(', ', 1)[1], (' Miktarların en yükseği: %s.' % ek) if ek else '', GUNLUK_KART[k][1])
+            c = re.sub(r'(rel="noopener nofollow">%s</a> · )[^<]*' % GUNLUK_KART[k][0], lambda m: m.group(1) + not_, c, count=1)
         s = s[:i] + c + s[j:]
         print('borsa', k, baslik, len(rows), 'satır')
-        if k not in AD:  # yalnız sayfada olan kart (ör. Polatlı günlük); icerik.json'da kaydı yok
+        if k not in AD:  # GUNLUK_KART: icerik.json'da kaydı yok
             continue
         b = [x for x in ic['borsa']['borsalar'] if x['ad'] == AD[k]][0]
         b['tarih'] = baslik
@@ -626,6 +732,17 @@ def borsa_yaz(kok, gun, yeni):
     open(kok + '/borsa.html', 'w', encoding='utf-8').write(s)
     ic['borsa']['guncelleme'] = gun
     open(kok + '/haber/icerik.json', 'w', encoding='utf-8').write(json.dumps(ic, ensure_ascii=False, indent=2) + '\n')
+
+
+def bayat_kartlar(s, gun, sinir=5):
+    """borsa.html içindeki kartlardan bülten tarihi `sinir` günden eski olanlar: [(kart, tarih, gün)]."""
+    out = []
+    for k in re.findall(r'<div class="borsa-kart" id="([^"]+)">', s):
+        t = kart_tarihi(s, k)
+        n = (dt.date.fromisoformat(gun) - dt.date.fromisoformat(t)).days if t else None
+        if n is None or n > sinir:
+            out.append((k, t, n))
+    return out
 
 
 def main():
@@ -655,7 +772,7 @@ def main():
     except Exception as e:
         print('borsa tr-hububat okunamadı:', e)
     for ad, fn in [('adana', lambda g: b_adana(g)), ('mersin', lambda g: b_mersin(g)), ('gaziantep', lambda g: b_gaziantep(g, eski_g)),
-                   ('kiziltepe', b_kiziltepe), ('polatli-gunluk', b_polatli_gunluk)]:
+                   ('kiziltepe', b_kiziltepe), ('polatli-gunluk', b_polatli_gunluk), ('mersin-gunluk', lambda g: b_mersin_gunluk(g, s))]:
         try:
             v = fn(a.tarih)
         except Exception as e:
@@ -672,6 +789,8 @@ def main():
         haller_yaz(a.site, hal)
     if borsa:
         borsa_yaz(a.site, a.tarih, borsa)
+    for k, t, n in bayat_kartlar(open(a.site + '/borsa.html', encoding='utf-8').read(), a.tarih):
+        print('::warning::borsa %s kartı yenilenmiyor: son bülten %s (%s gün önce)' % (k, t or 'okunamadı', n))
     return 0 if (hal or borsa) else 2
 
 
