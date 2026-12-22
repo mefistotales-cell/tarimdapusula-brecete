@@ -12,7 +12,7 @@ Kaynaklar (robots.txt izinli, saniyede en çok 1 istek):
 - Adana Ticaret Borsası günlük işlem PDF'i (/wp-content/uploads/YYYY/MM/DDMMYYYY.pdf)
 - Mersin Ticaret Borsası Mersin teslimi fiyatlar
 - Gaziantep Ticaret Borsası salon satış fiyatları
-- Konya ve Polatlı: TR Hububat Bülteni (polatliborsa.org.tr; bültenin kendi tarihi o güne eşitse)
+- Konya ve Polatlı: TR Hububat Bülteni (polatliborsa.org.tr; bülten karttakinden yeniyse, kendi tarihiyle)
 - Polatlı Ticaret Borsası günlük bülteni (bulten.polatliborsa.org.tr/BultenGunluk.ashx, JSON)
 - Kızıltepe Ticaret Borsası "Online İşlem Fiyatları" kutusu (Playwright; sayfa yönlendirmesi beklenir)
 Kural: o günün listesi yoksa ya da okunamazsa o kaynağın eski verisi tarihiyle kalır; tahmini fiyat yazılmaz.
@@ -468,15 +468,30 @@ def tr_hububat_tablosu(s):
     return tarih, out
 
 
-def b_tr_hububat(gun):
-    """Konya ve Polatlı sütunları; bültenin tarihi o güne eşit değilse None (eski veri tarihiyle kalır)."""
+def kart_tarihi(s, k):
+    """borsa.html içindeki kartın bülten tarihi (ISO); kart ya da tarih yoksa None."""
+    m = re.search(r'<div class="borsa-kart" id="%s">.*?<p class="ara">[^<]*?(\d{1,2}) (\w+) (\d{4})</p>' % k, s, re.S)
+    if not m or m.group(2) not in AY:
+        return None
+    return '%s-%02d-%02d' % (m.group(3), AY.index(m.group(2)) + 1, int(m.group(1)))
+
+
+def b_tr_hububat(gun, sayfa=''):
+    """Konya ve Polatlı sütunları. Bülten sabah önceki işlem gününün tarihini taşır: istenen günden yeni olmayan ve
+    karttakinden yeni olan bülten kendi tarihiyle yazılır; değilse o kartın eski verisi kalır."""
     tarih, tablo = tr_hububat_tablosu(al(TR_HUBUBAT))
-    if tarih != gun:
+    if not tarih or tarih > gun:
         print('borsa tr-hububat: bülten tarihi %s, istenen %s; eski veri kalır' % (tarih, gun))
         return {}
     ad = {'konya': 'Konya', 'polatli': 'Polatlı'}
-    return {k: ('TR Hububat Bülteni (%s sütunu), %s' % (ad[k], tarih_yaz(gun)), TR_HUBUBAT, rows)
-            for k, rows in tablo.items() if rows}
+    out = {}
+    for k, rows in tablo.items():
+        karttaki = kart_tarihi(sayfa, k)
+        if rows and (tarih == gun or (karttaki and tarih > karttaki)):
+            out[k] = ('TR Hububat Bülteni (%s sütunu), %s' % (ad[k], tarih_yaz(tarih)), TR_HUBUBAT, rows)
+        else:
+            print('borsa tr-hububat %s: bülten %s, karttaki %s, %d satır; eski veri kalır' % (k, tarih, karttaki, len(rows)))
+    return out
 
 
 PTB_GUNLUK = 'https://bulten.polatliborsa.org.tr/BultenGunluk.ashx?tarih=%s'
@@ -601,8 +616,8 @@ def borsa_yaz(kok, gun, yeni):
             b['kaynak'] = url
         b['satirlar'] = [dict(urun=r[0], enAz=r[1], enCok=r[2], **({'ort': r[3]} if len(r) > 3 else {})) for r in rows]
         if k in ('konya', 'polatli'):
-            g = dt.date.fromisoformat(gun)
-            b['not'] = '%d %s bülteninde fiyat bildirilen %s kalemleri.' % (g.day, AY[g.month - 1], 'Konya' if k == 'konya' else 'Polatlı')
+            bulten_gunu = baslik.rsplit(', ', 1)[1].rsplit(' ', 1)[0]  # bültenin kendi tarihi (ör. 21 Aralık)
+            b['not'] = '%s bülteninde fiyat bildirilen %s kalemleri.' % (bulten_gunu, 'Konya' if k == 'konya' else 'Polatlı')
     s = re.sub(r'(Borsa güncelleme: )[^<]*', lambda m: m.group(1) + tarih_yaz(gun), s)
     s = re.sub(r'"dateModified":"[^"]*"', '"dateModified":"%s"' % gun, s)
     # Sayfanın üstündeki tarih (16 Aralık'ta takılı kalmıştı): her yazımda o günün tarihi ve saati
@@ -636,7 +651,7 @@ def main():
     i = s.index('<div class="borsa-kart" id="gaziantep">')
     eski_g = [H.unescape(x) for x in re.findall(r'<tr><td>(.*?)</td>', s[i:s.index('<div class="borsa-kart"', i + 10)])]
     try:
-        borsa.update(b_tr_hububat(a.tarih))
+        borsa.update(b_tr_hububat(a.tarih, s))
     except Exception as e:
         print('borsa tr-hububat okunamadı:', e)
     for ad, fn in [('adana', lambda g: b_adana(g)), ('mersin', lambda g: b_mersin(g)), ('gaziantep', lambda g: b_gaziantep(g, eski_g)),

@@ -20,9 +20,32 @@ test('TR Hububat: tarih, Konya ve Polatlı sütunları kaynaktaki gibi okunur', 
   assert.ok(!tablo.konya.some((x) => x[0].startsWith('Kanola')), 'boş satır yazılmaz');
 });
 
-test('TR Hububat: bülten tarihi istenen gün değilse hiçbir kart yazılmaz', () => {
-  const r = py("g.al = lambda url: open('test/veri/tr-hububat-2026-12-21.html', encoding='utf-8').read(); print(json.dumps(g.b_tr_hububat('2026-12-22')))");
-  assert.deepEqual(r, {});
+const HUBUBAT = "g.al = lambda url: open('test/veri/tr-hububat-2026-12-21.html', encoding='utf-8').read()\n"
+  + "kart = lambda k, t: '<div class=\"borsa-kart\" id=\"%s\"><p class=\"ara\">TR Hububat Bülteni, %s</p></div>' % (k, t)\n";
+const hububat = (gun, konya, polatli) => py(HUBUBAT + `print(json.dumps(g.b_tr_hububat('${gun}', kart('konya', '${konya}') + kart('polatli', '${polatli}'))))`);
+
+test('TR Hububat: karttakinden yeni bülten kendi tarihiyle yazılır, yeni olmayan yazılmaz', () => {
+  const r = hububat('2026-12-22', '16 Aralık 2026', '21 Aralık 2026');
+  assert.deepEqual(Object.keys(r), ['konya'], 'Polatlı kartı zaten 21 Aralık');
+  assert.equal(r.konya[0], 'TR Hububat Bülteni (Konya sütunu), 21 Aralık 2026');
+  assert.deepEqual(hububat('2026-12-22', '22 Aralık 2026', '22 Aralık 2026'), {}, 'eski bülten yeni kartın üstüne yazılmaz');
+  assert.deepEqual(hububat('2026-12-20', '16 Aralık 2026', '16 Aralık 2026'), {}, 'istenen günden sonraki bülten yazılmaz');
+  assert.deepEqual(py(HUBUBAT + "print(json.dumps(g.b_tr_hububat('2026-12-22')))"), {}, 'kart tarihi okunamazsa yazılmaz');
+});
+
+test('TR Hububat: gerçek sayfada kart, icerik.json kaydı ve notu bültenin tarihini taşır', () => {
+  const r = py(HUBUBAT + `import shutil, tempfile, os
+d = tempfile.mkdtemp(); os.mkdir(d + '/haber')
+s = open('yayin/site/borsa.html', encoding='utf-8').read()
+s = s.replace(g.re.search(r'TR Hububat Bülteni \\(Konya sütunu\\), [^<]*', s).group(0), 'TR Hububat Bülteni (Konya sütunu), 16 Aralık 2026')
+open(d + '/borsa.html', 'w', encoding='utf-8').write(s)
+shutil.copy('yayin/site/haber/icerik.json', d + '/haber/icerik.json')
+g.borsa_yaz(d, '2026-12-22', {'konya': g.b_tr_hububat('2026-12-22', s)['konya']})
+b = [x for x in json.load(open(d + '/haber/icerik.json', encoding='utf-8'))['borsa']['borsalar'] if x['ad'].startswith('Konya')][0]
+k = g.kart_tarihi(open(d + '/borsa.html', encoding='utf-8').read(), 'konya'); shutil.rmtree(d)
+print(json.dumps([k, b['tarih'], b['not'], len(b['satirlar'])]))`);
+  assert.deepEqual(r.slice(0, 3), ['2026-12-21', 'TR Hububat Bülteni (Konya sütunu), 21 Aralık 2026', '21 Aralık bülteninde fiyat bildirilen Konya kalemleri.']);
+  assert.ok(r[3] > 0);
 });
 
 test('Polatlı günlük: grup toplamları atlanır, adlar düzeltilir, tekrar yazılmaz', () => {
