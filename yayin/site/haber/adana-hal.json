@@ -45,26 +45,26 @@
     {
       "urun": "DOMATES(ANTALYA)",
       "birim": "KG",
-      "enAz": 75,
-      "enCok": 90
+      "enAz": 65,
+      "enCok": 80
     },
     {
       "urun": "DOMATES(CHERRY)",
-      "birim": "KG",
-      "enAz": 90,
-      "enCok": 110
-    },
-    {
-      "urun": "DOMATES(SALKIM)",
       "birim": "KG",
       "enAz": 80,
       "enCok": 100
     },
     {
+      "urun": "DOMATES(SALKIM)",
+      "birim": "KG",
+      "enAz": 70,
+      "enCok": 90
+    },
+    {
       "urun": "DOMATES (YAYLA)",
       "birim": "KG",
-      "enAz": 35,
-      "enCok": 55
+      "enAz": 30,
+      "enCok": 50
     },
     {
       "urun": "HAVUÇ(SARI)",
