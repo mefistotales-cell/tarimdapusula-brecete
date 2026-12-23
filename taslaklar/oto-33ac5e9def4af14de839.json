@@ -1,0 +1,48 @@
+{
+  "yazilar": [
+    {
+      "id": "2026-12-23-tarla-verimini-onceden-bilmek-uydu-ve-urun-modeli-el-ele",
+      "tur": "arastirma",
+      "tarih": "2026-12-23",
+      "yer": "Türkiye",
+      "etiket": "Araştırma",
+      "kategori": "arastirma",
+      "baslik": "Tarla verimini önceden bilmek: uydu ve ürün modeli el ele",
+      "ozet": "Tarla sezon ortasında ne kadar ürün vereceğini önceden kestirmek çiftçi için de sigortacı için de zordur.",
+      "govde": [
+        "Tarla sezon ortasında ne kadar ürün vereceğini önceden kestirmek çiftçi için de sigortacı için de zordur. Ekimden hasada kadar geçen sürede yağış, sıcaklık ve toprak koşulları değişir; bu belirsizlik verim tahminini güçleştirir. Oysa tarla bazında güvenilir bir tahmin, gübreleme, sulama ve satış planlamasını baştan doğru yapmayı sağlar.",
+        "Verim tahminindeki belirsizliğin kökeninde iki ayrı bilgi kaynağının yeterince birleştirilememesi yatıyor. Tek başına uydu görüntüsü, bitkinin o anki durumunu gösterir ama toprakta biriken suyu, bitkinin stresini ve gelecekteki gelişmeyi tam olarak yansıtamaz. Öte yandan ürün gelişme modelleri, iklim ve toprak verisiyle çalışır; ancak tarladaki gerçek değişkenliği gözden kaçırabilir. Bu iki kaynağı birleştirmek, tahmin hatasını belirgin biçimde düşürüyor. Örneğin ABD'nin Nebraska eyaletinde yağmurla beslenen bir mısır tarlasında yalnız modele dayanan tahmin hektarda 1 ton şaşarken, yalnız uydu görüntüsüyle hata 0,5 tona, ikisi birleştirilince 0,2 tona indi. Benzer şekilde, ürün modelinden türetilen su stresi indeksinin görüntü indekslerine eklenmesi, tahmin edilebilirliği artırıyor.",
+        "Uydu görüntüsü ile ürün modelini birleştiren yöntem, tarladaki bitki gelişimini izleyerek modelin tahminini sürekli günceller. Görüntüden elde edilen vejetasyon indeksleri, modelin toprak ve iklim verisiyle beslenen hesaplarına asimile edilir; böylece hem anlık durum hem de gelecekteki gelişme birlikte değerlendirilir. Bu yaklaşım, özellikle kurak ve yarı kurak koşullarda su stresini hesaba katarak tahmin hatasını düşürür. Farklı uydu kaynaklarının (optik ve radar) birleştirilmesi de tek kaynağa göre daha az hata veriyor. Derin öğrenme ve öz-denetimli ön eğitim gibi yapay zekâ teknikleri, az etiketli veriyle bile yüksek doğruluk sağlayarak bu birleşik yaklaşımı güçlendiriyor.",
+        "Türkiye'de bu yöntem uygulanırsa, özellikle Konya Ovası, İç Anadolu ve Güneydoğu Anadolu gibi kurak ve yarı kurak bölgelerde buğdayda su stresi indeksi eklenmiş modellerin iyi sonuç vermesi beklenir; yöntem Avustralya'nın yağmurla beslenen buğday tarlalarında iyi sonuç vermişti. Marmara ve Ege'de mısır ve meyve bahçelerinde yüksek çözünürlüklü görüntü ve makine öğrenmesi yaklaşımları umut verici olabilir. İlk yıl pilot tarlalarda tahminler yerel kayıtlarla sınanır; izleyen yıllarda yerel verim kayıtlarıyla model kalibre edildikçe doğruluk artar. Yöntem yaygınlaştıkça, çiftçi ve sigorta şirketleri için daha güvenilir verim tahminleri elde edilir; gübreleme ve sulama kararları buna göre planlanır.",
+        "Çiftçi düzeyinde ilk adım, tarla sınırlarını ve ürün desenini belirlemek; ardından ücretsiz Sentinel-2 görüntülerini kullanarak vejetasyon indekslerini takip etmek olabilir. Bu indeksler, basit bir mobil uygulama ile izlenip gerektiğinde bir ürün modeline girdi olarak verilebilir. Tarım kooperatifleri veya birlikler, ortak bir verim tahmin servisi kurarak küçük işletmelerin de bu teknolojiden yararlanmasını sağlayabilir. Tarım ve Orman Bakanlığı araştırma enstitüleri, buğday ve mısırda pilot tarlalarda uydu görüntüsü asimilasyonunu test edip yerel kalibrasyon çalışmalarını yürütebilir. Üniversiteler, açık kaynaklı yazılımlarla düşük maliyetli tahmin modelleri geliştirerek çiftçiye ve sigorta sektörüne hizmet sunabilir.",
+        "Uydu görüntüsü ile ürün modelini birleştiren yaklaşımlar, verim tahminindeki belirsizliği azaltmanın somut bir yolunu sunuyor. Türkiye'de kurak bölgelerden başlayarak pilot uygulamalarla bu yöntemin denenmesi, hem çiftçinin hem de tarım politikalarının daha sağlam veriye dayanmasına katkı sağlayabilir."
+      ],
+      "kaynaklar": [
+        {
+          "ad": "Early season prediction of within-field crop yield variability by assimilating CubeSat data into a crop model, 2021",
+          "url": "https://doi.org/10.1016/j.agrformet.2021.108736"
+        },
+        {
+          "ad": "Predicting Wheat Yield at the Field Scale by Combining High-Resolution Sentinel-2 Satellite Imagery and Crop Modelling, 2020",
+          "url": "https://doi.org/10.3390/rs12061024"
+        },
+        {
+          "ad": "Improving crop yield estimation by applying higher resolution satellite NDVI imagery and high-resolution cropland masks, 2022",
+          "url": "https://doi.org/10.1016/j.rsase.2022.100693"
+        },
+        {
+          "ad": "Self-Supervised Vision Transformers Improve Crop Yield Prediction from Satellite Imagery, American Journal Of Big Data, 2026",
+          "url": "https://doi.org/10.71465/ajbd3662"
+        },
+        {
+          "ad": "Machine Learning Applied to Tree Crop Yield Prediction Using Field Data and Satellite Imagery: A Case Study in a Citrus Orchard, 2022",
+          "url": "https://doi.org/10.3390/informatics9040080"
+        },
+        {
+          "ad": "Estimation of Crop Yield From Combined Optical and SAR Imagery Using Gaussian Kernel Regression, 2021",
+          "url": "https://doi.org/10.1109/jstars.2021.3118707"
+        }
+      ]
+    }
+  ]
+}
