@@ -1,0 +1,44 @@
+{
+  "yazilar": [
+    {
+      "id": "2026-12-23-kisa-tuylu-inek-sicakta-sutunu-koruyor",
+      "tur": "arastirma",
+      "tarih": "2026-12-23",
+      "yer": "Türkiye",
+      "etiket": "Araştırma",
+      "kategori": "arastirma",
+      "baslik": "Kısa tüylü inek sıcakta sütünü koruyor",
+      "ozet": "Temmuz sıcağında ahırın kapısından içeri giren çiftçi, yemliğin önünde soluk soluğa kalmış inekleri görür. Yem azalıyor, su tüketimi artıyor, süt tankındaki seviye her gün biraz daha düşüyor.",
+      "govde": [
+        "Temmuz sıcağında ahırın kapısından içeri giren çiftçi, yemliğin önünde soluk soluğa kalmış inekleri görür. Yem azalıyor, su tüketimi artıyor, süt tankındaki seviye her gün biraz daha düşüyor. Sıcak stresi süt sığırcılığının en sessiz ama en pahalı sorunlarından biridir; inek serinlemek için yemeyi keser, süt verimi düşer, sütün yağ ve protein dengesi bozulur. Üstelik laktasyondaki inek kendi vücudunda da ısı ürettiği için yüksek hava sıcaklığına direnci daha da azalır. Aynı sürüde, aynı sıcağın altında duran kısa ve düz tüylü bir inek ise diğerlerinden farklı davranır; serin kalır, yemeye devam eder ve sütünü daha az kaybeder.",
+        "Bu farkın kaynağı tüyün kendisidir. Senepol sığırından gelen kısa tüy geni, inekte kısa ve düz bir tüy örtüsü oluşturur. Kısa tüylü ineklerde vajinal sıcaklık akrabalarına ve normal tüylü ineklere göre daha düşük seyreder. Sıcak stresi sırasında rektal sıcaklık ve solunum sayısındaki artış da kısa tüylü ineklerde daha az olur; terleme oranı ise diğer iki gruptan daha yüksektir. İnek sıcağı vücudunda biriktirmek yerine teriyle dışarı atar, böylece yemeye devam eder. Yazın buzağılayan ineklerde ilk doksan günlük süt verimi kışın buzağılayanlara göre düşer; ancak bu düşüş kısa tüylü ineklerde normal tüylülere göre daha az belirgindir.",
+        "Isıya dayanıklılık yalnızca bu genle de sınırlı değildir. Hollanda Holsteinlarında ısı toleransının kalıtım derecesi düşük ama ıslah için yeterli bulundu; popülasyonun bir genetik standart sapma iyileştirilmesi süt yağı kaybının yüzde 69'unu, protein kaybının yüzde 65'ini ve süt verimi kaybının yüzde 11'ini telafi edebilecek potansiyel gösterdi. Tropik bölgelerde ise en ucuz ve kalıcı yolun sıcağa uyumlu hayvanların seçilmesi olduğu vurgulandı. Sıcak stresi sütün mikrobiyal dengesini de bozar; sıcak stresi sırasında süt mikrobiyotasında değişen cins sayısı Holsteinlarda 74 iken Brown Swisslerde yalnızca 20 oldu. Kısa tüylü ineklerde vücut sıcaklığının düşük kalması, süt mikrobiyotasındaki bu tür bozulmaları da hafifletebilir; ancak bu ilişki henüz doğrudan ölçülmedi.",
+        "Aynı yöntem Türkiye'de süt sığırcılığında uygulanırsa, yaz aylarında süt verimi düşüşünün hafiflemesi beklenir. Kısa tüylü geni taşıyan ineklerin sürüye girmesiyle, sıcak stresinin en sert yaşandığı bölgelerde inekler yemeye devam eder, süt verimi daha az geriler. İzleyen yıllarda bu ineklerin oranı arttıkça işletme ölçeğinde yaz sütü kaybı azalır. Yaygınlaştıkça etki bölge ölçeğine taşınabilir; yazın süt toplama miktarındaki mevsimsel dalgalanma azalabilir, süt işleme tesisleri yaz aylarında daha dengeli hammadde bulabilir. Isı stresine bağlı döl tutma sorunları ve sağlık harcamaları da dolaylı olarak hafifleyebilir; çünkü vücut sıcaklığı daha düşük kalan inek sıcağın üreme ve bağışıklık üzerindeki baskısını daha az hisseder. Kısa tüylü genin sürüye kazandırılması, fan ve fıskiye yatırımının yerini tutmaz; ancak serinletme altyapısının zayıf olduğu küçük işletmelerde sıcak stresinin en sert etkisini kıran bir destek olabilir.",
+        "İşe damızlık birlikleri ve kooperatifler başlayabilir. Kısa tüylü geni taşıyan boğaların spermasını ortak temin edip üyelerine sunabilirler. Süt toplama merkezleri yaz aylarındaki verim düşüşünü işletme bazında izleyerek kısa tüylü inek oranı yüksek sürülerle diğerlerini karşılaştırabilir. Islah programlarında ise yalnızca kısa tüy geni değil, ısı toleransının kendisi de seçim ölçütü olabilir; Hollanda Holsteinlarında ısı toleransının kalıtım derecesi düşük olsa da ıslahla iyileştirilebileceği gösterildi. Türkiye'de sıcak bölgeler için yapılacak bir ıslah programı, süt verimiyle birlikte yaz sıcağında verimini koruyabilme özelliğini de tartıya koyabilir.",
+        "Sıcak stresiyle mücadelede fan, fıskiye ve gölgelik hep ilk akla gelenlerdir; ama asıl direnç ineğin kendi tüyünde saklı olabilir. Bu özellik bir kez sürüye girdiğinde her yaz kendiliğinden çalışır, elektrik faturası istemez."
+      ],
+      "kaynaklar": [
+        {
+          "ad": "The SLICK hair locus derived from Senepol cattle confers thermotolerance to intensively managed lactating Holstein cows, Journal of Dairy Science, 2014",
+          "url": "https://doi.org/10.3168/jds.2014-8087"
+        },
+        {
+          "ad": "Characterization of a novel heat tolerance trait and subsequent haplotype block-based analysis to identify associated regions in Dutch Holstein cattle, Journal of Dairy Science, 2025",
+          "url": "https://doi.org/10.3168/jds.2025-26870"
+        },
+        {
+          "ad": "Heat stress effects on milk yield traits and metabolites and mitigation strategies for dairy cattle breeds reared in tropical and sub-tropical countries, Frontiers in Veterinary Science, 2023",
+          "url": "https://doi.org/10.3389/fvets.2023.1121499"
+        },
+        {
+          "ad": "Heat Stress and Dairy Cow: Impact on Both Milk Yield and Composition, 2016",
+          "url": "https://doi.org/10.3923/ijds.2017.1.11"
+        },
+        {
+          "ad": "Heat stress has divergent effects on the milk microbiota of Holstein and Brown Swiss cows, 2024",
+          "url": "https://doi.org/10.3168/jds.2024-24976"
+        }
+      ]
+    }
+  ]
+}
