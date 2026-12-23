@@ -9540,7 +9540,7 @@
     }
   ],
   "borsa": {
-    "guncelleme": "2026-12-22",
+    "guncelleme": "2026-12-23",
     "borsalar": [
       {
         "ad": "Adana Ticaret Borsası",
@@ -9745,7 +9745,7 @@
       },
       {
         "ad": "Gaziantep Ticaret Borsası",
-        "tarih": "Salon satış fiyatları, 22 Aralık 2026",
+        "tarih": "Salon satış fiyatları, 23 Aralık 2026",
         "kaynak": "https://www.gtb.org.tr/salon-satis-fiyatlari",
         "satirlar": [
           {
@@ -9946,11 +9946,11 @@
     ]
   },
   "hal": {
-    "guncelleme": "2026-12-22",
+    "guncelleme": "2026-12-23",
     "sehirler": [
       {
         "ad": "Mersin",
-        "tarih": "Günlük hal listesi, 22 Aralık 2026",
+        "tarih": "Günlük hal listesi, 23 Aralık 2026",
         "kaynak": "https://www.mersin.bel.tr/hal-fiyatlari",
         "kaynakAd": "Mersin Büyükşehir Belediyesi",
         "satirlar": [
@@ -9958,39 +9958,39 @@
             "urun": "Domates",
             "enAz": "8,00",
             "enCok": "120,00",
-            "ort": "35,65",
+            "ort": "38,53",
             "birim": "kg"
           },
           {
             "urun": "Salatalık",
-            "enAz": "15,00",
-            "enCok": "118,00",
-            "ort": "47,58",
+            "enAz": "13,00",
+            "enCok": "110,00",
+            "ort": "47,59",
             "birim": "kg"
           },
           {
             "urun": "Biber Çarliston",
             "enAz": "10,00",
             "enCok": "65,00",
-            "ort": "31,91",
+            "ort": "36,67",
             "birim": "kg"
           },
           {
             "urun": "Patlıcan",
-            "enAz": "12,00",
+            "enAz": "13,00",
             "enCok": "150,00",
-            "ort": "53,98",
+            "ort": "47,11",
             "birim": "kg"
           },
           {
             "urun": "Kabak",
             "enAz": "15,00",
-            "enCok": "43,00",
-            "ort": "37,07",
+            "enCok": "80,00",
+            "ort": "32,04",
             "birim": "kg"
           },
           {
-            "urun": "Limon (Enter) (İyi tarım)",
+            "urun": "Limon (Enter)",
             "enAz": "10,00",
             "enCok": "10,00",
             "ort": "10,00",
@@ -9998,16 +9998,16 @@
           },
           {
             "urun": "Portakal",
-            "enAz": "3,00",
-            "enCok": "30,00",
-            "ort": "9,10",
+            "enAz": "2,50",
+            "enCok": "54,00",
+            "ort": "9,06",
             "birim": "kg"
           },
           {
             "urun": "Mandalina",
             "enAz": "2,60",
-            "enCok": "25,50",
-            "ort": "9,25",
+            "enCok": "35,00",
+            "ort": "9,35",
             "birim": "kg"
           }
         ],
@@ -10015,8 +10015,8 @@
       },
       {
         "ad": "Adana",
-        "tarih": "Günlük hal listesi, 22 Aralık 2026",
-        "kaynak": "https://www.adana.bel.tr/tr/hal-detay/2814",
+        "tarih": "Günlük hal listesi, 23 Aralık 2026",
+        "kaynak": "https://www.adana.bel.tr/tr/hal-detay/2815",
         "kaynakAd": "Adana Büyükşehir Belediyesi",
         "satirlar": [
           {
@@ -10027,20 +10027,26 @@
           },
           {
             "urun": "Salatalık",
+            "enAz": "70,00",
+            "enCok": "90,00",
+            "birim": "kg"
+          },
+          {
+            "urun": "Biber (Sivri Sera)",
             "enAz": "60,00",
             "enCok": "80,00",
             "birim": "kg"
           },
           {
-            "urun": "Biber (Sivri Sera)",
-            "enAz": "30,00",
+            "urun": "Patlıcan (Topak)",
+            "enAz": "20,00",
             "enCok": "40,00",
             "birim": "kg"
           },
           {
             "urun": "Kabak",
-            "enAz": "40,00",
-            "enCok": "60,00",
+            "enAz": "65,00",
+            "enCok": "80,00",
             "birim": "kg"
           },
           {
@@ -10057,8 +10063,8 @@
           },
           {
             "urun": "Mandalina",
-            "enAz": "3,00",
-            "enCok": "7,00",
+            "enAz": "2,00",
+            "enCok": "5,00",
             "birim": "kg"
           }
         ],
@@ -10123,8 +10129,8 @@
       },
       {
         "ad": "İzmir",
-        "tarih": "Günlük hal listesi, 22 Aralık 2026",
-        "kaynak": "https://openapi.izmir.bel.tr/api/ibb/halfiyatlari/sebzemeyve/2026-12-22",
+        "tarih": "Günlük hal listesi, 23 Aralık 2026",
+        "kaynak": "https://openapi.izmir.bel.tr/api/ibb/halfiyatlari/sebzemeyve/2026-12-23",
         "kaynakAd": "İzmir Büyükşehir Belediyesi",
         "satirlar": [
           {
