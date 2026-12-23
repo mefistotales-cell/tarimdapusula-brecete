@@ -1,0 +1,40 @@
+{
+  "yazilar": [
+    {
+      "id": "2026-12-23-yulaf-fig-silaji-yem-faturasini-kucultuyor-sutten-de-pay-aliyor",
+      "tur": "arastirma",
+      "tarih": "2026-12-23",
+      "yer": "Türkiye",
+      "etiket": "Araştırma",
+      "kategori": "arastirma",
+      "baslik": "Yulaf-fiğ silajı yem faturasını küçültüyor, sütten de pay alıyor",
+      "ozet": "Süt sığırcılığında yem faturası her ay biraz daha kabarıyor. Mısır silajı, yonca ve soya küspesi rasyonun bel kemiği; fiyatları yükseldikçe sütün maliyeti de yükseliyor.",
+      "govde": [
+        "Süt sığırcılığında yem faturası her ay biraz daha kabarıyor. Mısır silajı, yonca ve soya küspesi rasyonun bel kemiği; fiyatları yükseldikçe sütün maliyeti de yükseliyor. Oysa aynı tarlada yulaf ve fiği birlikte yetiştirip silaj yapmak, pahalı yemlerin bir kısmını devreden çıkarabilir.",
+        "Yulaf ve fiğ çoğu bölgede kolay yetişiyor, üstelik fiğ toprağa azot bırakıyor. Ne var ki karışım silajı rasyona girince işler değişiyor: inek daha az yem yiyor. Yulaf-fiğ silajının payı yüzde otuza çıktığında kuru madde tüketimi yüzde dokuz geriledi. Yem ucuzlasa da sütün peşinden gelmesi bu yüzden gecikiyor.",
+        "Denemede yulaf ve fiğ yarı yarıya ekilip birlikte silajlandı. Rasyonlarda mısır silajı, yonca ve karışım silajı üç farklı oranda kullanıldı: 40:10:0, 30:5:15 ve 20:0:30. Protein kaynağı olarak soya küspesi yerine pamuk küspesi de devreye girdi; bütün rasyonlar yüzde 16 ham protein ve yarı yarıya kaba-kesif yem dengesiyle kuruldu. Karışım silajı arttıkça yem maliyeti düştü: kilogram kuru maddede 0,543 dolardan 0,465 dolara indi. Süt başına yem maliyeti de en düşük 0,404 dolarla karışım silajının en yüksek olduğu rasyonda görüldü. Ancak aynı rasyonda süt proteini yüzde 22, süt yağı yüzde 15,7, laktoz da yüzde 18,5 azaldı. Yani cüzdan rahatladı, güğüm hafifledi. Başka denemeler karışımın yönünü doğruluyor: tritikale ile fiğ ve bezelye birlikte silajlandığında kuru madde tüketimi ve süt verimi tek başına tritikale silajına göre arttı.",
+        "Aynı yöntem Türkiye'de yulaf ve fiğin güçlü olduğu bölgelerde uygulanırsa yem faturasının küçülmesi beklenir. Yulaf üretiminde Sivas, Ankara, Konya, Eskişehir ve Kayseri önde; fiğde ise Samsun, Konya, Karaman, Aydın ve İzmir. Bu illerde yulaf ve fiğ aynı tarlada yetiştirilip silajlanabilir; Sivas ve Ankara'nın yıllık 476-498 milimetrelik yağışı, Konya ve Karaman'ın 428-500 milimetrelik yağışı karışım ekimi için yeterli zemin sunar. İlk yıl rasyona yüzde 15-30 oranında karışım silajı katıldığında yem gideri düşer; süt verimindeki gerileme ise işletmeye göre kabul edilebilir sınırda kalabilir. Yöntem yaygınlaştıkça mısır silajı ve soya küspesine bağımlılık azalır, kaba yem açığı olan bölgelerde silaj stoku çeşitlenir.",
+        "İşe küçük bir deneme parseliyle başlanabilir. Silajın kuru maddesi, ham proteini ve lif oranı analiz ettirilir. Rasyona önce yüzde 15 oranında karışım silajı katılır; ineklerin kuru madde tüketimi ve süt verimi iki hafta izlenir. Verim kabul edilebilir düzeyde kalıyorsa oran yüzde 30'a çıkarılır. Protein açığını kapatmak için soya küspesi yerine pamuk küspesi kullanılabilir; rasyonun yüzde 16 ham protein ve yarı yarıya kaba-kesif dengesini koruması gerekir. Birden fazla işletme aynı anda silaj yaparsa biçim ve paketleme makinesi ortak kiralanabilir. Kooperatifler yulaf-fiğ silajını üyeleri için toplu üretebilir, analiz hizmetini ortaklaştırabilir. Sonuç iki yerde görülür: yem deposunda daha çok silaj, süt maliyetinde daha küçük rakam.",
+        "Yulaf-fiğ silajı pahalı yemleri kısmen devreden çıkaran ama sütten de bir pay alan bir yol. İşletme için doğru nokta, sütteki kaybın yemdeki kazançtan büyük olmadığı oranı bulmak. Bu oran her sürüde farklı çıkar; küçük bir deneme, büyük bir faturayı önler."
+      ],
+      "kaynaklar": [
+        {
+          "ad": "Effects of corn silage, alfalfa hay, and oat-vetch mixed silage combinations on milk production, rumen fermentation, and nutrient digestibility in high-producing dairy cows, Journal of Dairy Science, 2025",
+          "url": "https://doi.org/10.3168/jds.2024-26096"
+        },
+        {
+          "ad": "Performance and milk quality of cows fed triticale silage or intercropped with oats or legumes, Scientia Agricola, 2021",
+          "url": "https://doi.org/10.1590/1678-992x-2019-0124"
+        },
+        {
+          "ad": "TÜİK bitkisel üretim istatistikleri: yulaf, 2025",
+          "url": "https://data.tuik.gov.tr"
+        },
+        {
+          "ad": "CHIRPS v3.0 yağış normali, 1991-2020",
+          "url": "https://doi.org/10.15780/G2JQ0P"
+        }
+      ]
+    }
+  ]
+}
