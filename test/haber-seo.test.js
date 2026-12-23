@@ -154,6 +154,25 @@ test('?id= şablonları noindex olur, sabit sayfalara noindex geçmez (ikinci ç
   assert.strictEqual(ikinci['yazi.html'].split('content="noindex, follow"').length - 1, 1, 'işaret çoğalmamalı');
 });
 
+test('AgroEngine yazarı JSON-LD\'de Organization olur; varsayılan yazar ve kişi adı değişmez', () => {
+  const yIcerik = Object.assign({}, icerik, {
+    yazilar: icerik.yazilar.concat([
+      { id: '2026-12-23-agro', tur: 'haber', tarih: '2026-12-23', kategori: 'arastirma', yazar: 'AgroEngine', baslik: 'Agro yazı', ozet: 'Özet.', govde: ['Metin.'] },
+      { id: '2026-12-23-kisi', tur: 'haber', tarih: '2026-12-23', kategori: 'arastirma', yazar: 'Ayşe Yılmaz', baslik: 'Kişi yazı', ozet: 'Özet.', govde: ['Metin.'] }
+    ])
+  });
+  const c = uret({ icerik: yIcerik, dosyalar, bugun: '2026-12-23' }).dosyalar;
+  const agro = JSON.parse(c['yazi/2026-12-23-agro.html'].match(/ld\+json">(.*?)<\/script>/)[1])['@graph'][0];
+  assert.deepStrictEqual(agro.author, [{ '@type': 'Organization', 'name': 'AgroEngine' }]);
+  assert.match(c['yazi/2026-12-23-agro.html'], /Yazan: AgroEngine/);
+  const kisi = JSON.parse(c['yazi/2026-12-23-kisi.html'].match(/ld\+json">(.*?)<\/script>/)[1])['@graph'][0];
+  assert.deepStrictEqual(kisi.author, [{ '@type': 'Person', 'name': 'Ayşe Yılmaz' }]);
+  const varsayilan = JSON.parse(c['yazi/2026-11-29-a.html'].match(/ld\+json">(.*?)<\/script>/)[1])['@graph'][0];
+  assert.deepStrictEqual(varsayilan.author, [{ '@id': 'https://www.cukurovadefteri.com/#kurulus' }]);
+  const kose = JSON.parse(c['yazi/2026-11-28-b.html'].match(/ld\+json">(.*?)<\/script>/)[1])['@graph'][0];
+  assert.deepStrictEqual(kose.author, [{ '@id': 'https://www.cukurovadefteri.com/#kurulus' }]);
+});
+
 test('yazar boşsa Çukurova Defteri, Hakkımızda sayfasına bağlanır; Hakkımızda sayfası ve alt bilgi bağlantısı üretilir', () => {
   const kvkkli = Object.assign({}, dosyalar);
   for (const p of ['yazi.html', 'kategori.html', 'index.html', 'arsiv.html']) kvkkli[p] = dosyalar[p].replace('</body>', '<ul><li><a href="/kvkk.html">KVKK</a></li></ul></body>');
