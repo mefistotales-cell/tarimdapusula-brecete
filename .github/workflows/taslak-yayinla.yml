@@ -1,0 +1,67 @@
+name: Onaylı taslağı yayınla
+
+# AgroEngine köprüsünün açtığı taslak isteği (taslaklar/oto-*.json) editör birleştirince çalışır: yazıyı sitenin kendi aracıyla
+# (yayin/araclar/yazi-ekle.mjs) ekler, denetler ve main kurallarıyla yayına alır. Kendiliğinden istek birleştirmez:
+# başlatan şey editörün birleştirmesidir. Denetim geçmezse site değişmez, taslak dosyası yerinde kalır.
+on:
+  push:
+    branches: [main]
+    paths: ['taslaklar/oto-*.json']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: site-veri-yazimi
+  cancel-in-progress: false
+
+jobs:
+  yayinla:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Yazıları ekle
+        id: ekle
+        run: |
+          shopt -s nullglob
+          dosyalar=(taslaklar/oto-*.json)
+          if [ "${#dosyalar[@]}" = 0 ]; then echo "Bekleyen onaylı taslak yok."; exit 0; fi
+          for f in "${dosyalar[@]}"; do
+            node yayin/araclar/yazi-ekle.mjs "$f"
+            git rm -q "$f"
+          done
+          echo "var=1" >> "$GITHUB_OUTPUT"
+
+      - name: Testler ve denetim
+        if: steps.ekle.outputs.var == '1'
+        run: |
+          for f in test/*.test.mjs test/*.test.js; do node --test "$f" || exit 1; done
+          (cd yayin && node denetim.mjs)
+
+      - name: İşle ve PR ile yayınla
+        if: steps.ekle.outputs.var == '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A yayin/site taslaklar
+          BASLIK="Onaylı yazı $(TZ=Europe/Istanbul date '+%F %H:%M')"
+          git commit -q -m "$BASLIK"
+          bash .github/pr-ile-yayinla.sh yazi "$BASLIK"
+
+      - name: Arama motorlarına bildir (IndexNow)
+        if: env.YAYINLANDI == '1'
+        run: |
+          git fetch -q --depth=2 origin "$BIRLESME_SHA"
+          node yayin/araclar/indexnow.mjs "$BIRLESME_SHA~1" "$BIRLESME_SHA"
