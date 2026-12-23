@@ -2,7 +2,7 @@
 
 > Tarımdaki sorunları ve hayata geçmesi gereken konuları kaynağıyla yazan bağımsız tarım yayını. Tarsus, Mersin merkezli; Çukurova ve Türkiye çiftçisinin destek, mevzuat, maliyet, vergi, B-Reçete, iklim ve teknoloji gündemini izler. Her haberin sonunda kaynak listesi vardır.
 
-Son güncelleme: 2026-12-23. Toplam 267 yazı. Yazıların tamamı https://www.cukurovadefteri.com/yazi/<kimlik>.html adreslerinde, düz HTML olarak durur.
+Son güncelleme: 2026-12-23. Toplam 268 yazı. Yazıların tamamı https://www.cukurovadefteri.com/yazi/<kimlik>.html adreslerinde, düz HTML olarak durur.
 
 ## Bölümler
 
@@ -56,6 +56,7 @@ Son güncelleme: 2026-12-23. Toplam 267 yazı. Yazıların tamamı https://www.c
 - [Almanya’da mandıraların üreticiye ödediği süt fiyatı yükseldi: kuzeyde temel fiyat litre başına 41-45 sent](https://www.cukurovadefteri.com/yazi/2026-12-23-dunyadan-almanya-sut-fiyati-aralik-yukselis.html): Almanya’da mandıraların üreticiye ödediği süt fiyatı yükseldi. Kuzeyde temel fiyat litre başına 41-45 sent, ham madde değeri kasımda 47,2 sent oldu.
 - [Çiğ süt üretim tip sözleşmeleri güncellendi: 20 Aralık’tan sonraki sözleşmelerde USK fiyatı alt sınır, üretici daha yüksek fiyat isterse alıcı feshedebilecek](https://www.cukurovadefteri.com/yazi/2026-12-23-cig-sut-uretim-tip-sozlesmeleri-guncellendi.html): Çiğ süt tip sözleşmeleri güncellendi. 20 Aralık’tan sonraki sözleşmelerde USK fiyatı alt sınır olacak; daha yüksek fiyat talebi fesih nedeni sayılabiliyor.
 - [Biyokömürle toprağa can suyu: verim artışı ve karbon depolama](https://www.cukurovadefteri.com/yazi/2026-12-23-biyokomurle-topraga-can-suyu-verim-artisi-ve-karbon-depolama.html): Tarlada verim düşük, gübre pahalı, toprak her yıl biraz daha sertleşiyor. Çiftçi elindeki hayvan gübresini, budama artığını ya da samanı çoğu zaman yakıp savuruyor.
+- [Ahırda hava yatma seviyesine inince süt verimi ve kalitesi toparlanıyor](https://www.cukurovadefteri.com/yazi/2026-12-23-ahirda-hava-yatma-seviyesine-inince-sut-verimi-ve-kalitesi-toparlaniyo.html): Yaz sıcağında ahırın kapısından içeri giren çiftçi, ineklerin yemliğe yaklaşmadığını, soluklarının sıklaştığını görür. Süt tankındaki günlük toplam da birkaç litre eksik çıkar.
 - [TÜSEDAD: Ulusal Süt Konseyi’nin 24,30 liralık çiğ süt tavsiye fiyatı mayıstan beri güncellenmedi](https://www.cukurovadefteri.com/yazi/2026-12-22-tusedad-usk-cig-sut-fiyati-guncellenmedi.html): TÜSEDAD, litre başına 24,30 liralık çiğ süt tavsiye fiyatının 1 Mayıs 2026’dan beri güncellenmediğini açıkladı ve fiyatın yenilenmesini istedi.
 - [TÜİK: Tarımsal girdi fiyatları ekimde yıllık yüzde 34,43 arttı, en yüksek yıllık artış enerjide](https://www.cukurovadefteri.com/yazi/2026-12-22-tuik-tarimsal-girdi-fiyatlari-ekim-yuzde-34-43.html): TÜİK’e göre tarımsal girdi fiyatları ekimde yıllık yüzde 34,43 arttı. En yüksek yıllık artış enerjide, en yüksek aylık artış hayvan yeminde görüldü.
 - [TARSİM 2027 teminatları Resmî Gazete’de: Kış donu kapsamı 25 ürüne çıktı, sera örtü desteği arttı](https://www.cukurovadefteri.com/yazi/2026-12-22-tarsim-2027-kis-donu-25-urun-sera-ortu-onarim-teminati.html): Cumhurbaşkanı Kararı ile 2027 TARSİM kapsamına 16 yeni ürün eklenerek kış donu teminatı 25 ürüne çıkarıldı; sera örtü onarım masrafı 8.500 TL’ye yükseldi.
@@ -68,7 +69,6 @@ Son güncelleme: 2026-12-23. Toplam 267 yazı. Yazıların tamamı https://www.c
 - [USDA son WASDE raporunda buğday, mısır, soya ve pamuk sezon fiyat tahminlerini yükseltti](https://www.cukurovadefteri.com/yazi/2026-12-22-dunyadan-usda-bugday-misir-soya-fiyat-tahmini-yukseltti.html): USDA, sezon ortalama çiftçi fiyat tahminini buğdayda 5 dolara, mısırda 4,15 dolara, soyada 10,30 dolara ve pamukta 61 sente çıkardı.
 - [USDA: Peru’nun 2026/27 mandalina ihracatı 227 bin ton öngörülüyor, El Niño meyve kalitesini etkileyebilir](https://www.cukurovadefteri.com/yazi/2026-12-22-dunyadan-peru-mandalina-ihracat-227-bin-ton.html): USDA, Peru’nun 2026/27 sezonunda mandalina ihracatını 227 bin ton olarak öngördü. El Niño meyve gelişimini ve ihracat kalitesini etkileyebilir.
 - [Küresel kuş gribi raporu (52. hafta): Haftalık bildirimler azaldı ama ABD ve Avrupa’da çiftlik kayıpları sürüyor](https://www.cukurovadefteri.com/yazi/2026-12-22-dunyadan-kus-gribi-52-hafta-abd-avrupa-kayiplari.html): Stonehaven Analytics verilerine göre 51. haftada yeni HPAI vakaları yüzde 54 azalarak 13’e indi; ancak Güney Dakota’da 173.600 hindi ve Avrupa’da yeni çiftlikler etkilendi.
-- [Kenya çöl çekirgesinin ikinci dalgasına hazırlanıyor: Somali ve Etiyopya’dan sürüler yaklaşıyor](https://www.cukurovadefteri.com/yazi/2026-12-22-dunyadan-kenya-col-cekirgesi-ikinci-dalga-hazirligi.html): Kenya hükümeti, Somali ve Etiyopya’dan gelmesi beklenen ikinci çöl çekirgesi dalgasına karşı ilaçlama ve ekipman stoklarının hazır olduğunu açıkladı.
 
 ## Konu sayfaları
 
