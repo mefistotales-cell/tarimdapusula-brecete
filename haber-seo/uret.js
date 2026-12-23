@@ -92,6 +92,7 @@
   var VIDEO_ADLARI = {};
   var HAKKIMIZDA_YOLU = '/hakkimizda.html';
   var VARSAYILAN_YAZAR = { ad: SITE_ADI, id: SITE + '/#kurulus' };
+  var KURUM_YAZARLAR = { AgroEngine: true }; /* kişi değil, sistem/kurum */
   var ILETISIM_EPOSTA = 'bilgi@cukurovadefteri.com'; /* KVKK sayfasında zaten açık olan adres. */
 
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
@@ -279,7 +280,7 @@
     return html;
   }
   /* Yazar alanı boş, yayının adı ya da kaldırılmış kurucu adı yazılıysa yazar Çukurova Defteri'dir.
-   * Başka bir kişi adı yazılıysa o kullanılır. */
+   * Başka bir kişi adı yazılıysa o kullanılır. AgroEngine kişi değildir; JSON-LD'de Organization olur. */
   function yazarAdi(y) {
     var ad = (y.yazar || '').trim();
     return !ad || ad === SITE_ADI || ad === 'Mustafa Saygı' ? VARSAYILAN_YAZAR.ad : ad;
@@ -287,6 +288,7 @@
   function yazarNesnesi(y) {
     var ad = yazarAdi(y);
     if (ad === VARSAYILAN_YAZAR.ad) return { '@id': VARSAYILAN_YAZAR.id };
+    if (KURUM_YAZARLAR[ad]) return { '@type': 'Organization', 'name': ad };
     return { '@type': 'Person', 'name': ad };
   }
   function yazarBag(y) {
