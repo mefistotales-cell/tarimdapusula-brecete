@@ -1967,6 +1967,84 @@ tarih,borsa,bolum,urun,satis,en_dusuk,en_yuksek,ortalama,fiyat_birimi,miktar,mik
 2026-12-22,Gaziantep,,SIĞIR ETİ(RAPORLU),HTS HAZIR TACİR SATIŞI,350.000,535.000,492.226,TL/KG,9086,KG,4472118.000,dogrulandi,https://www.gtb.org.tr/gunluk-bulten?tarih=22.12.2026
 2026-12-22,Gaziantep,,SAKADAT DÖKME (KÜÇÜKBAŞ),HTS HAZIR TACİR SATIŞI,60.178,60.178,60.178,TL/KG,21600,KG,1299851.000,dogrulandi,https://www.gtb.org.tr/gunluk-bulten?tarih=22.12.2026
 2026-12-22,Gaziantep,,SAKADAT HASARLI (BÜYÜKBAŞ),HMS HAZIR MÜSTAHSİL SATIŞI,42.500,50.000,46.044,TL/ADET,49750,ADET,2290700.000,dogrulandi,https://www.gtb.org.tr/gunluk-bulten?tarih=22.12.2026
+2026-12-22,Mersin,,BARBUNYA PAKETLİ,TACİR,66.5,111.25,90.73,TL/KG,25395.00,KG,2304184.53,dogrulandi,https://mersintb.org.tr/SecilenTarih/22-12-2026
+2026-12-22,Mersin,,BEZELYE KEPEĞİ,TACİR,10.3,10.5,10.46,TL/KG,90040.00,KG,941968.00,dogrulandi,https://mersintb.org.tr/SecilenTarih/22-12-2026
+2026-12-22,Mersin,,BEZELYE KIRIĞI,TACİR,16,16,16,TL/KG,14320.00,KG,229120.00,dogrulandi,https://mersintb.org.tr/SecilenTarih/22-12-2026
+2026-12-22,Mersin,,BÖRÜLCE,TACİR,72.5,1200,100.49,TL/KG,102.50,KG,10300.00,dogrulandi,https://mersintb.org.tr/SecilenTarih/22-12-2026
+2026-12-22,Mersin,,FASULYE (NATÜREL),MÜSTAHSIL,80.67,80.67,80.67,TL/KG,36380.00,KG,2934745.00,dogrulandi,https://mersintb.org.tr/SecilenTarih/22-12-2026
+2026-12-22,Mersin,,FASULYE (SOYA),TACİR,30.5,31.75,31.08,TL/KG,12000.00,KG,373000.00,dogrulandi,https://mersintb.org.tr/SecilenTarih/22-12-2026
+2026-12-22,Mersin,,FASULYE PAKETLİ,TACİR,6.07,121.04,32.47,TL/KG,269508.00,KG,8750712.66,dogrulandi,https://mersintb.org.tr/SecilenTarih/22-12-2026
+2026-12-22,Mersin,,FASULYE SOYA (İTHAL),TACİR,28.69,28.69,28.69,TL/KG,27800.00,KG,797517.09,dogrulandi,https://mersintb.org.tr/SecilenTarih/22-12-2026
+2026-12-22,Mersin,,FASULYE ( MAŞ ),TACİR,35,1035,63.99,TL/KG,517.50,KG,33112.50,dogrulandi,https://mersintb.org.tr/SecilenTarih/22-12-2026
+2026-12-22,Mersin,,KIR.MERCİMEK UNU,TACİR,12.37,12.55,12.52,TL/KG,126940.00,KG,1588957.00,dogrulandi,https://mersintb.org.tr/SecilenTarih/22-12-2026
+2026-12-22,Mersin,,KIR.KAB.MERCİMEK,MÜSTAHSIL,48.5,55.45,52.25,TL/KG,245600.00,KG,12833125.00,dogrulandi,https://mersintb.org.tr/SecilenTarih/22-12-2026
+2026-12-22,Mersin,,KIR.MERCİMEK KEPEĞİ,TACİR,10.5,11,10.62,TL/KG,165620.00,KG,1759230.00,dogrulandi,https://mersintb.org.tr/SecilenTarih/22-12-2026
+2026-12-22,Mersin,,KIR.İÇ MERC.YEMLİK,TACİR,11.5,13.5,13.06,TL/KG,41360.00,KG,540040.00,dogrulandi,https://mersintb.org.tr/SecilenTarih/22-12-2026
+2026-12-22,Mersin,,KIR.İÇ.MERC.PAKETLİ,TACİR,3.74,86.48,45.97,TL/KG,690715.00,KG,31753274.26,dogrulandi,https://mersintb.org.tr/SecilenTarih/22-12-2026
+2026-12-22,Mersin,,NOHUT NATUREL,MÜSTAHSIL,32,36.47,33.43,TL/KG,50680.00,KG,1694004.30,dogrulandi,https://mersintb.org.tr/SecilenTarih/22-12-2026
+2026-12-22,Mersin,,NOHUT 9 MM,TACİR,53,53,53,TL/KG,10000.00,KG,530000.00,dogrulandi,https://mersintb.org.tr/SecilenTarih/22-12-2026
+2026-12-22,Mersin,,NOHUT KARIŞIK,TACİR,32.8,37.5,35.14,TL/KG,162180.00,KG,5699171.62,dogrulandi,https://mersintb.org.tr/SecilenTarih/22-12-2026
+2026-12-22,Mersin,,NOHUT YEMLİK,TACİR,19,19,19,TL/KG,57520.00,KG,1092880.00,dogrulandi,https://mersintb.org.tr/SecilenTarih/22-12-2026
+2026-12-22,Mersin,,NOHUT ELEKALTI,TACİR,12.5,12.5,12.5,TL/KG,7060.00,KG,88250.00,dogrulandi,https://mersintb.org.tr/SecilenTarih/22-12-2026
+2026-12-22,Mersin,,NOHUT PAKETLİ,TACİR,4.33,122.5,26.95,TL/KG,67994.00,KG,1832571.12,dogrulandi,https://mersintb.org.tr/SecilenTarih/22-12-2026
+2026-12-22,Mersin,,NOHUT 12 MM,TACİR,89,90,89.33,TL/KG,15000.00,KG,1340000.00,dogrulandi,https://mersintb.org.tr/SecilenTarih/22-12-2026
+2026-12-22,Mersin,,"NOHUT 8,5 MM",TACİR,47,47,47,TL/KG,8150.00,KG,383050.00,dogrulandi,https://mersintb.org.tr/SecilenTarih/22-12-2026
+2026-12-22,Mersin,,NOHUT KABAK,TACİR,100,120.63,107.73,TL/KG,960.00,KG,103425.00,dogrulandi,https://mersintb.org.tr/SecilenTarih/22-12-2026
+2026-12-22,Mersin,,YEŞİL MERCİMEK,TACİR,39,39,39,TL/KG,2000.00,KG,78000.00,dogrulandi,https://mersintb.org.tr/SecilenTarih/22-12-2026
+2026-12-22,Mersin,,YEŞİL MERC.PAKETLİ,TACİR,41,66.67,55.75,TL/KG,3885.00,KG,216599.00,dogrulandi,https://mersintb.org.tr/SecilenTarih/22-12-2026
+2026-12-22,Mersin,,SARI MER.PAKETLİ,TACİR,47.5,47.5,47.5,TL/KG,1000.00,KG,47500.00,dogrulandi,https://mersintb.org.tr/SecilenTarih/22-12-2026
+2026-12-22,Mersin,,KURU SOĞAN,İ.G.T,17.9,18.48,18.06,TL/KG,135000.00,KG,2438034.00,dogrulandi,https://mersintb.org.tr/SecilenTarih/22-12-2026
+2026-12-22,Mersin,,KURU SOĞAN,MÜSTAHSIL,18,24,21.53,TL/KG,8500.00,KG,183000.00,dogrulandi,https://mersintb.org.tr/SecilenTarih/22-12-2026
+2026-12-22,Mersin,,KURU SOĞAN,TACİR,30,30,30,TL/KG,25641.00,KG,769230.00,dogrulandi,https://mersintb.org.tr/SecilenTarih/22-12-2026
+2026-12-22,Mersin,,PATATES,İ.G.T,41.98,41.98,41.98,TL/KG,19968.00,KG,838171.00,dogrulandi,https://mersintb.org.tr/SecilenTarih/22-12-2026
+2026-12-22,Mersin,,PATATES,MÜSTAHSIL,17,23,21.42,TL/KG,9500.00,KG,203500.00,dogrulandi,https://mersintb.org.tr/SecilenTarih/22-12-2026
+2026-12-22,Mersin,,PATATES,TACİR,40,72,57.13,TL/KG,857269.00,KG,48977825.00,dogrulandi,https://mersintb.org.tr/SecilenTarih/22-12-2026
+2026-12-22,Mersin,,ZEYTİN SOFRALIK,MÜSTAHSIL,38,65,49.91,TL/KG,45000.00,KG,2246000.00,dogrulandi,https://mersintb.org.tr/SecilenTarih/22-12-2026
+2026-12-22,Mersin,,KONSERVE,TACİR,79.52,79.52,79.52,TL/KG,1037.50,KG,82500.00,dogrulandi,https://mersintb.org.tr/SecilenTarih/22-12-2026
+2026-12-22,Mersin,,PATATES İTHAL,İ.G.T,35.57,53.08,43.3,TL/KG,614568.00,KG,26609468.00,dogrulandi,https://mersintb.org.tr/SecilenTarih/22-12-2026
+2026-12-22,Mersin,,PATATES İTHAL,İTHAL,42.96,42.96,42.96,TL/KG,19968.00,KG,857820.00,dogrulandi,https://mersintb.org.tr/SecilenTarih/22-12-2026
+2026-12-22,Mersin,,KUZU ETİ,MÜSTAHSIL,700,700,700,TL/KG,1393.00,KG,975100.00,dogrulandi,https://mersintb.org.tr/SecilenTarih/22-12-2026
+2026-12-22,Mersin,,DANA ETİ,MÜSTAHSIL,700,700,700,TL/KG,2812.00,KG,1968400.00,dogrulandi,https://mersintb.org.tr/SecilenTarih/22-12-2026
+2026-12-22,Mersin,,DANA ETİ,TACİR,600,700,637.33,TL/KG,375.00,KG,239000.00,dogrulandi,https://mersintb.org.tr/SecilenTarih/22-12-2026
+2026-12-22,Mersin,,KEKİK,M.G.T,135.04,135.04,135.04,TL/KG,5496.00,KG,742178.74,dogrulandi,https://mersintb.org.tr/SecilenTarih/22-12-2026
+2026-12-22,Mersin,,BUĞDAY (NATÜREL),TACİR,41.88,41.88,41.88,TL/KG,360.00,KG,15075.00,dogrulandi,https://mersintb.org.tr/SecilenTarih/22-12-2026
+2026-12-22,Mersin,,BUĞDAY (MAKARNALIK),MÜSTAHSIL,18.96,18.96,18.96,TL/KG,127080.00,KG,2409861.00,dogrulandi,https://mersintb.org.tr/SecilenTarih/22-12-2026
+2026-12-22,Mersin,,BUĞDAY UNU,TACİR,26,38,26.99,TL/KG,15090.00,KG,407340.00,dogrulandi,https://mersintb.org.tr/SecilenTarih/22-12-2026
+2026-12-22,Mersin,,BUĞDAY KEPEĞİ,TACİR,14.7,14.9,14.76,TL/KG,147680.00,KG,2179364.00,dogrulandi,https://mersintb.org.tr/SecilenTarih/22-12-2026
+2026-12-22,Mersin,,BUĞDAY AŞUR.PAKETLİ,TACİR,24,37.75,29.38,TL/KG,1830.00,KG,53770.00,dogrulandi,https://mersintb.org.tr/SecilenTarih/22-12-2026
+2026-12-22,Mersin,,BUĞDAY (KARA),TACİR,46,46,46,TL/KG,30.00,KG,1380.00,dogrulandi,https://mersintb.org.tr/SecilenTarih/22-12-2026
+2026-12-22,Mersin,,DARI CİN PAKETLİ,TACİR,40.5,58.25,52.13,TL/KG,6500.00,KG,338860.00,dogrulandi,https://mersintb.org.tr/SecilenTarih/22-12-2026
+2026-12-22,Mersin,,MISIR UNU,TACİR,27,27,27,TL/KG,500.00,KG,13500.00,dogrulandi,https://mersintb.org.tr/SecilenTarih/22-12-2026
+2026-12-22,Mersin,,PİRİNÇ (YERLİ),TACİR,63.5,63.5,63.5,TL/KG,78000.00,KG,4953000.00,dogrulandi,https://mersintb.org.tr/SecilenTarih/22-12-2026
+2026-12-22,Mersin,,PİRİNÇ PAKETLİ,TACİR,11.42,160,48.53,TL/KG,367892.00,KG,17852493.64,dogrulandi,https://mersintb.org.tr/SecilenTarih/22-12-2026
+2026-12-22,Mersin,,PİRİNÇ İTH.BESMETİ,TACİR,110,152.5,117.95,TL/KG,4205.00,KG,496000.00,dogrulandi,https://mersintb.org.tr/SecilenTarih/22-12-2026
+2026-12-22,Mersin,,PİRİNÇ KIRIK PAKETLİ,TACİR,15,34.38,23.52,TL/KG,93800.00,KG,2205975.00,dogrulandi,https://mersintb.org.tr/SecilenTarih/22-12-2026
+2026-12-22,Mersin,,ÇELTİK KABUĞU,TACİR,6.5,6.5,6.5,TL/KG,13400.00,KG,87100.00,dogrulandi,https://mersintb.org.tr/SecilenTarih/22-12-2026
+2026-12-22,Mersin,,BULGUR PAKETLİ,TACİR,5.33,169.38,20.35,TL/KG,991650.00,KG,20179010.06,dogrulandi,https://mersintb.org.tr/SecilenTarih/22-12-2026
+2026-12-22,Mersin,,İRMİK PAKETLİ,TACİR,40,40,40,TL/KG,625.00,KG,25000.00,dogrulandi,https://mersintb.org.tr/SecilenTarih/22-12-2026
+2026-12-22,Mersin,,MAKARNA,TACİR,40,40,40,TL/KG,1250.00,KG,50000.00,dogrulandi,https://mersintb.org.tr/SecilenTarih/22-12-2026
+2026-12-22,Mersin,,ŞEHRİYE,TACİR,40,40,40,TL/KG,625.00,KG,25000.00,dogrulandi,https://mersintb.org.tr/SecilenTarih/22-12-2026
+2026-12-22,Mersin,,BADEM KABUKLU,MÜSTAHSIL,83.35,190,148.57,TL/KG,47700.00,KG,7086853.00,dogrulandi,https://mersintb.org.tr/SecilenTarih/22-12-2026
+2026-12-22,Mersin,,SOYA KÜSPESİ İTHAL,TACİR,25.08,26.84,26.33,TL/KG,837860.00,KG,22057877.25,dogrulandi,https://mersintb.org.tr/SecilenTarih/22-12-2026
+2026-12-22,Mersin,,CHIA İTHAL,TACİR,84.75,84.75,84.75,TL/KG,30.00,KG,2542.50,dogrulandi,https://mersintb.org.tr/SecilenTarih/22-12-2026
+2026-12-22,Mersin,,MUHTELİF GIDA MAD.,İTHAL,318.31,318.31,318.31,TL/KG,19200.00,KG,6111612.00,dogrulandi,https://mersintb.org.tr/SecilenTarih/22-12-2026
+2026-12-22,Mersin,,MUHTELİF GIDA MAD.,TACİR,304.23,304.23,304.23,TL/KG,300.00,KG,91270.00,dogrulandi,https://mersintb.org.tr/SecilenTarih/22-12-2026
+2026-12-22,Mersin,,MUHTELİF YAŞ SEBZE MEYVE,MÜSTAHSIL,8,52.3,28.98,TL/KG,29381.00,KG,851520.00,dogrulandi,https://mersintb.org.tr/SecilenTarih/22-12-2026
+2026-12-22,Mersin,,MUHTELİF YAŞ SEBZE MEYVE,TACİR,3,7,5.89,TL/KG,213541.00,KG,1257677.00,dogrulandi,https://mersintb.org.tr/SecilenTarih/22-12-2026
+2026-12-22,Mersin,,SÜT,MÜSTAHSIL,23.99,30.27,27.69,TL/KG,133875.00,KG,3706750.16,dogrulandi,https://mersintb.org.tr/SecilenTarih/22-12-2026
+2026-12-22,Mersin,,SÜT,MÜSTAHSIL,27.29,27.29,27.29,TL/KG,2601.00,KG,70981.29,dogrulandi,https://mersintb.org.tr/SecilenTarih/22-12-2026
+2026-12-22,Mersin,,MAHLEP,MÜSTAHSIL,1400,1400,1400,TL/KG,2560.00,KG,3584000.00,dogrulandi,https://mersintb.org.tr/SecilenTarih/22-12-2026
+2026-12-22,Mersin,,AYÇİÇEK YAĞI,TACİR,106,106,106,TL/KG,1250.00,KG,132500.00,dogrulandi,https://mersintb.org.tr/SecilenTarih/22-12-2026
+2026-12-22,Mersin,,KETEN TOHUMU,TACİR,31.75,31.75,31.75,TL/KG,30.00,KG,952.50,dogrulandi,https://mersintb.org.tr/SecilenTarih/22-12-2026
+2026-12-22,Mersin,,ELMA,MÜSTAHSIL,15,20,18.58,TL/KG,116125.00,KG,2157875.00,dogrulandi,https://mersintb.org.tr/SecilenTarih/22-12-2026
+2026-12-22,Mersin,,ELMA SANAYİ TİPİ,MÜSTAHSIL,4.6,4.6,4.6,TL/KG,864000.00,KG,3974400.00,dogrulandi,https://mersintb.org.tr/SecilenTarih/22-12-2026
+2026-12-22,Mersin,,GREYFURT,TACİR,25,27,26.7,TL/KG,10850.00,KG,289650.00,dogrulandi,https://mersintb.org.tr/SecilenTarih/22-12-2026
+2026-12-22,Mersin,,GREYFURT,MÜSTAHSIL,32,33,32.01,TL/KG,2270.00,KG,72660.00,dogrulandi,https://mersintb.org.tr/SecilenTarih/22-12-2026
+2026-12-22,Mersin,,LİMON,MÜSTAHSIL,5,25,16.22,TL/KG,992000.00,KG,16090000.00,dogrulandi,https://mersintb.org.tr/SecilenTarih/22-12-2026
+2026-12-22,Mersin,,LİMON,TACİR,10,34,26.68,TL/KG,798955.00,KG,21318790.70,dogrulandi,https://mersintb.org.tr/SecilenTarih/22-12-2026
+2026-12-22,Mersin,,LİMON,MÜSTAHSIL,7,49.8,35.64,TL/KG,95652.00,KG,3409178.00,dogrulandi,https://mersintb.org.tr/SecilenTarih/22-12-2026
+2026-12-22,Mersin,,MANDALİNA,MÜSTAHSIL,14.5,37,23.06,TL/KG,87277.00,KG,2012829.00,dogrulandi,https://mersintb.org.tr/SecilenTarih/22-12-2026
+2026-12-22,Mersin,,KARIŞIK YEM,TACİR,14.32,21.92,17.71,TL/KG,2301540.00,KG,40765988.60,dogrulandi,https://mersintb.org.tr/SecilenTarih/22-12-2026
 2026-12-22,Polatlı,,KIRMIZI EKMEKLİK BUĞDAY (2.DERECE),HMS,20.7,22.13,21.401,TL/KG,64000,KG,1369690,dogrulandi,https://bulten.polatliborsa.org.tr/BultenGunluk.ashx?tarih=22.12.2026
 2026-12-22,Polatlı,,DÜŞÜK VASIFLI KIRMIZI EKMEKLİK BUĞDAY,HMS,16.57,22.42,20.745,TL/KG,1030000,KG,21366855,dogrulandi,https://bulten.polatliborsa.org.tr/BultenGunluk.ashx?tarih=22.12.2026
 2026-12-22,Polatlı,,STANDART DIŞI BUĞDAY,HMS,16.51,22.31,19.666,TL/KG,357000,KG,7020878,dogrulandi,https://bulten.polatliborsa.org.tr/BultenGunluk.ashx?tarih=22.12.2026
@@ -2012,3 +2090,10 @@ tarih,borsa,bolum,urun,satis,en_dusuk,en_yuksek,ortalama,fiyat_birimi,miktar,mik
 2026-12-23,Gaziantep,,AY ÇEK.KAVRULMUŞ,HTSVD HAZIR TACİR SATIŞI VADELİ,150.500,210.000,161.283,TL/KG,2069,KG,333727.000,dogrulandi,https://www.gtb.org.tr/gunluk-bulten?tarih=23.12.2026
 2026-12-23,Gaziantep,,AY ÇEK.KAVRULMUŞ,HTS HAZIR TACİR SATIŞI,123.762,150.000,132.607,TL/KG,6133,KG,813320.000,dogrulandi,https://www.gtb.org.tr/gunluk-bulten?tarih=23.12.2026
 2026-12-23,Gaziantep,,YER FISTIĞI İÇİ KAVR,HTS HAZIR TACİR SATIŞI,168.104,280.000,248.976,TL/KG,994,KG,247357.000,dogrulandi,https://www.gtb.org.tr/gunluk-bulten?tarih=23.12.2026
+2026-12-23,Polatlı,,KIRMIZI EKMEKLİK BUĞDAY (2.DERECE),HMS,18.5,22.07,20.907,TL/KG,23000,KG,480850,dogrulandi,https://bulten.polatliborsa.org.tr/BultenGunluk.ashx?tarih=23.12.2026
+2026-12-23,Polatlı,,DÜŞÜK VASIFLI KIRMIZI EKMEKLİK BUĞDAY,HMS,17.02,22.56,20.664,TL/KG,855000,KG,17667713,dogrulandi,https://bulten.polatliborsa.org.tr/BultenGunluk.ashx?tarih=23.12.2026
+2026-12-23,Polatlı,,STANDART DIŞI BUĞDAY,HMS,16.52,22.69,20.667,TL/KG,409000,KG,8452945,dogrulandi,https://bulten.polatliborsa.org.tr/BultenGunluk.ashx?tarih=23.12.2026
+2026-12-23,Polatlı,,BEYAZ ARPA (1.GRUP),HMS,15.15,15.17,15.159,TL/KG,19000,KG,288030,dogrulandi,https://bulten.polatliborsa.org.tr/BultenGunluk.ashx?tarih=23.12.2026
+2026-12-23,Polatlı,,BEYAZ ARPA (2.GRUP),HMS,15.07,15.19,15.147,TL/KG,43000,KG,651310,dogrulandi,https://bulten.polatliborsa.org.tr/BultenGunluk.ashx?tarih=23.12.2026
+2026-12-23,Polatlı,,STANDARD DIŞI ARPA,HMS,15.01,15.2,15.08,TL/KG,90000,KG,1357230,dogrulandi,https://bulten.polatliborsa.org.tr/BultenGunluk.ashx?tarih=23.12.2026
+2026-12-23,Polatlı,,STANDART DIŞI MISIR,HMS,13.78,14.7,14.306,TL/KG,132000,KG,1888420,dogrulandi,https://bulten.polatliborsa.org.tr/BultenGunluk.ashx?tarih=23.12.2026
