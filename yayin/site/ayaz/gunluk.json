@@ -6685,8 +6685,8 @@
        "olcum_geliyor": true,
        "son": {
         "zaman": "2026-12-23T07:00:01+03:00",
-        "sicaklik_c": 0.7,
-        "nem_yuzde": 99.5,
+        "sicaklik_c": 1.4,
+        "nem_yuzde": 99.6,
         "ruzgar_kmsa": 0.0,
         "yagis_bugun_mm": 0.0,
         "yaprak_islakligi_dk": 0.0,
@@ -7954,21 +7954,21 @@
        "istasyon": "Camilimanda",
        "uzaklik_km": 4.3,
        "rakim_m": 57.8,
-       "son_zaman": "2026-12-23T07:00:01+03:00",
+       "son_zaman": "2026-12-23T08:00:01+03:00",
        "olcum_geliyor": true,
        "son": {
-        "zaman": "2026-12-23T07:00:01+03:00",
+        "zaman": "2026-12-23T08:00:01+03:00",
         "sicaklik_c": 7.9,
-        "nem_yuzde": 48.8,
-        "ruzgar_kmsa": 1.1,
+        "nem_yuzde": 48.1,
+        "ruzgar_kmsa": 1.0,
         "yagis_bugun_mm": 0.0,
         "yaprak_islakligi_dk": 0.0,
-        "toprak_kpa": 129.0
+        "toprak_kpa": 131.5
        },
        "son_gece": {
-        "en_dusuk_c": 6.8,
-        "saat": "06:00",
-        "gozlem": 21,
+        "en_dusuk_c": 3.86,
+        "saat": "05:00",
+        "gozlem": 26,
         "gece": "2026-12-22"
        }
       }
@@ -8395,16 +8395,16 @@
        "istasyon": "Hacıbozan",
        "uzaklik_km": 1.1,
        "rakim_m": 12.7,
-       "son_zaman": "2026-12-23T06:00:16+03:00",
+       "son_zaman": "2026-12-23T08:15:16+03:00",
        "olcum_geliyor": true,
        "son": {
-        "zaman": "2026-12-23T06:00:16+03:00",
-        "sicaklik_c": -0.3,
-        "nem_yuzde": 96.6,
+        "zaman": "2026-12-23T08:15:16+03:00",
+        "sicaklik_c": 0.0,
+        "nem_yuzde": 96.5,
         "ruzgar_kmsa": 0.0,
         "yagis_bugun_mm": 0.0,
         "yaprak_islakligi_dk": 0.0,
-        "toprak_kpa": 80.5
+        "toprak_kpa": 81.0
        }
       }
      ]
@@ -15272,85 +15272,85 @@
  },
  "istasyon_durumu": {
   "kaynak": "https://www.tarsustb.org.tr/akilli_tarim.php",
-  "guncelleme": "2026-12-23T04:22Z",
+  "guncelleme": "2026-12-23T05:22Z",
   "istasyonlar": [
    {
     "id": "00204B2B",
     "ad": "Ali Efendioğlu",
     "son_olcum": "2026-12-23T07:00:01+03:00",
-    "yas_saat": 0.9,
+    "yas_saat": 1.9,
     "durum": "tamam",
-    "son_24s_saat": 23,
+    "son_24s_saat": 22,
     "en_uzun_bosluk_saat": 2.0,
     "kesinti_sayisi": 0,
     "teshis": "tamam",
     "son_haberlesme": "2026-12-23T07:00:49+03:00",
-    "pil_mv": 6488
+    "pil_mv": 6494
    },
    {
     "id": "00204B86",
     "ad": "Camilimanda",
-    "son_olcum": "2026-12-23T07:00:01+03:00",
+    "son_olcum": "2026-12-23T08:00:01+03:00",
+    "yas_saat": 0.9,
+    "durum": "tamam",
+    "son_24s_saat": 24,
+    "en_uzun_bosluk_saat": 1.0,
+    "kesinti_sayisi": 0,
+    "teshis": "tamam",
+    "son_haberlesme": "2026-12-23T08:00:49+03:00",
+    "pil_mv": 6531
+   },
+   {
+    "id": "00204BA6",
+    "ad": "Deliminnet",
+    "son_olcum": "2026-12-23T08:00:16+03:00",
+    "yas_saat": 0.9,
+    "durum": "tamam",
+    "son_24s_saat": 24,
+    "en_uzun_bosluk_saat": 1.0,
+    "kesinti_sayisi": 0,
+    "teshis": "tamam",
+    "son_haberlesme": "2026-12-23T08:02:02+03:00",
+    "pil_mv": 6448
+   },
+   {
+    "id": "00204B79",
+    "ad": "Hacıbozan",
+    "son_olcum": "2026-12-23T08:15:16+03:00",
+    "yas_saat": 0.6,
+    "durum": "tamam",
+    "son_24s_saat": 9,
+    "en_uzun_bosluk_saat": 15.6,
+    "kesinti_sayisi": 8,
+    "teshis": "tamam",
+    "son_haberlesme": "2026-12-23T08:17:02+03:00",
+    "pil_mv": 6143
+   },
+   {
+    "id": "00212B8D",
+    "ad": "Verimli İklim İstasyonu",
+    "son_olcum": "2026-12-23T08:00:01+03:00",
     "yas_saat": 0.9,
     "durum": "tamam",
     "son_24s_saat": 23,
     "en_uzun_bosluk_saat": 2.0,
     "kesinti_sayisi": 0,
     "teshis": "tamam",
-    "son_haberlesme": "2026-12-23T07:00:50+03:00",
-    "pil_mv": 6525
-   },
-   {
-    "id": "00204BA6",
-    "ad": "Deliminnet",
-    "son_olcum": "2026-12-23T07:00:16+03:00",
-    "yas_saat": 0.9,
-    "durum": "tamam",
-    "son_24s_saat": 24,
-    "en_uzun_bosluk_saat": 1.0,
-    "kesinti_sayisi": 0,
-    "teshis": "tamam",
-    "son_haberlesme": "2026-12-23T07:02:07+03:00",
-    "pil_mv": 6451
-   },
-   {
-    "id": "00204B79",
-    "ad": "Hacıbozan",
-    "son_olcum": "2026-12-23T06:00:16+03:00",
-    "yas_saat": 1.9,
-    "durum": "tamam",
-    "son_24s_saat": 8,
-    "en_uzun_bosluk_saat": 16.0,
-    "kesinti_sayisi": 8,
-    "teshis": "tamam",
-    "son_haberlesme": "2026-12-23T06:07:02+03:00",
-    "pil_mv": 6095
-   },
-   {
-    "id": "00212B8D",
-    "ad": "Verimli İklim İstasyonu",
-    "son_olcum": "2026-12-23T06:00:01+03:00",
-    "yas_saat": 1.9,
-    "durum": "tamam",
-    "son_24s_saat": 23,
-    "en_uzun_bosluk_saat": 1.4,
-    "kesinti_sayisi": 0,
-    "teshis": "tamam",
-    "son_haberlesme": "2026-12-23T06:01:00+03:00",
-    "pil_mv": 6425
+    "son_haberlesme": "2026-12-23T08:00:59+03:00",
+    "pil_mv": 6431
    },
    {
     "id": "00204D62",
     "ad": "Özlüce",
-    "son_olcum": "2026-12-23T07:00:09+03:00",
+    "son_olcum": "2026-12-23T08:00:09+03:00",
     "yas_saat": 0.9,
     "durum": "tamam",
     "son_24s_saat": 24,
     "en_uzun_bosluk_saat": 1.0,
     "kesinti_sayisi": 0,
     "teshis": "tamam",
-    "son_haberlesme": "2026-12-23T07:02:25+03:00",
-    "pil_mv": 6465
+    "son_haberlesme": "2026-12-23T08:02:20+03:00",
+    "pil_mv": 6491
    }
   ]
  },
@@ -15361,5 +15361,5 @@
  },
  "uyari_notu": "Bu bülten model tahminine ve uydu/yeniden analiz verisine dayanır; tarladaki ölçümün yerini tutmaz. Don seviyesi 2 metredeki hava sıcaklığı içindir, bitki seviyesi daha soğuk olabilir. Topluluk verisi varken seviye olasılığa göredir: 0 °C altı olasılığı %30 ve üstü yüksek, 2 °C altı olasılığı %30 ve üstü orta. Bu kural iki kışlık geriye dönük testte donların yaklaşık 10'da 7'sini yakaladı; uyarıların yaklaşık 10'da 4'ü boş çıktı. Kuraklık seviyesi son 30 günün su açığının 2001–2025 aynı dönemine göre yüzdeliğidir (75 ve 90 sınırları modelleme seçimidir); resmî kuraklık ilanı değildir. NASA POWER yaklaşık 50 km'lik ızgara kullanır; yakın ilçeler (örneğin Adana ile Ceyhan) aynı kuraklık değerini alabilir.",
  "hatalar": [],
- "olcum_guncelleme": "2026-12-23T07:52+03:00"
+ "olcum_guncelleme": "2026-12-23T08:52+03:00"
 }
