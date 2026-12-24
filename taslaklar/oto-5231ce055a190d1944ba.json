@@ -1,0 +1,40 @@
+{
+  "yazilar": [
+    {
+      "id": "2026-12-24-cinko-gubresi-bugdayda-verimi-ve-tanedeki-minerali-yukseltiyor-demir-y",
+      "tur": "arastirma",
+      "tarih": "2026-12-24",
+      "yer": "Uluslararası",
+      "etiket": "Araştırma",
+      "kategori": "arastirma",
+      "baslik": "Çinko gübresi buğdayda verimi ve tanedeki minerali yükseltiyor; demir yalnız taneyi besliyor",
+      "ozet": "Buğday hasadı kalktığında tartılan yalnız tane değildir. O tanenin içindeki çinko ve demir de bir değerdir; eksikse ekmek doyurur ama beslemez.",
+      "govde": [
+        "Buğday hasadı kalktığında tartılan yalnız tane değildir. O tanenin içindeki çinko ve demir de bir değerdir; eksikse ekmek doyurur ama beslemez. Bangladeş'te iki ayrı toprakta iki yıl üst üste kurulan tarla denemelerinde bu eksikliğin iki kapısı birden aralandı: çeşit seçimi ve gübreleme. Kimi buğday çeşitleri tanesine zaten daha çok çinko ve demir biriktiriyor; üstüne bir de çinko gübresi verilince hem tane minerali hem verim yükseliyor.",
+        "Sorunun kökünde iki şey iç içe geçiyor. Birincisi, tahıla dayalı beslenmede buğday tanesinin çinko ve demir içeriği düşük kalıyor; Bangladeş'te çinko ve demir eksikliğinin başlıca nedeni bu. İkincisi, kireçli topraklar çinkoyu bitkinin alamayacağı biçimde tutuyor. Hindistan'ın kireçli alüvyal topraklarında yürütülen altı yıllık denemede, çinko uygulamasının sıklığı arttıkça toprakta bitkinin hemen kullanamayacağı kristal yapılı çinko oranı da arttı. Yani toprağa çinko atmak yetmiyor; çinkonun bitkiye yarayışlı kalması ve doğru çeşidin seçilmesi gerekiyor.",
+        "Bangladeş'teki denemede önce çeşitler tarandı. Çinko bakımından zengin çeşitler tanesinde 24-30 mikrogram/gram çinko biriktirdi; demir bakımından zengin çeşitler de aynı aralıkta demir taşıdı. Çeşit seçimi tek başına yetmedi; çinko gübrelemesi tanedeki çinkoyu 4-8 mikrogram/gram, demir gübrelemesi ise tanedeki demiri 6-12 mikrogram/gram daha artırdı. Asıl kazanç verimde görüldü: çinko uygulaması buğday tane verimini çeşide ve yere göre yüzde 3,8 ile 25,7 arasında yükseltti; demir ilavesinin verime etkisi ise görülmedi. Hindistan'daki uzun dönemli denemede de çinkonun dozu ve sıklığı netleşti: dekara 1 kilogram çinkoyu iki yılda bir vermek, dekara 0,75 kilogramı her yıl vermekle aynı verimi sağladı. Yani çinko her yıl verilmek zorunda değil; toprakta biriken yarayışlı çinko bir sonraki yıla da yetiyor.",
+        "Aynı yöntem Türkiye'de buğdayda uygulanırsa tanedeki çinko ve demir düzeyinin yükselmesi, verimin de yerinde kalması ya da artması beklenir. Üretimin önde gelen illeri Konya, Şanlıurfa, Ankara, Diyarbakır ve Mardin. Bu illerin tarım alanlarına düşen yıllık yağış Konya'da 428, Şanlıurfa'da 461, Ankara'da 476 milimetre. Kireçli toprakların yaygın olduğu bu kurak ve yarı kurak bölgelerde çinkonun toprakta tutulması, Bangladeş ve Hindistan'daki kireçli toprak denemelerine benzer bir tablo çizebilir. Yöntem yaygınlaştıkça tahıla dayalı beslenmeden kaynaklanan çinko ve demir eksikliğinin azalması da beklenir.",
+        "Çiftçi işe toprak tahliliyle başlar; kireçli ve çinkosu düşük toprakta çinko gübresi uygulamasının daha çok işe yaraması beklenir. Bangladeş'teki denemede çinko gübresi seçilmiş çeşitlerle birlikte kullanıldı. Türkiye'de de önce tane çinkosu yüksek çeşitlerden biri seçilir; ardından çinko gübresi toprağa verilir. Hindistan'daki denemeye göre dekara 1 kilogram çinkoyu iki yılda bir uygulamak yeterli; her yıl vermek isteyen dekara 0,75 kilogram kullanabilir. Demir gübresi ise verimi artırmadığı için yalnız tanedeki demiri yükseltmek isteyen çiftçi tarafından düşünülür. Küçük işletme bu uygulamayı kendi tarlasında deneyebilir; ortak makine ya da kooperatif aracılığıyla gübre alımı ve uygulama maliyeti düşürülebilir. İlk yıl verimdeki artış ve tanedeki çinko düzeyi görülebilir; izleyen yıllarda iki yılda bir uygulama toprağı beslemeye devam eder.",
+        "Buğday tanesindeki çinko ve demir, çeşit seçimiyle başlayıp gübrelemeyle tamamlanan bir zincirin ucunda yükseliyor. Çinko gübresi verimi de artırdığı için çiftçinin kesesine, tanedeki minerali artırdığı için sofradaki besine dokunuyor."
+      ],
+      "kaynaklar": [
+        {
+          "ad": "Loading of zinc and iron in grains of different wheat genotypes in the calcareous and floodplain soils of Bangladesh, Heliyon, 2023",
+          "url": "https://doi.org/10.1016/j.heliyon.2023.e19039"
+        },
+        {
+          "ad": "Long-Term Zinc Fertilization in Calcareous Soils Improves Wheat (Triticum aestivum L.) Productivity and Soil Zinc Status in the Rice–Wheat Cropping System, Agronomy, 2021",
+          "url": "https://doi.org/10.3390/agronomy11071306"
+        },
+        {
+          "ad": "TÜİK bitkisel üretim istatistikleri: buğday, 2025",
+          "url": "https://data.tuik.gov.tr"
+        },
+        {
+          "ad": "CHIRPS v3.0 yağış normali, 1991-2020",
+          "url": "https://doi.org/10.15780/G2JQ0P"
+        }
+      ]
+    }
+  ]
+}
