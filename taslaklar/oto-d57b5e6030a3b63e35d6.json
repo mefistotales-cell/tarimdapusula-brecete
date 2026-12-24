@@ -1,0 +1,40 @@
+{
+  "yazilar": [
+    {
+      "id": "2026-12-24-domates-yapragindaki-gizli-zararliyi-erken-goren-kamera",
+      "tur": "arastirma",
+      "tarih": "2026-12-24",
+      "yer": "Sahra Altı Afrika",
+      "etiket": "Araştırma",
+      "kategori": "arastirma",
+      "baslik": "Domates yaprağındaki gizli zararlıyı erken gören kamera",
+      "ozet": "Domates tarlasında yaprakların üstünde kıvrılan, içi boşalmış lekeler görürsünüz. Çoğu zaman iş işten geçmiştir; zararlı yaprağın içine girmiş, larvası bitkiyi kemirmeye başlamıştır.",
+      "govde": [
+        "Domates tarlasında yaprakların üstünde kıvrılan, içi boşalmış lekeler görürsünüz. Çoğu zaman iş işten geçmiştir; zararlı yaprağın içine girmiş, larvası bitkiyi kemirmeye başlamıştır. Tuta absoluta adlı bu güve, domates üretiminde yüzde 100'e varan ürün kaybına yol açabilir. Geleneksel tespit yöntemleri ise emek yoğun ve verimsizdir. Son yıllarda derin öğrenme, bu zararlıyı tarlada erken yakalamak için umut verici bir yol açtı.",
+        "Tuta absoluta'nın larvası yaprağın iki zarı arasında tünel açar. İlk belirtiler küçük, açık renkli lekelerdir; çiftçi bunları fark ettiğinde larva çoğu zaman yaprağın içine yerleşmiş olur. Zararlı hızla çoğalır ve kısa sürede tüm bitkiye yayılır. Erken teşhis için yaprak yaprak elle kontrol yapmak hem zaman alır hem de gözden kaçar. Üstelik zararlının belirtileri diğer yaprak hastalıklarıyla karışabilir. Bu yüzden çiftçi çoğu zaman ilaçlamaya geç kalır, verim düşer.",
+        "YOLOv8 adlı, görüntüden nesneleri gerçek zamanlı tanıyabilen bir derin öğrenme modeli, domates yaprağındaki Tuta absoluta kaynaklı zarar belirtilerini görüntüden tanıyor. Model, üç farklı çiftlikten toplanan 326 görüntü ve bu görüntülerde işaretlenmiş 784 örnekten oluşan bir veri setiyle eğitildi. Modelin başarı oranı bu yazının kaynak özetinde verilmiyor. Önceden eğitilmiş bir modelden yararlanan (transfer öğrenme) yaklaşım, modelin gerçek dünyada kullanılabilme kapasitesini artırıyor. Bu yöntem henüz araştırma aşamasındadır ve en çok, zararlının erken evrede olduğu ve yaprak belirtilerinin henüz yayılmadığı durumlarda işe yarayabilir. Ayrıca Türkiye'de sera koşullarında yapılan bir çalışmada, Tuta absoluta'ya karşı Trichogramma evanescens ve Nesidiocoris tenuis'in birlikte salınması, popülasyonu tek başına salınmalarına göre daha fazla baskıladı; görüntüleme tabanlı erken uyarı, bu tür biyolojik mücadeleyi doğru zamanda devreye sokabilir.",
+        "Türkiye'de 2025 yılında 13,5 milyon ton domates üretildi; üretimin yüzde 20'si Antalya, yüzde 10'u Bursa, yüzde 9'u Manisa, yüzde 8'i İzmir ve yüzde 6'sı Konya'dan geldi. Antalya, Bursa ve Manisa'da yıllık yağış sırasıyla 752, 692 ve 660 mm; yani açık tarla ve sera koşulları bir arada. Yöntem, domates yapraklarında Tuta absoluta belirtilerini erken yakalamak için bu illerde uygulanırsa, çiftçi ilaçlamayı zamanında yapabilir ve ürün kaybı azalabilir. İlk yıl, tarla kenarına yerleştirilecek bir kamera veya akıllı telefonla yaprak fotoğrafı çekilip araştırma modeli bu görüntüler üzerinde denendiğinde, şüpheli lekeler hızla işaretlenebilir. İzleyen yıllarda, zararlının erken teşhisi sayesinde ilaç kullanımı düşebilir, doğal düşmanlarla biyolojik mücadele daha etkin planlanabilir. Yöntem yaygınlaştıkça, bölge ölçeğinde zararlı popülasyonu izlenebilir ve salgın önceden öngörülebilir. Antalya ve Bursa gibi yoğun üretim yapılan illerde sera içi görüntüleme ile sürekli izleme mümkün olabilir; Manisa, İzmir ve Konya'da ise açık tarla koşullarında belirli aralıklarla yapılan kontrollerle erken uyarı sağlanabilir.",
+        "Çiftçi, tarlasının belirli noktalarına yerleştireceği basit bir kamera veya telefonla haftada bir yaprak fotoğrafı çekerek işe başlayabilir. Şimdilik çiftçinin kullanabileceği hazır bir uygulama bulunmuyor; görüntüler araştırma veya yayım kuruluşlarıyla paylaşılıp değerlendirilebilir. Şüpheli durumda ilgili yaprakları koparıp imha eder veya bir uzmana danışır. Küçük işletmeler, aynı kamera düzeneğini ortak kullanarak maliyeti düşürebilir; kooperatifler veya birlikler, üyeleri için ortak bir erken uyarı sistemi kurabilir. Tarım il müdürlükleri ve araştırma enstitüleri, bölgesel veri toplayarak modelin yöreye özel doğruluğunu artırabilir. İlk adım, birkaç yaprak fotoğrafıyla deneme yapmak; sonuçları görünce yaygınlaştırmaktır.",
+        "Domates yaprağındaki küçük bir leke, doğru anda görüntülenirse bütün tarlayı kurtarabilir. Erken teşhis, ilaçlamayı azaltırken biyolojik mücadeleye de zaman kazandırır."
+      ],
+      "kaynaklar": [
+        {
+          "ad": "YOLO for early detection and management of Tuta absoluta-induced tomato leaf diseases, Frontiers in Plant Science, 2025",
+          "url": "https://doi.org/10.3389/fpls.2025.1524630"
+        },
+        {
+          "ad": "Population of Tuta absoluta and natural enemies after releasing on tomato grown greenhouse in Turkey, 2013",
+          "url": "https://doi.org/10.5897/ajb12.726"
+        },
+        {
+          "ad": "TÜİK bitkisel üretim istatistikleri: domates, 2025",
+          "url": "https://data.tuik.gov.tr"
+        },
+        {
+          "ad": "CHIRPS v3.0 yağış normali, 1991-2020",
+          "url": "https://doi.org/10.15780/G2JQ0P"
+        }
+      ]
+    }
+  ]
+}
