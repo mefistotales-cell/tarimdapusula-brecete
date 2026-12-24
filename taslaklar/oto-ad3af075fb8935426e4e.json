@@ -1,0 +1,52 @@
+{
+  "yazilar": [
+    {
+      "id": "2026-12-24-kumeste-goz-yerine-kamera-olu-hayvani-ve-hastaligi-erken-yakalayan-izl",
+      "tur": "arastirma",
+      "tarih": "2026-12-24",
+      "yer": "Türkiye",
+      "etiket": "Araştırma",
+      "kategori": "arastirma",
+      "baslik": "Kümeste göz yerine kamera: ölü hayvanı ve hastalığı erken yakalayan izleme",
+      "ozet": "Kümesin ortasında bir ölü piliç yatar. Kimse fark etmezse saatlerce orada kalır; yanındaki hayvanlar onun çevresinden dolaşır, yemlik ve suluk çevresindeki düzen bozulur.",
+      "govde": [
+        "Kümesin ortasında bir ölü piliç yatar. Kimse fark etmezse saatlerce orada kalır; yanındaki hayvanlar onun çevresinden dolaşır, yemlik ve suluk çevresindeki düzen bozulur. İşçi günde birkaç kez gezer, gözüne çarpanı toplar. Kümes büyüdükçe bu turun arası açılır, gözden kaçan ölü sayısı artar. Aynı sorun hastalıkta da yaşanır: hayvanın yem yemeyi bırakması, suya daha çok gitmesi ya da nefes nefese kalması çoğu zaman insan gözüyle geç görülür. Sorun hayvanın kendisinde değil, kalabalık kümesi tek tek izlemenin imkânsızlığındadır.",
+        "Bu imkânsızlık zincirleme büyür. Kümes kalabalıklaştıkça işçinin bir hayvana ayırdığı saniye azalır; azaldıkça hastalığın ilk belirtileri gözden kaçar. Geç fark edilen hastalık sürüye yayılır, ölüm oranı yükselir, ilaç ve işçilik gideri artar. Ölü hayvanın kümes içinde kalma süresi uzadıkça hem diğer hayvanların refahı bozulur hem de toplama işi ağırlaşır. ABD'de geliştirilen bir ölü hayvan toplama robotu tam bu yükü hafifletmek için tasarlandı; otomatik toplama, ticari kümeslerde üretim ve kaynak kullanımı verimliliğini artırmaya, işçilerin çalışma koşullarını iyileştirmeye katkı sağlıyor. Demek ki sorunun bir ucu işçilikte, öteki ucu hastalığın geç yakalanmasında.",
+        "Çözüm, kümese sürekli bakan bir göz eklemekten geçiyor. Hollanda'da video görüntüsü ile radyo frekanslı tanımlama etiketini birleştiren bir yöntem, bireysel piliçlerin konumunu ortalama 0,021 ile 0,85 metre arasında değişen hatalarla izledi; doğrudan yönteme göre hem hata hem de kayıp konum sayısı daha düşük çıktı. Bu izleme, hayvanın hareketini, etkileşimini ve çevresini takip ederek sağlık, refah ve performansa dair yeni göstergeler bulmayı, seleksiyonun etkinliğini artırmayı sağlayabilir. Davranış tarafında Brezilya'da bir mobil cihaz üzerinde çalışan model, oturan hayvanı yüzde 98,04, ayakta duranı yüzde 83,33, yem yiyeni yüzde 67,65 doğrulukla tanıdı; yani sabit duruşlar kolay, hareketli davranışlar zor. Yöntem en çok, hayvanın gün içindeki olağan ritmini bilinen bir tabanla karşılaştırabildiğinde işe yarıyor: yaş ilerledikçe hareket ve yem arama azalıp uyku artıyor, hastalık bu tabanı kaydırıyor. Kısacası kamera, işçinin gözünün yetişemediği yerde hastalığın ilk sapmasını yakalıyor.",
+        "Aynı yöntem Türkiye'de etlik piliç kümeslerinde uygulanırsa, özellikle büyük ölçekli işletmelerde işçinin tur aralığı açıldığında gözden kaçan ölü hayvanın daha erken fark edilmesi ve toplanması beklenir. Görüntü tabanlı ölü hayvan tespiti ticari kümes koşullarında teknik olarak uygulanabilir bulundu; bu, Bolu, Sakarya, Manisa ve Elazığ gibi etlik piliç üretiminin yoğun olduğu illerde kapalı kümeslerde denenebilecek bir yol. Fayda en çok, kümes büyüdükçe ve işçi sayısı sabit kaldıkça artar; küçük işletmede tek kişi zaten sık sık geziyorsa fark küçük kalabilir. İlk yılda kazanç işçilikte ve ölü toplama süresinin kısalmasında görülür; izleyen yıllarda hastalığın erken yakalanmasıyla ölüm oranının düşmesi, ilaç ve yem giderinin azalması öngörülür. Yöntem yaygınlaştıkça bölge ölçeğinde sürü sağlığı verisi birikir, seleksiyon ve refah değerlendirmesi güçlenir. Ancak dinamik davranışlarda doğruluk düştüğü için, yem yeme ve su içme gibi hareketli davranışlara dayalı erken uyarı, sabit duruş tespiti kadar güvenilir olmayabilir; bu yüzden ilk aşamada ölü hayvan tespiti ve hareketlilik izleme modülleriyle başlamak daha sağlam bir beklenti verir.",
+        "İşletmeci, mevcut kameralarla kümesin bir bölmesinde görüntü toplayıp bulut tabanlı analizle ölü hayvan tespiti ve hareketlilik izlemeyi deneyebilir; bu, işçilik maliyetini düşürür ve erken hastalık tespitiyle kayıpları azaltabilir. Teknoloji sağlayıcıları ve büyük ölçekli kümesler, radyo frekanslı tanımlama etiketli hayvanlar ve kamera sistemiyle bireysel takip verisi toplayıp açık kaynak kütüphanelerle konum tahmini yapabilir; bu da bireysel sağlık ve performans takibiyle seleksiyon doğruluğunu artırabilir. Birliğin ya da kooperatifin yapacağı iş, küçük işletmeler için ortak bir kamera ve yazılım hizmeti kurmak, pilot bölmede denemeyi yürütmek ve sonucu üyelerle paylaşmaktır. Denenmiş iki yolun birleşmesinden doğan yeni fikir, radyo frekanslı tanımlama ve video füzyonunu ölü hayvan toplama robotuyla aynı sistemde buluşturmaktır: küçük bir kümes bölmesinde etiketli hayvanlar izlenir, robot ölü hayvanı tespit edip toplar, konum doğruluğu, tespit oranı ve müdahale süresi ölçülür. Bu birleşme işçilik verimliliğini daha da artırabilir ve hayvan refahını iyileştirebilir. İkinci yeni yol, hareketli davranışlardaki doğruluk düşüşünü gidermek için hibrit modeli mobil cihazda çalışacak biçimde optimize etmek ve yem yeme gibi zor sınıflar için özel veri seti oluşturmaktır; mobil cihazda doğruluk, gecikme ve bellek kullanımı ölçülerek yeniden eğitim sonrası iyileşme karşılaştırılır. Her iki deneme de küçük alanda, tek bölmede başlar; sonuç görülmeden bütün kümesi sistemle donatmak gerekmez.",
+        "Kümeste göz her zaman aynı yerde olamaz; kamera ise olabilir. Ölü hayvanı erken gören, hareketin olağan ritmini bilen ve hastalığın ilk sapmasını yakalayan bir izleme, işçinin turunu değil, işin niteliğini değiştirir: işçi artık her hayvanı aramak yerine, sistemin işaret ettiği hayvana bakar. Bu değişimin ölçüsü, kümesin büyüklüğü ve işçinin gözünün yetişip yetişmediğidir."
+      ],
+      "kaynaklar": [
+        {
+          "ad": "A comparative study of deep learning-based models for broiler body segmentation, 2026",
+          "url": "https://doi.org/10.1007/s11760-025-05088-2"
+        },
+        {
+          "ad": "Linking video tracks and RFID identification to monitor individual broilers in group housing, 2026",
+          "url": "https://doi.org/10.1016/j.compag.2026.112579"
+        },
+        {
+          "ad": "Design and Development of a Broiler Mortality Removal Robot, 2022",
+          "url": "https://doi.org/10.13031/aea.15013"
+        },
+        {
+          "ad": "Tracking Ethological Behaviors of Broiler Chickens Through Computer Vision (YoloV11) Using an Android Mobile Device, 2026",
+          "url": "https://doi.org/10.22456/2175-2745.151469"
+        },
+        {
+          "ad": "Smart Farming Innovation: Automated Biomechanical Monitoring of Broilers Using a Hybrid YOLO-SAM Pipeline, 2026",
+          "url": "https://doi.org/10.3390/asi9020046"
+        },
+        {
+          "ad": "Use of computer vision to automatically identify behaviours of healthy and disease-challenged male broiler chickens, Avian pathology : journal of the W.V.P.A, 2026",
+          "url": "https://doi.org/10.1080/03079457.2026.2673115"
+        },
+        {
+          "ad": "Computer vision in precision poultry farming: evaluation of YOLO and transformer-based object detectors for dead broiler detection in farm inspection images, Veterinary and animal science, 2026",
+          "url": "https://doi.org/10.1016/j.vas.2026.100923"
+        }
+      ]
+    }
+  ]
+}
