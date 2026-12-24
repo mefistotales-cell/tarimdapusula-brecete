@@ -11502,8 +11502,8 @@
       },
       {
         "ad": "Antalya",
-        "tarih": "Günlük hal listesi, 23 Aralık 2026",
-        "kaynak": "https://gezipanel.antalya.bel.tr/Hal/Uploads/GunlukFiyatlar/afadb1b9-8981-4297-a4bc-9040d258947d_23.12.2026.pdf",
+        "tarih": "Günlük hal listesi, 24 Aralık 2026",
+        "kaynak": "https://gezipanel.antalya.bel.tr/Hal/Uploads/GunlukFiyatlar/670bad56-bc0e-430f-bc39-b4a0da48c987_24.12.2026.pdf",
         "kaynakAd": "Antalya Büyükşehir Belediyesi",
         "satirlar": [
           {
@@ -11559,15 +11559,15 @@
       },
       {
         "ad": "İzmir",
-        "tarih": "Günlük hal listesi, 23 Aralık 2026",
-        "kaynak": "https://openapi.izmir.bel.tr/api/ibb/halfiyatlari/sebzemeyve/2026-12-23",
+        "tarih": "Günlük hal listesi, 24 Aralık 2026",
+        "kaynak": "https://openapi.izmir.bel.tr/api/ibb/halfiyatlari/sebzemeyve/2026-12-24",
         "kaynakAd": "İzmir Büyükşehir Belediyesi",
         "satirlar": [
           {
             "urun": "Domates (Sera)",
-            "enAz": "50,00",
-            "enCok": "100,00",
-            "ort": "75,00",
+            "enAz": "70,00",
+            "enCok": "120,00",
+            "ort": "95,00",
             "birim": "kg"
           },
           {
@@ -11630,19 +11630,19 @@
           {
             "urun": "Domates (Beef)",
             "enAz": "100,00",
-            "enCok": "125,00",
+            "enCok": "130,00",
             "birim": "kg"
           },
           {
             "urun": "Salatalık",
-            "enAz": "50,00",
-            "enCok": "80,00",
+            "enAz": "40,00",
+            "enCok": "75,00",
             "birim": "kg"
           },
           {
             "urun": "Biber Çarliston",
             "enAz": "45,00",
-            "enCok": "75,00",
+            "enCok": "65,00",
             "birim": "kg"
           },
           {
