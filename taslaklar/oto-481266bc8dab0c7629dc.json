@@ -1,0 +1,84 @@
+{
+  "yazilar": [
+    {
+      "id": "2026-12-24-sut-sigirinda-yem-pahaliligina-karsi-yerel-cozumler-kaliteli-silaj-yan",
+      "tur": "arastirma",
+      "tarih": "2026-12-24",
+      "yer": "Türkiye",
+      "etiket": "Araştırma",
+      "kategori": "arastirma",
+      "baslik": "Süt sığırında yem pahalılığına karşı yerel çözümler: kaliteli silaj, yan ürün ve hassas yemleme",
+      "ozet": "Süt sığırı işletmelerinde yem gideri toplam maliyetin büyük bir kısmını oluşturur.",
+      "govde": [
+        "Süt sığırı işletmelerinde yem gideri toplam maliyetin büyük bir kısmını oluşturur. Çiftçi, küspe ve enerji yemi fiyatları yükseldikçe alternatif arayışına girer; ancak yanlış seçimler verim kaybına yol açabilir. Sorun, yem hammaddelerinin çoğunun ithalata bağlı olması ve kaba yem kalitesinin düşüklüğüyle daha da derinleşir.",
+        "Yem maliyetinin yükselmesinde ilk halka, yoğun yem hammaddelerinde dışa bağımlılıktır. Küspe ve enerji yemi gibi ürünlerin önemli kısmı ithal edilir; döviz kurundaki dalgalanmalar ve küresel fiyat artışları çiftçinin maliyetini doğrudan yükseltir. Bu durum, çiftçiyi yerel alternatiflere yönelmekte zorlar.",
+        "İkinci halka, kaba yem kalitesindeki yetersizliktir. Silaj ve kuru ot gibi kaba yemlerin kalitesi düşük olduğunda hayvan daha fazla tüketir ama yeterli besin alamaz; bu da yoğun yem ihtiyacını artırarak maliyeti yükseltir. Kalitesiz kaba yem, adeta yem israfını körükler.",
+        "Üçüncü halka, tarımsal yan ürünlerin sınırlı ve dengesiz kullanımıdır. Meyve posası gibi yan ürünler enerji kaynağı olarak değerlendirilebilir; ancak yüksek oranda katıldığında süt veriminde düşüşe yol açabilir. Bu durum, maliyet avantajını gölgeler ve çiftçiyi tereddüde düşürür.",
+        "Dördüncü halka, hassas yemleme yapılmamasıdır. Verim düzeyi düşük inekler gereğinden fazla yem tüketir; bu israf maliyeti artırır ve metan salınımını yükseltir. Son halka ise mikotoksin riski ve yem katkı maliyetidir. Yemde mikotoksin bulunması hayvan sağlığını ve süt kalitesini tehdit eder; önlemek için katkı kullanımı ek maliyet getirir.",
+        "Zincirin ilk halkasını kırmak için yerel baklagil yem bitkileri ve karışım silajları öne çıkar. Yonca, fiğ ve yulaf karışımı silajlar kaba yem kalitesini artırır, yoğun yem ihtiyacını azaltır. Baklagil ağırlıklı rasyonlarla yapılan denemelerde, kolza küspesi içeren grupta süt verimi bakla küspesi grubuna göre 1,1 kg/gün daha yüksek bulunmuş ve süt üre azotu daha düşük ölçülmüştür. Çiftçi kendi silajını yaparak dışa bağımlılığı düşürebilir.",
+        "Silaj kalitesini iyileştirmek için laktik asit bakterisi inokulantları kullanılır. Bu inokulantlar silaj fermantasyonunu ve kuru madde geri kazanımını artırır; böylece daha az yemle daha verimli besleme sağlanır. Silaj yapımında inokulant kullanımı yaygınlaştırılmalıdır.",
+        "Tarımsal yan ürünlerin sınırlı ve dengeli kullanımı da enerji maliyetini düşürür. Narenciye posası gibi ürünler rasyonda belirli oranlarda kullanıldığında avantaj sağlar; ancak aşırı katılımdan kaçınılmalıdır. Çiftçi yerel işleme tesislerinden bu ürünleri temin edebilir.",
+        "Hassas yemleme ve verim grubu bazlı rasyon, düşük verimli ineklerde aşırı tüketimi önler ve yemden yararlanma verimliliğini artırır. Son olarak, mikotoksin bağlayıcı katkılar rumen sağlığını iyileştirir ve süt kalitesini korur; bu da yem kaynaklı verim kayıplarını azaltır.",
+        "Türkiye'de süt sığırı işletmelerinde aynı yöntemler uygulanırsa, yem maliyetinin düşmesi ve verimin korunması beklenir. Özellikle Ege, Marmara ve Akdeniz bölgelerinde bulunan narenciye posası gibi yan ürünlerin rasyonda dengeli kullanımı, enerji yemi faturasını küçültebilir. İlk yılda yem giderinde azalma görülürken, izleyen yıllarda toprak ve hayvan sağlığında iyileşme öngörülür.",
+        "Çiftçi, kendi silajını yaparken inokulant kullanarak kaliteyi artırabilir. Baklagil ağırlıklı karışım silajlarını (yonca, fiğ, yulaf) deneyebilir. Yerel işleme tesislerinden narenciye posası gibi yan ürünleri temin edip rasyonda sınırlı oranda kullanabilir. İnekleri verim gruplarına ayırarak hassas yemleme yapabilir ve mikotoksin riskine karşı yem katkısı kullanabilir.",
+        "Tarım ve Orman Bakanlığı'ndan yerel baklagil yem bitkileri üretimini desteklemesi ve silaj inokulantı kullanımını yaygınlaştırması istenmeli. Belediyeler ve tarım kooperatifleri, tarımsal yan ürünlerin toplanıp çiftçiye uygun fiyatla dağıtılmasını sağlayabilir. Üniversiteler ve araştırma enstitüleri bölgesel yem rasyonları geliştirmeli ve çiftçi eğitimi yapmalıdır.",
+        "Yerel yan ürünlerle süt sığırı yem maliyetini düşürmeye yönelik bir pilot çalışmada önce bölgedeki yan ürün kaynakları belirlenir, besin değeri ve güvenli kullanım oranları laboratuvarda analiz edilir, çiftçi gruplarıyla deneme rasyonları oluşturulup saha denemeleri yapılır, silaj inokulantı ve hassas yemleme eğitimleri düzenlenir ve demonstrasyon çiftlikleri kurulur. İzlenecek göstergeler yem maliyetindeki düşüş, süt verimi ve kalitesi, yemden yararlanma verimliliği, mikotoksin düzeyi ve çiftçi memnuniyeti olabilir.",
+        "Süt sığırında yem maliyetini düşürmek, ithalata bağımlılığı azaltan yerel ve dengeli bir yemleme stratejisiyle mümkün. Kaliteli kaba yem, doğru yan ürün kullanımı ve hassas yemleme, hem çiftçinin cebini hem de hayvan sağlığını korur."
+      ],
+      "kaynaklar": [
+        {
+          "ad": "Optimal dairy feed input selection under alternative feeds availability and relative prices",
+          "url": "https://doi.org/10.1016/j.inpa.2019.03.004"
+        },
+        {
+          "ad": "Investigating the Impact of Coffee Pulp on Milk Yield and Blood Parameters in Awassi Ewes",
+          "url": "https://doi.org/10.3390/ani16182879"
+        },
+        {
+          "ad": "Cassava processing residues as circular energy feed ingredients for dairy cows: variability, safety constraints, and technology-enabled stabilization strategies",
+          "url": "https://doi.org/10.14202/vetworld.2026.3205-3230"
+        },
+        {
+          "ad": "Citrus Pulp as an Alternative Energy Source for High-Yielding Dairy Cows in Tropical Systems: Effects on Intake, Digestibility, Nitrogen Balance, and Dairy Performance",
+          "url": "https://doi.org/10.3390/ani16050806"
+        },
+        {
+          "ad": "Effects of corn silage, alfalfa hay, and oat-vetch mixed silage combinations on milk production, rumen fermentation, and nutrient digestibility in high-producing dairy cows, 2025",
+          "url": "https://doi.org/10.3168/jds.2024-26096"
+        },
+        {
+          "ad": "Precision feed restriction improves feed and milk efficiencies and reduces methane emissions of less efficient lactating Holstein cows without impairing their performance, 2020",
+          "url": "https://doi.org/10.3168/jds.2019-17654"
+        },
+        {
+          "ad": "Effect of mycotoxin deactivator product supplementation on dairy cows, 2012",
+          "url": "https://doi.org/10.1071/an11205"
+        },
+        {
+          "ad": "Effects of Precision Feeding Strategies on Milk Production, Feed Intake, and Feed Efficiency in Lactating Dairy Cows, 2026",
+          "url": "https://doi.org/10.5762/kais.2026.27.1.50"
+        },
+        {
+          "ad": "Effects of forage and grain legume-based silages supplemented with faba bean meal or rapeseed expeller on lactational performance, nitrogen utilization, and plasma amino acids in dairy cows, 2023",
+          "url": "https://doi.org/10.3168/jds.2022-22997"
+        },
+        {
+          "ad": "Meta-analysis of effects of inoculation with homofermentative and facultative heterofermentative lactic acid bacteria on silage fermentation, aerobic stability, and the performance of dairy cows, 2017",
+          "url": "https://doi.org/10.3168/jds.2016-11815"
+        },
+        {
+          "ad": "Ways to Reduce the Cost Budget of Feed Financial Management in Dairy Production",
+          "url": "https://doi.org/10.38007/zap.2021.020105"
+        },
+        {
+          "ad": "Suplementación con pulpa de café deshidratada en vacas lecheras y su efecto en el desempeño productivo",
+          "url": "https://dialnet.unirioja.es/servlet/oaiart?codigo=9293312"
+        },
+        {
+          "ad": "Quantification and metabolic variations of mycotoxins in raw milk: Implications for dairy cow health and human safety",
+          "url": "https://doi.org/10.3168/jds.2024-25395"
+        }
+      ]
+    }
+  ]
+}
