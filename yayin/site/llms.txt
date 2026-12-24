@@ -2,7 +2,7 @@
 
 > Tarımdaki sorunları ve hayata geçmesi gereken konuları kaynağıyla yazan bağımsız tarım yayını. Tarsus, Mersin merkezli; Çukurova ve Türkiye çiftçisinin destek, mevzuat, maliyet, vergi, B-Reçete, iklim ve teknoloji gündemini izler. Her haberin sonunda kaynak listesi vardır.
 
-Son güncelleme: 2026-12-24. Toplam 288 yazı. Yazıların tamamı https://www.cukurovadefteri.com/yazi/<kimlik>.html adreslerinde, düz HTML olarak durur.
+Son güncelleme: 2026-12-24. Toplam 289 yazı. Yazıların tamamı https://www.cukurovadefteri.com/yazi/<kimlik>.html adreslerinde, düz HTML olarak durur.
 
 ## Bölümler
 
@@ -49,6 +49,7 @@ Son güncelleme: 2026-12-24. Toplam 288 yazı. Yazıların tamamı https://www.c
 - [TÜRİB’de elektronik çerçeve sözleşme şartı 31 Aralık 2028’e uzatıldı](https://www.cukurovadefteri.com/yazi/2026-12-24-turib-elektronik-cerceve-sozlesme-2028.html): TÜRİB’de elektronik çerçeve sözleşme şartı 31 Aralık 2028’e uzatıldı. Önceki süre 31 Aralık 2026’da bitecekti. Değişiklik Resmî Gazete’de yayımlandı.
 - [TSÜAB, tohumluk alacakları için Ziraat Bankası’ndan kredi vadesinin uzatılmasını istedi](https://www.cukurovadefteri.com/yazi/2026-12-24-tsuab-tohumluk-kredi-vadesi.html): TSÜAB, ürününü satamayan çiftçilerin tohumluk borcunu ödeyemediğini belirterek Ziraat Bankası’ndan kredi vadesinin yeniden değerlendirilmesini istedi.
 - [Narenciye ihracatçısı: rekolte büyüdü, meyvenin yeteri kadarı pazar bulamıyor](https://www.cukurovadefteri.com/yazi/2026-12-24-narenciye-rekolte-pazar-ihracatci.html): Mersinli narenciye ihracatçısı, rekolte artsa da meyvenin yeterince pazar bulamadığını söyledi. Ekim tahmini limon, mandalina ve portakalda artış gösteriyor.
+- [Mısırda kısıntılı sulama: suyu azaltırken verimi korumak için koşullara uygun yöntem](https://www.cukurovadefteri.com/yazi/2026-12-24-misirda-kisintili-sulama-suyu-azaltirken-verimi-korumak-icin-kosullara.html): Mısır tarlasında sulama zamanı geldiğinde çiftçi, bir yandan suyun azaldığını bilir, bir yandan da verimden olmaktan korkar.
 - [Kırmızı biberde kurutma sorunu hammaddeyi azalttı: işlenmemiş ürünün fiyatı 250 lirayı aştı](https://www.cukurovadefteri.com/yazi/2026-12-24-kirmizi-biber-kurutma-hammadde.html): Kırmızı biberde kurutma sorunu işlenebilir ürünü azalttı. Sektör temsilcilerine göre geçen yıl 100 lira olan işlenmemiş biber 250 lirayı aştı.
 - [ESK 2025’te 130 bin 884 baş kesimlik sığır ithal etti: dönem net kârı 8 milyar 408 milyon lira](https://www.cukurovadefteri.com/yazi/2026-12-24-esk-2025-kesimlik-sigir-ithalati.html): Et ve Süt Kurumu 2025’te 130 bin 884 baş kesimlik sığır ithal etti. Kurumun faaliyet raporuna göre dönem net kârı 8 milyar 408 milyon lira oldu.
 - [Polonya’da 13-17 Aralık’ta 11 yeni Newcastle hastalığı odağı doğrulandı](https://www.cukurovadefteri.com/yazi/2026-12-24-dunyadan-polonya-newcastle-11-odak.html): Polonya’da 13-17 Aralık 2026 arasında 70/2026 ile 80/2026 numaralı 11 Newcastle odağı doğrulandı. Odakların hepsi küçük ölçekli kümeslerde görüldü.
@@ -68,7 +69,6 @@ Son güncelleme: 2026-12-24. Toplam 288 yazı. Yazıların tamamı https://www.c
 - [Kasım yağışı ülke genelinde normalin yüzde 36 üstünde: hububat çıkışları olumlu, Akdeniz’de yağış normalin altında kaldı](https://www.cukurovadefteri.com/yazi/2026-12-23-kasim-yagisi-hububat-cikis-akdeniz-normalin-altinda.html): Kasımda ülke genelinde ortalama 79,5 milimetre yağış düştü ve hububat çıkışları olumlu seyretti. Akdeniz’de yağış normalin yüzde 43,1 altında kaldı.
 - [Kaolin kaplama meyvede güneş yanığını azaltıyor: sıcak bölgeler için düşük maliyetli koruma](https://www.cukurovadefteri.com/yazi/2026-12-23-kaolin-kaplama-meyvede-gunes-yanigini-azaltiyor-sicak-bolgeler-icin-du.html): Temmuz ortasında Akdeniz kıyısındaki bir nar bahçesinde güneş, meyvelerin batıya bakan yüzlerini yakmaya başlar. Kabuk kahverengileşir, çatlar; hasatta o meyveler ya dökülür ya da düşük fiyata gider.
 - [IPARD III 12. çağrıda 157 hayvancılık projesine 2 milyar lira hibe: listedeki yatırımların 125’i kırmızı et işletmesi](https://www.cukurovadefteri.com/yazi/2026-12-23-ipard-iii-157-hayvancilik-projesi-2-milyar-hibe.html): TKDK, IPARD III 12. çağrıda 157 hayvancılık projesinin 2 milyar lira hibe almaya hak kazandığını açıkladı. Yaklaşık 3 milyar liralık yatırım hedefleniyor.
-- [Tamil Nadu, 38 ilçenin 24’ünü kuraklık bölgesi ilan etti: çiftçilere ilk aşamada 1.000 crore rupi yardım](https://www.cukurovadefteri.com/yazi/2026-12-23-dunyadan-tamil-nadu-24-ilce-kuraklik.html): Tamil Nadu, kuzeydoğu muson açığı nedeniyle 38 ilçenin 24’ünü kuraklık bölgesi ilan etti. Çiftçilere ilk aşamada 1.000 crore rupi yardım ayrıldı.
 
 ## Konu sayfaları
 
