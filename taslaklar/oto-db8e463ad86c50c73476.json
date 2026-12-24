@@ -1,0 +1,56 @@
+{
+  "yazilar": [
+    {
+      "id": "2026-12-24-sigorta-geliri-koruyor-ama-tazminat-gecikirse-fayda-eriyor",
+      "tur": "arastirma",
+      "tarih": "2026-12-24",
+      "yer": "Türkiye",
+      "etiket": "Araştırma",
+      "kategori": "arastirma",
+      "baslik": "Sigorta geliri koruyor ama tazminat gecikirse fayda eriyor",
+      "ozet": "Tarlada kuraklık vurduğunda çiftçi önce hasadı, sonra borcunu düşünür. Sigorta poliçesi varsa tazminat günü kurtarır; yoksa zarar haneye yazılır.",
+      "govde": [
+        "Tarlada kuraklık vurduğunda çiftçi önce hasadı, sonra borcunu düşünür. Sigorta poliçesi varsa tazminat günü kurtarır; yoksa zarar haneye yazılır. Hindistan'da sigortalı çiftçilerin sigortasız olsalardı tüketim harcamaları yüzde 15, net tarım gelirleri yüzde 26 daha düşük olacaktı; sigortasız haneler ise sigortalı olsalardı tüketimlerinin yüzde 23, net gelirlerinin yüzde 31 daha yüksek olacağı hesaplanıyor. Demek ki sigorta, gelir dalgalanmasını yumuşatan bir tampon.",
+        "Sigorta geliri düzenliyor ama bu düzenin sürekliliği bazı koşullara bağlı. Başlıktaki tazminat gecikmesi de bu koşullardan biri olarak ele alınıyor: poliçe kâğıt üzerinde koruma sağlasa da para çiftçinin eline geç ulaşınca etkisi azalıyor. Sigortanın etkisi yalnızca ödenen tazminatla sınırlı değil; çiftçinin borçlanma davranışını da değiştirebiliyor. Öte yandan sigorta bazı ülkelerde pestisit kullanımıyla ilişkili: Avrupa'da sigorta olmasaydı pestisit harcamaları yüzde 6-11 daha düşük olacaktı. Fransa'da ise tarla bitkilerinde ve kaliteli şaraplık bağcılıkta sigortanın pestisit kullanımına etkisi bulunmadı. Bu farklar, sigortanın girdi kullanımı üzerindeki etkisinin ürüne ve ülkeye göre değiştiğini gösteriyor.",
+        "Sigortanın gelir riskini azaltmadaki başarısı, hasar tespitinin doğruluğuna ve tazminatın hızına bağlı. Hindistan'ın buğday-pirinç kuşağında yapılan bir pilot, çiftçilerin akıllı telefonla bitki gelişim dönemlerinde çektiği fotoğrafların hasar tespitinde işe yaradığını gösterdi: eğitilen çiftçilerin üçte ikisi en az dört fotoğraf yükledi ve bu, kayıp değerlendirmesi için yeterli sayıldı; ciddi hasar görülen alanların yüzde 71'inde hasar telefon fotoğraflarından görülebildi, oysa alternatif endeks ürünleri aynı alanların en fazla yüzde 34'ünde ciddi hasarı tespit edebildi. Bu, endeks sigortalarındaki baz riski azaltmanın somut bir yolu. Baz risk, sigorta sözleşmesindeki referans ile tarladaki gerçek koşulların uyuşmamasından doğuyor; Gana'nın kuzeyinde yapılan bir değerlendirme, yağış verilerindeki kaymaların ve ekim tarihindeki 7-21 günlük gecikmelerin koruma etkinliğini ciddi biçimde zayıflattığını gösterdi. ABD'de 2012 kuraklığında sigorta, aşağı yönlü gelir riskini azalttı. Sigorta ile fiyat koruma araçlarının birlikte kullanımı da gelir riskini yönetmede etkili; ABD'de yapılan bir modelleme, gelir koruma sigortası ile vadeli işlemler arasındaki dengeyi gösterdi. Sigortanın işe yararlılığı en çok geniş katılımlı ve sübvansiyonlu sistemlerde belirginleşiyor; Hindistan ve ABD'deki sonuçlar bunu destekliyor.",
+        "Hindistan'da sigortalı hanelerin tüketim ve gelir avantajı, benzer koşullarda Türkiye'de de görülebilir. İlk yıl sigortalı çiftçilerin borçlanma davranışında iyileşme ve gelir istikrarında artış beklenir. İzleyen yıllarda hasar tespitinde akıllı telefon fotoğrafları gibi yenilikler yaygınlaşırsa baz risk azalır ve tazminat süreci hızlanır.",
+        "Çiftçi önce sigorta poliçesinin kapsamını ve tazminat koşullarını öğrenmeli; hangi risklerin (kuraklık, don, sel) teminat altında olduğunu ve hasar bildirim sürecini bilmeli. Birlikler, çiftçilerin bitki gelişim dönemlerinde fotoğraf çekmesini teşvik edebilir; bu fotoğrafların hasar tespitinde nasıl kullanılacağı ise mevcut hasar tespit düzeniyle birlikte değerlendirilmelidir. Küçük işletmeler için ortak makine ve kooperatif yoluyla sigorta primi ödemelerinde esneklik sağlanabilir. Yeni bir yaklaşım olarak, hava endeksli sigorta ile görüntü tabanlı hasar tespitini birleştiren hibrit bir model denenebilir; bu model baz riski azaltırken tazminat sürecini hızlandırabilir. Pilot illerde çiftçilerin fotoğraf yükleme oranı, hasar tespit doğruluğu ve tazminat ödeme süresi ölçülerek sistemin etkinliği sınanabilir.",
+        "Sigorta, çiftçinin gelirine tampon koyar; ama bu tamponun işlemesi için tazminatın zamanında ödenmesi, hasar tespitinin doğru yapılması ve primlerin küçük çiftçiyi dışarıda bırakmaması gerekir."
+      ],
+      "kaynaklar": [
+        {
+          "ad": "Does crop insurance ensure food security for Indian farmers? Evidence from a nationally representative survey, 2023",
+          "url": "https://doi.org/10.1002/agr.21884"
+        },
+        {
+          "ad": "Correlates and impact of crop insurance in India: evidence from a nationally representative survey, 2020",
+          "url": "https://doi.org/10.1108/afr-03-2020-0034"
+        },
+        {
+          "ad": "How does crop insurance influence pesticide use? Evidence from French farms, 2020",
+          "url": "https://doi.org/10.1007/s41130-020-00129-5"
+        },
+        {
+          "ad": "Crop insurance and pesticide use in European agriculture, 2020",
+          "url": "https://doi.org/10.1016/j.agsy.2020.102902"
+        },
+        {
+          "ad": "The feasibility of picture-based insurance (PBI): Smartphone pictures for affordable crop insurance, 2019",
+          "url": "https://doi.org/10.1016/j.deveng.2019.100042"
+        },
+        {
+          "ad": "Quantification of basis risk in weather index crop insurance in Northern Ghana, 2026",
+          "url": "https://doi.org/10.1016/j.farsys.2026.100245"
+        },
+        {
+          "ad": "Net income risk, crop insurance and hedging, Agricultural Finance Review, 2017",
+          "url": "https://doi.org/10.1108/afr-05-2017-0036"
+        },
+        {
+          "ad": "The 2012 Drought, Net Incomes with and without Insurance, and a Policy Concern, 2013",
+          "url": "https://doi.org/10.22004/ag.econ.282435"
+        }
+      ]
+    }
+  ]
+}
