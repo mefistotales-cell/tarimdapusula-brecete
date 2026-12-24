@@ -1,0 +1,84 @@
+{
+  "yazilar": [
+    {
+      "id": "2026-12-24-daginik-tarim-bilgisini-ciftcinin-ayagina-getiren-yol",
+      "tur": "arastirma",
+      "tarih": "2026-12-24",
+      "yer": "Türkiye",
+      "etiket": "Araştırma",
+      "kategori": "arastirma",
+      "baslik": "Dağınık tarım bilgisini çiftçinin ayağına getiren yol",
+      "ozet": "Tarlada bir hastalık baş gösterdiğinde çiftçi kime danışacağını bilemez. Bir kurumdan duyduğu bilgi başka bir kurumun söylediğiyle uyuşmaz.",
+      "govde": [
+        "Tarlada bir hastalık baş gösterdiğinde çiftçi kime danışacağını bilemez. Bir kurumdan duyduğu bilgi başka bir kurumun söylediğiyle uyuşmaz. Telefonu vardır ama tarım bilgisine ulaşmak için nereye bakacağını kestiremez. Araştırma sonuçları çiftçiye ulaşmaz; çünkü bilgi dağınıktır, kurumlar arası koordinasyon zayıftır ve çiftçi kendi gerçeğine uymayan öneriye kulak asmaz.",
+        "İşin başında kurumlar arası koordinasyon eksikliği gelir. Tarım bilgi ve inovasyon sistemi içinde kurumlar ortak bir veri tabanında buluşamaz; her kurum kendi bilgisini ayrı yerde tutar. Bu dağınıklık, bilginin çiftçiye ulaşmasını zorlaştırır. Koordinasyon zayıflığı bir başka sorunu doğurur: dijital araçlar etkin kullanılamaz. Çiftçinin dijital okuryazarlığı düşükse, altyapı sınırlıysa, cinsiyet eşitsizliği ve eşitsiz teknoloji erişimi varsa, en iyi danışmanlık platformu bile boşta kalır.",
+        "Bilgi akışı kesilince güven de zedelenir. Çiftçi verisini paylaşmaktan çekinir; veri sahipliği, gizlilik ve rıza konularında açık bir çerçeve olmadığı için danışmanlık hizmetlerine katılım azalır. Güven eksikliği, yayım hizmetlerinin etkisini daha da düşürür. Üstelik çiftçi, kendi gerçeğine göre neyin işe yarayıp yaramadığını iyi bilir; teknolojiye dair yanlış anlayıştan değil, bu yüzden benimsemez. Dil modelleri gibi yeni araçlar da alan terminolojisi, sorulara belirsiz veya yanlış yanıt verme ve olgusal tutarsızlıklar nedeniyle güven sorunu yaşayabilir; araştırma sonuçları çiftçiye ulaşamaz.",
+        "Zincirin ilk halkası kurumsal koordinasyondur. Ortak bir tarım veri tabanı ve çiftçi güvenini esas alan veri yönetişimi, bilginin dağınıklığını azaltır. Veri sahipliği, gizlilik ve rıza konularında açık diyalog, eğitim ve farkındalık artırma, güveni tesis eder. Bu çerçeve kurulduğunda dijital danışmanlık araçları işlerlik kazanır. Tanzanya'da yapılan bir çalışmada mobil telefon kullanımı, küçük çiftçilerin daha yüksek tarımsal verimliliğiyle ilişkili bulunmuştur; bu bir ilişki bulgusudur, telefonun tek başına verimi artırdığını göstermez. Uganda'da video ile verilen tarım danışmanlığını izleyen haneler, izlemeyenlere göre yaklaşık yüzde 10,5 daha yüksek mısır verimi bildirmiştir. Ancak bu araçların etkili olması için dijital okuryazarlık eğitimleriyle desteklenmesi gerekir.",
+        "Akran öğrenimi zincirin bir başka halkasını kırar. Çiftçiden çiftçiye yayım ve çiftçi tarla okulu, deneyimsel öğrenme ve akran etkileşimiyle bilgi yayılımını artırır; fakat bu yöntemlerin maliyet etkinliği gözetilmeli ve çiftçilerin kendi koşullarına uyarlanmalıdır. Malavi'de yedi yıl süren iki çalışma, çiftçi liderliğindeki yenilik dağıtım mekanizmalarının verimliliğini değerlendirdi. Senegal'de çiftçi tarla okulu deneyimi, eğitim yoğunluğunun bilgi yayılımını etkileyip etkilemediğini inceledi; ancak maliyetlerin yüksekliği tartışma konusu oldu. Bu iki çalışmanın ayrıntılı sonuçları bu yazıda yer almıyor.",
+        "Türkiye'de tarım bilgi ve inovasyon sistemi güçlendirilirse, bilgiye erişim hızlanabilir. Bu güçlendirme, Türkiye'de hâlihazırda yayım hizmeti veren kurumların çalışmalarıyla birlikte düşünülmelidir. Kurumlar arası koordinasyonun sağlanması ve ortak veri tabanının kurulması hâlinde, çiftçi tek bir yerden güncel bilgiye ulaşabilir; bu da verim artışı ve maliyet düşüşü sağlayabilir. Mobil telefon ve video danışmanlığı yaygınlaşabilir; ancak Tanzanya ve Uganda bulguları Sahra Altı Afrika'daki küçük çiftçilerden geldiği için Türkiye'ye doğrudan aktarılmamalı, yerel koşullarda denenmelidir. Dijital okuryazarlık eğitimleriyle desteklendiğinde, çiftçilerin teknolojiyi benimsemesi kolaylaşabilir.",
+        "İlk yıl, bilgiye erişim düzeyi ve teknoloji benimseme oranı artabilir. İzleyen yıllarda, çiftçi tarla okulları ve akran öğrenme grupları yaygınlaştıkça, bilgi yayılımı bölge ölçeğinde büyüyebilir. Güven inşası ve veri yönetişimi sağlandığında, çiftçiler verilerini paylaşmaya daha istekli olabilir ve danışmanlık hizmetlerine katılım artabilir. Yöntem yaygınlaştıkça, tarımsal verim ve çiftçi geliri artabilir; araştırma sonuçlarının çiftçiye ulaşması hızlanabilir.",
+        "Çiftçi, mobil telefon ve video gibi dijital araçlarla tarım bilgisine erişebilir; çiftçi tarla okulu ve akran öğrenme gruplarına katılarak deneyim paylaşımında bulunabilir; kendi işletmesine uygun teknolojileri deneyerek yerel koşullara uyarlayabilir. Birlik ve kooperatifler, ortak veri tabanı ve dijital danışmanlık platformu için öncülük edebilir; çiftçi tarla okulu pilot uygulamaları düzenleyebilir. Tarım ve Orman Bakanlığı, kurumlar arası koordinasyonu güçlendirebilir ve ortak veri tabanı oluşturabilir. Yerel yönetimler, dijital altyapı ve okuryazarlık eğitimleri için destek sağlayabilir. Yayım kuruluşları, çiftçi katılımlı ve maliyet etkin yayım programları tasarlayabilir.",
+        "Pilot olarak katılımcı bir dijital tarım bilgi ağı düşünülebilir. Amaç, çiftçilerin tarım bilgisine erişimini artırmak ve bilgi dağınıklığını azaltmak için ortak veri tabanı ve dijital danışmanlık platformu kurmaktır. Bunun için paydaş analizi ve kurumlar arası koordinasyon toplantıları yapılabilir; ortak veri tabanı ve veri yönetişimi çerçevesi oluşturulabilir; mobil danışmanlık ve video içerikleri geliştirilebilir; çiftçi tarla okulu pilot uygulamaları ve dijital okuryazarlık eğitimleri düzenlenebilir; güven ve geri bildirim mekanizmaları kurulabilir.",
+        "Tarım bilgisi dağınık kaldıkça çiftçi kendi tarlasında yalnız kalır. Kurumlar ortak bir veri tabanında buluştuğunda, dijital araçlar çiftçinin cebine girdiğinde ve akran öğrenimi tarlaya yayıldığında bilgi akışı hızlanır. Bu zincirin her halkası bir sonrakini besler; çiftçi güvendiği bilgiyi benimser, benimsedikçe çevresine yayar."
+      ],
+      "kaynaklar": [
+        {
+          "ad": "Improving efficiency of knowledge and technology diffusion using community seed banks and farmer-to-farmer extension: experiences from Malawi, 2022",
+          "url": "https://doi.org/10.1186/s40066-022-00375-4"
+        },
+        {
+          "ad": "Mobile phone use is associated with higher smallholder agricultural productivity in Tanzania, East Africa, 2020",
+          "url": "https://doi.org/10.1371/journal.pone.0237337"
+        },
+        {
+          "ad": "Information and Communication Technologies to Provide Agricultural Advice to Smallholder Farmers: Experimental Evidence from Uganda, 2020",
+          "url": "https://doi.org/10.1002/ajae.12089"
+        },
+        {
+          "ad": "Farmers and their data: An examination of farmers’ reluctance to share their data through the lens of the laws impacting smart farming, 2019",
+          "url": "https://doi.org/10.1016/j.njas.2019.04.007"
+        },
+        {
+          "ad": "The role of trust in obtaining and following advice in farming, 2026",
+          "url": "https://doi.org/10.1016/j.jrurstud.2026.104113"
+        },
+        {
+          "ad": "The political economy of agricultural data governance: Farmer perspectives on trust in data sharing, 2026",
+          "url": "https://doi.org/10.1016/j.jrurstud.2026.104076"
+        },
+        {
+          "ad": "Farmer-to-Farmer Extension and Peer Learning: Social Networks, Knowledge Diffusion and Agricultural Innovation, 2026",
+          "url": "https://doi.org/10.9734/jeai/2026/v48i124695"
+        },
+        {
+          "ad": "Governing Farmer Data in the Digital Extension Era: A Critical Review of Ownership, Privacy, Consent and Data Sovereignty, 2026",
+          "url": "https://doi.org/10.9734/bpi/ccert/v4/8204"
+        },
+        {
+          "ad": "Multidimensional evaluation of Agricultural Knowledge and Innovation Systems, 2025",
+          "url": "https://doi.org/10.7896/j.3118"
+        },
+        {
+          "ad": "The Farmer Field School in Senegal: Does Training Intensity Affect Diffusion of Information?, 2008",
+          "url": "https://doi.org/10.5191/jiaee.2008.15204"
+        },
+        {
+          "ad": "Strengthening AKIS for Sustainable Agricultural Features: Insights and Innovations from the European Union: A Literature Review, 2024",
+          "url": "https://doi.org/10.3390/su16167068"
+        },
+        {
+          "ad": "Dijital ve katılımcı tarımsal yayım sistemleri",
+          "url": "https://doi.org/10.33545/26180723.2026.v9.i5e.3603"
+        },
+        {
+          "ad": "Alan bilgisi katmanlı RAG tabanlı tarımsal dil modeli (AgroLLM)",
+          "url": "https://doi.org/10.3390/agriengineering8010038"
+        },
+        {
+          "ad": "Çiftçi tarla okulu eğitimi ile teknoloji benimseme ilişkisi",
+          "url": "https://doi.org/10.22158/jepf.v2n1p1"
+        }
+      ]
+    }
+  ]
+}
