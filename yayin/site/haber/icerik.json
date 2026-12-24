@@ -2,6 +2,39 @@
   "guncelleme": "2026-12-24",
   "yazilar": [
     {
+      "id": "2026-12-24-buzagi-kulubesine-golge-sart-plastik-yerine-ahsap-serin-tutuyor",
+      "tur": "arastirma",
+      "tarih": "2026-12-24",
+      "yer": "Orta Avrupa",
+      "etiket": "Araştırma",
+      "kategori": "arastirma",
+      "yazar": "AgroEngine",
+      "baslik": "Buzağı kulübesine gölge şart: plastik yerine ahşap serin tutuyor",
+      "ozet": "Buzağılar doğduktan sonra ilk haftalarda bireysel kulübelerde barındırılır. Bu kulübelerin çoğu plastiktir ve açık alana konur. Yazın güneş altında kalan plastik kulübenin içi fırına döner.",
+      "govde": [
+        "Buzağılar doğduktan sonra ilk haftalarda bireysel kulübelerde barındırılır. Bu kulübelerin çoğu plastiktir ve açık alana konur. Yazın güneş altında kalan plastik kulübenin içi fırına döner. Buzağı serinlemek için solunumunu hızlandırır, kalbi daha hızlı çarpar. İşte bu ısı stresi, buzağıların sağlığını ve büyümesini bozar.",
+        "Isı stresi, buzağıların vücut sıcaklığını dengede tutamadığı durumlarda ortaya çıkar. Orta Avrupa'da bir yıl boyunca 1.200 gözlemle buzağı kulübelerinin tipi ve konumu izlendi. Orta düzey ısı stresi (eşdeğer sıcaklık indeksi 26 °C'yi aştığında) vakalarının tamamı gölgesiz dış ortam kulübelerinde görüldü; barınak altında hiç vaka kaydedilmedi. Demek ki gölge, sorunun önündeki en büyük engel. Gölge yoksa kulübenin rengi ve malzemesi devreye giriyor: gölgesiz dış ortamda orta düzey stres vakalarının %40,3'ü beyaz plastik, %59,7'si mavi plastik kulübelerde çıktı; ahşap kulübede hiç vaka yok. Koyu renkli plastik güneşi emip içeriyi ısıtıyor. Ayrıca buzağıların solunum sayısı ve vücut sıcaklığı, hava sıcaklığı 21 °C'ye ulaşmadan önce bile yükselmeye başlıyor. Yani tehlike, sıcaklık daha ılıman seviyelerdeyken başlıyor. Gölgesiz kulübelerde buzağıların kalp atışı ve solunum hızı, gölgeli olanlara göre belirgin şekilde yüksek seyrediyor. Bu fizyolojik yük, hayvanın enerjisini tüketiyor; büyüme ve bağışıklık bundan zarar görüyor.",
+        "Çözüm basit: buzağı kulübelerine gölge sağlamak. Gölgelendirme, şiddetli ısı stresini önlemede en etkili tek strateji olarak öne çıkıyor. Gölge varsa kulübe malzemesinin etkisi azalıyor; yoksa ahşap kulübe, plastiğe göre daha serin kalıyor. Gölge altında bile mavi plastik kulübelerin termal yükü yüksek çıkabiliyor. Yöntem özellikle güneşli, açık alanlarda ve plastik kulübe kullanan işletmelerde işe yarıyor.",
+        "Yöntemin Türkiye'de süt buzağılarında uygulanması hâlinde, özellikle Ege, Akdeniz ve Güneydoğu Anadolu gibi yazları sıcak ve güneşli illerde buzağılarda solunum hızı ve vücut sıcaklığının düşmesi, ısı stresine bağlı büyüme geriliği ve hastalık riskinin azalması beklenir. İlk yıl, kulübelerin üzerine basit gölgelikler yapılması ve gölge sağlanamayan yerlerde açık renkli plastik veya ahşap kulübeye geçilmesiyle yaz aylarında buzağıların daha rahat etmesi öngörülür. İzleyen yıllarda, gölgelendirme yaygınlaştıkça bölge genelinde buzağı sağlığı iyileşebilir. Serin ve kapalı hava koşullarının uzun sürdüğü yerlerde ısı stresi baskısı daha düşük olduğundan etki sınırlı kalabilir.",
+        "Çiftçi, önce mevcut kulübelerin konumunu ve rengini kontrol etmeli. Açık alanda, koyu renkli plastik kulübe varsa, bunları gölge altına almak veya gölge sağlanamıyorsa açık renkli plastik ya da ahşap kulübeyle değiştirmek ilk adım. Gölgelik için basit bir sundurma veya ağaç gölgesi yeterli olabilir. Sıcak hava dalgaları başlamadan önce, özellikle ilkbahar sonunda, tüm kulübelerin gölgeye kavuştuğundan emin olunmalı. Böylece buzağılar yaz boyunca daha düşük solunum hızı ve vücut sıcaklığıyla büyür.",
+        "Buzağılar için serin bir başlangıç, ileride daha sağlıklı bir sürü demek. Gölge, en ucuz ve en etkili sigorta."
+      ],
+      "kaynaklar": [
+        {
+          "ad": "The effect of housing type on the risk of heat stress in dairy calves in central European conditions, Journal of Central European Agriculture, 2026",
+          "url": "https://doi.org/10.5513/jcea01/27.1.4921"
+        },
+        {
+          "ad": "Methods for detecting heat stress in hutch-housed dairy calves in a continental climate, Journal of Dairy Science, 2022",
+          "url": "https://doi.org/10.3168/jds.2022-22237"
+        },
+        {
+          "ad": "Assessment of heat stress in 7-week old dairy calves with non-invasive physiological parameters in different thermal environments, PloS one, 2018",
+          "url": "https://doi.org/10.1371/journal.pone.0200622"
+        }
+      ]
+    },
+    {
       "id": "2026-12-24-adana-tarimsal-kuraklik-il-kriz-merkezi",
       "tur": "haber",
       "tarih": "2026-12-24",
