@@ -1,0 +1,40 @@
+{
+  "yazilar": [
+    {
+      "id": "2026-12-24-sut-sigirinda-sicak-stresini-solunumdan-okumak",
+      "tur": "arastirma",
+      "tarih": "2026-12-24",
+      "yer": "Tayvan",
+      "etiket": "Araştırma",
+      "kategori": "arastirma",
+      "baslik": "Süt sığırında sıcak stresini solunumdan okumak",
+      "ozet": "Yaz ortasında ahırda ineklerin ağzı açık, soluk soluğa kaldığı görülür. Yemlik dolu olsa da hayvan yeme uğramaz, geviş getirme seyrekleşir.",
+      "govde": [
+        "Yaz ortasında ahırda ineklerin ağzı açık, soluk soluğa kaldığı görülür. Yemlik dolu olsa da hayvan yeme uğramaz, geviş getirme seyrekleşir. Çiftçi havalandırmayı artırır ama hangi ineğin ne kadar zorlandığını, ahırın neresinde sıcaklığın kırıldığını tam bilemez. Tayvan'daki ticari bir süt sığırcılığı işletmesinde yapılan saha çalışması, bu belirsizliği gidermenin yolunu gösterdi: solunum, yemleme ve geviş getirme sürekli izlendiğinde sıcak stresi en duyarlı biçimde solunumdan okunuyor.",
+        "Sıcaklık-nem indeksi yükseldikçe inek önce solunumunu hızlandırıyor, sonra yemden uzaklaşıyor. Tayvan'daki izlemede solunum süresi sıcaklık-nem indeksiyle tutarlı biçimde arttı; her birimlik artış günde yaklaşık 0,65 dakika daha fazla solumaya karşılık geldi. Yemleme ve geviş getirme ise aynı sıcaklık artışına çok daha zayıf tepki verdi. Sıcak dalgası geldiğinde otomatik sağım sistemiyle çalışan ahırda da geleneksel sağım ahırında da solunum belirgin biçimde yükseldi; yemleme ve geviş getirmede değişim sınırlı kaldı. Yani hayvan önce nefes alıp vermeyle zorlandığını belli ediyor, yemden kesilme daha sonra geliyor. Uzun süren yüksek sıcaklık-nem indeksi bağışıklığı da zayıflatıyor; Po Vadisi'ndeki süt sığırcılığında mastitis vakalarının yaz aylarında artması bununla ilişkilendiriliyor. Sıcak stresi ayrıca tiroid hormonlarını, kortizolü ve üreme hormonlarını bozarak yem tüketimini düşürüyor, döl verimini ve süt üretimini geriletıyor.",
+        "Tayvan'daki çalışmada aynı subtropikal koşullarda iki sistem karşılaştırıldı: otomatik sağım sistemiyle çalışan ahır ve geleneksel sağım ahırı. Otomatik sağım ahırındaki ineklerde solunum süresi daha kısa, günden güne dalgalanma daha azdı; geleneksel ahırda ise solunum düzeyi daha yüksek ve kısa vadeli dalgalanmalar daha fazlaydı. Çok değişkenli analizde otomatik sağım ahırının davranış verileri daha sıkı bir küme oluşturdu; birinci temel bileşen varyansın yaklaşık yüzde 44'ünü açıkladı. Geleneksel ahırda veriler daha dağınıktı; bu da hayvanların aynı sıcaklık karşısında birbirinden çok farklı tepkiler verdiğini gösteriyor. Yöntemin özü basit: ahır düzeyinde solunum, yemleme ve geviş getirme sürekli izleniyor, sıcaklık-nem indeksiyle birlikte değerlendiriliyor. Sıcak dalgası sırasında izleme sıklaştırılıyor. Solunum en duyarlı gösterge olduğu için çiftçi havalandırmayı ya da gölgelendirmeyi hayvanların nefes alıp vermesine bakarak ayarlayabiliyor. Mera temelli sistemlerde de aynı ilke geçerli: hayvanın üzerindeki sensörler tek tek ineğin sıcak yükünü anlamaya yardımcı oluyor; böylece sürü ortalaması yerine zorlanan hayvana müdahale edilebiliyor.",
+        "Aynı izleme Türkiye'de süt sığırcılığında uygulanırsa, özellikle yazları nemli ve sıcak geçen Çukurova, Ege kıyıları ve Güneydoğu Anadolu'daki ahırlarda sıcak stresinin erken fark edilmesi beklenir. Solunum süresi sıcaklık-nem indeksiyle birlikte izlendiğinde, havalandırmanın yetersiz kaldığı saatler ve ahır bölümleri gün içinde görülür; çiftçi fan, gölgelik ya da sulama kararını tahminle değil, hayvanın davranışına göre verir. Otomatik sağım sistemine geçmiş işletmelerde davranışların daha istikrarlı olması, sıcak stresi yönetiminin de daha öngörülebilir olmasını sağlayabilir. Geleneksel ahırlarda ise hayvanlar arası fark büyük olduğundan, sürü ortalamasına bakmak yanıltabilir; tek tek izleme daha değerli hale gelir. İlk yıl solunum verisi toplandıkça ahırın en sıcak köşeleri ve en çok zorlanan hayvanlar belirlenir; izleyen yıllarda havalandırma ve gölgelendirme bu noktalara yoğunlaştırılır. Yaygınlaştıkça yaz aylarında süt verimi düşüşünün azalması beklenir. Kuru ve serin geçen bölgelerde sıcaklık-nem indeksi düşük kalacağından yöntemin etkisi sınırlı olabilir; asıl kazanç nemli ve sıcak iklimli yörelerde ortaya çıkar.",
+        "İşe ahır düzeyinde basit bir gözlemle başlanabilir: sıcaklık-nem indeksinin yükseldiği öğle sonrası saatlerde solunum sayısı ve ağzı açık nefes alan inek sayısı kaydedilir. Elinde sensör altyapısı olan işletme, solunum, yemleme ve geviş getirme verilerini sürekli toplayıp sıcaklık-nem indeksiyle eşleştirir; sıcak dalgası günlerinde kayıt sıklaştırılır. Damızlık birlikleri ve kooperatifler, üyelerinin ahırlarından gelen bu verileri toplayıp hangi ahır tipinde ne zaman müdahale gerektiğini çıkarabilir. Küçük işletme sensör alamıyorsa bile günde iki kez, en sıcak saatlerde solunumu sayarak kendi ahırının sıcak haritasını çıkarabilir. Havalandırma, gölgelik ve sulama kararı bu haritaya göre verilir; sonuç yaz ortasında süt veriminin korunmasında görülür.",
+        "Sıcak stresi görünmez bir yük gibi çöker; inek önce nefes alıp vermekle haber verir. Solunumu izlemek, bu yükü sayıya dökmek demektir. Çiftçi için mesele pahalı sistem kurmak değil, hayvanın ilk verdiği sinyali ciddiye alıp havalandırmayı, gölgeyi ve sulamayı ona göre yönetmek."
+      ],
+      "kaynaklar": [
+        {
+          "ad": "Behavioral Indicators of Heat Stress in Dairy Cows Under Subtropical Conditions: Comparison of Milking Systems, Animals, 2026",
+          "url": "https://doi.org/10.3390/ani16111665"
+        },
+        {
+          "ad": "The Impact of Climate-Driven Heat Stress on Bovine Mastitis: A Review of the Po Valley Dairy System, Veterinary sciences, 2026",
+          "url": "https://doi.org/10.3390/vetsci13070623"
+        },
+        {
+          "ad": "Heat stress amelioration for pasture-based dairy cattle: challenges and opportunities, Animal frontiers : the review magazine of animal agriculture, 2025",
+          "url": "https://doi.org/10.1093/af/vfae043"
+        },
+        {
+          "ad": "Neuroendocrine, Metabolic, and Thermoregulatory Responses to Heat Stress in Dairy Cattle and Buffaloes, 2026 (ön baskı, hakem denetiminden geçmemiş)",
+          "url": "https://doi.org/10.5281/zenodo.25533700"
+        }
+      ]
+    }
+  ]
+}
