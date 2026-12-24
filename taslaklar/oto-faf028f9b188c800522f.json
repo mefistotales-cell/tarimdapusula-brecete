@@ -1,0 +1,56 @@
+{
+  "yazilar": [
+    {
+      "id": "2026-12-24-sozlesmeli-uretimde-gelir-artiyor-ama-guven-olmadan-kalici-olmuyor",
+      "tur": "arastirma",
+      "tarih": "2026-12-24",
+      "yer": "Türkiye",
+      "etiket": "Araştırma",
+      "kategori": "arastirma",
+      "baslik": "Sözleşmeli üretimde gelir artıyor ama güven olmadan kalıcı olmuyor",
+      "ozet": "Tarlada ürün bol, pazarda alıcı yok. Çiftçi mahsulünü ne zaman, kaça satacağını bilmiyor; elindeki ürünü bekletmeye gelince fiyat düşüyor.",
+      "govde": [
+        "Tarlada ürün bol, pazarda alıcı yok. Çiftçi mahsulünü ne zaman, kaça satacağını bilmiyor; elindeki ürünü bekletmeye gelince fiyat düşüyor. Sözleşmeli üretim bu belirsizliği azaltmak için var: alıcıyla önceden anlaşma yapılıyor, girdi ve fiyat güvence altına alınıyor. Ama her sözleşme aynı sonucu vermiyor; kimi çiftçi memnun, kimi pişman.",
+        "Sözleşmeli üretime katılımı belirleyen en önemli etkenler eğitim, yayım hizmeti ve alıcıya yakınlık. Etiyopya'nın Wenberma ilçesinde yağlı tohum ve baklagil üreticileriyle yapılan bir çalışmaya göre toplama merkezine her bir dakika uzaklık, katılım olasılığını düşürüyor. Eğitim ve yayım hizmeti ise katılımı artırıyor; aynı çalışmada ilkokul mezunu olmak katılım olasılığını yüzde 58,6, ortaokul mezunu olmak yüzde 63,9 artırıyor. Sözleşmeli üretimi duymuş olmak ise katılımı yüzde 49,3 yükseltiyor. Yani çiftçi ne kadar bilgili ve alıcıya yakınsa o kadar katılıyor. Ancak katılım artsa da sorun bitmiyor: kaynak sağlayan sözleşmeler verim ve geliri artırsa bile çiftçilerin çoğu güvensizlik ve şeffafsızlık yüzünden pişman olabiliyor, sözleşmeden çıkmak istiyor.",
+        "Sözleşmeli üretim, girdiye erişimi kolaylaştırıp fiyat istikrarı ve pazar güvencesi sağlayarak geliri artırıyor. Etiyopya'da katılımcıların yüzde 33,6'sı sözleşmeli üretimin çok faydalı olduğunu, yüzde 62,5'i faydalı olduğunu belirtmiş. Süpermarket sözleşmeleri hane gelirini yüzde 40'tan fazla artırıyor. Kenya'da kanatlı üreticilerinde yazılı sözleşmeler, yazısız sözleşmelere ve spot işlemlere göre yoksulluğu daha çok azaltıyor: aşırı yoksullukta yüzde 12,17, yoksulluk şiddetinde yüzde 20,93 düşüş sağlıyor. Gelişmekte olan ülkeleri ele alan bir derlemeye göre sözleşmeli üretim küçük çiftçi gelirini yüzde 25-75 aralığında artırabiliyor. Ama her yerde aynı sonuç yok: Kenya'da avokado üreticilerinde sözleşmeli üretim hane gelirini artırmaya yetmemiş; Benin'de ise sözleşmeli üretim gıda tüketimini azaltabilmiş. En iyi sonuçlar yazılı sözleşme, teknik destek ve örgütlü yapı olduğunda alınıyor.",
+        "Türkiye'de sözleşmeli üretim, Ege ve Akdeniz'de domates, meyve, tütün gibi ürünlerde, İç Anadolu'da tahıl ve şeker pancarında, hayvancılıkta ise kanatlı ve süt üretiminde uygulanırsa çiftçinin gelirinde artış beklenir. Ancak yukarıdaki gelir artışları başka ülkelerdeki çalışmalardan geliyor; Türkiye'de benzer bir artış olup olmayacağı bu yazının kaynaklarından çıkarılamaz. İlk yıl girdiye erişim kolaylaşır, fiyat istikrarı sağlanır; izleyen yıllarda teknik destek ve eğitimle verim artışı sürer. Hayvancılıkta entegrasyon modelleri gelir ve pazar güvencesi sağlar, fakat bağımlılık riski yönetilmelidir.",
+        "Çiftçi önce sözleşmeli üretimi duymalı ve eğitim almalı; yayım hizmetlerine erişim katılımı artırabilir. Üretici örgütleri aracılığıyla toplu sözleşme yapılmalı; sözleşmelerde fiyat, teslim koşulları, kalite standartları ve ödeme takvimi açıkça belirtilmeli. Alıcı firmalar teknik destek ve girdi avansı sağlamalı. Pilot bir ilçede kooperatif üyeleriyle yazılı sözleşmeler yapılıp gelir, memnuniyet ve sözleşmeye bağlılık ölçülmeli. Küçük işletmeler için ortak makine ve girdi alımıyla maliyet düşürülebilir.",
+        "Sözleşmeli üretim, doğru kurulduğunda çiftçinin pazara bağlanmasını ve gelirinin artmasını sağlıyor; ama güven ve şeffaflık olmadan kalıcı olmuyor. Türkiye'de yazılı sözleşme, eğitim ve örgütlenme bir arada giderse hem tarlada hem kesede iyileşme beklenir."
+      ],
+      "kaynaklar": [
+        {
+          "ad": "Smallholder farmers’ participation in oilseed and pulse contract farming using a probit model in Wenberma District, Ethiopia, 2026",
+          "url": "https://doi.org/10.1007/s43621-026-03601-2"
+        },
+        {
+          "ad": "Supermarket contracts and smallholder farmers: Implications for income and multidimensional poverty, 2020",
+          "url": "https://doi.org/10.1016/j.foodpol.2020.101940"
+        },
+        {
+          "ad": "Smallholder Farmers’ Dissatisfaction with Contract Schemes in Spite of Economic Benefits: Issues of Mistrust and Lack of Transparency, 2020",
+          "url": "https://doi.org/10.1080/00220388.2020.1850699"
+        },
+        {
+          "ad": "Does contract farming improve smallholder income? The case of avocado farmers in Kenya, 2016",
+          "url": "https://doi.org/10.1108/jadee-05-2013-0019"
+        },
+        {
+          "ad": "The impact of contract farming on household income and poverty alleviation: Insights from smallholder poultry farmers in arid and semi-arid regions of Kenya, 2025",
+          "url": "https://doi.org/10.17221/450/2024-agricecon"
+        },
+        {
+          "ad": "Contract farming in developing countries: Theory, practice, and policy implications, 2016",
+          "url": "https://doi.org/10.2499/9780896292130_04"
+        },
+        {
+          "ad": "Socio-economic impact of contract farming on smallholder poultry producers, 2025",
+          "url": "https://doi.org/10.33545/26646064.2025.v7.i11b.486"
+        },
+        {
+          "ad": "Impact of Participation in Contract Farming on Smallholder Farmers’ Income and Food Security in Rural Benin: PSM and LATE Parameter Combined, 2020",
+          "url": "https://doi.org/10.3390/su12030901"
+        }
+      ]
+    }
+  ]
+}
