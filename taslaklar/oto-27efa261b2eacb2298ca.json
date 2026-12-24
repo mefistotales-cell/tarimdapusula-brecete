@@ -1,0 +1,28 @@
+{
+  "yazilar": [
+    {
+      "id": "2026-12-24-topraksiz-serada-drenaj-suyunu-geri-kazandiran-kum-filtresi",
+      "tur": "arastirma",
+      "tarih": "2026-12-24",
+      "yer": "Portekiz",
+      "etiket": "Araştırma",
+      "kategori": "arastirma",
+      "baslik": "Topraksız serada drenaj suyunu geri kazandıran kum filtresi",
+      "ozet": "Topraksız serada hıyar yetiştiren üretici, damla sulama hattından verdiği suyun bir bölümünün saksı altından süzülüp gittiğini görür.",
+      "govde": [
+        "Topraksız serada hıyar yetiştiren üretici, damla sulama hattından verdiği suyun bir bölümünün saksı altından süzülüp gittiğini görür. Bu drenaj suyunda gübre ve su vardır; ancak aynı su, köklerden geçerken Fusarium oxysporum taşıyorsa yeniden kullanıldığında hastalığı bütün seraya yayar. Üretici bu yüzden drenaj suyunu atar; böylece hem su hem besin maddesi israf edilir. Oysa suyun içindeki patojeni güvenli biçimde azaltan bir yol bulunsa, aynı su tekrar damla sulamaya verilebilir.",
+        "Topraksız yetiştiricilikte fazla besin çözeltisi saksı altından drenaj olarak akar. Bu su, kök bölgesinden geçtiği için Fusarium oxysporum gibi toprak kökenli hastalık etmenlerini taşıyabilir. Drenaj suyu arıtılmadan sisteme geri verilirse patojen bütün bitkilere ulaşır; bu yüzden birçok üretici suyu atmayı seçer. Atılan her litre suyla birlikte içindeki azot, fosfor ve potasyum da gider. Kapalı devre topraksız hıyar denemesinde yavaş kum filtrasyonu tek başına Fusarium oxysporum görülme sıklığını yaklaşık yüzde 48 azalttı.",
+        "Aynı denemede sulama suyuna Trichoderma atroviride adlı antagonist mantar verildiğinde hastalık görülme sıklığı yüzde 44 azaldı. Araştırmacılar iki yöntemi birleştirdi: yavaş kum filtresini Trichoderma atroviride ile zenginleştirdi. Sonuçta Fusarium oxysporum görülme sıklığındaki azalma yüzde 58'e çıktı. Ancak bu ek kazanç istatistiksel olarak anlamlı bulunmadı; yani zenginleştirilmiş filtre, tek başına kum filtresinden belirgin biçimde daha iyi sonuç vermedi. Yine de her iki uygulama da hastalığı kısmen baskıladı. Bu, drenaj suyunun tamamen atılması yerine arıtılarak yeniden kullanılabileceğini gösteriyor. Yöntemin asıl değeri, su ve besin maddesi kaybını azaltırken hastalık riskini de düşürmesi.",
+        "Aynı yöntem Türkiye'de topraksız hıyar seralarında uygulanırsa drenaj suyunun atılmasından doğan su ve gübre kaybının azalması beklenir. Özellikle Akdeniz ve Ege kıyısındaki yoğun sera bölgelerinde, kapalı devre sulamaya geçen işletmelerde Fusarium oxysporum kaynaklı kök çürümesi ve solgunluk baskısı hafifleyebilir. Kum filtresinin tek başına sağladığı yaklaşık yüzde 48'lik azalma, hastalığı tümüyle durdurmasa da üreticinin drenaj suyunu daha güvenle sisteme geri vermesine kapı açar. Kurak geçen yıllarda suyun yeniden kullanılması, sera işletmesinin su faturasını ve gübre giderini düşürebilir. İlk yıl filtre kurulumu ve işletme alışkanlığı değişebilir; izleyen yıllarda drenaj suyu atılmadıkça birim üretim başına su tüketiminin azalması beklenir. Yöntem yaygınlaştıkça bölgedeki yeraltı suyu çekimi de hafifleyebilir.",
+        "Üretici, mevcut topraksız sistemin drenaj hattına bir yavaş kum filtresi ekleyerek işe başlayabilir. Filtre, ince kum dolu bir tanktan oluşur; drenaj suyu bu tanktan yavaşça geçirilir ve ardından besin çözeltisiyle karıştırılıp damla sulamaya verilir. Trichoderma atroviride içeren ticari biyolojik ürün, yalnızca Türkiye'de ruhsatlıysa ve etiketine uygun dozda, ziraat mühendisi gözetiminde filtre çıkışına ya da sulama suyuna eklenebilir. Küçük işletme, önce tek bir serada kapalı devre dönüşümü deneyebilir; filtre tankını kendi imkânlarıyla kum doldurarak kurabilir. Birlik ya da kooperatif, birden fazla üreticinin ortak kullanacağı daha büyük bir filtre kurabilir. Uygulama sırasında drenaj suyunun bulanıklığı ve filtre debisi düzenli izlenmeli; tıkanma olursa kumun üst katmanı temizlenmeli. Böylece su atılmadan döndürülür, gübre yatağa değil köke gider. Yazıda geçen ilaç, yem katkısı ve biyolojik ürünler için Türkiye'deki ruhsatlı ticari ürün durumu kontrol edilmelidir.",
+        "Topraksız serada drenaj suyunu atmak, görünmeyen bir gübre ve su sızıntısıdır. Yavaş kum filtresi bu sızıntıyı durdurmanın ilk adımı olabilir; Trichoderma atroviride ise ikinci bir savunma hattı kurar. Asıl kazanç, her sulamada atılan suyun ve içindeki besinin serada kalması."
+      ],
+      "kaynaklar": [
+        {
+          "ad": "Efficacy of Slow Sand Filtration Enriched with Trichoderma atroviride in the Control of Fusarium oxysporum in Soilless Cultivation Systems, Pathogens, 2026",
+          "url": "https://doi.org/10.3390/pathogens15010091"
+        }
+      ]
+    }
+  ]
+}
