@@ -1,0 +1,68 @@
+{
+  "yazilar": [
+    {
+      "id": "2026-12-24-biberde-bereketi-artiran-hasat-sonrasi-adimlar",
+      "tur": "arastirma",
+      "tarih": "2026-12-24",
+      "yer": "Türkiye",
+      "etiket": "Araştırma",
+      "kategori": "arastirma",
+      "baslik": "Biberde bereketi artıran hasat sonrası adımlar",
+      "ozet": "Biber tarlada bol, ama çiftçinin elinde para etmiyor.",
+      "govde": [
+        "Biber tarlada bol, ama çiftçinin elinde para etmiyor. Hasat kısa sürede yoğunlaşınca piyasaya aynı anda çok ürün giriyor ve fiyat düşüyor; üretici çoğu zaman tek alıcıya mahkûm kalıyor ve depolama ile işleme kapasitesi yetersiz olduğu için ürünü bekletmeden satmak zorunda kalıyor. Bunlar bu yazının sorunu ele alırken kullandığı çerçevedir. Bu zincir kırılmadıkça biberin bereketi çiftçinin yüzünü güldürmüyor.",
+        "Sebze fiyatlarının öngörülemez biçimde dalgalanması, çiftçinin satış zamanını planlamasını güçleştirir ve düşük fiyat dönemlerinde satış yapmasına yol açar. Çevre dostu teknolojiler, güçlü kurumlar, verimli tedarik zinciri ve politika desteğinden yoksunluk, üretim ve pazarlamanın sürdürülebilirliğini zayıflatarak fiyat istikrarsızlığını ve düşük geliri derinleştirir.",
+        "Hasat sonrası kayıpları azaltmak için güneş enerjili kurutma öne çıkıyor. Parabolik güneş kurutucusu ile biber kurutmak, açık havada kurutmaya göre daha hızlı kurutma sağlar. Kurutulmuş kırmızı biberin uzun süreli depolanması belirli sıcaklık aralıklarının dışında yapılmalıdır; bu, aflatoksin kontaminasyonunu azaltır. Aşağıdaki yöntemler ise laboratuvar veya deneme koşullarında araştırılmış bulgulardır ve sahada hazır kullanılan uygulamalar olarak görülmemelidir. Ekzopolisakkarit film kaplama ile antagonistik maya kombinasyonu, bilerek küf bulaştırılmış depolama koşullarında aflatoksin birikim hızını anlamlı düzeyde azaltmıştır. Taze biberde soğuk depolama öncesi brassinosteroid (bir bitki hormonu) uygulaması, solunum hızını ve ağırlık kaybını azaltır; meyve sertliği ve besin içeriğini korur. Morötesi B ve morötesi C uygulamaları, soğuk depolamada toplam karotenoid içeriğini artırarak ürün kalitesini korur. Sebze fiyatlarının kısa vadeli tahmininde uzun kısa süreli bellek modeli (LSTM adı verilen bir yapay öğrenme yöntemi), üretici, tüketici ve politika yapıcıların kararlarına katkı sağlayabilir. Örtüaltı üretim, yaprak sebzelerde olduğu gibi biberde de üretim dönemini yayarak arzın belirli haftalarda yığılmasını azaltabilir; bu da fiyat istikrarına katkı sağlayabilir.",
+        "Aynı yöntemler Türkiye'de uygulanırsa, özellikle hasadın yoğunlaştığı dönemde kurutma ve depolama kapasitesi devreye girerek arz fazlasının fiyat üzerindeki baskısı hafifleyebilir. Türkiye'de 2025 yılında 3,4 milyon ton biber üretildi. Üretimdeki paylarıyla önde gelen iller: Antalya yüzde 23, Bursa yüzde 9, Çanakkale yüzde 9, Mersin yüzde 7, Adana yüzde 7. Bu illerde yıllık yağış ortalaması Antalya'da 752 mm, Bursa'da 692 mm, Çanakkale'de 716 mm. İlk yılda kurutma ve işleme tesislerinin kurulmasıyla hasat sonrası kayıpların azalması beklenir; izleyen yıllarda soğuk depolama ve kalite koruma uygulamaları yaygınlaştıkça ürünün raf ömrü uzayabilir ve çiftçi daha geniş bir zaman aralığında satış yapabilir. Örtüaltı üretimle mevsim yayıldıkça arzın belirli haftalarda yığılması azalabilir, fiyat dalgalanmaları törpülenebilir. Sürdürülebilir tarım ve tedarik zinciri sinerjisi sağlandıkça bölge ölçeğinde istikrarlı gelir beklenebilir.",
+        "Çiftçi önce hasat takvimini çeşitlendirmek için farklı olgunlaşma sürelerine sahip çeşitler seçmeli ve ekim dikim tarihlerini yaymalı. Ürünün bir kısmını kurutarak veya salça gibi işlenmiş ürünlere dönüştürerek katma değer yaratmalı ve satış süresini uzatmalı. Üretici birliği veya kooperatif aracılığıyla toplu satış yaparak pazarlık gücünü artırmalı ve tek alıcıya bağımlılığı azaltmalı. Sözleşmeli üretim modellerine yönelerek fiyat belirsizliğini azaltmalı. Fiyat tahmin araçlarını takip ederek satış zamanlamasını planlamalı. Birlik ve kooperatifler, güneş enerjili kurutucuların pilot uygulamalarını başlatabilir, çiftçi eğitimleri düzenleyebilir; soğuk depolama ve kalite koruma uygulamaları için demonstrasyon çalışmaları yapabilir. Kamu kurumları kurutma ve işleme tesislerinin kurulması için destek ve teşvik sağlayabilir, soğuk hava deposu kapasitesini artırabilir, sözleşmeli üretim modellerini yaygınlaştırabilir ve denetleyebilir, fiyat tahmin ve erken uyarı sistemlerini çiftçilerin erişimine açabilir. Biberde hasat sonrası kayıpların azaltılması ve pazar istikrarı için bir pilot çalışmada önce üretim yoğun illerde kurutma ve işleme kapasitesi belirlenir, ihtiyaç analizi yapılır; ardından güneş enerjili kurutucuların pilot uygulamaları başlatılır ve çiftçi eğitimleri düzenlenir. Üretici birlikleri aracılığıyla sözleşmeli üretim ve toplu satış modelleri geliştirilir. Bu çalışmada kurutma ve işleme sonrası ürün kayıp oranındaki azalma, soğuk depolama süresindeki uzama, çiftçi gelirindeki istikrar ve sözleşmeli üretim ile toplu satış oranındaki artış ölçülür.",
+        "Biberde bereketi artırmak için hasat sonrası adımları güçlendirmek gerekiyor. Kurutma, depolama ve kalite koruma uygulamaları yaygınlaştıkça çiftçi ürününü bekletme imkânı bulacak, fiyat dalgalanmalarına karşı daha dirençli olacak. Küçük işletmeler bile kooperatif çatısı altında bu yöntemlere erişebilir; yeter ki ilk adım atılsın."
+      ],
+      "kaynaklar": [
+        {
+          "ad": "Postharvest UV radiation enhanced biosynthesis of flavonoids and carotenes in bell peppers, 2021",
+          "url": "https://doi.org/10.1016/j.postharvbio.2021.111774"
+        },
+        {
+          "ad": "Performance evaluation of NSPRI parabolic solar dryer for drying of bell pepper, 2022",
+          "url": "https://doi.org/10.30574/gscaet.2022.4.2.0055"
+        },
+        {
+          "ad": "Maintaining postharvest quality and enhancing shelf-life of bell pepper (Capsicum annuum L.) using brassinosteroids: A novel approach, 2024",
+          "url": "https://doi.org/10.1016/j.sajb.2024.04.049"
+        },
+        {
+          "ad": "Evaluating the Potential of Protected Cultivation for Off-Season Leafy Vegetable Production: Prospects for Crop Productivity and Nutritional Improvement, 2021",
+          "url": "https://doi.org/10.3389/fsufs.2021.731181"
+        },
+        {
+          "ad": "Aflatoxin Contamination and Aflatoxin-producing Strain Screening in Dried Red Chili Peppers From Different Origins, 2025",
+          "url": "https://doi.org/10.1016/j.jfp.2025.100582"
+        },
+        {
+          "ad": "Strategy of Development of Sustainable Red Chili Agribusiness Areas in North Sumatra Province, 2024",
+          "url": "https://doi.org/10.62754/joe.v3i7.4607"
+        },
+        {
+          "ad": "Cayenne pepper and shallot price volatility, inflation, and regional economic growth in Palopo City: An Islamic economics perspective, 2026",
+          "url": "https://doi.org/10.20885/jielariba.vol12.iss2.art18"
+        },
+        {
+          "ad": "Short-term forecasting of vegetable prices based on LSTM model—Evidence from Beijing’s vegetable data, 2024",
+          "url": "https://doi.org/10.1371/journal.pone.0304881"
+        },
+        {
+          "ad": "Exopolysaccharide Film Coating and Antagonistic Yeast Combination for the Prevention of Aflatoxin Formation in Red Pepper, 2026",
+          "url": "https://doi.org/10.1007/s11947-026-04388-w"
+        },
+        {
+          "ad": "TÜİK bitkisel üretim istatistikleri: biber, 2025",
+          "url": "https://data.tuik.gov.tr"
+        },
+        {
+          "ad": "CHIRPS v3.0 yağış normali, 1991-2020",
+          "url": "https://doi.org/10.15780/G2JQ0P"
+        }
+      ]
+    }
+  ]
+}
