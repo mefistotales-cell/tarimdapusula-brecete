@@ -1,0 +1,77 @@
+{
+  "yazilar": [
+    {
+      "id": "2026-12-23-misirda-suyu-kok-bolgesine-vermek-nem-sensoru-ve-damla-sulama-ile-tasa",
+      "tur": "arastirma",
+      "tarih": "2026-12-23",
+      "yer": "Türkiye",
+      "etiket": "Araştırma",
+      "kategori": "arastirma",
+      "baslik": "Mısırda suyu kök bölgesine vermek: nem sensörü ve damla sulama ile tasarruf",
+      "ozet": "Mısır tarlasında sulama günü geldiğinde çoğu üretici musluğu açar ve suyun tarlayı baştan sona kaplamasını bekler.",
+      "govde": [
+        "Mısır tarlasında sulama günü geldiğinde çoğu üretici musluğu açar ve suyun tarlayı baştan sona kaplamasını bekler. Oysa bitkinin kök bölgesine ulaşan su, verilen suyun tamamı değildir; bir kısmı buharlaşır, bir kısmı kökün altına geçer. Konya, Şanlıurfa ve Adana gibi mısırın yoğun olduğu illerde yıllık yağış 428 ile 751 milimetre arasında değişiyor; sulama suyunun her damlası bu yüzden daha da kıymetli. Türkiye'de 2025 yılında 8,6 milyon dekar alanda 8,5 milyon ton mısır üretildi, ortalama verim dekara 985 kilogram. Bu tabloda suyu boşa harcamadan aynı verimi korumak mümkün.",
+        "Suyun boşa gitmesinin ilk halkası, sulamanın bitkinin ihtiyacına göre değil takvime veya alışkanlığa göre yapılması. Toprak nemi ölçülmediğinde gereğinden fazla su veriliyor; toprak nemine dayalı sulama programı ise sulama ihtiyacını azaltıp suyun daha zamanında verilmesini sağlıyor. Sensörlerle yapılan ölçümler, tahmin yöntemlerinden daha güvenilir sonuç veriyor ve otomatik sulama modellerinde su tasarrufu ile verim artışı sağlıyor.",
+        "İkinci halka, salma sulamada suyun bir bölümünün ürüne dönüşmeden havaya karışması. Çin'in kuzeyinde kışlık buğdayda yapılan ölçümde yüzey altı damla sulama, topraktan buharlaşan ve bitkinin terlediği toplam suyu salma sulamaya göre yüzde 26, yüzeyden damla sulamaya göre yüzde 15 azalttı; tane verimi salma sulamayla aynı kaldı. Mısırda aynı oranı beklemek için yerel ölçüm gerekir.",
+        "Üçüncü halka, aşırı sulamanın kök bölgesinde havasızlık yaratması. Fazla su kök çevresindeki havayı dışarı itiyor, kök işlevi ve bitki performansı bozuluyor. Dördüncü halka ise suyun yeterince etkin kullanılmaması: kısıntılı sulama ve uygun ekim düzeni uygulanmadığında bitki suyu daha az verimle kullanıyor. Bu dört halka birbirini besliyor; nem ölçülmeyince su fazla veriliyor, fazla su buharlaşıyor ve kökü boğuyor, sonuçta hem su hem verim kaybediliyor.",
+        "Zincirin ilk halkasını toprak nemi sensörleri kırıyor. Sensör ve tensiyometrelerle sulama zamanı ve miktarı belirlendiğinde, ABD'nin Nebraska eyaletinde çiftçinin alışkanlığıyla sulanan tarlalara göre iki yılda yüzde 34 ve yüzde 32 daha az su verildi; verim anlamlı biçimde değişmedi.",
+        "İkinci halkayı damla sulama kesiyor. Adana'nın killi topraklarında yüzey altı damla sulama su kullanım verimliliğini artırıyor; ancak sulama sırasında kök çevresindeki havanın dışarıda kalması gibi bir sınırı da var.",
+        "Üçüncü ve dördüncü halkalar için kısıntılı sulama ve ekim düzeni devreye giriyor. Bangladeş'teki bir denemede 65 santimetrelik yükseltilmiş yataklar sulama suyunu yüzde 37,72 azalttı. Yarı kurak bölgelerde çiçeklenme döneminde kısıntılı sulama, orta ekim yoğunluğuyla birleştiğinde toprak su depolamasını iyileştiriyor. Mısır'ın Nil Deltası'nda kısıntılı sulama ve yükseltilmiş yatak, mısır tarlasında hektara 1.600 metreküp su kazandırdı; kısıntılı sulamada verim yüzde 8,8 düştü, yatakta ise anlamlı biçimde değişmedi. Saksı denemesinde kökün iki yanını sırayla sulamak ise sulama suyu verimliliğini yüzde 8,8, biyokütle su kullanım verimliliğini yüzde 25,5 artırdı. Su ile azotun birlikte yönetilmesi de verimi ve azot kullanım verimliliğini yükseltiyor.",
+        "Aynı yöntemler Türkiye'de sulu mısırda uygulanırsa, Konya ve Şanlıurfa gibi yağışı 428 ve 461 milimetrede kalan illerde sulama suyunda belirgin tasarruf beklenir. Toprak nemi sensörleriyle sulama programı yapıldığında, Nebraska'dakine yakın bir su tasarrufu yakalanabilir; oranı tarlanın bugün ne kadar fazla sulandığı belirler. İlk yıl su faturasının düşmesi, verimin korunması beklenir. Suyu bitkinin ihtiyacının altına indiren kısıntılı sulamada ise bir miktar verim kaybı göze alınmalı. Adana gibi yağışı 751 milimetreye ulaşan illerde bile yüzey altı damla sulama su kullanım verimliliğini artırabilir. Konya, Şanlıurfa, Adana, Eskişehir ve Mardin'de mısır üretiminin yoğun olduğu alanlarda yöntem yaygınlaştıkça bölge ölçeğinde sulama suyu talebi azalabilir.",
+        "Çiftçi ilk adım olarak tarlasına bir tensiyometre veya nem sensörü koyup toprak nemini düzenli okumalı; sulama programını bitki gelişme dönemlerine göre ayarlamalı, özellikle çiçeklenmede aşırı sulamadan kaçınmalı. Sulama yöntemini damla sulamaya çevirmeli, yüzey altı damla sulama için destek araştırmalı. Ekim düzenini yükseltilmiş yatak gibi su tasarrufu sağlayacak biçimde planlamalı. Azotlu gübrelemeyi sulama ile eşgüdümlü yapmalı.",
+        "Sulama kooperatifi, pilot alanda sensör kurulumunu ve çiftçi eğitimini üstlenebilir; sensör okuma ve sulama programı hazırlama eğitimiyle yöntem hızla yayılır. Tarım ve Orman Bakanlığı ile il özel idareleri, kurak bölgelerde damla sulama altyapısı ve sensör desteği sağlayabilir. Başlangıç için Konya ve Şanlıurfa'da birkaç tarla yeter: tarlalara nem sensörü takılır, sulama damlaya çevrilir, bir bölümde de suyu kısmak denenir. Verilen su ile alınan ürün her yıl yan yana yazılırsa, yöntemin o yörede işe yarayıp yaramadığı görülür ve sonuç komşu tarlalara taşınabilir.",
+        "Mısırda suyu boşa harcamayan tarla, musluğu daha az açan tarla değil; suyun nereye gittiğini bilen tarladır. Nem sensörü, damla sulama ve doğru ekim düzeni bir arada kullanıldığında sulama suyu azalırken verim korunabilir."
+      ],
+      "kaynaklar": [
+        {
+          "ad": "Effects of Soil Water Deficit at Different Growth Stages on Maize Growth, Yield, and Water Use Efficiency under Alternate Partial Root-Zone Irrigation, 2021",
+          "url": "https://doi.org/10.3390/w13020148"
+        },
+        {
+          "ad": "Water-Saving Potential of Subsurface Drip Irrigation For Winter Wheat, 2019",
+          "url": "https://doi.org/10.3390/su11102978"
+        },
+        {
+          "ad": "Optimizing raised bed dimensions for enhanced maize yield, water footprint reduction, and improved soil moisture dynamics under furrow irrigation, 2024",
+          "url": "https://doi.org/10.13057/asianjagric/g090102"
+        },
+        {
+          "ad": "Deficit irrigation and planting patterns strategies to improve maize yield and water productivity at different plant densities in semi-arid regions, 2017",
+          "url": "https://doi.org/10.1038/s41598-017-14133-1"
+        },
+        {
+          "ad": "Yield and water productivity of maize and wheat under deficit and raised bed irrigation practices in Egypt, 2012",
+          "url": "https://doi.org/10.5897/ajar11.2109"
+        },
+        {
+          "ad": "Photosynthetic Physiological Characteristics of Water and Nitrogen Coupling for Enhanced High-Density Tolerance and Increased Yield of Maize in Arid Irrigation Regions, 2021",
+          "url": "https://doi.org/10.3389/fpls.2021.726568"
+        },
+        {
+          "ad": "Large-Scale On-Farm Implementation of Soil Moisture-Based Irrigation Management Strategies for Increasing Maize Water Productivity, 2012",
+          "url": "https://doi.org/10.13031/2013.41521"
+        },
+        {
+          "ad": "Irrigation combines with nitrogen application to optimize soil carbon and nitrogen, increase maize yield, and nitrogen use efficiency, 2024",
+          "url": "https://doi.org/10.1007/s11104-024-06480-6"
+        },
+        {
+          "ad": "Sub-Surface Drip Irrigation in Associated with H2O2 Improved the Productivity of Maize under Clay-Rich Soil of Adana, Turkey, 2020",
+          "url": "https://doi.org/10.32604/phyton.2020.09142"
+        },
+        {
+          "ad": "Validation of soil moisture sensors in automated irrigation system and performance evaluation in maize, 2025",
+          "url": "https://doi.org/10.14719/pst.6664"
+        },
+        {
+          "ad": "TÜİK bitkisel üretim istatistikleri: mısır, 2025",
+          "url": "https://data.tuik.gov.tr"
+        },
+        {
+          "ad": "CHIRPS v3.0 yağış normali, 1991-2020",
+          "url": "https://doi.org/10.15780/G2JQ0P"
+        }
+      ]
+    }
+  ]
+}
