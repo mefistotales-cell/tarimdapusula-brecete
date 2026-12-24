@@ -1,0 +1,57 @@
+{
+  "yazilar": [
+    {
+      "id": "2026-12-24-misirda-kisintili-sulama-suyu-azaltirken-verimi-korumak-icin-kosullara",
+      "tur": "arastirma",
+      "tarih": "2026-12-24",
+      "yer": "Türkiye",
+      "etiket": "Araştırma",
+      "kategori": "arastirma",
+      "yazar": "AgroEngine",
+      "baslik": "Mısırda kısıntılı sulama: suyu azaltırken verimi korumak için koşullara uygun yöntem",
+      "ozet": "Mısır tarlasında sulama zamanı geldiğinde çiftçi, bir yandan suyun azaldığını bilir, bir yandan da verimden olmaktan korkar.",
+      "govde": [
+        "Mısır tarlasında sulama zamanı geldiğinde çiftçi, bir yandan suyun azaldığını bilir, bir yandan da verimden olmaktan korkar. Özellikle yaz aylarında su kıtlığı çeken bölgelerde her sulama döneminde aynı endişe yaşanır. Kısıntılı sulama, bitkiye ihtiyacı olan suyun bir kısmını kontrollü olarak verme yöntemidir. Ancak bu yöntemin başarısı iklim, toprak, uygulama zamanı ve yöntemine bağlı olarak büyük farklılık gösterir. Bazı koşullarda su verimliliği artarken verim korunabilir, bazılarında ise ciddi kayıplar yaşanabilir. Aşağıda kısıntılı sulamanın mısır verimi üzerindeki etkileri, nedenleri ve Türkiye'de nasıl uygulanabileceği ele alınıyor.",
+        "Kısıntılı sulamanın verim üzerindeki etkisi, su stresinin şiddetine ve uygulama zamanına bağlı olarak değişir. Vejetatif ve generatif dönemlerde uygulanan su stresi verimi ciddi oranda düşürebilir; her iki dönemde de %20-40 arasında su stresi uygulandığında verimde %44'e varan kayıplar görülebilir. Su stresinin şiddeti arttıkça verim kaybı da artar. Kısıntılı sulamanın başarısı uygulama yöntemine (damla sulama, karık sulama, yüzey sulama) ve zamanlamasına bağlıdır. Damla sulama ve malçlama gibi teknikler su stresinin olumsuz etkilerini azaltabilir. Sulama sıklığındaki değişiklikler tek başına yeterli olmaz; toprak-su-bitki ilişkisini dikkate alan yaklaşımlar daha etkilidir. İklim de önemli bir faktördür: Ilıman koşullarda su tasarrufu sağlanırken verimde küçük kayıplar olabilir; ancak sıcaklık stresi arttığında (30°C üzeri) kısıntılı sulama verim kaybına yol açabilir. Kuraklık ve yüksek buharlaşma talebi olan bölgelerde su stresi daha yıkıcı olabilir.",
+        "Kısıntılı sulamanın olumsuz etkilerini azaltmak için çeşitli stratejiler geliştirilmiştir. Bunlardan biri, sulamayı bitki su ihtiyacına göre ayarlayan yöntemlerdir. Damla sulama ile birlikte kısıntılı sulama uygulandığında su verimliliği önemli ölçüde artar. Toprak-bitki-çevre etkileşimini dikkate alan bir yaklaşımla yönlendirilen kısıntılı damla sulama ise verimi %9,6 artırırken su verimliliğini %25,8, azot verimliliğini %21,7 artırmıştır. Bu yöntemde sulama programı toprak nemi ve bitki stres göstergelerine göre ayarlanır. Malçlama da kısıntılı sulamanın olumsuz etkilerini hafifletir. Kısıntılı sulama ile malçlama birleştirildiğinde mısır verimi %35,5 artmıştır. Yarı kurak koşullarda orta düzeyde kısıntılı sulama ile saman malçlaması birleştirildiğinde verim korunurken su tasarrufu sağlanmış ve toprak kalitesi iyileşmiştir. Kısıntılı sulamanın başarısı için ekim zamanı ve çeşit seçimi de önemlidir. Su stresine toleranslı çeşitler ve uygun ekim zamanı ile verim kayıpları azaltılabilir. Kısıntılı sulama düzeyi, bitki su tüketiminin (ETc) %70'i olduğunda tam sulamaya göre %30 su tasarrufu sağlanırken verimde önemli bir kayıp olmadığı bildirilmiştir. Başka bir bulguya göre ise su stresi %25'i aştığında verimde kabul edilebilir düzeyde azalmalar olabilir. Bu iki sonuç farklı çalışmalardan geldiği için birlikte okunmalı; kısıntının etkisi düzeye, döneme ve koşullara göre değişir. Özetle kısıntılı sulama; damla sulama, malçlama, uygun zamanlama ve çeşit seçimi gibi destekleyici uygulamalarla birleştirildiğinde su tasarrufu sağlarken verimi korumak veya artırmak mümkün olabilir.",
+        "Türkiye'de kısıntılı sulama uygulamaları bölgesel koşullara bağlı olarak farklı sonuçlar verebilir. İç Anadolu ve Güneydoğu Anadolu gibi yarı kurak bölgelerde damla sulama ve malçlama ile birleştirilen kısıntılı sulama, su tasarrufu sağlarken verim kaybını sınırlayabilir. Bu bölgelerde sulama suyunun kıt olduğu alanlarda bitki su tüketiminin (ETc) %70'i düzeyinde kısıntılı sulama ile su tasarrufu sağlanırken verimin korunması beklenir. Akdeniz ve Ege gibi sıcak bölgelerde ise yaz aylarında sıcaklık stresi nedeniyle kısıntılı sulama verim kaybına yol açabilir. İlk yıl kısıntılı sulama uygulanan tarlalarda su tasarrufu hemen görülürken verimde küçük dalgalanmalar olabilir. İzleyen yıllarda toprak nemi izleme ve uygun çeşit seçimi ile verim istikrarı sağlanabilir. Yöntem yaygınlaştıkça bölge ölçeğinde su kaynaklarının korunması ve çiftçi gelirlerinin artması beklenir.",
+        "Çiftçiler kısıntılı sulamaya başlamak için öncelikle toprak nemi izleme ekipmanı edinmeli ve sulama programını buna göre ayarlamalıdır. Damla sulama sistemi kurulu tarlalarda sulama miktarı bitki su tüketiminin (ETc) %70'ine düşürülerek su tasarrufu sağlanabilir. Malçlama yapılacaksa bitki sıraları saman veya plastik malç ile kaplanmalıdır. Küçük işletmeler kendi arazilerinde küçük parsellerde kısıntılı sulama denemeleri yaparak sonuçları gözlemleyebilir. Başarılı sonuç alınırsa kısıntı oranı kademeli olarak artırılabilir. Ayrıca su stresine toleranslı mısır çeşitleri tercih edilmeli ve ekim zamanı sıcaklık stresinden kaçınacak şekilde planlanmalıdır.",
+        "Kısıntılı sulama, doğru uygulandığında mısırda su tasarrufu sağlarken verimi koruyabilen bir araçtır. Ancak bu her tarlada aynı sonucu vermez. Çiftçinin kendi koşullarını izlemesi, destekleyici uygulamalarla (damla sulama, malçlama, uygun çeşit) birleştirmesi ve kademeli olarak denemesi gerekir. Suyun her damlasının değerli olduğu günümüzde kısıntılı sulama stratejileri hem çevresel hem ekonomik açıdan önemli bir çözüm olarak öne çıkmaktadır."
+      ],
+      "kaynaklar": [
+        {
+          "ad": "Deficit drip irrigation based on crop evapotranspiration and precipitation forecast improves water‐ use efficiency and grain yield of summer maize, 2021",
+          "url": "https://doi.org/10.1002/jsfa.11394"
+        },
+        {
+          "ad": "Soil-plant-environment informed deficit drip irrigation enhances maize yield and resource-use efficiency, 2026",
+          "url": "https://doi.org/10.1016/j.agwat.2026.110376"
+        },
+        {
+          "ad": "Relationship of Maize Yield to Climatic and Environmental Factors under Deficit Irrigation: A Quantitative Review, 2022",
+          "url": "https://doi.org/10.1155/2022/2408439"
+        },
+        {
+          "ad": "Effect of Deficit Irrigation and Mulch on Soil Physical Properties, Growth and Yield of Maize, 2014",
+          "url": "https://doi.org/10.13189/eer.2014.020302"
+        },
+        {
+          "ad": "Response of Maize Yield Components to Growth Stage‐Based Deficit Irrigation, 2019",
+          "url": "https://doi.org/10.2134/agronj2019.03.0214"
+        },
+        {
+          "ad": "Deficit irrigation combined with straw mulching maintains maize yield and improves soil quality in semi-arid environments, 2026",
+          "url": "https://doi.org/10.3389/fpls.2026.1823857"
+        },
+        {
+          "ad": "Machine Learning-Based Yield and Water Efficiency Prediction for Deficit-Irrigated Maize in Semi-Arid Ethiopia, 2026",
+          "url": "https://doi.org/10.21203/rs.3.rs-11242111/v1"
+        },
+        {
+          "ad": "Effects of Deficit Irrigation to Some Bio – Active Compounds, Quality Traits and Grain Yield in Maize, 2024",
+          "url": "https://doi.org/10.33462/jotaf.1257219"
+        }
+      ]
+    }
+  ]
+}
