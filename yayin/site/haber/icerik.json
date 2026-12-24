@@ -1,6 +1,539 @@
 {
-  "guncelleme": "2026-12-23",
+  "guncelleme": "2026-12-24",
   "yazilar": [
+    {
+      "id": "2026-12-24-adana-tarimsal-kuraklik-il-kriz-merkezi",
+      "tur": "haber",
+      "tarih": "2026-12-24",
+      "yer": "Adana",
+      "etiket": "Hava ve iklim",
+      "kategori": "hava-ve-iklim",
+      "baslik": "Adana’da Tarımsal Kuraklık İl Kriz Merkezi toplandı: su kaynakları ve 2027 çalışmaları görüşüldü",
+      "seoBaslik": "Adana kuraklık kriz merkezi toplandı",
+      "ozet": "Adana’da Tarımsal Kuraklık İl Kriz Merkezi 24 Aralık 2026’da toplandı. Toplantıda su kaynakları, tarımsal sulama ve 2027’de yürütülecek çalışmalar görüşüldü.",
+      "govde": [
+        "Adana’da Tarımsal Kuraklık İl Kriz Merkezi Toplantısı, Vali Yardımcısı Abdullah Şahin başkanlığında yapıldı. İhlas Haber Ajansı ve Adana Toros Gazetesi’nin 24 Aralık 2026 tarihli haberlerine göre toplantıda 2026’daki meteorolojik ve tarımsal gelişmeler, kentteki su kaynaklarının durumu ve tarımsal sulama faaliyetleri ele alındı.",
+        "Toplantıya İl Tarım ve Orman Müdürü Atilla Bayazıt, Devlet Su İşleri 6. Bölge Müdürü Mehmet Akif Kaygusuz, Meteoroloji 6. Bölge Müdürü Sencer Kestir, Doğu Akdeniz Tarımsal Araştırma Enstitüsü Müdürü İbrahim Cerit, Yüreğir Ziraat Odası Başkanı Mehmet Akın Doğan ve Seyhan Ziraat Odası Başkanı Yaşar Özkan katıldı. Seyhan Belediye Başkan Yardımcısı Okay Saygün ile çevre ve orman birimlerinin temsilcileri de hazır bulundu.",
+        "Görüşmede önümüzdeki dönemde yaşanabilecek kuraklık risklerine karşı alınacak tedbirler ve suyun verimli kullanılması konuşuldu. 2027’de yürütülecek çalışmaların tarımsal üretimin sürmesine ve kuraklığın üretici üzerindeki etkisinin azaltılmasına yönelik olduğu aktarıldı. Adana Toros Gazetesi, İl Tarım ve Orman Müdürlüğünün toplantı sonrası açıklamasında kurumlar arası iş birliğinin süreceğinin belirtildiğini yazdı.",
+        "Aynı hafta Adana’da DoğruSU Adana Projesi kapsamında tarımsal sulama paneli de yapılmıştı. Kasım yağışının Akdeniz’de normalin altında kaldığı, sitemizdeki 23 Aralık yazısında yer almıştı. Toplantıda yeni bir baraj doluluk oranı veya sulama kısıtı açıklanmadı."
+      ],
+      "kaynaklar": [
+        {
+          "ad": "İhlas Haber Ajansı, Adana’da tarımsal kuraklığa karşı 2027 yılı tedbirleri görüşüldü, 24 Aralık 2026",
+          "url": "https://www.iha.com.tr/adana-haberleri/adanada-tarimsal-kurakliga-karsi-2027-yili-tedbirleri-gorusuldu-1000019378"
+        },
+        {
+          "ad": "Adana Toros Gazetesi, Adana’da kuraklık riski masaya yatırıldı: 2027 hazırlıkları başladı, 24 Aralık 2026",
+          "url": "https://adanatorosgazetesi.net/adanada-kuraklik-riski-masaya-yatirildi-2027-hazirliklari-basladi"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-24-turib-elektronik-cerceve-sozlesme-2028",
+      "tur": "haber",
+      "tarih": "2026-12-24",
+      "yer": "Ankara",
+      "etiket": "Destekler ve Mevzuat",
+      "kategori": "destekler-ve-mevzuat",
+      "baslik": "TÜRİB’de elektronik çerçeve sözleşme şartı 31 Aralık 2028’e uzatıldı",
+      "seoBaslik": "TÜRİB elektronik sözleşme 2028’e uzadı",
+      "ozet": "TÜRİB’de elektronik çerçeve sözleşme şartı 31 Aralık 2028’e uzatıldı. Önceki süre 31 Aralık 2026’da bitecekti. Değişiklik Resmî Gazete’de yayımlandı.",
+      "govde": [
+        "Ticaret Bakanlığının Türkiye Ürün İhtisas Borsasında Aracılık Faaliyetleri ile Aracıların Gözetimi ve Denetimi Hakkında Yönetmelikte değişiklik yapan yönetmeliği, 24 Aralık 2026 tarihli ve 33470 sayılı Resmî Gazete’de yayımlandı. Düzenleme, 20 Nisan 2019 tarihli yönetmeliğin geçici 1. maddesindeki “31/12/2026” ibaresini “31/12/2028” olarak değiştirdi. Yönetmelik yayımı tarihinde yürürlüğe girdi.",
+        "Anadolu Ajansı’nın 24 Aralık 2026 tarihli haberine göre uzatılan şart, kimlik örneği, adres belgesi ve diğer bilgilerin borsa üzerinden aktarıldığı gerçek kişilerle elektronik ortamda çerçeve sözleşme kurulabilmesine ilişkindi. Önceki metinde bu imkân 31 Aralık 2026’da sona erecekti.",
+        "Aynı habere göre aracılar, sözleşme öncesinde müşteriden elektronik ürün senedi ve bu senede dayalı vadeli işlemlere dair risklerin açıklandığına ve anlaşıldığına dair yazılı beyan alacak. Kimlik tespitine ilişkin ispat yükü aracılarda kalacak. Ekonomi Gazetesi de aynı gün yönetmelik değişikliğini ve 31 Aralık 2028 tarihini aktardı.",
+        "Düzenleme, lisanslı depodaki ürünün elektronik ürün senediyle işlem görmesine aracılık eden yapının sözleşme şartını uzatıyor. Lisanslı depolardaki stok denetimine ilişkin sitemizdeki 14 Aralık ve 23 Aralık yazıları ayrı bir konudur; bu değişiklik o denetim kurallarını değiştirmiyor."
+      ],
+      "kaynaklar": [
+        {
+          "ad": "Resmî Gazete, Türkiye Ürün İhtisas Borsasında Aracılık Faaliyetleri ile Aracıların Gözetimi ve Denetimi Hakkında Yönetmelikte Değişiklik Yapılmasına Dair Yönetmelik, 24 Aralık 2026, sayı 33470",
+          "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261224-6.htm"
+        },
+        {
+          "ad": "Anadolu Ajansı, TÜRİB’de elektronik çerçeve sözleşme oluşturma şartları iki yıl uzatıldı, 24 Aralık 2026",
+          "url": "https://www.aa.com.tr/tr/ekonomi/turibde-elektronik-cerceve-sozlesme-olusturma-sartlari-iki-yil-uzatildi/4169332"
+        },
+        {
+          "ad": "Ekonomi Gazetesi, TÜRİB’de elektronik sözleşme şartları uzatıldı, 24 Aralık 2026",
+          "url": "https://www.ekonomigazetesi.com/sektor-haberleri/turibde-elektronik-sozlesme-sartlari-uzatildi-95202"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-24-esk-2025-kesimlik-sigir-ithalati",
+      "tur": "haber",
+      "tarih": "2026-12-24",
+      "yer": "Türkiye",
+      "etiket": "Eleştirel Çalışmalar",
+      "kategori": "sorunlar",
+      "baslik": "ESK 2025’te 130 bin 884 baş kesimlik sığır ithal etti: dönem net kârı 8 milyar 408 milyon lira",
+      "seoBaslik": "ESK 2025 kesimlik sığır ithalatı",
+      "ozet": "Et ve Süt Kurumu 2025’te 130 bin 884 baş kesimlik sığır ithal etti. Kurumun faaliyet raporuna göre dönem net kârı 8 milyar 408 milyon lira oldu.",
+      "govde": [
+        "Et ve Süt Kurumunun 2025 yılı faaliyet raporuna göre kurum, Güney Amerika ülkelerinden 130 bin 884 baş canlı kesimlik sığır ithal etti. Aynı raporda besici ve üreticilere verilmek üzere 425 bin 751 baş besilik sığır ithalatı da yer alıyor. BirGün ve Cumhuriyet, 23 Aralık 2026’da Sayıştay’ın kuruma ilişkin 2025 denetim raporuna dayanarak aynı kesimlik, besilik ve damızlık sayılarını aktardı.",
+        "Faaliyet raporundaki gelir tablosuna göre kurumun 2025 dönem net kârı 8 milyar 408 milyon 483 bin 320 lira oldu. Net satışlar 71 milyar 842 milyon lirayı aştı. Canlı hayvan satışından 5 milyar 861 milyon lira kâr yazıldı. BirGün, Sayıştay raporuna göre 2025’te 49 bin 978 ton gövde et ve 7 bin 144 ton parça et ithal edildiğini, mal alımlarının yüzde 85’inin yurt dışından yapıldığını yazdı. Cumhuriyet de mal alımlarının yüzde 15’inin yurt içi, yüzde 85’inin yurt dışı olduğunu aktardı.",
+        "Sayıştay’ın kamuoyu duyurusuna göre kamu işletmelerine ilişkin 2025 denetim raporları henüz Meclise sunulma aşamasındadır; kurumun 2025 denetim raporu Sayıştay sitesinde bu yazı hazırlanırken yayımlanmış değildi. Bu yüzden denetim raporundaki değerlendirmeler, raporu aktaran iki gazeteden ve kurumun kendi faaliyet raporundan izlendi.",
+        "Kesimlik ithalat, doğrudan kesime giden hayvanı artırır; besilik ithalat ise besi süresini üreticide tamamlar. 2024 yılı kesimlik ithalat sayısı ve yıllık artış oranı, açılan faaliyet raporunda ve iki gazete haberinde yer almadığı için bu yazıda kullanılmadı."
+      ],
+      "kaynaklar": [
+        {
+          "ad": "Et ve Süt Kurumu, 2025 Yılı Faaliyet Raporu",
+          "url": "http://www.sp.gov.tr/upload/xSPRapor/files/PzHIu+ESK25fr.pdf"
+        },
+        {
+          "ad": "BirGün, İthalat ofisine dönen ESK kârını katladı, 23 Aralık 2026",
+          "url": "https://www.birgun.net/haber/ithalat-ofisine-donen-esk-karini-katladi-753518"
+        },
+        {
+          "ad": "Cumhuriyet, Yurtdışından binlerce ton et ve canlı hayvan getiriliyor, 23 Aralık 2026",
+          "url": "https://www.cumhuriyet.com.tr/turkiye/yurtdisindan-binlerce-ton-et-ve-canli-hayvan-getiriliyor-ancak-yurttas-yine-de-ete-ulasamiyor-ithalat-cozum-degil-2567259"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-24-yumurta-fiyatlari-afyon-kayseri",
+      "tur": "haber",
+      "tarih": "2026-12-24",
+      "yer": "Türkiye",
+      "etiket": "Eleştirel Çalışmalar",
+      "kategori": "sorunlar",
+      "baslik": "Afyon ve Kayseri’de toptan yumurta fiyatı üç haftadır yükseliyor: duble yumurta Afyon’da 4,80 lira",
+      "seoBaslik": "Yumurta fiyatı üç haftadır artıyor",
+      "ozet": "Afyon ve Kayseri’de toptan yumurta fiyatları 30 Kasım-21 Aralık döneminde yükseldi. Afyon’da duble yumurtanın adet fiyatı 3,70 liradan 4,80 liraya çıktı.",
+      "govde": [
+        "Ekonomim’in 24 Aralık 2026’da yayımladığı habere göre Afyon ve Kayseri’de toptan yumurta fiyatları 30 Kasım-21 Aralık döneminde yükseldi. Aynı dönemde fiyatlar Afyon’da ürün grubuna göre 90-110 kuruş, Kayseri’de 65 kuruş arttı. Haber, geçen ay fiyatların 40-90 kuruş düştüğünü, son üç haftada ise artışın sürdüğünü yazıyor.",
+        "Afyon’da 30 Kasım’da 3,70 lira olan duble yumurtanın adet fiyatı 21 Aralık’ta 4,80 liraya çıktı. Eski ana yumurta 3,60 liradan 4,70 liraya, yeni ana yumurta 3,40 liradan 4,60 liraya yükseldi. Kılavuz yumurta 2,40 liradan 3,30 liraya çıkarak yüzde 37,5 arttı. Yarka yumurta 3,20 liradan 4,40 liraya, piliç yumurta 2,80 liradan 3,70 liraya geldi.",
+        "Kayseri’de duble yumurta 4,20 liradan 4,85 liraya, eski ana 4,10 liradan 4,75 liraya, yeni ana 4 liradan 4,65 liraya yükseldi. Kılavuz yumurta 2,55 liradan 3,20 liraya çıktı. Yarka 3,50 liradan 4,15 liraya, piliç 3,05 liradan 3,70 liraya geldi. Haberde en yüksek oranlı artışın iki merkezde de kılavuz yumurtada görüldüğü belirtildi.",
+        "Aynı metin Gıda Tarım ve Ekonomi Gazetesi’nde de yer aldı; bu yayınlar ayrı bir fiyat listesi vermiyor. Haberde fiyatların dayandığı borsa bülteni adı geçmiyor. Üreticilerin, bir yumurta için tavuğun günde 250 gram buğday yediğini ve 1 kilo buğdayın 22-25 lira olduğunu söyleyerek maliyetin altında satış yaptıklarını belirttiği de aynı haberde aktarıldı."
+      ],
+      "kaynaklar": [
+        {
+          "ad": "Ekonomim, Yumurta fiyatlarında üç haftalık kesintisiz yükseliş, 24 Aralık 2026",
+          "url": "https://www.ekonomim.com/ekonomi/yumurta-fiyatlarinda-uc-haftalik-kesintisiz-yukselis-haberi-939455"
+        },
+        {
+          "ad": "Gıda Tarım, Yumurta fiyatlarında üç haftalık kesintisiz yükseliş, 24 Aralık 2026",
+          "url": "https://gidatarim.com/yumurta-fiyatlarinda-uc-haftalik-kesintisiz-yukselis/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-24-yumakli-gida-denetimi-2026",
+      "tur": "haber",
+      "tarih": "2026-12-24",
+      "yer": "Ankara",
+      "etiket": "Destekler ve Mevzuat",
+      "kategori": "destekler-ve-mevzuat",
+      "baslik": "Bakan Yumaklı: 2026’da 1 milyon 346 bin gıda denetimi yapıldı, 2 milyar 370 milyon lira ceza kesildi",
+      "seoBaslik": "2026 gıda denetimi 1,3 milyonu aştı",
+      "ozet": "Tarım ve Orman Bakanı İbrahim Yumaklı, 2026’da 1 milyon 346 bin gıda denetimi yapıldığını açıkladı. Uygunsuzluklar için 2 milyar 370 milyon lira ceza uygulandı.",
+      "govde": [
+        "Tarım ve Orman Bakanı İbrahim Yumaklı, Ulusal Gıda Referans Laboratuvarı ziyaretinin ardından 24 Aralık 2026’da 2026 yılı gıda denetimlerini açıkladı. Demirören Haber Ajansı, CNN Türk ve Milliyet’in aktardığına göre yıl içinde 1 milyon 346 bin gıda denetimi yapıldı. Uygunsuzluklar için toplam 2 milyar 370 milyon lira idari para cezası uygulandı. 511 işletme hakkında savcılığa suç duyurusunda bulunuldu.",
+        "Milliyet’in haberine göre Yumaklı, taklit ve tağşiş listelerinin gizlendiği yönündeki iddialara da değindi. Açıklamaya göre uygunsuzluklar duyuru sisteminde ve Güvenilir Gıda uygulamasında altı ay yayımlanıyor, ardından listelere e-Devlet üzerinden bakılabiliyor. Bakan, yeni yıl öncesinde restoran, toplu tüketim yeri ve satış noktalarında denetimlerin artırılacağını söyledi.",
+        "Aynı haberde içecek, kuru yemiş, beyaz et, kırmızı et, soğuk meze ve pasta gibi ürünlerde ek denetim yapılacağı belirtildi. Vatandaşların uygunsuzlukları Alo 174 Gıda Hattı veya Güvenilir Gıda uygulaması üzerinden bildirmesi istendi. Bakanlık sitesi bu turda açılamadığı için rakamlar bakanın açıklamasını aktaran haberlerden alındı.",
+        "Açıklanan ceza tutarı, kesilen cezaların toplamıdır; tahsil edilen tutar ayrıca verilmedi. Denetim sayısı da yılbaşından 24 Aralık 2026’ya kadar olan dönemi kapsıyor."
+      ],
+      "kaynaklar": [
+        {
+          "ad": "Demirören Haber Ajansı, Bakan Yumaklı: Bu yıl 1 milyon 346 bin gıda denetimi gerçekleştirdik, 24 Aralık 2026",
+          "url": "https://www.dha.com.tr/politika/bakan-yumakli-bu-yil-1-milyon-346-bin-gida-denetim-gerceklestirdik-3006197"
+        },
+        {
+          "ad": "Milliyet, Bakan Yumaklı: Güvenilir gıda konusunda toleransımız yok, 24 Aralık 2026",
+          "url": "https://uzmanpara.milliyet.com.tr/uzmanpara/bakan-yumakli-bakanligimizin-bugune-kadarki-butun-taklit-tagsis-listelerine-e-devlet-uzerinden-bakilabilir-7729458"
+        },
+        {
+          "ad": "CNN Türk, Bakan Yumaklı: Güvenli gıda vatandaşların hakkı, 24 Aralık 2026",
+          "url": "https://www.cnnturk.com/ekonomi/son-dakika-haberi-bakan-yumakli-guvenli-gida-vatandaslarin-hakki-3511634"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-24-brezilya-islenmis-sigir-bagirsagi-ihracat",
+      "tur": "haber",
+      "tarih": "2026-12-24",
+      "yer": "Türkiye",
+      "etiket": "Eleştirel Çalışmalar",
+      "kategori": "sorunlar",
+      "baslik": "Brezilya, Türkiye’ye işlenmiş sığır bağırsağı ihracatı için sağlık müzakerelerinin bittiğini açıkladı",
+      "seoBaslik": "Brezilya sığır bağırsağı ihracatı açıldı",
+      "ozet": "Brezilya, Türkiye’ye işlenmiş sığır bağırsağı ihracatı için sağlık görüşmelerinin bittiğini açıkladı. Ürün et ürünlerinde doğal kılıf olarak kullanılıyor.",
+      "govde": [
+        "Brezilya Tarım ve Hayvancılık Bakanlığı ile Dışişleri Bakanlığı, 21 Aralık 2026’da Türkiye’ye işlenmiş sığır bağırsağı ihracatını mümkün kılacak sağlık müzakerelerinin tamamlandığını duyurdu. Bakanlığın açıklamasına göre bu ürünler, başka kullanımlarının yanında sucuk ve sosis gibi et ürünlerinde doğal kılıf olarak kullanılıyor.",
+        "Açıklamada, 2025’te Türkiye’nin Brezilya’dan 3,2 milyar doların üzerinde tarım ve hayvancılık ürünü ithal ettiği, soya, kahve ve pamuğun öne çıktığı belirtildi. Aynı duyuruya göre Brezilya tarımı, 2023 başından bu yana 102 ülkede 737 pazar açılımına ulaştı.",
+        "Tarımdan Haber 23 Aralık 2026’da aynı duyuruyu aktardı ve ürünün tuzlanmış olarak gönderilebileceğini yazdı. Bakanlık metninde tuzlama şartı yer almadığı için bu ayrıntı yazıya alınmadı. Türkiye tarafında ithalat izninin hangi tarihte ve hangi belgeyle yürürlüğe gireceği, açılan resmi metinlerde belirtilmedi.",
+        "Gelişme, canlı hayvan ithalatından ayrı bir yan ürün ticaretidir. Türkiye’de kesilen hayvanların bağırsağının ne kadarının işlendiğine dair resmi bir oran bu kaynaklarda yok."
+      ],
+      "kaynaklar": [
+        {
+          "ad": "Brezilya Tarım ve Hayvancılık Bakanlığı, Abertura de mercado agropecuário para o Brasil na Turquia, 21 Aralık 2026",
+          "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/abertura-de-mercado-agropecuario-para-o-brasil-na-turquia"
+        },
+        {
+          "ad": "Brezilya Dışişleri Bakanlığı, nota conjunta MRE/MAPA, 21 Aralık 2026",
+          "url": "https://www.gov.br/mre/pt-br/canais_atendimento/imprensa/notas-a-imprensa/abertura-de-mercado-agropecuario-para-o-brasil-na-turquia-nota-conjunta-mre-mapa"
+        },
+        {
+          "ad": "Tarımdan Haber, Brezilya’dan sığır bağırsağı ithalatına izin çıktı, 23 Aralık 2026",
+          "url": "https://www.tarimdanhaber.com/canlisi-yetmedi-sira-bagirsagina-geldi-brezilyadan-hayvancilikta-yeni-ithalat-kapisi"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-24-adana-dogrusu-tarimsal-sulama-paneli",
+      "tur": "haber",
+      "tarih": "2026-12-24",
+      "yer": "Adana",
+      "etiket": "Hava ve iklim",
+      "kategori": "hava-ve-iklim",
+      "baslik": "Adana’da DoğruSU Adana Projesi kapsamında tarımsal sulama paneli düzenlendi",
+      "seoBaslik": "Adana’da sulama paneli yapıldı",
+      "ozet": "Adana’da DoğruSU Adana Projesi kapsamında TAYEM’de tarımsal sulama paneli yapıldı. Suyun verimli kullanımı ve kurumlar arası iş birliği konuşuldu.",
+      "govde": [
+        "Adana İl Tarım ve Orman Müdürlüğünün yürüttüğü DoğruSU Adana Projesi kapsamında “Mevcut Durum, Sorunlar ve Çözüm Önerileri” paneli, Adana Tarımsal Yayım ve Hizmetiçi Eğitim Merkezi’nde düzenlendi. Adana Toros Gazetesi, Kozan Ekspres ve İlkhaber’in 23 Aralık 2026 tarihli haberleri aynı paneli aktardı.",
+        "Panele Vali Yardımcısı Abdullah Şahin, İl Tarım ve Orman Müdürü Atilla Bayazıt, merkez müdürü Bülent Ayhan ve Bakanlık Eğitim ve Yayın Dairesi Başkanlığından Murat Ayvaz katıldı. Konuşmacılar Çukurova Üniversitesi öğretim üyeleri Bülent Özekici ve Mahmut Çetin, merkez müdür yardımcısı Fatih Barutçu ile eski Güney Yüreğir Sulama Birliği Başkanı İhsan Oğuz Beyarslan oldu.",
+        "Haberlerde panelde su kaynaklarının korunması, tarımsal sulamada karşılaşılan sorunlar ve suyun verimli kullanılması konuşulduğu yazıyor. Kurumlar ve paydaşlar arasında iş birliği gerektiği de dile getirildi. Panelde yeni bir sulama ücreti, kota veya yatırım tutarı açıklanmadı.",
+        "Aynı su gündemi, 24 Aralık’ta toplanan Tarımsal Kuraklık İl Kriz Merkezi’nde de ele alındı. İki toplantı ayrı etkinliklerdir; panel bir değerlendirme toplantısı, kriz merkezi ise 2027 çalışmalarını görüşen resmi kuruldur."
+      ],
+      "kaynaklar": [
+        {
+          "ad": "Adana Toros Gazetesi, Adana’da tarımsal sulama sorunlarına çözüm aranıyor, 23 Aralık 2026",
+          "url": "https://adanatorosgazetesi.net/adanada-tarimsal-sulama-sorunlarina-cozum-araniyor"
+        },
+        {
+          "ad": "Kozan Ekspres, Adana’da tarımın su sorununa ortak arayış, 23 Aralık 2026",
+          "url": "https://kozanekspres.com/haber/adana-tarimsal-sulama-sorunlari-dogrusu-paneli-9129"
+        },
+        {
+          "ad": "İlkhaber Gazetesi, Adana’da sürdürülebilir tarım için su yönetimi konuşuldu, 23 Aralık 2026",
+          "url": "https://www.ilkhaber-gazetesi.com/cevre/adana-da-surdurulebilir-tarim-icin-su-yonetimi-konusuldu-476595"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-24-narenciye-rekolte-pazar-ihracatci",
+      "tur": "haber",
+      "tarih": "2026-12-24",
+      "yer": "Mersin",
+      "etiket": "Eleştirel Çalışmalar",
+      "kategori": "sorunlar",
+      "baslik": "Narenciye ihracatçısı: rekolte büyüdü, meyvenin yeteri kadarı pazar bulamıyor",
+      "seoBaslik": "Narenciye rekoltesi pazar bulamıyor",
+      "ozet": "Mersinli narenciye ihracatçısı, rekolte artsa da meyvenin yeterince pazar bulamadığını söyledi. Ekim tahmini limon, mandalina ve portakalda artış gösteriyor.",
+      "govde": [
+        "FreshPlaza’nın 23 Aralık 2026’da yayımladığı söyleşide, Mersin’deki Mersitra Citrus şirketinin iş geliştirme müdürü Alihan Comert, Türkiye narenciye rekoltesinin geçen yılki donun ardından toparlandığını ve artan miktarın fiyatlara baskı yaptığını söyledi. Comert, şirketin ana ürününün limon olduğunu, ardından mandalina ve portakal geldiğini belirtti.",
+        "Comert, ekim tahminine göre limon üretiminin yüzde 65, mandalinanın yüzde 36, portakalın yüzde 76 arttığını söyledi. Tarım ve Orman Bakanlığı istatistik sayfasındaki 2026 yılı bitkisel üretim ikinci tahmini de limonda yüzde 65,0, mandalinada yüzde 36,0 ve portakalda yüzde 76,4 artış öngörüyor. Tahmin, aralık sonunda yayımlanacak nihai sonuç değildir.",
+        "Comert, ekim sonuna kadar Akdeniz ihracatçı birliklerine kayıtlı limon ihracatının miktarda yüzde 56 arttığını, dolar değerinde yüzde 13 azaldığını söyledi. Akdeniz İhracatçı Birliklerinin ekim 2026 raporunda ise Türkiye geneli limon ihracatı miktarda yüzde 26 artmış, değerde yüzde 33 azalmış görünüyor. İki rakam aynı kapsamda olmadığı için ihracatçının verdiği oran resmi tablo yerine geçmez.",
+        "Comert, Rusya’nın Türk narenciyesi için önemli bir pazar olduğunu, deniz taşımasındaki aksama ve kara geçiş belgesi sıkıntısının ihracatı yavaşlattığını, üreticinin elinde satılmamış meyve kaldığını söyledi. 10 Aralık’ta Adana halinde limon ve mandalinanın kilosunun 3-7 lira arasında işlem gördüğünü de belirtti; bu aralık söyleşideki beyandır. Sitemizdeki 22 Aralık Adana narenciye yazısı, dalda kalma riskine karşı ihracat desteği çağrısını aktarmıştı."
+      ],
+      "kaynaklar": [
+        {
+          "ad": "FreshPlaza, Despite the large Turkish citrus crop, not enough of the fruit is finding a market, 23 Aralık 2026",
+          "url": "https://www.freshplaza.com/article/9905533/despite-the-large-turkish-citrus-crop-not-enough-of-the-fruit-is-finding-a-market/"
+        },
+        {
+          "ad": "Tarım ve Orman Bakanlığı, Bitkisel Üretim 2. Tahmini, 2026, 27 Ekim 2026",
+          "url": "https://istatistik.tarimorman.gov.tr/Sayfa/Detay/2392"
+        },
+        {
+          "ad": "Akdeniz İhracatçı Birlikleri, Ekim 2026 yaş meyve sebze ihracat değerlendirme raporu, 4 Kasım 2026",
+          "url": "https://www.akib.org.tr/files/documents/Ekim%202026%20YMS%20%C4%B0hracat%20De%C4%9Ferlendirme%20Raporu.pdf"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-24-tsuab-tohumluk-kredi-vadesi",
+      "tur": "haber",
+      "tarih": "2026-12-24",
+      "yer": "Türkiye",
+      "etiket": "Eleştirel Çalışmalar",
+      "kategori": "sorunlar",
+      "baslik": "TSÜAB, tohumluk alacakları için Ziraat Bankası’ndan kredi vadesinin uzatılmasını istedi",
+      "seoBaslik": "TSÜAB tohumluk için vade istedi",
+      "ozet": "TSÜAB, ürününü satamayan çiftçilerin tohumluk borcunu ödeyemediğini belirterek Ziraat Bankası’ndan kredi vadesinin yeniden değerlendirilmesini istedi.",
+      "govde": [
+        "Tohum Sanayicileri ve Üreticileri Alt Birliği (TSÜAB), çiftçilerin ürününü hasat edip satamaması yüzünden tohumluk borçlarını zamanında ödeyemediğini belirterek Ziraat Bankası Genel Müdürlüğünden kredi vadelerinin uzatılmasını istedi. Tarımdan Haber’in 23 Aralık 2026 tarihli haberine göre yazı, birlik genel sekreteri Hamit Ayanoğlu imzasıyla 16 Aralık 2026’da gönderildi.",
+        "Haberde aktarılan yazıya göre 2026 sonbaharında aşırı yağış nedeniyle İç Anadolu’da mısır, patates ve şeker pancarı, Doğu Anadolu’da şeker pancarı, Güneydoğu Anadolu’da mısır ve pamuk hasat edilemedi. Alacağını tahsil edemeyen firmaların 2026-2027 sözleşmeli tohumluk üretiminin finansmanında sıkıntı yaşayabileceği belirtildi.",
+        "TSÜAB, bu yıl uygulanan 6 aylık vadelerin 12 aya çıkarılmasını veya vadelerin tahsilat süresine göre firmalarla ayrı ayrı görüşülmesini istedi. Yazıda, hasadı geciken çiftçilerin yeni yılın ilk aylarındaki ekimde kullanacağı tohumluk faturalarının 31 Aralık 2026’dan sonra kesileceği, bu yüzden sertifikalı tohumluk kullanım desteğinde sorun çıkabileceği de yer aldı. Yazının dağıtımında Tarım Reformu Genel Müdürlüğü, Bitkisel Üretim Genel Müdürlüğü ve Türkiye Tohumcular Birliği bulunduğu aktarıldı.",
+        "Bu talep, bankanın vadeyi uzattığı anlamına gelmiyor. AGRONEWS aynı haberi Tarımdan Haber’e dayanarak aktardı. Ziraat Bankasının yanıtı ve bağımsız ikinci bir kaynak bu haberde yer almıyor."
+      ],
+      "kaynaklar": [
+        {
+          "ad": "Tarımdan Haber, Çiftçi ürününü satamadı, tohum sanayicisi alacağını tahsil edemedi, 23 Aralık 2026",
+          "url": "https://www.tarimdanhaber.com/ciftci-urununu-satamadi-tohum-sanayicisi-alacagini-tahsil-edemedi-ziraat-bankasina-kredi-vadesi-basvurusu"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-24-kirmizi-biber-kurutma-hammadde",
+      "tur": "haber",
+      "tarih": "2026-12-24",
+      "yer": "Türkiye",
+      "etiket": "Eleştirel Çalışmalar",
+      "kategori": "sorunlar",
+      "baslik": "Kırmızı biberde kurutma sorunu hammaddeyi azalttı: işlenmemiş ürünün fiyatı 250 lirayı aştı",
+      "seoBaslik": "Kırmızı biberde kurutma sıkıntısı",
+      "ozet": "Kırmızı biberde kurutma sorunu işlenebilir ürünü azalttı. Sektör temsilcilerine göre geçen yıl 100 lira olan işlenmemiş biber 250 lirayı aştı.",
+      "govde": [
+        "Tarımdan Haber’in 22 Aralık 2026 tarihli haberine göre kırmızı biber sektöründe asıl sıkıntı, hasat edilen biberin olumsuz hava yüzünden kurutulamaması. Sektör temsilcileri, tatlı biber üretiminde bir miktar düşüş olduğunu, ancak arz daralmasının temel nedeninin kurutma aşaması olduğunu söyledi.",
+        "Aynı habere göre birçok üretim bölgesinde havanın kurutmaya elverişli olmaması nedeniyle ürünün bir kısmı çürüdü. Bu kayıp, pul biber başta olmak üzere işlenmiş biberde arzı azalttı. Temsilcilerin verdiği bilgiye göre geçen yıl çiftçiden 100 liraya alınan işlenmemiş kırmızı biberin aynı miktarı bu yıl 250 lirayı aştı.",
+        "Adının açıklanmasını istemeyen bir sanayici, satışlarının geçen yıla göre üçte bir düştüğünü ve işleyecek ürün bulunamazsa fabrikaların kısa sürede durabileceğini söyledi. Sanayici, ithalatta referans fiyat üzerinden vergilendirme ile Çin’den gelen tatlı biberde uygunluk uygulamasının sorun olduğunu, kamu kurumlarıyla görüşmelerin sürdüğünü belirtti.",
+        "Aktarılan fiyat, sektör temsilcilerinin verdiği işlenmemiş ürün fiyatıdır; perakende pul biber fiyatı değildir. Haber, Tarımdan Haber’in sektör temsilcileriyle yaptığı görüşmeye dayanıyor."
+      ],
+      "kaynaklar": [
+        {
+          "ad": "Tarımdan Haber, Kırmızı biber sektöründe hammadde sıkıntısı, 22 Aralık 2026",
+          "url": "https://www.tarimdanhaber.com/kirmizi-biber-sektorunde-hammadde-sikintisi-sanayici-uretimin-durmasindan-endiseli"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-24-dunyadan-abd-tarim-yasasi-imzalandi",
+      "tur": "haber",
+      "tarih": "2026-12-24",
+      "yer": "Palm Beach, ABD",
+      "etiket": "Dünyadan",
+      "kategori": "dunyadan",
+      "baslik": "ABD Başkanı Trump beş yıllık tarım yasasını imzaladı: E15 yıl boyu satılabilecek",
+      "seoBaslik": "ABD tarım yasası imzalandı",
+      "ozet": "ABD Başkanı Donald Trump beş yıllık tarım yasasını 23 Aralık 2026’da imzaladı. Yasa, yüzde 15 etanol katkılı benzinin yıl boyu satışına izin veriyor.",
+      "govde": [
+        "ABD Başkanı Donald Trump, beş yıllık tarım yasasını 23 Aralık 2026’da Florida’daki Mar-a-Lago’da imzaladı. Anadolu Ajansı’nın 24 Aralık tarihli haberine göre yasa, 11 Aralık’ta Temsilciler Meclisinde 376’ya karşı 43, 18 Aralık’ta Senatoda 88’e karşı 9 oyla kabul edilmişti. Sitemizde Meclis ve Senato aşamaları 14 ve 15 Aralık’ta yazılmıştı; imza, o sürecin son adımıdır.",
+        "Agri-Pulse’a göre yasa, yüzde 15 etanol ve yüzde 85 benzinden oluşan E15 yakıtın yıl boyu satışına izin veriyor. Düşük gelirli hanelere gıda yardımı sağlayan SNAP programında, hata oranı yüksek eyaletlere maliyet aktarımının başlaması iki yıl erteleniyor. Aynı kaynak, koruma programı ödeneklerinin uzun vadede artırıldığını, kısa vadede ise bazı kalemlerin düştüğünü yazıyor.",
+        "Anadolu Ajansı, yasanın emtia desteği, ürün sigortası, tarım kredisi ve ihracat tanıtımı gibi alanları kapsadığını, bazı sığır eti ürünlerinde menşe ülke bilgisinin zorunlu hale geldiğini aktardı. Associated Press’in Morning Ag Clips’te yayımlanan haberine göre Trump, imza töreninden sonra SNAP’teki usulsüzlükleri hedefleyen bir kararname de imzaladı.",
+        "Yasa, ABD’nin mısır talebini etanol üzerinden etkileyebilir. Türkiye yem ve mısır piyasasına doğrudan bir etki, açılan kaynaklarda hesaplanmadı. Bu yüzden Çukurova için ayrı bir sonuç paragrafı yazılmadı."
+      ],
+      "kaynaklar": [
+        {
+          "ad": "Anadolu Ajansı, ABD Başkanı Trump 5 yıllık tarım yasasını imzaladı, 24 Aralık 2026",
+          "url": "https://www.aa.com.tr/tr/ekonomi/abd-baskani-trump-5-yillik-tarim-yasasini-imzaladi/4169261"
+        },
+        {
+          "ad": "Agri-Pulse, Trump signs farm bill into law, 23 Aralık 2026",
+          "url": "https://www.agri-pulse.com/articles/25694-farm-bill-signed-into-law"
+        },
+        {
+          "ad": "Morning Ag Clips / Associated Press, A 5-Year Farm Bill to Expand Ethanol in Gasoline and Delay SNAP Changes Becomes Law, 23 Aralık 2026",
+          "url": "https://www.morningagclips.com/a-5-year-farm-bill-to-expand-ethanol-in-gasoline-and-delay-snap-changes-becomes-law/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-24-dunyadan-abd-kuzu-ithalat-tarife-onerisi",
+      "tur": "haber",
+      "tarih": "2026-12-24",
+      "yer": "Washington, ABD",
+      "etiket": "Dünyadan",
+      "kategori": "dunyadan",
+      "baslik": "ABD Uluslararası Ticaret Komisyonu kuzu eti ithalatına dört yıllık kademeli tarife önerdi",
+      "seoBaslik": "ABD kuzu ithalatına tarife önerisi",
+      "ozet": "ABD Uluslararası Ticaret Komisyonu kuzu eti ithalatına dört yıllık kademeli tarife önerdi. Yüzde 12,5 ile yüzde 30 arasındaki öneri henüz karar değil.",
+      "govde": [
+        "ABD Uluslararası Ticaret Komisyonu, kuzu eti ithalatının yerli üreticiye zarar verip vermediğine ilişkin soruşturmanın ardından Başkana önerisini 23 Aralık 2026’da iletti. Agri-Pulse’a göre komisyon kasımda 3’e 3 bölünmüştü. Önerilen tarife kotası dört yıl sürecek ve yüzde 12,5 ile yüzde 30 arasında değişecek.",
+        "Agri-Pulse’ın aktardığı ilk yıl önerisine göre 170 milyon libreye kadar ithalat yüzde 12,5, 171 milyon ile 251,25 milyon libre arası yüzde 22, bunun üzerindeki miktar yüzde 30 tarifeye tabi olacak. Kota her yıl değişecek. Öneriyi hazırlayan üyeler, Avustralya’ya yıllık kota içi miktarın yüzde 73’ünü, Yeni Zelanda’ya yüzde 26’sını, diğer ülkelere yüzde 1’ini ayırmayı önerdi.",
+        "Beef + Lamb New Zealand, önerinin ülkeye özgü kota içerdiğini ve bunun nihai karar olmadığını 24 Aralık 2026’da açıkladı. Kuruluşa göre Yeni Zelanda’nın 2026’da ABD’ye kuzu eti ihracatı yaklaşık 30 bin tondu. Nihai kararın 2027 Mart’ından önce beklenmediği belirtildi. Farmonline da önerinin Başkana sunulacağını ve henüz yürürlüğe girmediğini yazdı.",
+        "Öneri kabul edilirse ABD’ye kuzu eti satan ülkelerin maliyeti artabilir. Türkiye’nin bu pazardaki payına dair bir rakam kaynaklarda yok. Haber, öneri aşamasındaki bir ticaret önlemidir."
+      ],
+      "kaynaklar": [
+        {
+          "ad": "Agri-Pulse, USITC recommends tariffs, financial measures in lamb injury case, 23 Aralık 2026",
+          "url": "https://www.agri-pulse.com/articles/25697-usitc-recommends-tariffs-financial-measures-in-lamb-injury-case"
+        },
+        {
+          "ad": "Beef + Lamb New Zealand, New Zealand red meat sector concerned and disappointed by US lamb import recommendation, 24 Aralık 2026",
+          "url": "https://beeflambnz.com/news/new-zealand-red-meat-sector-concerned-and-disappointed-us-lamb-import-recommendation"
+        },
+        {
+          "ad": "Farmonline, US trade commissioners propose tiered tariffs on lamb imports, 24 Aralık 2026",
+          "url": "https://www.farmonline.com.au/story/9413828/us-trade-commissioners-propose-tiered-tariffs-on-lamb-imports/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-24-dunyadan-ingiltere-gida-ihracat-destegi",
+      "tur": "haber",
+      "tarih": "2026-12-24",
+      "yer": "Londra, İngiltere",
+      "etiket": "Dünyadan",
+      "kategori": "dunyadan",
+      "baslik": "İngiltere, AB pazarına dönüş için gıda ve içecek ihracatına yeni destek paketi açıkladı",
+      "seoBaslik": "İngiltere gıda ihracatına destek",
+      "ozet": "İngiltere, AB pazarına dönüş için gıda ve içecek ihracatına yeni destek paketi açıkladı. Avrupa’daki tarım ataşesi sayısı ikiden beşe çıkarılacak.",
+      "govde": [
+        "İngiltere Çevre, Gıda ve Kırsal İşler Bakanlığı, 24 Aralık 2026’da gıda ve içecek ihracatına yönelik yeni bir destek paketi açıkladı. Paket, İngiltere genelinde üç yeni ihracat danışmanı görevlendirilmesini ve Avrupa’daki bakanlık ataşesi sayısının ikiden beşe çıkarılmasını öngörüyor.",
+        "Bakanlığa göre İngiltere’nin AB’ye gıda ihracatı 2018’den bu yana reel olarak 4,7 milyar sterlin azaldı. Açıklamada, AB ile yeni gıda ve içecek anlaşmasının rutin kontrolleri ve evrak yükünü kaldıracağı belirtildi. AB, 2025’te İngiltere tarım ve gıda ihracatının yüzde 58’ini, 14,9 milyar sterlinlik kısmını aldı.",
+        "Paket kapsamında İngiltere ve Avrupa’da alıcılarla üreticileri buluşturan etkinlikler ve “Buy British in Europe” kampanyası duyuruldu. Bakanlık, 2023’ten bu yana AB ticaretine yönelik 1,09 milyondan fazla ihracat sağlık sertifikası düzenlendiğini, işletmelere maliyetin 87 milyon ile 217 milyon sterlin arasında olduğunu yazdı.",
+        "Anlaşma, İngiltere ürününün AB pazarına dönüşünü kolaylaştırmayı hedefliyor. Türkiye’nin İngiltere veya AB narenciye pazarına etkisine dair bir değerlendirme açıklamada yok."
+      ],
+      "kaynaklar": [
+        {
+          "ad": "GOV.UK / DEFRA, Christmas comes early for British food producers as government announces new export push to win back Europe, 24 Aralık 2026",
+          "url": "https://www.gov.uk/government/news/christmas-comes-early-for-british-food-producers-as-government-announces-new-export-push-to-win-back-europe"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-24-dunyadan-brezilya-newcastle-santa-catarina",
+      "tur": "haber",
+      "tarih": "2026-12-24",
+      "yer": "Santa Catarina, Brezilya",
+      "etiket": "Dünyadan",
+      "kategori": "dunyadan",
+      "baslik": "Brezilya, Santa Catarina’daki Newcastle hastalığı odaklarının kontrolünü tamamladı",
+      "seoBaslik": "Brezilya Newcastle önlemleri bitti",
+      "ozet": "Brezilya, Santa Catarina’daki beş Newcastle odağının kontrolünü tamamladı. Yapılan 3.811 klinik incelemenin hiçbirinde hastalık belirtisi görülmedi.",
+      "govde": [
+        "Brezilya Tarım ve Hayvancılık Bakanlığı, Santa Catarina’da ekim ve kasım 2026’da kesimlik hindi işletmelerinde saptanan beş Newcastle hastalığı odağına ilişkin çalışmaları 23 Aralık 2026’da tamamladığını açıkladı. Bakanlığa göre enfeksiyon bu işletmelerle sınırlı kaldı; ticari sürülere veya küçük ölçekli yetiştiriciliğe yayıldığına dair kanıt bulunmadı.",
+        "Çalışmalar sırasında 3.811 klinik inceleme yapıldı. Bunların 469’u ticari işletmede, 3.342’si küçük ölçekli yetiştiricilikteydi. Hiçbirinde hastalık belirtisi görülmedi. Ticari kanatlı işletmelerinde virüs araştırması için 270’ten fazla örnek incelendi.",
+        "Bakanlık, olayın kapandığını Dünya Hayvan Sağlığı Örgütüne ve kısıtlama koyan ithalatçı ülkelere bildireceğini açıkladı. Bu bildirim, odaklar nedeniyle kısıtlama uygulayan pazarlarda ihracatın yeniden açılması için gereken adımlardan biri olarak gösterildi.",
+        "Brezilya kanatlı ihracatında önemli bir ülkedir. Türkiye’ye yönelik bir kısıtlama veya sevkiyat kararı açıklamada yer almadı."
+      ],
+      "kaynaklar": [
+        {
+          "ad": "Brezilya Tarım ve Hayvancılık Bakanlığı, Mapa conclui ações de controle e erradicação da doença de Newcastle em Santa Catarina, 23 Aralık 2026",
+          "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/mapa-conclui-acoes-de-controle-e-erradicacao-da-doenca-de-newcastle-em-santa-catarina"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-24-dunyadan-brezilya-ilk-biyoherbisit",
+      "tur": "haber",
+      "tarih": "2026-12-24",
+      "yer": "Brasília, Brezilya",
+      "etiket": "Dünyadan",
+      "kategori": "dunyadan",
+      "baslik": "Brezilya, ülkenin ilk biyolojik yabancı ot ilacını kaydetti",
+      "seoBaslik": "Brezilya ilk biyoherbisiti kaydetti",
+      "ozet": "Brezilya Tarım Bakanlığı 2026’da ülkenin ilk biyoherbisitini kaydetti. Ürün palm ve portakal özlerinden formüle edildi; yaprakta temas yoluyla etki ediyor.",
+      "govde": [
+        "Brezilya Tarım ve Hayvancılık Bakanlığı, 23 Aralık 2026’da ülkenin 2026’da ilk biyoherbisitini kaydettiğini açıkladı. Bakanlığa göre yabancı ot kontrolünde daha önce kayıtlı biyolojik ürün yoktu. Ürün, palm (Elaeis guineensis) ve portakal (Citrus sinensis) bitki özlerinden formüle edildi.",
+        "Bakanlık açıklamasına göre ürün yaprakta temas yoluyla etki ediyor; kütikula ve hücre zarlarına zarar vererek dokunun kurumasına ve yabancı otun ölümüne yol açıyor. Toksikolojik sınıflamada akut zarar vermesi beklenmeyen ürünler için kullanılan Kategori 5, çevresel sınıflamada çevreye az tehlikeli ürünler için kullanılan Sınıf IV verildi.",
+        "Kayıt, yabancı otlar çıktıktan ve en fazla iki yapraklı olduktan sonra iki uygulama biçimine izin veriyor. Turunçgil ve kahve bahçelerinde ilaç, ürüne değmeden yabancı otun üzerine yöneltilmiş püskürtme ile uygulanacak. Sonbahar döneminde ise tarla genelinde uygulama yapılabilecek. Bakanlık, etkinin erken dönemde ve diğer mücadele yöntemleriyle birlikte daha iyi olduğunu belirtti.",
+        "Bakanlığa göre 2025’te Brezilya’da satılan etken maddelerin yüzde 46,5’i yabancı ot ilaçlarıydı. Aynı yıl biyolojik girdilerin satışı 2024’e göre yüzde 87,4 artarak 168 bin 865 tona çıktı. Türkiye’de bu ürünün kaydı veya satışı açıklamada yer almıyor."
+      ],
+      "kaynaklar": [
+        {
+          "ad": "Brezilya Tarım ve Hayvancılık Bakanlığı, Mapa registra primeiro bioherbicida do Brasil, 23 Aralık 2026",
+          "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/mapa-registra-primeiro-bioherbicida-do-brasil"
+        },
+        {
+          "ad": "Canal Rural, Mapa registra primeiro bioherbicida do Brasil, 23 Aralık 2026",
+          "url": "https://www.canalrural.com.br/agricultura/mapa-registra-primeiro-bioherbicida-do-brasil/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-24-dunyadan-guney-afrika-kus-gribi-asi-taslagi",
+      "tur": "haber",
+      "tarih": "2026-12-24",
+      "yer": "Pretoria, Güney Afrika",
+      "etiket": "Dünyadan",
+      "kategori": "dunyadan",
+      "baslik": "Güney Afrika, kuş gribine karşı koruyucu aşı programı taslağını görüşe açtı",
+      "seoBaslik": "Güney Afrika kuş gribi aşı taslağı",
+      "ozet": "Güney Afrika, kuş gribine karşı koruyucu aşı programı taslağını görüşe açtı. İlgililere yazılı görüş bildirmek için 45 takvim günü süre verildi.",
+      "govde": [
+        "Güney Afrika Tarım Bakanı Willie Aucamp, yüksek patojeniteli kuş gribine karşı koruyucu aşılamayı düzenleyen taslak hayvan sağlığı programının 23 Aralık 2026’da Resmî Gazete’de yayımlandığını açıkladı. Farmers Weekly ve TimesLIVE’ın aktardığına göre taslak, 1984 tarihli Hayvan Hastalıkları Kanunu’nun 10. maddesine dayanıyor.",
+        "Taslak, aşılamayı koordine edecek kayıtlı bir veteriner hekim ile bağımsız bir teknik danışma kurulu öngörüyor. Kurulda sektör, Tarımsal Araştırma Konseyinin kuş gribi referans laboratuvarı ve bakanlık temsilcileri yer alacak. Kayıtlı aşı, soğuk zincir, doz kaydı ve işletme biyogüvenliğinin doğrulanması da taslakta bulunuyor.",
+        "Aşılanan işletmelerde saha virüsünü erken saptamak için izleme sürecek. Bakanlık, bunun halk sağlığını ve Dünya Hayvan Sağlığı Örgütü kurallarına uygun pazar erişimini korumayı amaçladığını belirtti. İlgililer, yayım tarihinden itibaren 45 takvim günü içinde yazılı görüş verebilecek.",
+        "Taslağın yayımlanması, aşının hemen uygulanacağı anlamına gelmiyor. Bakanlık, programın ne zaman yürürlüğe gireceğini açıklamadı. Türkiye’deki kanatlı aşı kurallarına dair bir değişiklik bu kaynaklarda yok."
+      ],
+      "kaynaklar": [
+        {
+          "ad": "Farmers Weekly, Draft HPAI vaccination scheme published for comment, 23 Aralık 2026",
+          "url": "https://www.farmersweekly.co.za/agri-news/south-africa/draft-hpai-vaccination-scheme-published-for-comment/"
+        },
+        {
+          "ad": "TimesLIVE, Farmers urged to join workable bird flu vaccine plan, 23 Aralık 2026",
+          "url": "https://www.timeslive.co.za/news/sci-tech/2026-12-23-farmers-urged-to-join-workable-bird-flu-vaccine-plan/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-24-dunyadan-ispanya-noduler-dermatit-asi-sonu",
+      "tur": "haber",
+      "tarih": "2026-12-24",
+      "yer": "Madrid, İspanya",
+      "etiket": "Dünyadan",
+      "kategori": "dunyadan",
+      "baslik": "İspanya, yumrulu deri hastalığına karşı aşılamayı 31 Aralık 2026’da bitiriyor",
+      "seoBaslik": "İspanya nodüler dermatit aşısı bitiyor",
+      "ozet": "İspanya Tarım Bakanlığı, Katalonya ve Aragon’da yumrulu deri hastalığı aşısını 31 Aralık 2026’da sonlandıracak. Ülkede son vaka 3 Mart 2026’da görülmüştü.",
+      "govde": [
+        "İspanya Tarım, Balıkçılık ve Gıda Bakanlığı, yumrulu deri hastalığına (nodüler dermatit) karşı aşılamayı Katalonya ve Aragon’da 31 Aralık 2026’dan itibaren sonlandıracağını açıkladı. Agropopular ve Diario Veterinario’nun aktardığına göre bu adımla ülke genelindeki aşılama kampanyası bitecek.",
+        "Kaynaklara göre ülkede son vaka 3 Mart 2026’da Huesca’nın Fiscal beldesinde görüldü. Toplam 20 odak doğrulandı; bunların 18’i Girona, 2’si Huesca ilindeydi. Karar, hastalığın seyrinin olumlu olmasına ve aşı kapsama oranının yüksek kalmasına dayandırıldı.",
+        "1 Ocak 2027’den itibaren Katalonya ve Aragon’daki mevcut aşılama bölgeleri yeniden sınıflanacak. Sağlık statüsünün geri alınması ve hayvan hareketi kısıtlarının kalkması için sekiz aylık bekleme süresi başlayacak. Bu sürede Avrupa Birliği kurallarındaki sağlık şartları sürecek.",
+        "Fransa da Pireneler’deki illerde aşılamayı 31 Aralık 2026’da durduracak. Türkiye’de bu hastalığa dair yeni bir vaka veya kısıtlama, açılan kaynaklarda yer almadı."
+      ],
+      "kaynaklar": [
+        {
+          "ad": "Agropopular, España pondrá fin a la vacunación frente a la dermatosis nodular contagiosa el 31 de diciembre, 23 Aralık 2026",
+          "url": "https://www.agropopular.com/dermatosis-vacunacion-231226/"
+        },
+        {
+          "ad": "Diario Veterinario, España pondrá fin a la vacunación frente a la dermatosis nodular contagiosa el 31 de diciembre, 22 Aralık 2026",
+          "url": "https://www.diarioveterinario.com/t/6142372/espana-pondra-fin-vacunacion-dermatosis-nodular-contagiosa"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-24-dunyadan-polonya-newcastle-11-odak",
+      "tur": "haber",
+      "tarih": "2026-12-24",
+      "yer": "Varşova, Polonya",
+      "etiket": "Dünyadan",
+      "kategori": "dunyadan",
+      "baslik": "Polonya’da 13-17 Aralık’ta 11 yeni Newcastle hastalığı odağı doğrulandı",
+      "seoBaslik": "Polonya’da 11 Newcastle odağı",
+      "ozet": "Polonya’da 13-17 Aralık 2026 arasında 70/2026 ile 80/2026 numaralı 11 Newcastle odağı doğrulandı. Odakların hepsi küçük ölçekli kümeslerde görüldü.",
+      "govde": [
+        "Polonya’da veteriner servisleri, 13-17 Aralık 2026 arasında 70/2026 ile 80/2026 numaralı 11 yeni Newcastle hastalığı odağı doğruladı. Agropolska’nın 23 Aralık tarihli haberine göre odakların hepsi küçük ölçekli kümeslerde, Kujawsko-Pomorskie ve Wielkopolskie voyvodalıklarında görüldü.",
+        "Kujawsko-Pomorskie’de beş odak bildirildi. Bunlar Lubstówek, Dębiny, Sulinowo, Olszewka ve Lutowo yerleşimlerindeydi. Wielkopolskie’de altı odak Lednogóra, Nowy Belęcin, Jabłonna, Gościejewo, Kozłowo ve Mórka’da doğrulandı. Sürüler çoğunlukla yumurtacı veya genel amaçlı tavuklardan oluşuyordu; bazı kümeslerde ördek de vardı.",
+        "Ana Veteriner Müfettişliği verilerini derleyen listelerde aynı 11 odak, 24 Aralık 2026 itibarıyla sürüyor görünüyor. Agropolska, hastalık nedeniyle itlaf edilen kanatlı sayısının 5.505’e ulaştığını yazdı. Bu toplam, yalnızca bu 11 odağa ait olmayabilir; resmi listede ayrı bir toplam satırı açılmadı.",
+        "Newcastle, kanatlılarda yüksek bulaşıcılıklı bir virüs hastalığıdır. Türkiye’de bu odaklara bağlı bir kısıtlama, açılan kaynaklarda bildirilmedi."
+      ],
+      "kaynaklar": [
+        {
+          "ad": "Agropolska, Wysyp ognisk ND. 11 nowych w dwóch województwach, 23 Aralık 2026",
+          "url": "https://www.agropolska.pl/hodowla/drob/wysyp-ognisk-nd-11-nowych-w-dwoch-wojewodztwach/"
+        },
+        {
+          "ad": "Główny Inspektorat Weterynarii, Rzekomy pomór drobiu (ND)",
+          "url": "https://wetgiw.gov.pl/nadzor-weterynaryjny/rzekomy-pomor-drobiu-nd"
+        },
+        {
+          "ad": "DlaFerm, Rzekomy pomór drobiu (ND) 2026, GIW verisi, 24 Aralık 2026",
+          "url": "https://dlaferm.pl/mapa/nd"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-24-dunyadan-abd-fao-bechdol-adayligi",
+      "tur": "haber",
+      "tarih": "2026-12-24",
+      "yer": "Washington, ABD",
+      "etiket": "Dünyadan",
+      "kategori": "dunyadan",
+      "baslik": "ABD, FAO Genel Direktörlüğü için Beth Bechdol’u aday göstereceğini açıkladı",
+      "seoBaslik": "ABD, FAO için Bechdol’u aday gösterdi",
+      "ozet": "ABD, FAO Genel Direktörlüğü için Beth Bechdol’u aday göstereceğini açıkladı. Bechdol, örgütün genel direktör yardımcısı olarak görev yapıyor.",
+      "govde": [
+        "ABD Dışişleri Bakanı Marco Rubio, 23 Aralık 2026’da ABD’nin Birleşmiş Milletler Gıda ve Tarım Örgütü (FAO) Genel Direktörlüğü için Beth Bechdol’u aday gösterme niyetini açıkladı. Açıklamada, örgütün 70 yıldır bir Amerikalı tarafından yönetilmediği belirtildi.",
+        "Bechdol, 2020’den beri FAO genel direktör yardımcısıdır. Rubio, onun gıda krizlerine yanıtı, acil tarım yardımını ve Tarım Komitesi gibi teknik organların çalışmasını yürüttüğünü yazdı. Agri-Pulse’a göre Bechdol, Indiana’da yedi kuşaktır tahıl üreten bir aile çiftliğinde büyüdü; daha önce ABD Tarım Bakanlığında ve Indiana Tarım Bakanlığında görev aldı.",
+        "Agri-Pulse, mevcut Genel Direktör Qu Dongyu’nun görev süresinin 31 Temmuz 2027’de biteceğini ve İtalya, İspanya, İrlanda, Türkiye, Angola ile Peru’dan adaylar bulunduğunu aktardı. Seçim, üye ülkelerin oyuyla yapılacak. Adaylık, Bechdol’un seçildiği anlamına gelmiyor.",
+        "FAO, dünya tarım ve gıda istatistikleri ile teknik programları yürüten kuruluştur. Adaylığın Türkiye tarım politikasına doğrudan etkisi, kaynaklarda yer almadı."
+      ],
+      "kaynaklar": [
+        {
+          "ad": "ABD Dışişleri Bakanlığı, U.S. Support for Beth Bechdol as the Next FAO Director-General, 23 Aralık 2026",
+          "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/u-s-support-for-beth-bechdol-as-the-next-fao-director-general/"
+        },
+        {
+          "ad": "Agri-Pulse, Trump Administration nominates Bechdol to lead FAO, 23 Aralık 2026",
+          "url": "https://www.agri-pulse.com/articles/25693-trump-administration-nominates-bechdol-to-lead-fao"
+        }
+      ]
+    },
     {
       "id": "2026-12-23-ahirda-hava-yatma-seviyesine-inince-sut-verimi-ve-kalitesi-toparlaniyo",
       "tur": "arastirma",
