@@ -1,5 +1,6 @@
 /* Tarsus geneli 8 bölgeli ayaz ve tarım risk sistemi. Kütüphane kullanmaz.
-   İlk içerik /ayaz/tarsus-gunluk.json dosyasından gelir; isteğe bağlı canlı yenileme Open-Meteo saatlik tahmini kullanır. */
+   İlk içerik /ayaz/tarsus-gunluk.json ve /ayaz/tarsus-saatlik.json dosyalarından gelir;
+   isteğe bağlı canlı yenileme Open-Meteo saatlik tahmini kullanır. */
 (function (kok) {
   "use strict";
 
@@ -14,6 +15,14 @@
     { id: "H", ad: "Sağanak, dolu ve su baskını", kisa: "Sağanak" },
     { id: "I", ad: "Sera gece yoğuşması ve ısıtma", kisa: "Sera" }
   ];
+  var ZARARLILAR = [
+    { id: "kirmizi_orumcek", ad: "Kırmızı Örümcek" },
+    { id: "pas_bocegi", ad: "Pas Böceği" },
+    { id: "unlu_bit", ad: "Unlu Bit" },
+    { id: "kabuklu_bit", ad: "Kabuklu Bit" }
+  ];
+  var PEST_UYARI = "İlaçlama önerisi veya reçete değildir; yalnızca iklim koşullarına göre saha kontrolü ve takip önceliği göstergesidir.";
+  var VARSAYILAN_BOLGE = "B1";
 
   function e(s) {
     return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
@@ -34,7 +43,7 @@
     var t = String(d || "");
     if (/yüksek|çamurlu|don|şiddetli/i.test(t)) return "yuksek";
     if (/dikkat|nemli|orta|radyatif|ayaz/i.test(t)) return "orta";
-    if (/rahat|yok|uygun|stabil|düşük|seyrek/i.test(t)) return "dusuk";
+    if (/rahat|yok|uygun|stabil|düşük|seyrek|çok düşük/i.test(t)) return "dusuk";
     return "veri_yok";
   }
   function etiket(d) {
@@ -49,17 +58,24 @@
     var yazi = etiket(d);
     return '<span class="trz-roz ' + durumSinif(yazi) + '">' + e(yazi) + "</span>";
   }
-  function bolgeler(rapor, secili) {
-    var hepsi = rapor.bolgeler || [];
-    if (!secili || secili === "hepsi") return hepsi;
-    return hepsi.filter(function (b) { return b.id === secili; });
+  function pestRozet(d) {
+    return '<span class="trz-roz ' + durumSinif(d) + '">' + e(d || "Veri yok") + "</span>";
   }
   function bolgeBul(rapor, id) {
     return (rapor.bolgeler || []).filter(function (b) { return b.id === id; })[0] || null;
   }
+  function aktifId(rapor, secili) {
+    if (secili && bolgeBul(rapor, secili)) return secili;
+    return (rapor.bolgeler && rapor.bolgeler[0] && rapor.bolgeler[0].id) || VARSAYILAN_BOLGE;
+  }
+  function zararliKayit(rapor, anahtar, bolgeId) {
+    var liste = (rapor.zararli_riskleri && rapor.zararli_riskleri[anahtar]) || [];
+    for (var i = 0; i < liste.length; i++) if (liste[i].bolge_id === bolgeId) return liste[i];
+    return null;
+  }
 
   function saatParca(iso) {
-    var t = String(iso || "");
+    var t = String(iso || "").replace("T", " ");
     return { tarih: t.slice(0, 10), saat: t.slice(11, 16), saatNo: parseInt(t.slice(11, 13), 10) };
   }
   function ayazSinif(T, bulut, ruzgar) {
@@ -87,6 +103,18 @@
     var A = ["Ocak", "Şubat", "Mart", "Nisan", "Mayıs", "Haziran", "Temmuz", "Ağustos", "Eylül", "Ekim", "Kasım", "Aralık"];
     var p = saatParca(iso);
     return (+p.tarih.slice(8, 10)) + " " + A[+p.tarih.slice(5, 7) - 1] + " " + p.saat;
+  }
+  function kisaSaat(iso) {
+    var p = saatParca(iso);
+    return p.tarih.slice(8, 10) + "." + p.tarih.slice(5, 7) + " " + p.saat;
+  }
+
+  function magnusNem(T, cig) {
+    var a = 17.625, b = 243.04;
+    var t = Number(T), d = Number(cig);
+    if (isNaN(t) || isNaN(d)) return null;
+    var rh = 100 * Math.exp((a * d) / (b + d)) / Math.exp((a * t) / (b + t));
+    return Math.round(Math.max(0, Math.min(100, rh)) * 10) / 10;
   }
 
   function halkaYuru(geom, fn) {
@@ -131,7 +159,7 @@
         return;
       }
       var id = p.id;
-      var sec = secili && secili !== "hepsi" && secili === id ? " secili" : "";
+      var sec = secili === id ? " secili" : "";
       halkaYuru(f.geometry, function (halka) {
         bolge += '<path class="trz-pol ' + durumSinif(durum[id]) + sec + '" data-bolge="' + e(id) + '" d="' +
           yol(halka, kutu, w, h) + '" tabindex="0" role="button" aria-pressed="' + (sec ? "true" : "false") +
@@ -157,23 +185,18 @@
   }
 
   function katmanA(rapor, liste) {
-    var gunler = ((liste[0] && liste[0].A_ayaz && liste[0].A_ayaz.gunluk) || []).map(function (g) { return g.gun; });
-    var bas = ["Bölge", "7 gün en düşük", "En soğuk an", "Risk sınıfı", "Durum"].concat(gunler.length && liste.length === 1 ? ["Gün gün en düşük"] : []);
-    if (liste.length > 1) bas = ["Bölge", "7 gün en düşük", "En soğuk an", "Risk sınıfı", "Durum", "Radyatif ayaz saati"];
     var satir = liste.map(function (b) {
       var a = b.A_ayaz;
-      var hucre = "<tr>" + satirTh(b) +
+      return "<tr>" + satirTh(b) +
         "<td>" + sayi(a.Tmin_7gun) + " °C</td>" +
         "<td>" + e(a.en_soguk_an) + "</td>" +
         "<td>" + e(a.risk_sinifi) + "</td>" +
-        "<td>" + rozet(a.durum) + "</td>";
-      if (liste.length > 1) hucre += "<td>" + tam(a.radyatif_ayaz_saat) + "</td>";
-      else hucre += "<td>" + (a.gunluk || []).map(function (g) { return e(g.gun) + " " + sayi(g.Tmin) + " °C"; }).join("<br>") + "</td>";
-      return hucre + "</tr>";
+        "<td>" + rozet(a.durum) + "</td>" +
+        "<td>" + tam(a.radyatif_ayaz_saat) + "</td></tr>";
     });
     return '<section class="trz-katman" id="katman-A"><h3>Ayaz ve zirai don riski (7 günlük)</h3>' +
-      '<p class="trz-ne">Bu tablo her bölgede önümüzdeki 7 günde havanın ne kadar soğuyacağını ve don veya radyatif ayaz olup olmadığını gösterir. En düşük sıcaklığa ve durum etiketine bakın.</p>' +
-      tablo(bas, satir) +
+      '<p class="trz-ne">Bu tablo her bölgede önümüzdeki 7 günde havanın ne kadar soğuyacağını ve don veya radyatif ayaz olup olmadığını gösterir.</p>' +
+      tablo(["Bölge", "7 gün en düşük", "En soğuk an", "Risk sınıfı", "Durum", "Radyatif ayaz saati"], satir) +
       '<p class="trz-dip">Eşikler: şiddetli don −4 °C ve altı, orta don −2 °C ve altı, hafif don 0 °C ve altı. Radyatif ayaz: sıcaklık 0 ile +2 °C arasında, bulut yüzde 30’un altında ve rüzgâr 7 km/s altında.</p></section>';
   }
   function katmanB(rapor, liste) {
@@ -187,9 +210,9 @@
         "<td>" + rozet(x.durum) + "</td></tr>";
     });
     return '<section class="trz-katman" id="katman-B"><h3>Yağış, kuraklık (SPEI) ve su dengesi</h3>' +
-      '<p class="trz-ne">Bu tablo toprağın su durumunu anlatır. Gelecek 7 gün yağışına, SPEI kuraklık sınıfına ve yağış eksi bitki su ihtiyacı dengesine bakın.</p>' +
+      '<p class="trz-ne">Gelecek 7 gün yağışına, SPEI kuraklık sınıfına ve yağış eksi bitki su ihtiyacı dengesine bakın.</p>' +
       tablo(["Bölge", "7 gün yağış", "SPEI 3 ay", "Su dengesi", "Kuraklık sınıfı", "Durum"], satir) +
-      '<p class="trz-dip">SPEI, yağış ile bitkinin su ihtiyacı farkının uzun dönem karşılaştırmasıdır. Su dengesi, yılbaşından düne yağış eksi FAO-56 su ihtiyacıdır. SPEI ve yıllık denge kayıtlı günlük dosyadan gelir; canlı yenileme bunları değiştirmez.</p></section>';
+      '<p class="trz-dip">SPEI, yağış ile bitkinin su ihtiyacı farkının uzun dönem karşılaştırmasıdır. SPEI ve yıllık denge kayıtlı günlük dosyadan gelir; canlı yenileme bunları değiştirmez.</p></section>';
   }
   function katmanC(rapor, liste) {
     var satir = liste.map(function (b) {
@@ -202,9 +225,9 @@
         "<td>" + rozet(x.durum) + "</td></tr>";
     });
     return '<section class="trz-katman" id="katman-C"><h3>Genel ilaçlama ve saha çalışma penceresi (7 günlük)</h3>' +
-      '<p class="trz-ne">Bu tablo tarlada ilaçlama veya açık saha işi için uygun saatleri gösterir. Uygun saat sayısına, en iyi aralığa ve işi kesen ana kısıta bakın.</p>' +
+      '<p class="trz-ne">Uygun saat sayısına, en iyi aralığa ve işi kesen ana kısıta bakın. Bu pencere ilaç adı veya doz önermez.</p>' +
       tablo(["Bölge", "Uygun saat", "Dikkatli saat", "En iyi aralık", "Ana kısıt", "Durum"], satir) +
-      '<p class="trz-dip">Gündüz 06.00 ile 19.00 TSİ arası. Uygun: rüzgâr 15 km/s altında, yağış yok ve sonraki 6 saatte 0,5 mm altında, sıcaklık 5 ile 28 °C arası, nem yüzde 40 ile 85 arası, don yok, çiy yok. Rüzgâr 15 ile 20 km/s arası, nem yüzde 40 altında veya çiy varsa dikkatli sayılır.</p></section>';
+      '<p class="trz-dip">Gündüz 06.00 ile 19.00 TSİ arası. Uygun: rüzgâr 15 km/s altında, yağış yok ve sonraki 6 saatte 0,5 mm altında, sıcaklık 5 ile 28 °C arası, nem yüzde 40 ile 85 arası, don yok, çiy yok.</p></section>';
   }
   function katmanD(rapor, liste) {
     var satir = liste.map(function (b) {
@@ -217,11 +240,11 @@
         "<td>" + e(x.degisim) + "</td></tr>";
     });
     return '<section class="trz-katman" id="katman-D"><h3>Uydu bitki örtüsü (NDVI) ve değişim anomalisi</h3>' +
-      '<p class="trz-ne">Bu tablo uydudan görülen yeşil örtünün ne kadar sık olduğunu ve bir önceki bulutsuz geçişe göre artıp azaldığını gösterir. Örtü sınıfına ve değişim etiketine bakın.</p>' +
+      '<p class="trz-ne">Uydudan görülen yeşil örtünün sıklığını ve bir önceki bulutsuz geçişe göre değişimini gösterir.</p>' +
       tablo(["Bölge", "NDVI ortalama", "NDVI ortanca", "Örtü sınıfı", "NDVI farkı", "Değişim"], satir) +
       '<p class="trz-dip">Kaynak: Sentinel-2 L2A, ' + e((rapor.uydu && rapor.uydu.guncel_gecis) || "") +
       " geçişi; karşılaştırma " + e((rapor.uydu && rapor.uydu.onceki_gecis) || "") +
-      ". Fark +0,05 ve üstü artış, −0,05 ve altı düşüş, arası stabil sayılır. Sayılar günlük veri dosyasındaki kayıttır. Uydu katmanı canlı hava yenilemesiyle değişmez.</p></section>";
+      ". Fark +0,05 ve üstü artış, −0,05 ve altı düşüş, arası stabil sayılır.</p></section>";
   }
   function katmanE(rapor, liste) {
     var satir = liste.map(function (b) {
@@ -234,9 +257,9 @@
         "<td>" + e(x.zararli_aktivite_seviye) + "</td></tr>";
     });
     return '<section class="trz-katman" id="katman-E"><h3>Genel iklimsel hastalık ve zararlı basıncı</h3>' +
-      '<p class="trz-ne">Bu tablo nemli ve ılık havanın mantar baskısını, sıcaklığın da zararlı hareketini nasıl etkilediğini gösterir. Mantar seviyesine ve zararlı etkinlik etiketine bakın. Ürün adı yoktur; genel tarla koşuludur.</p>' +
+      '<p class="trz-ne">Nemli ve ılık havanın mantar baskısını ve sıcaklığın genel zararlı hareketini gösterir. Dört zararlı kartı bundan ayrıdır.</p>' +
       tablo(["Bölge", "Mantar basıncı", "Mantar seviyesi", "Gelecek 7 gün nem saati", "Zararlı etkinliği", "Zararlı seviyesi"], satir) +
-      '<p class="trz-dip">Mantar saati: nem yüzde 80 ve üstü veya yağış veya çiy, ve sıcaklık 10 ile 25 °C arası. 7 günde 84 saat 100 kabul edilir. Zararlı etkinliği gelecek 7 gün ortalama sıcaklığına göredir: 5 °C ve altı 0, 30 °C ve üstü 100.</p></section>';
+      '<p class="trz-dip">Mantar saati: nem yüzde 80 ve üstü veya yağış veya çiy, ve sıcaklık 10 ile 25 °C arası. 7 günde 84 saat 100 kabul edilir.</p></section>';
   }
   function katmanF(rapor, liste) {
     var satir = liste.map(function (b) {
@@ -249,9 +272,9 @@
         "<td>" + rozet(x.durum) + "</td></tr>";
     });
     return '<section class="trz-katman" id="katman-F"><h3>Sıcak hava dalgası, kuru sıcak (VPD) ve fırtına hamlesi</h3>' +
-      '<p class="trz-ne">Bu tablo önümüzdeki 7 günde aşırı sıcak, kurutucu hava ve sert rüzgâr hamlesi olup olmadığını gösterir. En yüksek sıcaklığa, VPD değerine ve hamle rüzgârına bakın.</p>' +
+      '<p class="trz-ne">En yüksek sıcaklığa, VPD değerine ve hamle rüzgârına bakın.</p>' +
       tablo(["Bölge", "7 gün en yüksek", "En yüksek VPD", "En sert hamle", "Öne çıkan", "Durum"], satir) +
-      '<p class="trz-dip">VPD, havanın bitkiden su çekme gücüdür; yükseldikçe yaprak daha hızlı su kaybeder. Hamle, kısa süreli en sert rüzgârdır.</p></section>';
+      '<p class="trz-dip">VPD, havanın bitkiden su çekme gücüdür. Hamle, kısa süreli en sert rüzgârdır.</p></section>';
   }
   function katmanG(rapor, liste) {
     var satir = liste.map(function (b) {
@@ -264,9 +287,9 @@
         "<td>" + rozet(x.durum) + "</td></tr>";
     });
     return '<section class="trz-katman" id="katman-G"><h3>Toprak tavı, tarlaya giriş ve gübre yıkanma penceresi</h3>' +
-      '<p class="trz-ne">Bu tablo traktörün tarlaya girip giremeyeceğini ve gübrenin yağışla yıkanma riskini gösterir. Tarlaya giriş satırına ve gübre yıkanma riskine bakın.</p>' +
+      '<p class="trz-ne">Traktörün tarlaya girip giremeyeceğini ve gübrenin yağışla yıkanma riskini gösterir.</p>' +
       tablo(["Bölge", "Toprak nemi 0 ile 7 cm", "3 gün yağış", "Tarlaya giriş", "Gübre yıkanma", "Durum"], satir) +
-      '<p class="trz-dip">Çamurlu / Bekle: nem 0,38 ve üstü veya son 5 gün 40 mm ve üstü. Nemli / Dikkatli: nem 0,30 ve üstü veya son 5 gün 20 mm veya gelecek 3 gün 10 mm. Aksi halde ekipman girebilir. Gübre yıkanma: gelecek 3 gün 25 mm ve üstü yüksek, 10 mm ve üstü orta.</p></section>';
+      '<p class="trz-dip">Çamurlu / Bekle: nem 0,38 ve üstü veya son 5 gün 40 mm ve üstü. Nemli / Dikkatli: nem 0,30 ve üstü veya son 5 gün 20 mm veya gelecek 3 gün 10 mm.</p></section>';
   }
   function katmanH(rapor, liste) {
     var satir = liste.map(function (b) {
@@ -279,9 +302,9 @@
         "<td>" + rozet(x.uyari === "Yok" ? "Rahat" : x.uyari) + "</td></tr>";
     });
     return '<section class="trz-katman" id="katman-H"><h3>Ani sağanak, dolu ve su baskını göstergesi</h3>' +
-      '<p class="trz-ne">Bu tablo kısa sürede düşecek yağışı ve fırtına enerjisini gösterir. Saatlik en yüksek yağışa, 24 saat toplamına ve uyarı etiketine bakın.</p>' +
+      '<p class="trz-ne">Saatlik en yüksek yağışa, 24 saat toplamına ve uyarı etiketine bakın.</p>' +
       tablo(["Bölge", "Saatlik en yüksek", "24 saat en yüksek", "CAPE", "Hamle", "Uyarı"], satir) +
-      '<p class="trz-dip">Yüksek: saatlik 20 mm ve üstü veya 24 saatte 75 mm ve üstü. Dikkat: saatlik 7,5 mm, 24 saatte 40 mm, CAPE 1000 J/kg, veya CAPE 500 ve hamle 60 km/s. CAPE, havanın gök gürültülü fırtına üretme enerjisidir.</p></section>';
+      '<p class="trz-dip">Yüksek: saatlik 20 mm ve üstü veya 24 saatte 75 mm ve üstü. Dikkat: saatlik 7,5 mm, 24 saatte 40 mm, CAPE 1000 J/kg, veya CAPE 500 ve hamle 60 km/s.</p></section>';
   }
   function katmanI(rapor, liste) {
     var satir = liste.map(function (b) {
@@ -294,61 +317,331 @@
         "<td>" + rozet(x.durum) + "</td></tr>";
     });
     return '<section class="trz-katman" id="katman-I"><h3>Örtüaltı / sera gece yoğuşma ve ısıtma takibi</h3>' +
-      '<p class="trz-ne">Bu tablo sera içinde gece yaprak ıslanması ve dışarıda ısıtma gerekebilecek soğuk saatleri gösterir. Yoğuşma saatine, ısıtma saatine ve gece en düşük sıcaklığa bakın.</p>' +
+      '<p class="trz-ne">Yoğuşma saatine, ısıtma saatine ve gece en düşük sıcaklığa bakın.</p>' +
       tablo(["Bölge", "Yoğuşma saati", "Isıtma saati", "Gece başı yoğuşma", "Gece en düşük", "Durum"], satir) +
       '<p class="trz-dip">Gece 20.00 ile 07.00 TSİ arası. Yoğuşma: sıcaklık ile çiy noktası farkı 2 °C veya daha az. Isıtma: dış sıcaklık 6 °C ve altı.</p></section>';
   }
 
-  function ozetKart(rapor, secili) {
-    var o = rapor.genel_ozet || {};
-    var b = secili && secili !== "hepsi" ? bolgeBul(rapor, secili) : null;
-    if (b) {
-      return '<div class="trz-ozet" id="trz-ozet"><h3>' + e(b.kisa_ad) + "</h3>" +
-        "<p>" + e(b.kisa_ad) + " · " + e(b.tarim_kusagi) + " · rakım " + sayi(b.rakim_m, 0) + " m. " +
-        "7 günde en düşük " + sayi(b.A_ayaz.Tmin_7gun) + " °C (" + e(b.A_ayaz.en_soguk_an) + "). Ayaz durumu: " + e(b.A_ayaz.durum) +
-        ". Tarlaya giriş: " + e(b.G_toprak_tavi.tarlaya_giris) + ".</p>" +
-        '<p class="trz-ozet-rozet">' + rozet(b.A_ayaz.durum) + " " + rozet(b.G_toprak_tavi.durum) + "</p></div>";
+  function bolgeKartlari(rapor, secili) {
+    return '<div class="trz-bolge-kartlar" role="list">' + (rapor.bolgeler || []).map(function (b) {
+      var sec = b.id === secili;
+      return '<button type="button" class="trz-bolge-kart' + (sec ? " secili" : "") + '" data-bolge="' + e(b.id) +
+        '" aria-pressed="' + sec + '" role="listitem">' +
+        "<strong>" + e(b.id) + " · " + e(b.kisa_ad) + "</strong>" +
+        "<small>Rakım " + sayi(b.rakim_m, 0) + " m</small>" +
+        "<span>7 gün en düşük <b>" + sayi(b.A_ayaz.Tmin_7gun) + " °C</b></span>" +
+        "<span>7 gün yağış <b>" + sayi(b.B_yagis_kuraklik.gelecek_7_gun_yagis_mm) + " mm</b></span>" +
+        "<span>Uygun ilaçlama <b>" + tam(b.C_ilaclama.uygun_saat) + " saat</b></span>" +
+        rozet(b.A_ayaz.durum) + "</button>";
+    }).join("") + "</div>";
+  }
+
+  function bolgeSecici(rapor, secili) {
+    var opts = (rapor.bolgeler || []).map(function (b) {
+      return '<option value="' + e(b.id) + '"' + (b.id === secili ? " selected" : "") + ">" +
+        e(b.id) + " · " + e(b.kisa_ad) + "</option>";
+    }).join("");
+    return '<div class="trz-secici"><label for="trz-bolge-sec">Bölge seçin</label>' +
+      '<select id="trz-bolge-sec" aria-label="Bölge seçin">' + opts + "</select></div>" +
+      bolgeKartlari(rapor, secili);
+  }
+
+  function kararKart(baslik, rozetHtml, govde) {
+    return '<article class="trz-karar"><div class="trz-karar-ust"><h3>' + e(baslik) + "</h3>" + (rozetHtml || "") +
+      "</div>" + govde + "</article>";
+  }
+  function kararSatir(ad, deger) {
+    return "<p><span>" + e(ad) + "</span><b>" + deger + "</b></p>";
+  }
+
+  function aktifKartlar(b) {
+    var a = b.A_ayaz, c = b.C_ilaclama, g = b.G_toprak_tavi, y = b.B_yagis_kuraklik;
+    var h = b.H_saganak_dolu, f = b.F_sicak_vpd_firtina, s = b.I_sera_gece, d = b.D_uydu;
+    return '<div class="trz-aktif" id="trz-aktif"><p class="trz-etiket">Aktif İzlenen Bölge</p>' +
+      "<h3>" + e(b.kisa_ad) + "</h3>" +
+      "<p class=\"trz-ne\">" + e(b.ad) + " · " + e(b.tarim_kusagi) + " · rakım " + sayi(b.rakim_m, 0) +
+      " m. Kartlar yalnız bu bölgenin kayıtlı sayılarını gösterir.</p>" +
+      '<div class="trz-karar-izgara">' +
+      kararKart("Ayaz & Don Riski", rozet(a.durum),
+        kararSatir("7 gün en düşük", sayi(a.Tmin_7gun) + " °C") +
+        kararSatir("En soğuk an", e(a.en_soguk_an)) +
+        kararSatir("Risk sınıfı", e(a.risk_sinifi)) +
+        kararSatir("Radyatif ayaz saati", tam(a.radyatif_ayaz_saat))) +
+      kararKart("Zirai İlaçlama Penceresi", rozet(c.durum),
+        kararSatir("Uygun saat", tam(c.uygun_saat) + " saat") +
+        kararSatir("Dikkatli saat", tam(c.dikkatli_saat) + " saat") +
+        kararSatir("En iyi aralık", e(c.en_iyi_zaman)) +
+        kararSatir("Ana kısıt", e(c.ana_kisit))) +
+      kararKart("Toprak Tavı & Gübre Yıkanması", rozet(g.durum),
+        kararSatir("Toprak nemi 0–7 cm", sayi(g.toprak_nemi_0_7cm_m3m3, 3) + " m³/m³") +
+        kararSatir("Tarlaya giriş", e(g.tarlaya_giris)) +
+        kararSatir("3 gün yağış", sayi(g.gelecek_3_gun_yagis_mm) + " mm") +
+        kararSatir("Gübre yıkanma", e(g.gubre_yikanma_riski))) +
+      kararKart("Yağış, Kuraklık & Dolu", rozet(y.durum),
+        kararSatir("7 gün yağış", sayi(y.gelecek_7_gun_yagis_mm) + " mm") +
+        kararSatir("SPEI 3 ay", sayi(y.spei3, 2) + " · " + e(y.spei3_sinif)) +
+        kararSatir("Kuraklık sınıfı", e(y.kuraklik_sinifi)) +
+        kararSatir("Dolu / sağanak", e(h.uyari) + " · saatlik " + sayi(h.maks_saatlik_yagis_mm) + " mm")) +
+      kararKart("Sıcak, VPD & Rüzgâr", rozet(f.durum),
+        kararSatir("7 gün en yüksek", sayi(f.Tmax_7gun) + " °C") +
+        kararSatir("En yüksek VPD", sayi(f.maks_vpd_kpa, 2) + " kPa") +
+        kararSatir("En sert hamle", sayi(f.maks_hamle_kmh) + " km/s") +
+        kararSatir("Öne çıkan", e(f.one_cikan))) +
+      kararKart("Sera Gece Yoğuşma & Isıtma", rozet(s.durum),
+        kararSatir("Yoğuşma saati", tam(s.yogusma_saat) + " saat") +
+        kararSatir("Isıtma saati", tam(s.isitma_saat) + " saat") +
+        kararSatir("Gece başı yoğuşma", sayi(s.gece_basina_yogusma_saat) + " saat") +
+        kararSatir("Gece en düşük", sayi(s.gece_min_sicaklik) + " °C")) +
+      kararKart("Uydu NDVI & ΔNDVI (Sentinel-2)", '<span class="trz-roz ' + durumSinif(d.degisim) + '">' + e(d.degisim) + "</span>",
+        kararSatir("NDVI ortalama", sayi(d.ndvi_ortalama, 3)) +
+        kararSatir("NDVI ortanca", sayi(d.ndvi_medyan, 3)) +
+        kararSatir("Örtü sınıfı", e(d.ortu_sinifi)) +
+        kararSatir("ΔNDVI", sayi(d.delta_ndvi, 3))) +
+      "</div></div>";
+  }
+
+  function seriAl(saatlik, bolgeId) {
+    if (!saatlik || !saatlik.bolgeler) return null;
+    return saatlik.bolgeler[bolgeId] || null;
+  }
+  function minMax(arr, ek) {
+    var mn = Infinity, mx = -Infinity, i, v;
+    for (i = 0; i < arr.length; i++) {
+      v = Number(arr[i]);
+      if (isNaN(v)) continue;
+      if (v < mn) mn = v;
+      if (v > mx) mx = v;
     }
-    return '<div class="trz-ozet" id="trz-ozet"><h3>Tarsus geneli (8 bölge)</h3>' +
-      "<p>Ayaz veya don uyarısı olan bölge sayısı: " + tam(o.ayaz_don_uyarisi_olan_bolge) +
-      ". 7 günün en düşük sıcaklığı " + e(o.en_dusuk_sicaklik_bolge) + " bölgesinde " + sayi(o.en_dusuk_sicaklik) +
-      " °C (" + e(o.en_dusuk_sicaklik_zamani) + "). En geniş ilaçlama penceresi " + e(o.en_genis_ilaclama_bolge) +
-      " bölgesinde " + tam(o.en_genis_ilaclama_penceresi_saat) + " saat.</p></div>";
+    if (ek) ek.forEach(function (x) { if (x < mn) mn = x; if (x > mx) mx = x; });
+    if (!isFinite(mn)) { mn = 0; mx = 1; }
+    if (mn === mx) { mn -= 1; mx += 1; }
+    return { min: mn, max: mx };
+  }
+  function yolCizgi(xs, ys) {
+    return xs.map(function (x, i) { return (i ? "L" : "M") + x.toFixed(1) + " " + ys[i].toFixed(1); }).join(" ");
+  }
+  function yolAlan(xs, ys, taban) {
+    if (!xs.length) return "";
+    return yolCizgi(xs, ys) + " L" + xs[xs.length - 1].toFixed(1) + " " + taban.toFixed(1) +
+      " L" + xs[0].toFixed(1) + " " + taban.toFixed(1) + " Z";
+  }
+  function ilaclamaRenk(d) {
+    if (d === "Uygun") return "#3E7A52";
+    if (d === "Dikkatli") return "#C4A15A";
+    if (d === "Uygun Değil") return "#B5523A";
+    return "#8A8478";
   }
 
-  function secici(rapor, secili) {
-    var dugmeler = ['<button type="button" data-bolge="hepsi" aria-pressed="' + (secili === "hepsi" || !secili) + '">Tarsus Geneli (8 Bölge)</button>'];
-    (rapor.bolgeler || []).forEach(function (b) {
-      dugmeler.push('<button type="button" data-bolge="' + e(b.id) + '" aria-pressed="' + (secili === b.id) + '">' + e(b.kisa_ad) + "</button>");
+  function grafikKabuk(id, baslik, aciklama, yEtiket, svg, efsane) {
+    return '<section class="trz-grafik" id="' + id + '"><h3>' + e(baslik) + "</h3>" +
+      '<p class="trz-ne">' + aciklama + "</p>" +
+      '<div class="trz-grafik-satir"><div class="trz-grafik-y" aria-hidden="true">' + yEtiket + "</div>" +
+      '<div class="trz-grafik-kaydir" tabindex="0" role="region" aria-label="' + e(baslik) + '">' + svg + "</div></div>" +
+      '<p class="trz-efsane">' + efsane + "</p>" +
+      '<div class="trz-ipuucu" hidden></div></section>';
+  }
+
+  function saatlikGrafikler(saatlik, bolgeId, bolgeAd) {
+    var seri = seriAl(saatlik, bolgeId);
+    var saatler = (saatlik && saatlik.saatler) || [];
+    if (!seri || !saatler.length) {
+      return '<section class="trz-grafikler" id="trz-grafikler"><h3>7 günlük saatlik grafikler</h3>' +
+        '<p class="trz-ne">Saatlik dizi şu an yok. Günlük kartlar kayıtlı veriden duruyor.</p></section>';
+    }
+    var n = saatler.length, adim = 10, sol = 8, sag = 12, ust = 16, alt = 36;
+    var w = sol + n * adim + sag, h = 220, icH = h - ust - alt;
+    var i, x, xs = [];
+    for (i = 0; i < n; i++) xs.push(sol + i * adim + adim / 2);
+
+    function yOlcek(deger, mn, mx) {
+      return ust + (1 - (deger - mn) / (mx - mn)) * icH;
+    }
+    function gunCizgileri() {
+      var s = "", p;
+      for (i = 0; i < n; i++) {
+        p = saatParca(saatler[i]);
+        if (p.saatNo === 0) {
+          x = sol + i * adim;
+          s += '<line class="trz-gun-cizgi" x1="' + x + '" y1="' + ust + '" x2="' + x + '" y2="' + (h - alt) + '"></line>';
+          s += '<text class="trz-gun-yazi" x="' + (x + 4) + '" y="' + (h - 12) + '">' + e(gunAd(p.tarih)) + "</text>";
+        }
+      }
+      return s;
+    }
+    function hoverlar(metinFn) {
+      var s = "";
+      for (i = 0; i < n; i++) {
+        s += '<rect class="trz-saat-hucre" x="' + (sol + i * adim) + '" y="' + ust + '" width="' + adim +
+          '" height="' + icH + '" data-saat="' + i + '"><title>' + e(metinFn(i)) + "</title></rect>";
+      }
+      return s;
+    }
+
+    var tMnMx = minMax(seri.T.concat(seri.cig), [0, 2]);
+    tMnMx.min = Math.floor(tMnMx.min - 1);
+    tMnMx.max = Math.ceil(tMnMx.max + 1);
+    var yT = seri.T.map(function (v) { return yOlcek(v, tMnMx.min, tMnMx.max); });
+    var yC = seri.cig.map(function (v) { return yOlcek(v, tMnMx.min, tMnMx.max); });
+    var y0 = yOlcek(0, tMnMx.min, tMnMx.max);
+    var y2 = yOlcek(2, tMnMx.min, tMnMx.max);
+    var svg1 = '<svg class="trz-grafik-svg" viewBox="0 0 ' + w + " " + h + '" width="' + w + '" height="' + h +
+      '" role="img" aria-label="' + e(bolgeAd + " sıcaklık ve çiy noktası") + '">' +
+      '<rect class="trz-don-bant" x="' + sol + '" y="' + Math.min(y0, y2) + '" width="' + (n * adim) +
+      '" height="' + Math.abs(y0 - y2) + '"></rect>' +
+      gunCizgileri() +
+      '<line class="trz-esik" x1="' + sol + '" y1="' + y0 + '" x2="' + (w - sag) + '" y2="' + y0 + '"></line>' +
+      '<path class="trz-alan sicak" d="' + yolAlan(xs, yT, h - alt) + '"></path>' +
+      '<path class="trz-cizgi sicak" d="' + yolCizgi(xs, yT) + '"></path>' +
+      '<path class="trz-cizgi cig" d="' + yolCizgi(xs, yC) + '"></path>' +
+      hoverlar(function (k) {
+        return kisaSaat(saatler[k]) + " · T " + sayi(seri.T[k]) + " °C · çiy " + sayi(seri.cig[k]) +
+          " °C · " + seri.sinif[k];
+      }) + "</svg>";
+
+    var yN = seri.nem.map(function (v) { return yOlcek(v, 0, 100); });
+    var yB = seri.bulut_pct.map(function (v) { return yOlcek(v, 0, 100); });
+    var svg2 = '<svg class="trz-grafik-svg" viewBox="0 0 ' + w + " " + h + '" width="' + w + '" height="' + h +
+      '" role="img" aria-label="' + e(bolgeAd + " bağıl nem ve bulutluluk") + '">' +
+      gunCizgileri() +
+      '<path class="trz-alan nem" d="' + yolAlan(xs, yN, h - alt) + '"></path>' +
+      '<path class="trz-cizgi nem" d="' + yolCizgi(xs, yN) + '"></path>' +
+      '<path class="trz-cizgi bulut" d="' + yolCizgi(xs, yB) + '"></path>' +
+      hoverlar(function (k) {
+        return kisaSaat(saatler[k]) + " · nem %" + sayi(seri.nem[k]) + " · bulut %" + tam(seri.bulut_pct[k]);
+      }) + "</svg>";
+
+    var rMax = Math.max(20, minMax(seri.ruzgar_kmh, [15]).max + 2);
+    var yR = seri.ruzgar_kmh.map(function (v) { return yOlcek(v, 0, rMax); });
+    var y15 = yOlcek(15, 0, rMax);
+    var serit = "";
+    for (i = 0; i < n; i++) {
+      serit += '<rect x="' + (sol + i * adim) + '" y="' + (h - alt + 4) + '" width="' + adim +
+        '" height="10" fill="' + ilaclamaRenk(seri.ilaclama[i]) + '"><title>' +
+        e(kisaSaat(saatler[i]) + " · " + seri.ilaclama[i] + (seri.ilaclama_neden[i] ? " · " + seri.ilaclama_neden[i] : "")) +
+        "</title></rect>";
+    }
+    var svg3 = '<svg class="trz-grafik-svg" viewBox="0 0 ' + w + " " + h + '" width="' + w + '" height="' + h +
+      '" role="img" aria-label="' + e(bolgeAd + " rüzgâr ve ilaçlama uygunluğu") + '">' +
+      gunCizgileri() +
+      '<line class="trz-esik ruzgar" x1="' + sol + '" y1="' + y15 + '" x2="' + (w - sag) + '" y2="' + y15 + '"></line>' +
+      '<path class="trz-cizgi ruzgar" d="' + yolCizgi(xs, yR) + '"></path>' +
+      serit +
+      hoverlar(function (k) {
+        return kisaSaat(saatler[k]) + " · rüzgâr " + sayi(seri.ruzgar_kmh[k]) + " km/s · " + seri.ilaclama[k];
+      }) + "</svg>";
+
+    function yYazi(mn, mx, birim) {
+      return "<span>" + sayi(mx, birim === "%" ? 0 : 1) + "</span><span>" + sayi((mn + mx) / 2, birim === "%" ? 0 : 1) +
+        "</span><span>" + sayi(mn, birim === "%" ? 0 : 1) + "</span>";
+    }
+
+    return '<section class="trz-grafikler" id="trz-grafikler"><p class="trz-etiket">Saatlik izleme</p>' +
+      "<h3>7 günlük bitişik saatlik grafikler · " + e(bolgeAd) + "</h3>" +
+      '<p class="trz-ne">Grafikler yatay kayar. Gün çizgileri gece yarısını gösterir. Üzerine gelince veya dokununca o saatin değeri okunur. Bağıl nem, sıcaklık ve çiy noktasından Magnus formülüyle hesaplanır.</p>' +
+      grafikKabuk("trz-grafik-sicaklik", "Sıcaklık (°C) ve Çiy Noktası (°C)",
+        "Kesintisiz 7 gün. Kesikli çizgi 0 °C don eşiği, taralı bant 0 ile +2 °C radyatif ayaz aralığıdır.",
+        yYazi(tMnMx.min, tMnMx.max, "°C"), svg1,
+        "Dolu alan ve koyu çizgi sıcaklık · ince çizgi çiy noktası · taralı bant +2 °C") +
+      grafikKabuk("trz-grafik-nem", "Bağıl Nem (%) ve Bulutluluk (%)",
+        "Nem eğrisi çiy noktasından türetilir; bulutluluk aynı saatlerdeki gökyüzü kapalılığıdır.",
+        yYazi(0, 100, "%"), svg2,
+        "Yeşil alan bağıl nem · gri çizgi bulutluluk") +
+      grafikKabuk("trz-grafik-ruzgar", "Rüzgâr Hızı (km/s) ve İlaçlama Uygunluğu",
+        "Yatay çizgi 15 km/s ilaçlama eşiğidir. Alttaki şerit her saatin uygunluk durumunu gösterir.",
+        yYazi(0, rMax, "km"), svg3,
+        "Uygun · Dikkatli · Uygun değil · Gece") +
+      "</section>";
+  }
+
+  function miniCubuk(gunluk) {
+    return '<div class="trz-mini" aria-hidden="true">' + (gunluk || []).map(function (g) {
+      var y = Math.max(4, Math.round(Number(g.risk) || 0));
+      return '<span title="' + e(g.gun + " " + sayi(g.risk, 1)) + '"><i style="height:' + y + '%"></i><small>' +
+        e(String(g.gun || "").slice(0, 6)) + "</small></span>";
+    }).join("") + "</div>";
+  }
+
+  function zararliKart(rapor, anahtar, ad, bolgeId) {
+    var z = zararliKayit(rapor, anahtar, bolgeId);
+    var tanim = rapor.zararli_riskleri && rapor.zararli_riskleri.tanimlar && rapor.zararli_riskleri.tanimlar[anahtar];
+    if (!z) {
+      return '<article class="trz-zararli" id="zararli-' + anahtar + '"><h3>' + e(ad) + "</h3><p>Bu bölge için kayıt yok.</p></article>";
+    }
+    return '<article class="trz-zararli" id="zararli-' + anahtar + '"><div class="trz-karar-ust"><h3>' + e(ad) + "</h3>" +
+      pestRozet(z.seviye) + "</div>" +
+      '<p class="trz-zararli-skor"><b>' + sayi(z.skor, 1) + "</b><small>0–100 iklim skoru</small></p>" +
+      kararSatir("Uygun saat", tam(z.uygun_saat_7gun) + " / " + tam(z.uygun_saat_toplam || 168)) +
+      kararSatir("Zirve", e(z.zirve_zamani_metin || z.en_uygun_an || "–")) +
+      kararSatir("Ana iklim etkeni", e(z.ana_iklim_etkeni)) +
+      miniCubuk(z.gunluk_7gun) +
+      '<p class="trz-izleme">' + e(z.izleme_notu) + "</p>" +
+      (tanim && tanim.izleme_ipucu ? '<p class="trz-dip">' + e(tanim.izleme_ipucu) + "</p>" : "") +
+      "</article>";
+  }
+
+  function zararliKarsilastirma(rapor, anahtar, ad) {
+    var liste = (rapor.zararli_riskleri && rapor.zararli_riskleri[anahtar]) || [];
+    var satir = liste.map(function (z) {
+      return "<tr><th scope=\"row\">" + e(z.kisa_ad) + "<small>" + e(z.bolge_id) + " · " + sayi(z.rakim_m, 0) + " m</small></th>" +
+        "<td>" + sayi(z.skor, 1) + "</td>" +
+        "<td>" + pestRozet(z.seviye) + "</td>" +
+        "<td>" + tam(z.uygun_saat_7gun) + " / " + tam(z.uygun_saat_toplam || 168) + "</td>" +
+        "<td>" + e(z.zirve_zamani_metin || "–") + "</td>" +
+        "<td>" + e(z.ana_iklim_etkeni) + "</td></tr>";
     });
-    return '<div class="trz-sec" role="group" aria-label="Bölge seçimi">' + dugmeler.join("") + "</div>";
+    return '<section class="trz-zararli-tablo" id="zararli-tablo-' + anahtar + '"><h3>' + e(ad) + " · 8 bölge karşılaştırması</h3>" +
+      tablo(["Bölge", "Skor", "Seviye", "Uygun saat", "Zirve", "Ana iklim etkeni"], satir) + "</section>";
   }
 
-  function ciz(rapor, geo, secili) {
-    secili = secili || "hepsi";
-    var liste = bolgeler(rapor, secili);
+  function zararliBolum(rapor, secili) {
+    var meta = rapor.zararli_riskleri || {};
+    return '<section class="trz-zararlilar" id="trz-zararlilar"><p class="trz-etiket">Zararlı iklim takibi</p>' +
+      "<h3>Dört zararlı, dört ayrı kart</h3>" +
+      '<p class="trz-uyari-kutu" role="note">' + e(PEST_UYARI) + "</p>" +
+      '<p class="trz-ne">' + e(meta.aciklama || "") + " Skor, gelecek 7 günün en yüksek günlük iklim riskidir.</p>" +
+      '<div class="trz-zararli-izgara">' +
+      ZARARLILAR.map(function (z) { return zararliKart(rapor, z.id, z.ad, secili); }).join("") +
+      "</div>" +
+      ZARARLILAR.map(function (z) { return zararliKarsilastirma(rapor, z.id, z.ad); }).join("") +
+      "</section>";
+  }
+
+  function ciz(rapor, geo, secili, saatlik) {
+    secili = aktifId(rapor, secili);
+    saatlik = saatlik || (rapor && rapor._saatlik) || null;
+    var b = bolgeBul(rapor, secili) || rapor.bolgeler[0];
+    var liste = rapor.bolgeler || [];
     return '<section class="trz" id="tarsus"><div class="kap">' +
       '<p class="trz-etiket">Tarsus tarım arazileri</p>' +
       "<h2>Tarsus geneli 8 bölgeli ayaz ve tarım risk sistemi</h2>" +
-      '<p class="trz-giris">Bu bölüm tek bir ürüne bağlı değildir. Tarsus genelindeki tarım arazileri için ayaz, yağış, ilaçlama, uydu örtüsü, hastalık baskısı, sıcak, toprak tavı, sağanak ve sera gecesini ayrı tablolarda gösterir. Veri zamanı: ' +
+      '<p class="trz-giris">Bu bölüm tek bir ürüne bağlı değildir. Tarsus genelindeki tarım arazileri için ayaz, yağış, ilaçlama, uydu örtüsü, hastalık baskısı, sıcak, toprak tavı, sağanak ve sera gecesini 8 bölgede izler. Veri zamanı: ' +
       e(rapor.uretim_zamani_tsi) + ". Tahmin aralığı: " + e(rapor.tahmin_araligi_metin) + ".</p>" +
-      '<p class="trz-ne">Önce bölge seçin. Tarsus geneli bütün bölgeleri yan yana koyar; tek bölge seçilince tablolar yalnız o yeri gösterir. Haritada bir bölgeye dokununca özeti açılır.</p>' +
-      secici(rapor, secili) +
+      '<p class="trz-ne">Önce bölge seçin. Açılır liste, özet kartı veya haritadaki bölge aynı paneli açar. Varsayılan izleme Sahil Ovası’dır.</p>' +
+      bolgeSecici(rapor, secili) +
       '<div class="trz-canli"><button type="button" id="trz-canli">Canlı veriyi güncelle</button>' +
       '<p id="trz-canli-durum" role="status">Kayıtlı günlük veri gösteriliyor. Canlı yenileme Open-Meteo 7 günlük saatlik tahmini kullanır; kaynak yanıt vermezse bu tablo yerinde kalır.</p></div>' +
+      aktifKartlar(b) +
+      saatlikGrafikler(saatlik, secili, b.kisa_ad) +
+      zararliBolum(rapor, secili) +
       '<div class="trz-harita-satir"><div class="trz-harita">' + haritaSvg(rapor, geo, secili) +
-      '<p class="trz-dip">Harita temsilî 8 tarım bölgesidir. Renk, o bölgenin ayaz durumudur: yeşil rahat, sarı dikkat, kiremit yüksek risk. Sınırlar kesin kadastro değildir.</p></div>' +
-      ozetKart(rapor, secili) + "</div>" +
-      '<figure class="trz-uydu"><picture><source srcset="/ayaz/tarsus-harita-ndvi-ayaz.webp?v=2" type="image/webp">' +
-      '<img src="/ayaz/tarsus-harita-ndvi-ayaz.jpg?v=2" width="1400" height="1571" alt="Tarsus geneli Sentinel-2 NDVI uydu görüntüsü, 8 tarım bölgesi sınırı ve ayaz riski haritası" loading="lazy"></picture>' +
+      '<p class="trz-dip">Harita temsilî 8 tarım bölgesidir. Renk, o bölgenin ayaz durumudur: yeşil rahat, sarı dikkat, kiremit yüksek risk. Sınırlar kesin kadastro değildir. Bir bölgeye dokununca aktif panel değişir.</p></div>' +
+      '<div class="trz-ozet" id="trz-ozet"><h3>' + e(b.kisa_ad) + "</h3>" +
+      "<p>" + e(b.kisa_ad) + " · " + e(b.tarim_kusagi) + " · rakım " + sayi(b.rakim_m, 0) + " m. " +
+      "7 günde en düşük " + sayi(b.A_ayaz.Tmin_7gun) + " °C (" + e(b.A_ayaz.en_soguk_an) + "). Ayaz durumu: " + e(b.A_ayaz.durum) +
+      ". Tarlaya giriş: " + e(b.G_toprak_tavi.tarlaya_giris) + ".</p>" +
+      '<p class="trz-ozet-rozet">' + rozet(b.A_ayaz.durum) + " " + rozet(b.G_toprak_tavi.durum) + "</p></div></div>" +
+      '<figure class="trz-uydu"><picture><source srcset="/ayaz/tarsus-harita-ndvi-ayaz.webp?v=3" type="image/webp">' +
+      '<img src="/ayaz/tarsus-harita-ndvi-ayaz.jpg?v=3" width="1400" height="1571" alt="Tarsus geneli Sentinel-2 NDVI uydu görüntüsü, 8 tarım bölgesi sınırı ve ayaz riski haritası" loading="lazy"></picture>' +
       "<figcaption>Uydu NDVI haritası: 18 Aralık 2026 sahnesi, 8 bölge sınırı ve 25 ile 31 Aralık ayaz riski. Yeşil alan daha sık bitki örtüsünü gösterir.</figcaption></figure>" +
       '<nav class="trz-katman-nav" aria-label="Risk katmanları">' +
       KATMANLAR.map(function (k) { return '<a href="#katman-' + k.id + '">' + e(k.kisa) + "</a>"; }).join("") +
       "</nav>" +
+      '<details class="trz-karsilastirma"><summary>8 bölge karşılaştırma tabloları</summary>' +
       katmanA(rapor, liste) + katmanB(rapor, liste) + katmanC(rapor, liste) + katmanD(rapor, liste) +
       katmanE(rapor, liste) + katmanF(rapor, liste) + katmanG(rapor, liste) + katmanH(rapor, liste) + katmanI(rapor, liste) +
+      "</details>" +
       '<p class="trz-kaynak">Kaynaklar: ' + e(rapor.kaynaklar.tahmin) + "; " + e(rapor.kaynaklar.uydu) + "; " + e(rapor.kaynaklar.sinir) +
-      '. Ham veri: <a href="/ayaz/tarsus-gunluk.json">tarsus-gunluk.json</a>. Bu tablo resmî uyarı değildir; tarla ölçümü ve Meteoroloji duyurusu esas alınır.</p>' +
+      '. Ham veri: <a href="/ayaz/tarsus-gunluk.json">tarsus-gunluk.json</a> ve <a href="/ayaz/tarsus-saatlik.json">tarsus-saatlik.json</a>. Bu tablo resmî uyarı değildir; tarla ölçümü ve Meteoroloji duyurusu esas alınır.</p>' +
       "</div></section>";
   }
 
@@ -363,6 +656,12 @@
     var t = 0;
     for (var i = bas; i < saatler.length && i < bas + n; i++) t += Number(yagis[i] || 0);
     return t;
+  }
+
+  function kaydirGun(iso, n) {
+    var p = iso.split("-");
+    var d = new Date(Date.UTC(+p[0], +p[1] - 1, +p[2] + n));
+    return d.toISOString().slice(0, 10);
   }
 
   function bolgeyiIsle(bolge, h, calismaGunu) {
@@ -543,12 +842,6 @@
     return bolge;
   }
 
-  function kaydirGun(iso, n) {
-    var p = iso.split("-");
-    var d = new Date(Date.UTC(+p[0], +p[1] - 1, +p[2] + n));
-    return d.toISOString().slice(0, 10);
-  }
-
   function genelOzetYaz(rapor) {
     var en = null, ilac = null, uyari = [];
     rapor.bolgeler.forEach(function (b) {
@@ -566,6 +859,34 @@
       en_genis_ilaclama_bolge: ilac.kisa_ad,
       ortalama_bolge_ndvi: rapor.genel_ozet && rapor.genel_ozet.ortalama_bolge_ndvi
     };
+  }
+
+  function saatlikCanliKur(rapor, yanit) {
+    var saatler = [], bolgeler = {}, i, b, h, t, c, n, rz, bu, p, sinif, ilac;
+    rapor.bolgeler.forEach(function (bolge, idx) {
+      h = saatlikAl(yanit, idx);
+      if (!h || !h.time) throw new Error("saatlik yok");
+      var paket = { ad: bolge.ad, T: [], cig: [], nem: [], ruzgar_kmh: [], bulut_pct: [], sinif: [], ilaclama: [], ilaclama_neden: [] };
+      for (i = 0; i < h.time.length; i++) {
+        p = saatParca(h.time[i]);
+        if (p.tarih < rapor.calisma_gunu) continue;
+        if (idx === 0) saatler.push(p.tarih + " " + p.saat);
+        t = Number(h.temperature_2m[i]);
+        c = Number(h.dew_point_2m[i]);
+        n = h.relative_humidity_2m ? Number(h.relative_humidity_2m[i]) : magnusNem(t, c);
+        rz = Number(h.wind_speed_10m[i]);
+        bu = Number(h.cloud_cover[i]);
+        sinif = ayazSinif(t, bu, rz);
+        if (p.saatNo < 6 || p.saatNo > 19) ilac = "Gece";
+        else if (rz >= 20) ilac = "Uygun Değil";
+        else if (rz >= 15) ilac = "Dikkatli";
+        else ilac = "Uygun";
+        paket.T.push(t); paket.cig.push(c); paket.nem.push(n); paket.ruzgar_kmh.push(rz);
+        paket.bulut_pct.push(bu); paket.sinif.push(sinif); paket.ilaclama.push(ilac); paket.ilaclama_neden.push("");
+      }
+      bolgeler[bolge.id] = paket;
+    });
+    return { saatler: saatler, bolgeler: bolgeler, kaynak: "Open-Meteo canlı" };
   }
 
   function canliUrl(rapor) {
@@ -586,48 +907,69 @@
     genelOzetYaz(kopya);
     kopya.uretim_zamani_tsi = "Canlı Open-Meteo güncellemesi";
     kopya._canli = true;
+    try { kopya._saatlik = saatlikCanliKur(kopya, yanit); } catch (err) { kopya._saatlik = rapor._saatlik || null; }
     return kopya;
   }
 
-  var durum = { rapor: null, geo: null, kayitli: null, secili: "hepsi" };
+  var durum = { rapor: null, geo: null, kayitli: null, saatlik: null, kayitliSaatlik: null, secili: VARSAYILAN_BOLGE };
 
   function yenile() {
     var kokEl = document.getElementById("tarsus-kok");
     if (!kokEl || !durum.rapor) return;
-    kokEl.innerHTML = ciz(durum.rapor, durum.geo, durum.secili);
+    kokEl.innerHTML = ciz(durum.rapor, durum.geo, durum.secili, durum.saatlik);
     baglan();
+    grafikBagla();
   }
 
   function bolgeSec(id) {
-    durum.secili = id || "hepsi";
+    durum.secili = aktifId(durum.rapor || { bolgeler: [] }, id);
     yenile();
+  }
+
+  function grafikBagla() {
+    var kokEl = document.getElementById("tarsus-kok");
+    if (!kokEl) return;
+    kokEl.querySelectorAll(".trz-grafik").forEach(function (kutu) {
+      var ipucu = kutu.querySelector(".trz-ipuucu");
+      kutu.querySelectorAll(".trz-saat-hucre").forEach(function (hucre) {
+        function goster(ev) {
+          if (!ipucu) return;
+          ipucu.hidden = false;
+          ipucu.textContent = (hucre.querySelector("title") || {}).textContent || "";
+          var r = kutu.getBoundingClientRect();
+          var x = (ev.clientX || (ev.touches && ev.touches[0] && ev.touches[0].clientX) || r.left) - r.left;
+          ipucu.style.left = Math.max(8, Math.min(r.width - 180, x)) + "px";
+        }
+        hucre.addEventListener("pointerenter", goster);
+        hucre.addEventListener("pointerdown", goster);
+      });
+      kutu.addEventListener("pointerleave", function () { if (ipucu) ipucu.hidden = true; });
+    });
   }
 
   function baglan() {
     var kokEl = document.getElementById("tarsus-kok");
-    if (!kokEl || kokEl.getAttribute("data-bagli") === "1") {
-      var btn0 = document.getElementById("trz-canli");
-      if (btn0 && btn0.getAttribute("data-bagli") !== "1") {
-        btn0.setAttribute("data-bagli", "1");
-        btn0.addEventListener("click", canliYenile);
-      }
-      return;
+    if (!kokEl) return;
+    if (kokEl.getAttribute("data-bagli") !== "1") {
+      kokEl.setAttribute("data-bagli", "1");
+      kokEl.addEventListener("click", function (ev) {
+        var el = ev.target.closest("[data-bolge]");
+        if (!el || !kokEl.contains(el)) return;
+        bolgeSec(el.getAttribute("data-bolge"));
+      });
+      kokEl.addEventListener("keydown", function (ev) {
+        if (ev.key !== "Enter" && ev.key !== " ") return;
+        var el = ev.target.closest("[data-bolge]");
+        if (!el || !kokEl.contains(el)) return;
+        ev.preventDefault();
+        bolgeSec(el.getAttribute("data-bolge"));
+      });
+      kokEl.addEventListener("change", function (ev) {
+        if (ev.target && ev.target.id === "trz-bolge-sec") bolgeSec(ev.target.value);
+      });
     }
-    kokEl.setAttribute("data-bagli", "1");
-    kokEl.addEventListener("click", function (ev) {
-      var el = ev.target.closest("[data-bolge]");
-      if (!el || !kokEl.contains(el)) return;
-      bolgeSec(el.getAttribute("data-bolge"));
-    });
-    kokEl.addEventListener("keydown", function (ev) {
-      if (ev.key !== "Enter" && ev.key !== " ") return;
-      var el = ev.target.closest("[data-bolge]");
-      if (!el || !kokEl.contains(el)) return;
-      ev.preventDefault();
-      bolgeSec(el.getAttribute("data-bolge"));
-    });
     var btn = document.getElementById("trz-canli");
-    if (btn) {
+    if (btn && btn.getAttribute("data-bagli") !== "1") {
       btn.setAttribute("data-bagli", "1");
       btn.addEventListener("click", canliYenile);
     }
@@ -641,11 +983,13 @@
       return r.json();
     }).then(function (yanit) {
       durum.rapor = canliUygula(durum.kayitli, yanit);
+      durum.saatlik = durum.rapor._saatlik || durum.kayitliSaatlik;
       yenile();
       var d = document.getElementById("trz-canli-durum");
-      if (d) d.textContent = "Canlı Open-Meteo 7 günlük saatlik tahmin gösteriliyor. SPEI, uydu NDVI ve yıllık su dengesi kayıtlı günlük dosyadan duruyor.";
+      if (d) d.textContent = "Canlı Open-Meteo 7 günlük saatlik tahmin gösteriliyor. SPEI, uydu NDVI, yıllık su dengesi ve zararlı iklim skorları kayıtlı günlük dosyadan duruyor.";
     }).catch(function () {
       durum.rapor = JSON.parse(JSON.stringify(durum.kayitli));
+      durum.saatlik = durum.kayitliSaatlik;
       yenile();
       var d = document.getElementById("trz-canli-durum");
       if (d) d.textContent = "Canlı kaynak yanıt vermedi. Kayıtlı günlük veri gösterilmeye devam ediyor.";
@@ -657,20 +1001,24 @@
     if (!kokEl) return;
     Promise.all([
       fetch("/ayaz/tarsus-gunluk.json", { cache: "no-cache" }).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }),
-      fetch("/ayaz/tarsus-bolgeler.json", { cache: "no-cache" }).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+      fetch("/ayaz/tarsus-bolgeler.json", { cache: "no-cache" }).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }),
+      fetch("/ayaz/tarsus-saatlik.json", { cache: "no-cache" }).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
     ]).then(function (v) {
       durum.kayitli = v[0];
       durum.rapor = JSON.parse(JSON.stringify(v[0]));
       durum.geo = v[1];
-      baglan();
+      durum.kayitliSaatlik = v[2];
+      durum.saatlik = v[2];
+      durum.rapor._saatlik = v[2];
+      yenile();
     }).catch(function () {
       if (!kokEl.querySelector("#tarsus")) {
         kokEl.innerHTML = '<section class="trz"><div class="kap"><p>Tarsus bölge verisi şu an yüklenemedi. Biraz sonra yeniden deneyin.</p></div></section>';
-      } else baglan();
+      } else { baglan(); grafikBagla(); }
     });
   }
 
-  var api = { ciz: ciz, canliUygula: canliUygula, ayazSinif: ayazSinif, KATMANLAR: KATMANLAR };
+  var api = { ciz: ciz, canliUygula: canliUygula, ayazSinif: ayazSinif, magnusNem: magnusNem, KATMANLAR: KATMANLAR };
   if (typeof module !== "undefined" && module.exports) { module.exports = api; return; }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", baslat);
   else baslat();
