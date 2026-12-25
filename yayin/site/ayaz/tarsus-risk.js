@@ -339,8 +339,8 @@
       '<div class="trz-harita-satir"><div class="trz-harita">' + haritaSvg(rapor, geo, secili) +
       '<p class="trz-dip">Harita temsilî 8 tarım bölgesidir. Renk, o bölgenin ayaz durumudur: yeşil rahat, sarı dikkat, kiremit yüksek risk. Sınırlar kesin kadastro değildir.</p></div>' +
       ozetKart(rapor, secili) + "</div>" +
-      '<figure class="trz-uydu"><picture><source srcset="/ayaz/tarsus-harita-ndvi-ayaz.webp" type="image/webp">' +
-      '<img src="/ayaz/tarsus-harita-ndvi-ayaz.jpg" width="1400" height="1571" alt="Tarsus geneli Sentinel-2 NDVI uydu görüntüsü, 8 tarım bölgesi sınırı ve ayaz riski haritası" loading="lazy"></picture>' +
+      '<figure class="trz-uydu"><picture><source srcset="/ayaz/tarsus-harita-ndvi-ayaz.webp?v=2" type="image/webp">' +
+      '<img src="/ayaz/tarsus-harita-ndvi-ayaz.jpg?v=2" width="1400" height="1571" alt="Tarsus geneli Sentinel-2 NDVI uydu görüntüsü, 8 tarım bölgesi sınırı ve ayaz riski haritası" loading="lazy"></picture>' +
       "<figcaption>Uydu NDVI haritası: 18 Aralık 2026 sahnesi, 8 bölge sınırı ve 25 ile 31 Aralık ayaz riski. Yeşil alan daha sık bitki örtüsünü gösterir.</figcaption></figure>" +
       '<nav class="trz-katman-nav" aria-label="Risk katmanları">' +
       KATMANLAR.map(function (k) { return '<a href="#katman-' + k.id + '">' + e(k.kisa) + "</a>"; }).join("") +

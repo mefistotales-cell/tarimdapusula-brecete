@@ -2,7 +2,7 @@
   "baslik": "Tarsus Geneli Tarım Arazileri — Günlük Ayaz ve Risk Sistemi",
   "kapsam": "Ürün bağımsız, Tarsus genelindeki tarım arazileri için 8 temsilî bölge",
   "calisma_gunu": "2026-12-25",
-  "uretim_zamani_tsi": "2026-12-25 09:15 TSİ",
+  "uretim_zamani_tsi": "2026-12-25 09:32 TSİ",
   "saat_dilimi": "Europe/Istanbul (TSİ, UTC+3)",
   "tahmin_araligi": [
     "2026-12-25 00:00",
@@ -43,7 +43,7 @@
       "S2B_MSIL2A_20261205T082229_R121_T36SXF_20261205T122011"
     ],
     "secim_kurali": "İlçe alanının >= %85'i ve her bölgenin >= %70'i geçerli (bulut/gölge/sirrus/kar yok) olan en güncel geçiş; karşılaştırma için ondan önceki en yakın bulutsuz geçiş",
-    "ilce_ortalama_ndvi": 18.275,
+    "ilce_ortalama_ndvi": 0.491,
     "incelenen_gecisler": [
       {
         "gecis": "2026-12-23T08",
@@ -73,13 +73,13 @@
           "S2A_MSIL2A_20261222T082251_R121_T36SXG_20261222T121444",
           "S2A_MSIL2A_20261222T082251_R121_T36SXF_20261222T121444"
         ],
-        "ilce_gecerli_pct": 8.6,
+        "ilce_gecerli_pct": 8.5,
         "ilce_kar_pct": 0.0,
         "bolge_gecerli_pct": {
           "B1": 0.0,
-          "B2": 4.1,
-          "B3": 4.5,
-          "B4": 54.1,
+          "B2": 3.8,
+          "B3": 4.4,
+          "B4": 53.4,
           "B5": 0.0,
           "B6": 33.1,
           "B7": 1.7,
@@ -94,7 +94,7 @@
           "S2C_MSIL2A_20261220T082351_R121_T36SXG_20261220T110932",
           "S2C_MSIL2A_20261220T082351_R121_T36SXF_20261220T110932"
         ],
-        "ilce_gecerli_pct": 48.8,
+        "ilce_gecerli_pct": 48.7,
         "ilce_kar_pct": 0.0,
         "bolge_gecerli_pct": {
           "B1": 100.0,
@@ -103,8 +103,8 @@
           "B4": 100.0,
           "B5": 49.7,
           "B6": 100.0,
-          "B7": 48.8,
-          "B8": 6.8
+          "B7": 48.7,
+          "B8": 6.7
         },
         "bulutsuz_kabul": false
       },
@@ -115,17 +115,17 @@
           "S2B_MSIL2A_20261218T083259_R021_T36SXG_20261218T110108",
           "S2B_MSIL2A_20261218T083259_R021_T36SXF_20261218T110108"
         ],
-        "ilce_gecerli_pct": 89.0,
+        "ilce_gecerli_pct": 88.1,
         "ilce_kar_pct": 11.0,
         "bolge_gecerli_pct": {
-          "B1": 100.0,
+          "B1": 99.9,
           "B2": 99.9,
           "B3": 100.0,
           "B4": 100.0,
           "B5": 100.0,
           "B6": 100.0,
-          "B7": 100.0,
-          "B8": 72.5
+          "B7": 99.2,
+          "B8": 70.7
         },
         "bulutsuz_kabul": true
       },
@@ -201,7 +201,7 @@
           "S2C_MSIL2A_20261210T082331_R121_T36SXG_20261210T111102",
           "S2C_MSIL2A_20261210T082331_R121_T36SXF_20261210T111102"
         ],
-        "ilce_gecerli_pct": 28.2,
+        "ilce_gecerli_pct": 28.1,
         "ilce_kar_pct": 0.0,
         "bolge_gecerli_pct": {
           "B1": 58.2,
@@ -211,7 +211,7 @@
           "B5": 42.3,
           "B6": 18.6,
           "B7": 24.1,
-          "B8": 5.6
+          "B8": 5.5
         },
         "bulutsuz_kabul": false
       },
@@ -222,17 +222,17 @@
           "S2B_MSIL2A_20261208T083249_R021_T36SXG_20261208T110326",
           "S2B_MSIL2A_20261208T083249_R021_T36SXF_20261208T110326"
         ],
-        "ilce_gecerli_pct": 86.7,
+        "ilce_gecerli_pct": 85.1,
         "ilce_kar_pct": 11.7,
         "bolge_gecerli_pct": {
-          "B1": 100.0,
-          "B2": 99.9,
-          "B3": 100.0,
-          "B4": 99.8,
+          "B1": 99.9,
+          "B2": 99.8,
+          "B3": 99.9,
+          "B4": 99.7,
           "B5": 100.0,
           "B6": 100.0,
-          "B7": 99.8,
-          "B8": 66.8
+          "B7": 97.7,
+          "B8": 64.2
         },
         "bulutsuz_kabul": false
       },
@@ -245,17 +245,17 @@
           "S2B_MSIL2A_20261205T082229_R121_T36SXG_20261205T122011",
           "S2B_MSIL2A_20261205T082229_R121_T36SXF_20261205T122011"
         ],
-        "ilce_gecerli_pct": 92.2,
+        "ilce_gecerli_pct": 91.3,
         "ilce_kar_pct": 7.6,
         "bolge_gecerli_pct": {
-          "B1": 100.0,
+          "B1": 99.9,
           "B2": 100.0,
           "B3": 100.0,
           "B4": 100.0,
           "B5": 100.0,
           "B6": 100.0,
-          "B7": 100.0,
-          "B8": 80.5
+          "B7": 98.5,
+          "B8": 79.1
         },
         "bulutsuz_kabul": true
       }
@@ -473,7 +473,7 @@
       "D_uydu": {
         "ndvi_ortalama": 0.32,
         "ndvi_medyan": 0.329,
-        "gecerli_piksel_pct": 100.0,
+        "gecerli_piksel_pct": 99.9,
         "ortu_sinifi": "Seyrek örtü",
         "sahne_tarihi": "2026-12-18",
         "onceki_tarih": "2026-12-05",
@@ -481,7 +481,7 @@
         "ndvi_onceki_ortak": 0.322,
         "delta_ndvi": -0.002,
         "degisim": "Stabil",
-        "ortak_gecerli_pct": 100.0
+        "ortak_gecerli_pct": 99.9
       },
       "E_hastalik_zararli": {
         "mantari_nem_basinci": 32.0,
@@ -534,7 +534,7 @@
         "gece_basina_isitma_saat": 0.0,
         "gece_basina_yogusma_saat": 3.2,
         "gece_min_sicaklik": 6.1,
-        "durum": "Rahat",
+        "durum": "Dikkat",
         "geceler": [
           {
             "gece": "2026-12-24T00:00:00",
@@ -1215,7 +1215,7 @@
         "gece_basina_isitma_saat": 0.5,
         "gece_basina_yogusma_saat": 3.6,
         "gece_min_sicaklik": 5.3,
-        "durum": "Rahat",
+        "durum": "Dikkat",
         "geceler": [
           {
             "gece": "2026-12-24T00:00:00",
@@ -1556,7 +1556,7 @@
         "gece_basina_isitma_saat": 1.0,
         "gece_basina_yogusma_saat": 3.6,
         "gece_min_sicaklik": 4.2,
-        "durum": "Rahat",
+        "durum": "Dikkat",
         "geceler": [
           {
             "gece": "2026-12-24T00:00:00",
@@ -2235,7 +2235,7 @@
         "gece_basina_isitma_saat": 0.8,
         "gece_basina_yogusma_saat": 3.8,
         "gece_min_sicaklik": 5.2,
-        "durum": "Rahat",
+        "durum": "Dikkat",
         "geceler": [
           {
             "gece": "2026-12-24T00:00:00",
@@ -2511,17 +2511,17 @@
         ]
       },
       "D_uydu": {
-        "ndvi_ortalama": 19.955,
+        "ndvi_ortalama": 0.497,
         "ndvi_medyan": 0.529,
-        "gecerli_piksel_pct": 100.0,
-        "ortu_sinifi": "Yoğun örtü",
+        "gecerli_piksel_pct": 99.2,
+        "ortu_sinifi": "Orta örtü",
         "sahne_tarihi": "2026-12-18",
         "onceki_tarih": "2026-12-05",
-        "ndvi_guncel_ortak": 19.962,
-        "ndvi_onceki_ortak": 3.135,
-        "delta_ndvi": 16.827,
-        "degisim": "Artış",
-        "ortak_gecerli_pct": 100.0
+        "ndvi_guncel_ortak": 0.5,
+        "ndvi_onceki_ortak": 0.502,
+        "delta_ndvi": -0.002,
+        "degisim": "Stabil",
+        "ortak_gecerli_pct": 98.5
       },
       "E_hastalik_zararli": {
         "mantari_nem_basinci": 24.0,
@@ -2851,17 +2851,17 @@
         ]
       },
       "D_uydu": {
-        "ndvi_ortalama": 38.381,
-        "ndvi_medyan": 0.586,
-        "gecerli_piksel_pct": 72.5,
+        "ndvi_ortalama": 0.562,
+        "ndvi_medyan": 0.58,
+        "gecerli_piksel_pct": 70.7,
         "ortu_sinifi": "Yoğun örtü",
         "sahne_tarihi": "2026-12-18",
         "onceki_tarih": "2026-12-05",
-        "ndvi_guncel_ortak": 38.725,
-        "ndvi_onceki_ortak": 5.868,
-        "delta_ndvi": 32.857,
-        "degisim": "Artış",
-        "ortak_gecerli_pct": 71.8
+        "ndvi_guncel_ortak": 0.565,
+        "ndvi_onceki_ortak": 0.577,
+        "delta_ndvi": -0.012,
+        "degisim": "Stabil",
+        "ortak_gecerli_pct": 69.9
       },
       "E_hastalik_zararli": {
         "mantari_nem_basinci": 4.0,
@@ -2992,8 +2992,8 @@
     "en_dusuk_sicaklik_zamani": "29 Aralık 08:00",
     "en_genis_ilaclama_penceresi_saat": 55,
     "en_genis_ilaclama_bolge": "Berdan / Güney Ova",
-    "ortalama_bolge_ndvi": 7.601
+    "ortalama_bolge_ndvi": 0.442
   },
   "harita_png": "/workspace/tarsus-erken-uyari/out/tarsus_harita_ndvi_ayaz.png",
-  "sure_s": 524.7
+  "sure_s": 226.0
 }

@@ -34,7 +34,7 @@ const zaman = b.uretildi;
 html = html.replace(/"dateModified":"[^"]*"/g, '"dateModified":"' + zaman + '"');
 html = html.replace(
   /("contentUrl":"https:\/\/www\.cukurovadefteri\.com\/ayaz\/tarsus-gunluk\.json"\},"dateModified":")[^"]*/,
-  '$1' + '2026-12-25T09:15:00+03:00');
+  '$1' + '2026-12-25T09:32:00+03:00');
 html = html.replace(/<meta property="article:modified_time" content="[^"]*">/, '<meta property="article:modified_time" content="' + zaman + '">');
 writeFileSync(yol, html);
 

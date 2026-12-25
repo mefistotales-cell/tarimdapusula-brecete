@@ -22,6 +22,20 @@ test('rapor 8 bölge ve 9 katman taşır', () => {
   }
   assert.strictEqual(rapor.genel_ozet.en_dusuk_sicaklik, 3.6);
   assert.strictEqual(rapor.genel_ozet.en_dusuk_sicaklik_bolge, 'Yenice Ovası');
+  assert.strictEqual(rapor.uretim_zamani_tsi, '2026-12-25 09:32 TSİ');
+  const ndvi = Object.fromEntries(rapor.bolgeler.map((b) => [b.id, b.D_uydu]));
+  assert.strictEqual(ndvi.B7.ndvi_ortalama, 0.497);
+  assert.strictEqual(ndvi.B7.ortu_sinifi, 'Orta örtü');
+  assert.strictEqual(ndvi.B7.degisim, 'Stabil');
+  assert.strictEqual(ndvi.B8.ndvi_ortalama, 0.562);
+  assert.strictEqual(ndvi.B8.ortu_sinifi, 'Yoğun örtü');
+  assert.strictEqual(ndvi.B8.degisim, 'Stabil');
+  for (const b of rapor.bolgeler) {
+    assert.ok(b.D_uydu.ndvi_ortalama >= 0.32 && b.D_uydu.ndvi_ortalama <= 0.562, b.id);
+    assert.ok(Math.abs(b.D_uydu.delta_ndvi) < 0.05, b.id + ' delta');
+  }
+  assert.strictEqual(rapor.uydu.ilce_ortalama_ndvi, 0.491);
+  assert.strictEqual(rapor.genel_ozet.ortalama_bolge_ndvi, 0.442);
 });
 
 test('GeoJSON 8 bölge poligonu ve ilçe sınırı içerir', () => {
@@ -37,6 +51,10 @@ test('çizilen HTML 9 katmanı, bölge seçiciyi ve kayıtlı sayıları göster
   assert.ok(s.includes('Sahil Ovası'));
   assert.ok(s.includes('Yenice Ovası'));
   assert.ok(s.includes('3,6 °C'));
+  assert.ok(s.includes('0,497'));
+  assert.ok(s.includes('0,562'));
+  assert.ok(!s.includes('19,955'));
+  assert.ok(!s.includes('38,381'));
   assert.ok(s.includes('Bu tablo ne') || s.includes('Bu tablo'));
   assert.ok(s.includes('Canlı veriyi güncelle'));
 });
@@ -52,6 +70,11 @@ test('ayaz.html SEO ve önceden işlenmiş Tarsus içeriğini taşır', () => {
   assert.ok(html.includes('id="tarsus"'));
   assert.ok(html.includes('Radyatif ayaz nedir?'));
   assert.ok(html.includes('Toprak tavı nedir'));
+  assert.ok(html.includes('0,497'));
+  assert.ok(html.includes('0,562'));
+  assert.ok(html.includes('2026-12-25 09:32 TSİ'));
+  assert.ok(!html.includes('19,955'));
+  assert.ok(!html.includes('38,381'));
   assert.ok(html.includes('/ayaz/tarsus-risk.js'));
   assert.strictEqual((html.match(/<h1[\s>]/g) || []).length, 1);
 });
