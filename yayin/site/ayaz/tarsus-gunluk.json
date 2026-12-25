@@ -2,7 +2,7 @@
   "baslik": "Tarsus Geneli Tarım Arazileri — Günlük Ayaz ve Risk Sistemi",
   "kapsam": "Ürün bağımsız, Tarsus genelindeki tarım arazileri için 8 temsilî bölge",
   "calisma_gunu": "2026-12-25",
-  "uretim_zamani_tsi": "2026-12-25 09:32 TSİ",
+  "uretim_zamani_tsi": "2026-12-25 10:10 TSİ",
   "saat_dilimi": "Europe/Istanbul (TSİ, UTC+3)",
   "tahmin_araligi": [
     "2026-12-25 00:00",
@@ -510,7 +510,7 @@
       "G_toprak_tavi": {
         "son_5_gun_yagis_mm": 0.0,
         "toprak_nemi_0_7cm_m3m3": 0.381,
-        "toprak_nemi_zamani": "25 Aralık 09:00",
+        "toprak_nemi_zamani": "25 Aralık 10:00",
         "gelecek_3_gun_yagis_mm": 10.1,
         "gelecek_7_gun_yagis_mm": 25.5,
         "tarlaya_giris": "Çamurlu / Bekle",
@@ -849,8 +849,8 @@
       },
       "G_toprak_tavi": {
         "son_5_gun_yagis_mm": 0.0,
-        "toprak_nemi_0_7cm_m3m3": 0.381,
-        "toprak_nemi_zamani": "25 Aralık 09:00",
+        "toprak_nemi_0_7cm_m3m3": 0.38,
+        "toprak_nemi_zamani": "25 Aralık 10:00",
         "gelecek_3_gun_yagis_mm": 11.1,
         "gelecek_7_gun_yagis_mm": 32.7,
         "tarlaya_giris": "Çamurlu / Bekle",
@@ -1191,7 +1191,7 @@
       "G_toprak_tavi": {
         "son_5_gun_yagis_mm": 0.0,
         "toprak_nemi_0_7cm_m3m3": 0.384,
-        "toprak_nemi_zamani": "25 Aralık 09:00",
+        "toprak_nemi_zamani": "25 Aralık 10:00",
         "gelecek_3_gun_yagis_mm": 10.0,
         "gelecek_7_gun_yagis_mm": 21.5,
         "tarlaya_giris": "Çamurlu / Bekle",
@@ -1531,8 +1531,8 @@
       },
       "G_toprak_tavi": {
         "son_5_gun_yagis_mm": 0.0,
-        "toprak_nemi_0_7cm_m3m3": 0.372,
-        "toprak_nemi_zamani": "25 Aralık 09:00",
+        "toprak_nemi_0_7cm_m3m3": 0.371,
+        "toprak_nemi_zamani": "25 Aralık 10:00",
         "gelecek_3_gun_yagis_mm": 9.6,
         "gelecek_7_gun_yagis_mm": 24.9,
         "tarlaya_giris": "Nemli / Dikkatli",
@@ -1870,8 +1870,8 @@
       },
       "G_toprak_tavi": {
         "son_5_gun_yagis_mm": 0.0,
-        "toprak_nemi_0_7cm_m3m3": 0.367,
-        "toprak_nemi_zamani": "25 Aralık 09:00",
+        "toprak_nemi_0_7cm_m3m3": 0.366,
+        "toprak_nemi_zamani": "25 Aralık 10:00",
         "gelecek_3_gun_yagis_mm": 19.3,
         "gelecek_7_gun_yagis_mm": 49.7,
         "tarlaya_giris": "Nemli / Dikkatli",
@@ -2211,7 +2211,7 @@
       "G_toprak_tavi": {
         "son_5_gun_yagis_mm": 0.0,
         "toprak_nemi_0_7cm_m3m3": 0.383,
-        "toprak_nemi_zamani": "25 Aralık 09:00",
+        "toprak_nemi_zamani": "25 Aralık 10:00",
         "gelecek_3_gun_yagis_mm": 6.5,
         "gelecek_7_gun_yagis_mm": 15.5,
         "tarlaya_giris": "Çamurlu / Bekle",
@@ -2549,8 +2549,8 @@
       },
       "G_toprak_tavi": {
         "son_5_gun_yagis_mm": 0.0,
-        "toprak_nemi_0_7cm_m3m3": 0.458,
-        "toprak_nemi_zamani": "25 Aralık 09:00",
+        "toprak_nemi_0_7cm_m3m3": 0.457,
+        "toprak_nemi_zamani": "25 Aralık 10:00",
         "gelecek_3_gun_yagis_mm": 18.3,
         "gelecek_7_gun_yagis_mm": 43.9,
         "tarlaya_giris": "Çamurlu / Bekle",
@@ -2889,8 +2889,8 @@
       },
       "G_toprak_tavi": {
         "son_5_gun_yagis_mm": 0.0,
-        "toprak_nemi_0_7cm_m3m3": 0.367,
-        "toprak_nemi_zamani": "25 Aralık 09:00",
+        "toprak_nemi_0_7cm_m3m3": 0.366,
+        "toprak_nemi_zamani": "25 Aralık 10:00",
         "gelecek_3_gun_yagis_mm": 29.6,
         "gelecek_7_gun_yagis_mm": 47.4,
         "tarlaya_giris": "Nemli / Dikkatli",
@@ -2995,5 +2995,2245 @@
     "ortalama_bolge_ndvi": 0.442
   },
   "harita_png": "/workspace/tarsus-erken-uyari/out/tarsus_harita_ndvi_ayaz.png",
-  "sure_s": 226.0
+  "zararli_riskleri": {
+    "aciklama": "Dört zararlı için ayrı ayrı iklimsel izleme riski. İlaçlama kararı değil, saha kontrolü ve iklimsel baskı göstergesidir.",
+    "uyari": "İlaçlama kararı değil, saha kontrolü ve iklimsel baskı göstergesidir",
+    "yontem": "Tek sinüs (single sine) derece-gün, 1 Ocak'tan birikim, üst eşikte yatay kesme; günlük risk (0–100) = 100 × hava uygunluğu × aktivite. Sınıflar: <15 Çok düşük, 15–40 Düşük, 40–65 Orta, ≥65 Yüksek.",
+    "veri": "Open-Meteo Archive API (ERA5 saatlik, 1 Ocak – dün) + Open-Meteo Forecast API (saatlik tahmin)",
+    "skor_tanimi": "skor = gelecek 7 günün en yüksek günlük iklim riski (0–100)",
+    "uygun_saat_tanimi": "Gelecek 7 günün saatlik tahmininde, saatlik sıcaklık ve nem ile o günün 3 günlük yağışıyla hesaplanan hava uygunluğu ≥ 0.50 olan saat sayısı",
+    "donem": [
+      "2026-01-01",
+      "2026-12-31"
+    ],
+    "son_gozlem_gunu": "2026-12-24",
+    "kalibrasyon_notu": "Derece-gün birikimi 1 Ocak'tan başlatılmıştır ve bölgesel bir tahmindir; bahçede tuzak sayımı ile kalibrasyon tarihleri iyileştirir.",
+    "tanimlar": {
+      "kirmizi_orumcek": {
+        "ad": "Kırmızı örümcek",
+        "ad_model": "Turunçgil Kırmızı Örümceği",
+        "bilimsel": "Panonychus citri",
+        "esikler": {
+          "alt_esik_c": 9.4,
+          "ust_esik_c": 32.0,
+          "nesil_derece_gun_c": 240.0,
+          "optimum_sicaklik_c": [
+            20.0,
+            28.0
+          ],
+          "nem_tercihi": "düşük-orta nem, ilkbahar/sonbahar"
+        },
+        "izleme_ipucu": "Yaprak altlarını ve üst yüzeyini büyüteçle kontrol edin; sararma, bronzlaşma ve ince ağ izlerine bakın. Ilık, kuru-orta nemli ilkbahar ve sonbahar havası gelişimi hızlandırır.",
+        "uyari": "İlaçlama kararı değil, saha kontrolü ve iklimsel baskı göstergesidir",
+        "csv": "J1_kirmizi_orumcek.csv"
+      },
+      "pas_bocegi": {
+        "ad": "Pas böceği (Turunçgil pas böceği)",
+        "ad_model": "Narenciye Pas Böcüsü",
+        "bilimsel": "Phyllocoptruta oleivora",
+        "esikler": {
+          "alt_esik_c": 11.0,
+          "ust_esik_c": 35.0,
+          "nesil_derece_gun_c": 130.0,
+          "optimum_sicaklik_c": [
+            24.0,
+            30.0
+          ],
+          "nem_tercihi": "orta-yüksek nem"
+        },
+        "izleme_ipucu": "Meyve kabuğunda ve yapraklarda gümüşi, pas rengi veya bronz lekeler için büyüteçle bakın. Sıcak ve nemli hava gelişimi hızlandırır.",
+        "uyari": "İlaçlama kararı değil, saha kontrolü ve iklimsel baskı göstergesidir",
+        "csv": "J2_pas_bocegi.csv"
+      },
+      "unlu_bit": {
+        "ad": "Unlu bit",
+        "ad_model": "Turunçgil Unlu Biti",
+        "bilimsel": "Planococcus citri",
+        "esikler": {
+          "alt_esik_c": 10.0,
+          "ust_esik_c": 34.0,
+          "nesil_derece_gun_c": 575.0,
+          "optimum_sicaklik_c": [
+            20.0,
+            28.0
+          ],
+          "nem_tercihi": "nemli (RH ≥ %60)"
+        },
+        "izleme_ipucu": "Meyve sapı, meyvelerin birbirine değdiği yerler ve yaprak koltuklarında beyaz pamuksu kümeler ve ballı madde arayın. Ilık ve nemli hava gelişimi hızlandırır.",
+        "uyari": "İlaçlama kararı değil, saha kontrolü ve iklimsel baskı göstergesidir",
+        "csv": "J3_unlu_bit.csv"
+      },
+      "kabuklu_bit": {
+        "ad": "Kabuklu bit (Kırmızı kabuklu bit)",
+        "ad_model": "Kırmızı Kabuklu Bit",
+        "bilimsel": "Aonidiella aurantii",
+        "esikler": {
+          "alt_esik_c": 11.7,
+          "ust_esik_c": 38.0,
+          "nesil_derece_gun_c": 611.0,
+          "optimum_sicaklik_c": [
+            22.0,
+            30.0
+          ],
+          "nem_tercihi": "belirgin nem tercihi yok"
+        },
+        "izleme_ipucu": "Dal, yaprak ve meyve üzerinde yuvarlak kabukları ve yapışkan genç larvaları (gezgin larva) kontrol edin. Ilık hava gelişimi hızlandırır.",
+        "uyari": "İlaçlama kararı değil, saha kontrolü ve iklimsel baskı göstergesidir",
+        "csv": "J4_kabuklu_bit.csv"
+      }
+    },
+    "kirmizi_orumcek": [
+      {
+        "bolge_id": "B1",
+        "bolge": "Tarsus Sahil Ovası (Kulak – Baharlı – Kargılı)",
+        "kisa_ad": "Sahil Ovası",
+        "rakim_m": 0.0,
+        "skor": 54.5,
+        "seviye": "Orta",
+        "skor_tanimi": "Gelecek 7 günün en yüksek günlük iklim riski (0–100)",
+        "tahmin_7gun_ort_risk": 22.7,
+        "son_gozlem_risk": 28.1,
+        "son_gozlem_sinif": "Düşük",
+        "uygun_saat_7gun": 35,
+        "uygun_saat_toplam": 168,
+        "en_uygun_an": "25 Aralık 12:00",
+        "zirve_gun": "2026-12-25",
+        "zirve_gun_metin": "25 Ara Cum",
+        "zirve_gun_risk": 54.5,
+        "zirve_saat": "12:00",
+        "zirve_zamani_metin": "25 Aralık 12:00",
+        "ana_iklim_etkeni": "Sıcaklık optimumun altında (gün ort. 15.5°C, optimum 20–28°C)",
+        "zirve_gun_ort_sicaklik": 15.5,
+        "zirve_gun_ort_nem_pct": 50.0,
+        "2026_gdd": 3516.7,
+        "tamamlanan_nesil_sayisi": 14,
+        "sezon_zirve_risk": 100.0,
+        "sezon_zirve_tarih": "2026-04-15",
+        "sezon_zirve_tarih_metin": "15 Nisan",
+        "yuksek_risk_gun_sayisi": 171,
+        "gunluk_7gun": [
+          {
+            "tarih": "2026-12-25",
+            "gun": "25 Ara Cum",
+            "risk": 54.5
+          },
+          {
+            "tarih": "2026-12-26",
+            "gun": "26 Ara Cmt",
+            "risk": 40.6
+          },
+          {
+            "tarih": "2026-12-27",
+            "gun": "27 Ara Paz",
+            "risk": 19.9
+          },
+          {
+            "tarih": "2026-12-28",
+            "gun": "28 Ara Pzt",
+            "risk": 5.2
+          },
+          {
+            "tarih": "2026-12-29",
+            "gun": "29 Ara Sal",
+            "risk": 2.9
+          },
+          {
+            "tarih": "2026-12-30",
+            "gun": "30 Ara Çar",
+            "risk": 9.4
+          },
+          {
+            "tarih": "2026-12-31",
+            "gun": "31 Ara Per",
+            "risk": 26.2
+          }
+        ],
+        "izleme_notu": "Kırmızı örümcek için önümüzdeki 7 günde iklimsel baskı orta; sahada kontrol sıklığını artırın. Uygun koşul 35 saat. Belirleyici etken: Sıcaklık optimumun altında (gün ort. 15.5°C, optimum 20–28°C). İlaçlama kararı değil, saha kontrolü ve iklimsel baskı göstergesidir."
+      },
+      {
+        "bolge_id": "B2",
+        "bolge": "Berdan / Güney Ova (Yeşiltepe – Alifakı – Akgedik)",
+        "kisa_ad": "Berdan / Güney Ova",
+        "rakim_m": 2.0,
+        "skor": 55.1,
+        "seviye": "Orta",
+        "skor_tanimi": "Gelecek 7 günün en yüksek günlük iklim riski (0–100)",
+        "tahmin_7gun_ort_risk": 22.0,
+        "son_gozlem_risk": 30.6,
+        "son_gozlem_sinif": "Düşük",
+        "uygun_saat_7gun": 28,
+        "uygun_saat_toplam": 168,
+        "en_uygun_an": "25 Aralık 13:00",
+        "zirve_gun": "2026-12-25",
+        "zirve_gun_metin": "25 Ara Cum",
+        "zirve_gun_risk": 55.1,
+        "zirve_saat": "13:00",
+        "zirve_zamani_metin": "25 Aralık 13:00",
+        "ana_iklim_etkeni": "Sıcaklık optimumun altında (gün ort. 15.5°C, optimum 20–28°C)",
+        "zirve_gun_ort_sicaklik": 15.5,
+        "zirve_gun_ort_nem_pct": 49.0,
+        "2026_gdd": 3537.9,
+        "tamamlanan_nesil_sayisi": 14,
+        "sezon_zirve_risk": 100.0,
+        "sezon_zirve_tarih": "2026-04-15",
+        "sezon_zirve_tarih_metin": "15 Nisan",
+        "yuksek_risk_gun_sayisi": 172,
+        "gunluk_7gun": [
+          {
+            "tarih": "2026-12-25",
+            "gun": "25 Ara Cum",
+            "risk": 55.1
+          },
+          {
+            "tarih": "2026-12-26",
+            "gun": "26 Ara Cmt",
+            "risk": 40.1
+          },
+          {
+            "tarih": "2026-12-27",
+            "gun": "27 Ara Paz",
+            "risk": 19.0
+          },
+          {
+            "tarih": "2026-12-28",
+            "gun": "28 Ara Pzt",
+            "risk": 3.3
+          },
+          {
+            "tarih": "2026-12-29",
+            "gun": "29 Ara Sal",
+            "risk": 1.2
+          },
+          {
+            "tarih": "2026-12-30",
+            "gun": "30 Ara Çar",
+            "risk": 9.0
+          },
+          {
+            "tarih": "2026-12-31",
+            "gun": "31 Ara Per",
+            "risk": 26.3
+          }
+        ],
+        "izleme_notu": "Kırmızı örümcek için önümüzdeki 7 günde iklimsel baskı orta; sahada kontrol sıklığını artırın. Uygun koşul 28 saat. Belirleyici etken: Sıcaklık optimumun altında (gün ort. 15.5°C, optimum 20–28°C). İlaçlama kararı değil, saha kontrolü ve iklimsel baskı göstergesidir."
+      },
+      {
+        "bolge_id": "B3",
+        "bolge": "Tarsus Merkez / Çöplü Ovası",
+        "kisa_ad": "Merkez / Çöplü Ovası",
+        "rakim_m": 3.0,
+        "skor": 49.2,
+        "seviye": "Orta",
+        "skor_tanimi": "Gelecek 7 günün en yüksek günlük iklim riski (0–100)",
+        "tahmin_7gun_ort_risk": 17.4,
+        "son_gozlem_risk": 28.9,
+        "son_gozlem_sinif": "Düşük",
+        "uygun_saat_7gun": 32,
+        "uygun_saat_toplam": 168,
+        "en_uygun_an": "25 Aralık 12:00",
+        "zirve_gun": "2026-12-25",
+        "zirve_gun_metin": "25 Ara Cum",
+        "zirve_gun_risk": 49.2,
+        "zirve_saat": "12:00",
+        "zirve_zamani_metin": "25 Aralık 12:00",
+        "ana_iklim_etkeni": "Sıcaklık optimumun altında (gün ort. 14.9°C, optimum 20–28°C)",
+        "zirve_gun_ort_sicaklik": 14.9,
+        "zirve_gun_ort_nem_pct": 53.0,
+        "2026_gdd": 3523.5,
+        "tamamlanan_nesil_sayisi": 14,
+        "sezon_zirve_risk": 100.0,
+        "sezon_zirve_tarih": "2026-04-15",
+        "sezon_zirve_tarih_metin": "15 Nisan",
+        "yuksek_risk_gun_sayisi": 172,
+        "gunluk_7gun": [
+          {
+            "tarih": "2026-12-25",
+            "gun": "25 Ara Cum",
+            "risk": 49.2
+          },
+          {
+            "tarih": "2026-12-26",
+            "gun": "26 Ara Cmt",
+            "risk": 35.7
+          },
+          {
+            "tarih": "2026-12-27",
+            "gun": "27 Ara Paz",
+            "risk": 17.1
+          },
+          {
+            "tarih": "2026-12-28",
+            "gun": "28 Ara Pzt",
+            "risk": 4.2
+          },
+          {
+            "tarih": "2026-12-29",
+            "gun": "29 Ara Sal",
+            "risk": 0.1
+          },
+          {
+            "tarih": "2026-12-30",
+            "gun": "30 Ara Çar",
+            "risk": 1.0
+          },
+          {
+            "tarih": "2026-12-31",
+            "gun": "31 Ara Per",
+            "risk": 14.3
+          }
+        ],
+        "izleme_notu": "Kırmızı örümcek için önümüzdeki 7 günde iklimsel baskı orta; sahada kontrol sıklığını artırın. Uygun koşul 32 saat. Belirleyici etken: Sıcaklık optimumun altında (gün ort. 14.9°C, optimum 20–28°C). İlaçlama kararı değil, saha kontrolü ve iklimsel baskı göstergesidir."
+      },
+      {
+        "bolge_id": "B4",
+        "bolge": "Yenice Ovası (Yenice – Çağbaşı)",
+        "kisa_ad": "Yenice Ovası",
+        "rakim_m": 24.0,
+        "skor": 63.2,
+        "seviye": "Orta",
+        "skor_tanimi": "Gelecek 7 günün en yüksek günlük iklim riski (0–100)",
+        "tahmin_7gun_ort_risk": 22.4,
+        "son_gozlem_risk": 36.5,
+        "son_gozlem_sinif": "Düşük",
+        "uygun_saat_7gun": 40,
+        "uygun_saat_toplam": 168,
+        "en_uygun_an": "25 Aralık 12:00",
+        "zirve_gun": "2026-12-25",
+        "zirve_gun_metin": "25 Ara Cum",
+        "zirve_gun_risk": 63.2,
+        "zirve_saat": "12:00",
+        "zirve_zamani_metin": "25 Aralık 12:00",
+        "ana_iklim_etkeni": "Sıcaklık optimumun altında (gün ort. 16.3°C, optimum 20–28°C)",
+        "zirve_gun_ort_sicaklik": 16.3,
+        "zirve_gun_ort_nem_pct": 43.0,
+        "2026_gdd": 3442.4,
+        "tamamlanan_nesil_sayisi": 14,
+        "sezon_zirve_risk": 100.0,
+        "sezon_zirve_tarih": "2026-04-15",
+        "sezon_zirve_tarih_metin": "15 Nisan",
+        "yuksek_risk_gun_sayisi": 168,
+        "gunluk_7gun": [
+          {
+            "tarih": "2026-12-25",
+            "gun": "25 Ara Cum",
+            "risk": 63.2
+          },
+          {
+            "tarih": "2026-12-26",
+            "gun": "26 Ara Cmt",
+            "risk": 43.5
+          },
+          {
+            "tarih": "2026-12-27",
+            "gun": "27 Ara Paz",
+            "risk": 29.2
+          },
+          {
+            "tarih": "2026-12-28",
+            "gun": "28 Ara Pzt",
+            "risk": 8.6
+          },
+          {
+            "tarih": "2026-12-29",
+            "gun": "29 Ara Sal",
+            "risk": 0.0
+          },
+          {
+            "tarih": "2026-12-30",
+            "gun": "30 Ara Çar",
+            "risk": 0.0
+          },
+          {
+            "tarih": "2026-12-31",
+            "gun": "31 Ara Per",
+            "risk": 12.5
+          }
+        ],
+        "izleme_notu": "Kırmızı örümcek için önümüzdeki 7 günde iklimsel baskı orta; sahada kontrol sıklığını artırın. Uygun koşul 40 saat. Belirleyici etken: Sıcaklık optimumun altında (gün ort. 16.3°C, optimum 20–28°C). İlaçlama kararı değil, saha kontrolü ve iklimsel baskı göstergesidir."
+      },
+      {
+        "bolge_id": "B5",
+        "bolge": "Batı Ova (Huzurkent – Kazanlı geçişi)",
+        "kisa_ad": "Batı Ova",
+        "rakim_m": 3.0,
+        "skor": 65.9,
+        "seviye": "Yüksek",
+        "skor_tanimi": "Gelecek 7 günün en yüksek günlük iklim riski (0–100)",
+        "tahmin_7gun_ort_risk": 25.7,
+        "son_gozlem_risk": 36.2,
+        "son_gozlem_sinif": "Düşük",
+        "uygun_saat_7gun": 31,
+        "uygun_saat_toplam": 168,
+        "en_uygun_an": "25 Aralık 11:00",
+        "zirve_gun": "2026-12-25",
+        "zirve_gun_metin": "25 Ara Cum",
+        "zirve_gun_risk": 65.9,
+        "zirve_saat": "11:00",
+        "zirve_zamani_metin": "25 Aralık 11:00",
+        "ana_iklim_etkeni": "Sıcaklık optimumun altında (gün ort. 16.6°C, optimum 20–28°C)",
+        "zirve_gun_ort_sicaklik": 16.6,
+        "zirve_gun_ort_nem_pct": 43.0,
+        "2026_gdd": 3495.6,
+        "tamamlanan_nesil_sayisi": 14,
+        "sezon_zirve_risk": 100.0,
+        "sezon_zirve_tarih": "2026-04-15",
+        "sezon_zirve_tarih_metin": "15 Nisan",
+        "yuksek_risk_gun_sayisi": 179,
+        "gunluk_7gun": [
+          {
+            "tarih": "2026-12-25",
+            "gun": "25 Ara Cum",
+            "risk": 65.9
+          },
+          {
+            "tarih": "2026-12-26",
+            "gun": "26 Ara Cmt",
+            "risk": 46.3
+          },
+          {
+            "tarih": "2026-12-27",
+            "gun": "27 Ara Paz",
+            "risk": 29.9
+          },
+          {
+            "tarih": "2026-12-28",
+            "gun": "28 Ara Pzt",
+            "risk": 5.8
+          },
+          {
+            "tarih": "2026-12-29",
+            "gun": "29 Ara Sal",
+            "risk": 0.8
+          },
+          {
+            "tarih": "2026-12-30",
+            "gun": "30 Ara Çar",
+            "risk": 5.5
+          },
+          {
+            "tarih": "2026-12-31",
+            "gun": "31 Ara Per",
+            "risk": 25.9
+          }
+        ],
+        "izleme_notu": "Kırmızı örümcek için önümüzdeki 7 günde iklimsel baskı yüksek; sahada kontrol sıklığını artırın. Uygun koşul 31 saat. Belirleyici etken: Sıcaklık optimumun altında (gün ort. 16.6°C, optimum 20–28°C). İlaçlama kararı değil, saha kontrolü ve iklimsel baskı göstergesidir."
+      },
+      {
+        "bolge_id": "B6",
+        "bolge": "Doğu Ova (Atalar – Baltalı – Yunusoğlu hattı)",
+        "kisa_ad": "Doğu Ova",
+        "rakim_m": 5.0,
+        "skor": 47.0,
+        "seviye": "Orta",
+        "skor_tanimi": "Gelecek 7 günün en yüksek günlük iklim riski (0–100)",
+        "tahmin_7gun_ort_risk": 16.0,
+        "son_gozlem_risk": 31.5,
+        "son_gozlem_sinif": "Düşük",
+        "uygun_saat_7gun": 30,
+        "uygun_saat_toplam": 168,
+        "en_uygun_an": "25 Aralık 13:00",
+        "zirve_gun": "2026-12-25",
+        "zirve_gun_metin": "25 Ara Cum",
+        "zirve_gun_risk": 47.0,
+        "zirve_saat": "13:00",
+        "zirve_zamani_metin": "25 Aralık 13:00",
+        "ana_iklim_etkeni": "Sıcaklık optimumun altında (gün ort. 14.7°C, optimum 20–28°C)",
+        "zirve_gun_ort_sicaklik": 14.7,
+        "zirve_gun_ort_nem_pct": 53.0,
+        "2026_gdd": 3485.8,
+        "tamamlanan_nesil_sayisi": 14,
+        "sezon_zirve_risk": 100.0,
+        "sezon_zirve_tarih": "2026-04-15",
+        "sezon_zirve_tarih_metin": "15 Nisan",
+        "yuksek_risk_gun_sayisi": 169,
+        "gunluk_7gun": [
+          {
+            "tarih": "2026-12-25",
+            "gun": "25 Ara Cum",
+            "risk": 47.0
+          },
+          {
+            "tarih": "2026-12-26",
+            "gun": "26 Ara Cmt",
+            "risk": 33.1
+          },
+          {
+            "tarih": "2026-12-27",
+            "gun": "27 Ara Paz",
+            "risk": 14.4
+          },
+          {
+            "tarih": "2026-12-28",
+            "gun": "28 Ara Pzt",
+            "risk": 3.5
+          },
+          {
+            "tarih": "2026-12-29",
+            "gun": "29 Ara Sal",
+            "risk": 0.0
+          },
+          {
+            "tarih": "2026-12-30",
+            "gun": "30 Ara Çar",
+            "risk": 0.4
+          },
+          {
+            "tarih": "2026-12-31",
+            "gun": "31 Ara Per",
+            "risk": 13.8
+          }
+        ],
+        "izleme_notu": "Kırmızı örümcek için önümüzdeki 7 günde iklimsel baskı orta; sahada kontrol sıklığını artırın. Uygun koşul 30 saat. Belirleyici etken: Sıcaklık optimumun altında (gün ort. 14.7°C, optimum 20–28°C). İlaçlama kararı değil, saha kontrolü ve iklimsel baskı göstergesidir."
+      },
+      {
+        "bolge_id": "B7",
+        "bolge": "Kuzey Etekleri (Sağlıklı – Dedeler – Ulaş)",
+        "kisa_ad": "Kuzey Etekleri",
+        "rakim_m": 201.0,
+        "skor": 74.0,
+        "seviye": "Yüksek",
+        "skor_tanimi": "Gelecek 7 günün en yüksek günlük iklim riski (0–100)",
+        "tahmin_7gun_ort_risk": 23.9,
+        "son_gozlem_risk": 30.0,
+        "son_gozlem_sinif": "Düşük",
+        "uygun_saat_7gun": 30,
+        "uygun_saat_toplam": 168,
+        "en_uygun_an": "25 Aralık 13:00",
+        "zirve_gun": "2026-12-25",
+        "zirve_gun_metin": "25 Ara Cum",
+        "zirve_gun_risk": 74.0,
+        "zirve_saat": "13:00",
+        "zirve_zamani_metin": "25 Aralık 13:00",
+        "ana_iklim_etkeni": "Sıcaklık optimumun altında (gün ort. 17.4°C, optimum 20–28°C)",
+        "zirve_gun_ort_sicaklik": 17.4,
+        "zirve_gun_ort_nem_pct": 35.0,
+        "2026_gdd": 3170.2,
+        "tamamlanan_nesil_sayisi": 13,
+        "sezon_zirve_risk": 100.0,
+        "sezon_zirve_tarih": "2026-04-17",
+        "sezon_zirve_tarih_metin": "17 Nisan",
+        "yuksek_risk_gun_sayisi": 176,
+        "gunluk_7gun": [
+          {
+            "tarih": "2026-12-25",
+            "gun": "25 Ara Cum",
+            "risk": 74.0
+          },
+          {
+            "tarih": "2026-12-26",
+            "gun": "26 Ara Cmt",
+            "risk": 43.3
+          },
+          {
+            "tarih": "2026-12-27",
+            "gun": "27 Ara Paz",
+            "risk": 30.7
+          },
+          {
+            "tarih": "2026-12-28",
+            "gun": "28 Ara Pzt",
+            "risk": 5.1
+          },
+          {
+            "tarih": "2026-12-29",
+            "gun": "29 Ara Sal",
+            "risk": 4.3
+          },
+          {
+            "tarih": "2026-12-30",
+            "gun": "30 Ara Çar",
+            "risk": 0.0
+          },
+          {
+            "tarih": "2026-12-31",
+            "gun": "31 Ara Per",
+            "risk": 9.9
+          }
+        ],
+        "izleme_notu": "Kırmızı örümcek için önümüzdeki 7 günde iklimsel baskı yüksek; sahada kontrol sıklığını artırın. Uygun koşul 30 saat. Belirleyici etken: Sıcaklık optimumun altında (gün ort. 17.4°C, optimum 20–28°C). İlaçlama kararı değil, saha kontrolü ve iklimsel baskı göstergesidir."
+      },
+      {
+        "bolge_id": "B8",
+        "bolge": "Yüksek Geçit / Yayla Hattı (Gülek – Belen – İnköy)",
+        "kisa_ad": "Yüksek Geçit / Yayla",
+        "rakim_m": 859.0,
+        "skor": 17.5,
+        "seviye": "Düşük",
+        "skor_tanimi": "Gelecek 7 günün en yüksek günlük iklim riski (0–100)",
+        "tahmin_7gun_ort_risk": 2.5,
+        "son_gozlem_risk": 14.7,
+        "son_gozlem_sinif": "Çok düşük",
+        "uygun_saat_7gun": 4,
+        "uygun_saat_toplam": 168,
+        "en_uygun_an": "25 Aralık 14:00",
+        "zirve_gun": "2026-12-25",
+        "zirve_gun_metin": "25 Ara Cum",
+        "zirve_gun_risk": 17.5,
+        "zirve_saat": "14:00",
+        "zirve_zamani_metin": "25 Aralık 14:00",
+        "ana_iklim_etkeni": "Sıcaklık optimumun altında (gün ort. 11.7°C, optimum 20–28°C)",
+        "zirve_gun_ort_sicaklik": 11.7,
+        "zirve_gun_ort_nem_pct": 47.0,
+        "2026_gdd": 2169.5,
+        "tamamlanan_nesil_sayisi": 9,
+        "sezon_zirve_risk": 100.0,
+        "sezon_zirve_tarih": "2026-05-27",
+        "sezon_zirve_tarih_metin": "27 Mayıs",
+        "yuksek_risk_gun_sayisi": 120,
+        "gunluk_7gun": [
+          {
+            "tarih": "2026-12-25",
+            "gun": "25 Ara Cum",
+            "risk": 17.5
+          },
+          {
+            "tarih": "2026-12-26",
+            "gun": "26 Ara Cmt",
+            "risk": 0.0
+          },
+          {
+            "tarih": "2026-12-27",
+            "gun": "27 Ara Paz",
+            "risk": 0.0
+          },
+          {
+            "tarih": "2026-12-28",
+            "gun": "28 Ara Pzt",
+            "risk": 0.0
+          },
+          {
+            "tarih": "2026-12-29",
+            "gun": "29 Ara Sal",
+            "risk": 0.0
+          },
+          {
+            "tarih": "2026-12-30",
+            "gun": "30 Ara Çar",
+            "risk": 0.0
+          },
+          {
+            "tarih": "2026-12-31",
+            "gun": "31 Ara Per",
+            "risk": 0.0
+          }
+        ],
+        "izleme_notu": "Kırmızı örümcek için önümüzdeki 7 günde iklimsel baskı düşük; rutin saha kontrolü yeterli görünüyor. Uygun koşul 4 saat. Belirleyici etken: Sıcaklık optimumun altında (gün ort. 11.7°C, optimum 20–28°C). İlaçlama kararı değil, saha kontrolü ve iklimsel baskı göstergesidir."
+      }
+    ],
+    "pas_bocegi": [
+      {
+        "bolge_id": "B1",
+        "bolge": "Tarsus Sahil Ovası (Kulak – Baharlı – Kargılı)",
+        "kisa_ad": "Sahil Ovası",
+        "rakim_m": 0.0,
+        "skor": 8.6,
+        "seviye": "Çok düşük",
+        "skor_tanimi": "Gelecek 7 günün en yüksek günlük iklim riski (0–100)",
+        "tahmin_7gun_ort_risk": 1.3,
+        "son_gozlem_risk": 0.0,
+        "son_gozlem_sinif": "Çok düşük",
+        "uygun_saat_7gun": 0,
+        "uygun_saat_toplam": 168,
+        "en_uygun_an": "25 Aralık 14:00",
+        "zirve_gun": "2026-12-25",
+        "zirve_gun_metin": "25 Ara Cum",
+        "zirve_gun_risk": 8.6,
+        "zirve_saat": "14:00",
+        "zirve_zamani_metin": "25 Aralık 14:00",
+        "ana_iklim_etkeni": "Sıcaklık optimumun altında (gün ort. 15.5°C, optimum 24–30°C)",
+        "zirve_gun_ort_sicaklik": 15.5,
+        "zirve_gun_ort_nem_pct": 50.0,
+        "2026_gdd": 3260.5,
+        "tamamlanan_nesil_sayisi": 25,
+        "sezon_zirve_risk": 100.0,
+        "sezon_zirve_tarih": "2026-06-07",
+        "sezon_zirve_tarih_metin": "7 Haziran",
+        "yuksek_risk_gun_sayisi": 141,
+        "gunluk_7gun": [
+          {
+            "tarih": "2026-12-25",
+            "gun": "25 Ara Cum",
+            "risk": 8.6
+          },
+          {
+            "tarih": "2026-12-26",
+            "gun": "26 Ara Cmt",
+            "risk": 0.6
+          },
+          {
+            "tarih": "2026-12-27",
+            "gun": "27 Ara Paz",
+            "risk": 0.0
+          },
+          {
+            "tarih": "2026-12-28",
+            "gun": "28 Ara Pzt",
+            "risk": 0.0
+          },
+          {
+            "tarih": "2026-12-29",
+            "gun": "29 Ara Sal",
+            "risk": 0.0
+          },
+          {
+            "tarih": "2026-12-30",
+            "gun": "30 Ara Çar",
+            "risk": 0.0
+          },
+          {
+            "tarih": "2026-12-31",
+            "gun": "31 Ara Per",
+            "risk": 0.0
+          }
+        ],
+        "izleme_notu": "Pas böceği (Turunçgil pas böceği) için önümüzdeki 7 günde iklimsel baskı çok düşük. Uygun koşul 0 saat. Belirleyici etken: Sıcaklık optimumun altında (gün ort. 15.5°C, optimum 24–30°C). İlaçlama kararı değil, saha kontrolü ve iklimsel baskı göstergesidir."
+      },
+      {
+        "bolge_id": "B2",
+        "bolge": "Berdan / Güney Ova (Yeşiltepe – Alifakı – Akgedik)",
+        "kisa_ad": "Berdan / Güney Ova",
+        "rakim_m": 2.0,
+        "skor": 8.7,
+        "seviye": "Çok düşük",
+        "skor_tanimi": "Gelecek 7 günün en yüksek günlük iklim riski (0–100)",
+        "tahmin_7gun_ort_risk": 1.3,
+        "son_gozlem_risk": 0.0,
+        "son_gozlem_sinif": "Çok düşük",
+        "uygun_saat_7gun": 0,
+        "uygun_saat_toplam": 168,
+        "en_uygun_an": "25 Aralık 14:00",
+        "zirve_gun": "2026-12-25",
+        "zirve_gun_metin": "25 Ara Cum",
+        "zirve_gun_risk": 8.7,
+        "zirve_saat": "14:00",
+        "zirve_zamani_metin": "25 Aralık 14:00",
+        "ana_iklim_etkeni": "Sıcaklık optimumun altında (gün ort. 15.5°C, optimum 24–30°C)",
+        "zirve_gun_ort_sicaklik": 15.5,
+        "zirve_gun_ort_nem_pct": 49.0,
+        "2026_gdd": 3257.7,
+        "tamamlanan_nesil_sayisi": 25,
+        "sezon_zirve_risk": 100.0,
+        "sezon_zirve_tarih": "2026-06-07",
+        "sezon_zirve_tarih_metin": "7 Haziran",
+        "yuksek_risk_gun_sayisi": 140,
+        "gunluk_7gun": [
+          {
+            "tarih": "2026-12-25",
+            "gun": "25 Ara Cum",
+            "risk": 8.7
+          },
+          {
+            "tarih": "2026-12-26",
+            "gun": "26 Ara Cmt",
+            "risk": 0.1
+          },
+          {
+            "tarih": "2026-12-27",
+            "gun": "27 Ara Paz",
+            "risk": 0.0
+          },
+          {
+            "tarih": "2026-12-28",
+            "gun": "28 Ara Pzt",
+            "risk": 0.0
+          },
+          {
+            "tarih": "2026-12-29",
+            "gun": "29 Ara Sal",
+            "risk": 0.0
+          },
+          {
+            "tarih": "2026-12-30",
+            "gun": "30 Ara Çar",
+            "risk": 0.0
+          },
+          {
+            "tarih": "2026-12-31",
+            "gun": "31 Ara Per",
+            "risk": 0.0
+          }
+        ],
+        "izleme_notu": "Pas böceği (Turunçgil pas böceği) için önümüzdeki 7 günde iklimsel baskı çok düşük. Uygun koşul 0 saat. Belirleyici etken: Sıcaklık optimumun altında (gün ort. 15.5°C, optimum 24–30°C). İlaçlama kararı değil, saha kontrolü ve iklimsel baskı göstergesidir."
+      },
+      {
+        "bolge_id": "B3",
+        "bolge": "Tarsus Merkez / Çöplü Ovası",
+        "kisa_ad": "Merkez / Çöplü Ovası",
+        "rakim_m": 3.0,
+        "skor": 6.1,
+        "seviye": "Çok düşük",
+        "skor_tanimi": "Gelecek 7 günün en yüksek günlük iklim riski (0–100)",
+        "tahmin_7gun_ort_risk": 0.9,
+        "son_gozlem_risk": 0.0,
+        "son_gozlem_sinif": "Çok düşük",
+        "uygun_saat_7gun": 0,
+        "uygun_saat_toplam": 168,
+        "en_uygun_an": "25 Aralık 14:00",
+        "zirve_gun": "2026-12-25",
+        "zirve_gun_metin": "25 Ara Cum",
+        "zirve_gun_risk": 6.1,
+        "zirve_saat": "14:00",
+        "zirve_zamani_metin": "25 Aralık 14:00",
+        "ana_iklim_etkeni": "Sıcaklık optimumun altında (gün ort. 14.9°C, optimum 24–30°C)",
+        "zirve_gun_ort_sicaklik": 14.9,
+        "zirve_gun_ort_nem_pct": 53.0,
+        "2026_gdd": 3284.7,
+        "tamamlanan_nesil_sayisi": 25,
+        "sezon_zirve_risk": 100.0,
+        "sezon_zirve_tarih": "2026-06-07",
+        "sezon_zirve_tarih_metin": "7 Haziran",
+        "yuksek_risk_gun_sayisi": 148,
+        "gunluk_7gun": [
+          {
+            "tarih": "2026-12-25",
+            "gun": "25 Ara Cum",
+            "risk": 6.1
+          },
+          {
+            "tarih": "2026-12-26",
+            "gun": "26 Ara Cmt",
+            "risk": 0.0
+          },
+          {
+            "tarih": "2026-12-27",
+            "gun": "27 Ara Paz",
+            "risk": 0.0
+          },
+          {
+            "tarih": "2026-12-28",
+            "gun": "28 Ara Pzt",
+            "risk": 0.0
+          },
+          {
+            "tarih": "2026-12-29",
+            "gun": "29 Ara Sal",
+            "risk": 0.0
+          },
+          {
+            "tarih": "2026-12-30",
+            "gun": "30 Ara Çar",
+            "risk": 0.0
+          },
+          {
+            "tarih": "2026-12-31",
+            "gun": "31 Ara Per",
+            "risk": 0.0
+          }
+        ],
+        "izleme_notu": "Pas böceği (Turunçgil pas böceği) için önümüzdeki 7 günde iklimsel baskı çok düşük. Uygun koşul 0 saat. Belirleyici etken: Sıcaklık optimumun altında (gün ort. 14.9°C, optimum 24–30°C). İlaçlama kararı değil, saha kontrolü ve iklimsel baskı göstergesidir."
+      },
+      {
+        "bolge_id": "B4",
+        "bolge": "Yenice Ovası (Yenice – Çağbaşı)",
+        "kisa_ad": "Yenice Ovası",
+        "rakim_m": 24.0,
+        "skor": 11.6,
+        "seviye": "Çok düşük",
+        "skor_tanimi": "Gelecek 7 günün en yüksek günlük iklim riski (0–100)",
+        "tahmin_7gun_ort_risk": 2.0,
+        "son_gozlem_risk": 0.0,
+        "son_gozlem_sinif": "Çok düşük",
+        "uygun_saat_7gun": 0,
+        "uygun_saat_toplam": 168,
+        "en_uygun_an": "25 Aralık 14:00",
+        "zirve_gun": "2026-12-25",
+        "zirve_gun_metin": "25 Ara Cum",
+        "zirve_gun_risk": 11.6,
+        "zirve_saat": "14:00",
+        "zirve_zamani_metin": "25 Aralık 14:00",
+        "ana_iklim_etkeni": "Sıcaklık optimumun altında (gün ort. 16.3°C, optimum 24–30°C)",
+        "zirve_gun_ort_sicaklik": 16.3,
+        "zirve_gun_ort_nem_pct": 43.0,
+        "2026_gdd": 3297.0,
+        "tamamlanan_nesil_sayisi": 25,
+        "sezon_zirve_risk": 100.0,
+        "sezon_zirve_tarih": "2026-06-07",
+        "sezon_zirve_tarih_metin": "7 Haziran",
+        "yuksek_risk_gun_sayisi": 130,
+        "gunluk_7gun": [
+          {
+            "tarih": "2026-12-25",
+            "gun": "25 Ara Cum",
+            "risk": 11.6
+          },
+          {
+            "tarih": "2026-12-26",
+            "gun": "26 Ara Cmt",
+            "risk": 2.7
+          },
+          {
+            "tarih": "2026-12-27",
+            "gun": "27 Ara Paz",
+            "risk": 0.0
+          },
+          {
+            "tarih": "2026-12-28",
+            "gun": "28 Ara Pzt",
+            "risk": 0.0
+          },
+          {
+            "tarih": "2026-12-29",
+            "gun": "29 Ara Sal",
+            "risk": 0.0
+          },
+          {
+            "tarih": "2026-12-30",
+            "gun": "30 Ara Çar",
+            "risk": 0.0
+          },
+          {
+            "tarih": "2026-12-31",
+            "gun": "31 Ara Per",
+            "risk": 0.0
+          }
+        ],
+        "izleme_notu": "Pas böceği (Turunçgil pas böceği) için önümüzdeki 7 günde iklimsel baskı çok düşük. Uygun koşul 0 saat. Belirleyici etken: Sıcaklık optimumun altında (gün ort. 16.3°C, optimum 24–30°C). İlaçlama kararı değil, saha kontrolü ve iklimsel baskı göstergesidir."
+      },
+      {
+        "bolge_id": "B5",
+        "bolge": "Batı Ova (Huzurkent – Kazanlı geçişi)",
+        "kisa_ad": "Batı Ova",
+        "rakim_m": 3.0,
+        "skor": 13.0,
+        "seviye": "Çok düşük",
+        "skor_tanimi": "Gelecek 7 günün en yüksek günlük iklim riski (0–100)",
+        "tahmin_7gun_ort_risk": 2.5,
+        "son_gozlem_risk": 0.0,
+        "son_gozlem_sinif": "Çok düşük",
+        "uygun_saat_7gun": 0,
+        "uygun_saat_toplam": 168,
+        "en_uygun_an": "25 Aralık 14:00",
+        "zirve_gun": "2026-12-25",
+        "zirve_gun_metin": "25 Ara Cum",
+        "zirve_gun_risk": 13.0,
+        "zirve_saat": "14:00",
+        "zirve_zamani_metin": "25 Aralık 14:00",
+        "ana_iklim_etkeni": "Sıcaklık optimumun altında (gün ort. 16.6°C, optimum 24–30°C)",
+        "zirve_gun_ort_sicaklik": 16.6,
+        "zirve_gun_ort_nem_pct": 43.0,
+        "2026_gdd": 3295.6,
+        "tamamlanan_nesil_sayisi": 25,
+        "sezon_zirve_risk": 100.0,
+        "sezon_zirve_tarih": "2026-06-07",
+        "sezon_zirve_tarih_metin": "7 Haziran",
+        "yuksek_risk_gun_sayisi": 125,
+        "gunluk_7gun": [
+          {
+            "tarih": "2026-12-25",
+            "gun": "25 Ara Cum",
+            "risk": 13.0
+          },
+          {
+            "tarih": "2026-12-26",
+            "gun": "26 Ara Cmt",
+            "risk": 4.7
+          },
+          {
+            "tarih": "2026-12-27",
+            "gun": "27 Ara Paz",
+            "risk": 0.0
+          },
+          {
+            "tarih": "2026-12-28",
+            "gun": "28 Ara Pzt",
+            "risk": 0.0
+          },
+          {
+            "tarih": "2026-12-29",
+            "gun": "29 Ara Sal",
+            "risk": 0.0
+          },
+          {
+            "tarih": "2026-12-30",
+            "gun": "30 Ara Çar",
+            "risk": 0.0
+          },
+          {
+            "tarih": "2026-12-31",
+            "gun": "31 Ara Per",
+            "risk": 0.0
+          }
+        ],
+        "izleme_notu": "Pas böceği (Turunçgil pas böceği) için önümüzdeki 7 günde iklimsel baskı çok düşük. Uygun koşul 0 saat. Belirleyici etken: Sıcaklık optimumun altında (gün ort. 16.6°C, optimum 24–30°C). İlaçlama kararı değil, saha kontrolü ve iklimsel baskı göstergesidir."
+      },
+      {
+        "bolge_id": "B6",
+        "bolge": "Doğu Ova (Atalar – Baltalı – Yunusoğlu hattı)",
+        "kisa_ad": "Doğu Ova",
+        "rakim_m": 5.0,
+        "skor": 4.7,
+        "seviye": "Çok düşük",
+        "skor_tanimi": "Gelecek 7 günün en yüksek günlük iklim riski (0–100)",
+        "tahmin_7gun_ort_risk": 0.7,
+        "son_gozlem_risk": 0.0,
+        "son_gozlem_sinif": "Çok düşük",
+        "uygun_saat_7gun": 0,
+        "uygun_saat_toplam": 168,
+        "en_uygun_an": "25 Aralık 14:00",
+        "zirve_gun": "2026-12-25",
+        "zirve_gun_metin": "25 Ara Cum",
+        "zirve_gun_risk": 4.7,
+        "zirve_saat": "14:00",
+        "zirve_zamani_metin": "25 Aralık 14:00",
+        "ana_iklim_etkeni": "Sıcaklık optimumun altında (gün ort. 14.7°C, optimum 24–30°C)",
+        "zirve_gun_ort_sicaklik": 14.7,
+        "zirve_gun_ort_nem_pct": 53.0,
+        "2026_gdd": 3295.6,
+        "tamamlanan_nesil_sayisi": 25,
+        "sezon_zirve_risk": 100.0,
+        "sezon_zirve_tarih": "2026-06-07",
+        "sezon_zirve_tarih_metin": "7 Haziran",
+        "yuksek_risk_gun_sayisi": 145,
+        "gunluk_7gun": [
+          {
+            "tarih": "2026-12-25",
+            "gun": "25 Ara Cum",
+            "risk": 4.7
+          },
+          {
+            "tarih": "2026-12-26",
+            "gun": "26 Ara Cmt",
+            "risk": 0.0
+          },
+          {
+            "tarih": "2026-12-27",
+            "gun": "27 Ara Paz",
+            "risk": 0.0
+          },
+          {
+            "tarih": "2026-12-28",
+            "gun": "28 Ara Pzt",
+            "risk": 0.0
+          },
+          {
+            "tarih": "2026-12-29",
+            "gun": "29 Ara Sal",
+            "risk": 0.0
+          },
+          {
+            "tarih": "2026-12-30",
+            "gun": "30 Ara Çar",
+            "risk": 0.0
+          },
+          {
+            "tarih": "2026-12-31",
+            "gun": "31 Ara Per",
+            "risk": 0.0
+          }
+        ],
+        "izleme_notu": "Pas böceği (Turunçgil pas böceği) için önümüzdeki 7 günde iklimsel baskı çok düşük. Uygun koşul 0 saat. Belirleyici etken: Sıcaklık optimumun altında (gün ort. 14.7°C, optimum 24–30°C). İlaçlama kararı değil, saha kontrolü ve iklimsel baskı göstergesidir."
+      },
+      {
+        "bolge_id": "B7",
+        "bolge": "Kuzey Etekleri (Sağlıklı – Dedeler – Ulaş)",
+        "kisa_ad": "Kuzey Etekleri",
+        "rakim_m": 201.0,
+        "skor": 17.0,
+        "seviye": "Düşük",
+        "skor_tanimi": "Gelecek 7 günün en yüksek günlük iklim riski (0–100)",
+        "tahmin_7gun_ort_risk": 2.7,
+        "son_gozlem_risk": 0.0,
+        "son_gozlem_sinif": "Çok düşük",
+        "uygun_saat_7gun": 0,
+        "uygun_saat_toplam": 168,
+        "en_uygun_an": "25 Aralık 14:00",
+        "zirve_gun": "2026-12-25",
+        "zirve_gun_metin": "25 Ara Cum",
+        "zirve_gun_risk": 17.0,
+        "zirve_saat": "14:00",
+        "zirve_zamani_metin": "25 Aralık 14:00",
+        "ana_iklim_etkeni": "Sıcaklık optimumun altında (gün ort. 17.4°C, optimum 24–30°C)",
+        "zirve_gun_ort_sicaklik": 17.4,
+        "zirve_gun_ort_nem_pct": 35.0,
+        "2026_gdd": 2937.3,
+        "tamamlanan_nesil_sayisi": 22,
+        "sezon_zirve_risk": 100.0,
+        "sezon_zirve_tarih": "2026-06-10",
+        "sezon_zirve_tarih_metin": "10 Haziran",
+        "yuksek_risk_gun_sayisi": 107,
+        "gunluk_7gun": [
+          {
+            "tarih": "2026-12-25",
+            "gun": "25 Ara Cum",
+            "risk": 17.0
+          },
+          {
+            "tarih": "2026-12-26",
+            "gun": "26 Ara Cmt",
+            "risk": 1.9
+          },
+          {
+            "tarih": "2026-12-27",
+            "gun": "27 Ara Paz",
+            "risk": 0.0
+          },
+          {
+            "tarih": "2026-12-28",
+            "gun": "28 Ara Pzt",
+            "risk": 0.0
+          },
+          {
+            "tarih": "2026-12-29",
+            "gun": "29 Ara Sal",
+            "risk": 0.0
+          },
+          {
+            "tarih": "2026-12-30",
+            "gun": "30 Ara Çar",
+            "risk": 0.0
+          },
+          {
+            "tarih": "2026-12-31",
+            "gun": "31 Ara Per",
+            "risk": 0.0
+          }
+        ],
+        "izleme_notu": "Pas böceği (Turunçgil pas böceği) için önümüzdeki 7 günde iklimsel baskı düşük; rutin saha kontrolü yeterli görünüyor. Uygun koşul 0 saat. Belirleyici etken: Sıcaklık optimumun altında (gün ort. 17.4°C, optimum 24–30°C). İlaçlama kararı değil, saha kontrolü ve iklimsel baskı göstergesidir."
+      },
+      {
+        "bolge_id": "B8",
+        "bolge": "Yüksek Geçit / Yayla Hattı (Gülek – Belen – İnköy)",
+        "kisa_ad": "Yüksek Geçit / Yayla",
+        "rakim_m": 859.0,
+        "skor": 0.0,
+        "seviye": "Çok düşük",
+        "skor_tanimi": "Gelecek 7 günün en yüksek günlük iklim riski (0–100)",
+        "tahmin_7gun_ort_risk": 0.0,
+        "son_gozlem_risk": 0.0,
+        "son_gozlem_sinif": "Çok düşük",
+        "uygun_saat_7gun": 0,
+        "uygun_saat_toplam": 168,
+        "en_uygun_an": "25 Aralık 14:00",
+        "zirve_gun": "2026-12-25",
+        "zirve_gun_metin": "25 Ara Cum",
+        "zirve_gun_risk": 0.0,
+        "zirve_saat": null,
+        "zirve_zamani_metin": null,
+        "ana_iklim_etkeni": "Sıcaklık gelişim için çok düşük (gün ort. 11.7°C)",
+        "zirve_gun_ort_sicaklik": 11.7,
+        "zirve_gun_ort_nem_pct": 47.0,
+        "2026_gdd": 1802.6,
+        "tamamlanan_nesil_sayisi": 13,
+        "sezon_zirve_risk": 100.0,
+        "sezon_zirve_tarih": "2026-08-24",
+        "sezon_zirve_tarih_metin": "24 Ağustos",
+        "yuksek_risk_gun_sayisi": 53,
+        "gunluk_7gun": [
+          {
+            "tarih": "2026-12-25",
+            "gun": "25 Ara Cum",
+            "risk": 0.0
+          },
+          {
+            "tarih": "2026-12-26",
+            "gun": "26 Ara Cmt",
+            "risk": 0.0
+          },
+          {
+            "tarih": "2026-12-27",
+            "gun": "27 Ara Paz",
+            "risk": 0.0
+          },
+          {
+            "tarih": "2026-12-28",
+            "gun": "28 Ara Pzt",
+            "risk": 0.0
+          },
+          {
+            "tarih": "2026-12-29",
+            "gun": "29 Ara Sal",
+            "risk": 0.0
+          },
+          {
+            "tarih": "2026-12-30",
+            "gun": "30 Ara Çar",
+            "risk": 0.0
+          },
+          {
+            "tarih": "2026-12-31",
+            "gun": "31 Ara Per",
+            "risk": 0.0
+          }
+        ],
+        "izleme_notu": "Pas böceği (Turunçgil pas böceği) için önümüzdeki 7 günde iklimsel baskı çok düşük. Uygun koşul 0 saat. Belirleyici etken: Sıcaklık gelişim için çok düşük (gün ort. 11.7°C). İlaçlama kararı değil, saha kontrolü ve iklimsel baskı göstergesidir."
+      }
+    ],
+    "unlu_bit": [
+      {
+        "bolge_id": "B1",
+        "bolge": "Tarsus Sahil Ovası (Kulak – Baharlı – Kargılı)",
+        "kisa_ad": "Sahil Ovası",
+        "rakim_m": 0.0,
+        "skor": 31.1,
+        "seviye": "Düşük",
+        "skor_tanimi": "Gelecek 7 günün en yüksek günlük iklim riski (0–100)",
+        "tahmin_7gun_ort_risk": 10.5,
+        "son_gozlem_risk": 7.7,
+        "son_gozlem_sinif": "Çok düşük",
+        "uygun_saat_7gun": 8,
+        "uygun_saat_toplam": 168,
+        "en_uygun_an": "25 Aralık 17:00",
+        "zirve_gun": "2026-12-25",
+        "zirve_gun_metin": "25 Ara Cum",
+        "zirve_gun_risk": 31.1,
+        "zirve_saat": "17:00",
+        "zirve_zamani_metin": "25 Aralık 17:00",
+        "ana_iklim_etkeni": "Sıcaklık optimumun altında (gün ort. 15.5°C, optimum 20–28°C)",
+        "zirve_gun_ort_sicaklik": 15.5,
+        "zirve_gun_ort_nem_pct": 50.0,
+        "2026_gdd": 3531.7,
+        "tamamlanan_nesil_sayisi": 6,
+        "sezon_zirve_risk": 100.0,
+        "sezon_zirve_tarih": "2026-05-11",
+        "sezon_zirve_tarih_metin": "11 Mayıs",
+        "yuksek_risk_gun_sayisi": 185,
+        "gunluk_7gun": [
+          {
+            "tarih": "2026-12-25",
+            "gun": "25 Ara Cum",
+            "risk": 31.1
+          },
+          {
+            "tarih": "2026-12-26",
+            "gun": "26 Ara Cmt",
+            "risk": 25.9
+          },
+          {
+            "tarih": "2026-12-27",
+            "gun": "27 Ara Paz",
+            "risk": 3.7
+          },
+          {
+            "tarih": "2026-12-28",
+            "gun": "28 Ara Pzt",
+            "risk": 0.0
+          },
+          {
+            "tarih": "2026-12-29",
+            "gun": "29 Ara Sal",
+            "risk": 0.0
+          },
+          {
+            "tarih": "2026-12-30",
+            "gun": "30 Ara Çar",
+            "risk": 0.0
+          },
+          {
+            "tarih": "2026-12-31",
+            "gun": "31 Ara Per",
+            "risk": 12.9
+          }
+        ],
+        "izleme_notu": "Unlu bit için önümüzdeki 7 günde iklimsel baskı düşük; rutin saha kontrolü yeterli görünüyor. Uygun koşul 8 saat. Belirleyici etken: Sıcaklık optimumun altında (gün ort. 15.5°C, optimum 20–28°C). İlaçlama kararı değil, saha kontrolü ve iklimsel baskı göstergesidir."
+      },
+      {
+        "bolge_id": "B2",
+        "bolge": "Berdan / Güney Ova (Yeşiltepe – Alifakı – Akgedik)",
+        "kisa_ad": "Berdan / Güney Ova",
+        "rakim_m": 2.0,
+        "skor": 31.1,
+        "seviye": "Düşük",
+        "skor_tanimi": "Gelecek 7 günün en yüksek günlük iklim riski (0–100)",
+        "tahmin_7gun_ort_risk": 10.1,
+        "son_gozlem_risk": 9.9,
+        "son_gozlem_sinif": "Çok düşük",
+        "uygun_saat_7gun": 8,
+        "uygun_saat_toplam": 168,
+        "en_uygun_an": "25 Aralık 17:00",
+        "zirve_gun": "2026-12-25",
+        "zirve_gun_metin": "25 Ara Cum",
+        "zirve_gun_risk": 31.1,
+        "zirve_saat": "17:00",
+        "zirve_zamani_metin": "25 Aralık 17:00",
+        "ana_iklim_etkeni": "Sıcaklık optimumun altında (gün ort. 15.5°C, optimum 20–28°C)",
+        "zirve_gun_ort_sicaklik": 15.5,
+        "zirve_gun_ort_nem_pct": 49.0,
+        "2026_gdd": 3539.7,
+        "tamamlanan_nesil_sayisi": 6,
+        "sezon_zirve_risk": 100.0,
+        "sezon_zirve_tarih": "2026-05-14",
+        "sezon_zirve_tarih_metin": "14 Mayıs",
+        "yuksek_risk_gun_sayisi": 186,
+        "gunluk_7gun": [
+          {
+            "tarih": "2026-12-25",
+            "gun": "25 Ara Cum",
+            "risk": 31.1
+          },
+          {
+            "tarih": "2026-12-26",
+            "gun": "26 Ara Cmt",
+            "risk": 25.0
+          },
+          {
+            "tarih": "2026-12-27",
+            "gun": "27 Ara Paz",
+            "risk": 2.7
+          },
+          {
+            "tarih": "2026-12-28",
+            "gun": "28 Ara Pzt",
+            "risk": 0.0
+          },
+          {
+            "tarih": "2026-12-29",
+            "gun": "29 Ara Sal",
+            "risk": 0.0
+          },
+          {
+            "tarih": "2026-12-30",
+            "gun": "30 Ara Çar",
+            "risk": 0.0
+          },
+          {
+            "tarih": "2026-12-31",
+            "gun": "31 Ara Per",
+            "risk": 11.8
+          }
+        ],
+        "izleme_notu": "Unlu bit için önümüzdeki 7 günde iklimsel baskı düşük; rutin saha kontrolü yeterli görünüyor. Uygun koşul 8 saat. Belirleyici etken: Sıcaklık optimumun altında (gün ort. 15.5°C, optimum 20–28°C). İlaçlama kararı değil, saha kontrolü ve iklimsel baskı göstergesidir."
+      },
+      {
+        "bolge_id": "B3",
+        "bolge": "Tarsus Merkez / Çöplü Ovası",
+        "kisa_ad": "Merkez / Çöplü Ovası",
+        "rakim_m": 3.0,
+        "skor": 28.5,
+        "seviye": "Düşük",
+        "skor_tanimi": "Gelecek 7 günün en yüksek günlük iklim riski (0–100)",
+        "tahmin_7gun_ort_risk": 7.3,
+        "son_gozlem_risk": 8.4,
+        "son_gozlem_sinif": "Çok düşük",
+        "uygun_saat_7gun": 11,
+        "uygun_saat_toplam": 168,
+        "en_uygun_an": "25 Aralık 17:00",
+        "zirve_gun": "2026-12-25",
+        "zirve_gun_metin": "25 Ara Cum",
+        "zirve_gun_risk": 28.5,
+        "zirve_saat": "17:00",
+        "zirve_zamani_metin": "25 Aralık 17:00",
+        "ana_iklim_etkeni": "Sıcaklık optimumun altında (gün ort. 14.9°C, optimum 20–28°C)",
+        "zirve_gun_ort_sicaklik": 14.9,
+        "zirve_gun_ort_nem_pct": 53.0,
+        "2026_gdd": 3539.4,
+        "tamamlanan_nesil_sayisi": 6,
+        "sezon_zirve_risk": 100.0,
+        "sezon_zirve_tarih": "2026-05-11",
+        "sezon_zirve_tarih_metin": "11 Mayıs",
+        "yuksek_risk_gun_sayisi": 190,
+        "gunluk_7gun": [
+          {
+            "tarih": "2026-12-25",
+            "gun": "25 Ara Cum",
+            "risk": 28.5
+          },
+          {
+            "tarih": "2026-12-26",
+            "gun": "26 Ara Cmt",
+            "risk": 21.5
+          },
+          {
+            "tarih": "2026-12-27",
+            "gun": "27 Ara Paz",
+            "risk": 0.8
+          },
+          {
+            "tarih": "2026-12-28",
+            "gun": "28 Ara Pzt",
+            "risk": 0.0
+          },
+          {
+            "tarih": "2026-12-29",
+            "gun": "29 Ara Sal",
+            "risk": 0.0
+          },
+          {
+            "tarih": "2026-12-30",
+            "gun": "30 Ara Çar",
+            "risk": 0.0
+          },
+          {
+            "tarih": "2026-12-31",
+            "gun": "31 Ara Per",
+            "risk": 0.0
+          }
+        ],
+        "izleme_notu": "Unlu bit için önümüzdeki 7 günde iklimsel baskı düşük; rutin saha kontrolü yeterli görünüyor. Uygun koşul 11 saat. Belirleyici etken: Sıcaklık optimumun altında (gün ort. 14.9°C, optimum 20–28°C). İlaçlama kararı değil, saha kontrolü ve iklimsel baskı göstergesidir."
+      },
+      {
+        "bolge_id": "B4",
+        "bolge": "Yenice Ovası (Yenice – Çağbaşı)",
+        "kisa_ad": "Yenice Ovası",
+        "rakim_m": 24.0,
+        "skor": 32.4,
+        "seviye": "Düşük",
+        "skor_tanimi": "Gelecek 7 günün en yüksek günlük iklim riski (0–100)",
+        "tahmin_7gun_ort_risk": 9.9,
+        "son_gozlem_risk": 14.4,
+        "son_gozlem_sinif": "Çok düşük",
+        "uygun_saat_7gun": 10,
+        "uygun_saat_toplam": 168,
+        "en_uygun_an": "25 Aralık 12:00",
+        "zirve_gun": "2026-12-25",
+        "zirve_gun_metin": "25 Ara Cum",
+        "zirve_gun_risk": 32.4,
+        "zirve_saat": "12:00",
+        "zirve_zamani_metin": "25 Aralık 12:00",
+        "ana_iklim_etkeni": "Sıcaklık optimumun altında (gün ort. 16.3°C, optimum 20–28°C)",
+        "zirve_gun_ort_sicaklik": 16.3,
+        "zirve_gun_ort_nem_pct": 43.0,
+        "2026_gdd": 3511.2,
+        "tamamlanan_nesil_sayisi": 6,
+        "sezon_zirve_risk": 100.0,
+        "sezon_zirve_tarih": "2026-05-11",
+        "sezon_zirve_tarih_metin": "11 Mayıs",
+        "yuksek_risk_gun_sayisi": 176,
+        "gunluk_7gun": [
+          {
+            "tarih": "2026-12-25",
+            "gun": "25 Ara Cum",
+            "risk": 32.4
+          },
+          {
+            "tarih": "2026-12-26",
+            "gun": "26 Ara Cmt",
+            "risk": 25.7
+          },
+          {
+            "tarih": "2026-12-27",
+            "gun": "27 Ara Paz",
+            "risk": 11.2
+          },
+          {
+            "tarih": "2026-12-28",
+            "gun": "28 Ara Pzt",
+            "risk": 0.0
+          },
+          {
+            "tarih": "2026-12-29",
+            "gun": "29 Ara Sal",
+            "risk": 0.0
+          },
+          {
+            "tarih": "2026-12-30",
+            "gun": "30 Ara Çar",
+            "risk": 0.0
+          },
+          {
+            "tarih": "2026-12-31",
+            "gun": "31 Ara Per",
+            "risk": 0.0
+          }
+        ],
+        "izleme_notu": "Unlu bit için önümüzdeki 7 günde iklimsel baskı düşük; rutin saha kontrolü yeterli görünüyor. Uygun koşul 10 saat. Belirleyici etken: Sıcaklık optimumun altında (gün ort. 16.3°C, optimum 20–28°C). İlaçlama kararı değil, saha kontrolü ve iklimsel baskı göstergesidir."
+      },
+      {
+        "bolge_id": "B5",
+        "bolge": "Batı Ova (Huzurkent – Kazanlı geçişi)",
+        "kisa_ad": "Batı Ova",
+        "rakim_m": 3.0,
+        "skor": 35.1,
+        "seviye": "Düşük",
+        "skor_tanimi": "Gelecek 7 günün en yüksek günlük iklim riski (0–100)",
+        "tahmin_7gun_ort_risk": 12.4,
+        "son_gozlem_risk": 14.1,
+        "son_gozlem_sinif": "Çok düşük",
+        "uygun_saat_7gun": 7,
+        "uygun_saat_toplam": 168,
+        "en_uygun_an": "25 Aralık 11:00",
+        "zirve_gun": "2026-12-25",
+        "zirve_gun_metin": "25 Ara Cum",
+        "zirve_gun_risk": 35.1,
+        "zirve_saat": "11:00",
+        "zirve_zamani_metin": "25 Aralık 11:00",
+        "ana_iklim_etkeni": "Sıcaklık optimumun altında (gün ort. 16.6°C, optimum 20–28°C)",
+        "zirve_gun_ort_sicaklik": 16.6,
+        "zirve_gun_ort_nem_pct": 43.0,
+        "2026_gdd": 3553.2,
+        "tamamlanan_nesil_sayisi": 6,
+        "sezon_zirve_risk": 100.0,
+        "sezon_zirve_tarih": "2026-05-12",
+        "sezon_zirve_tarih_metin": "12 Mayıs",
+        "yuksek_risk_gun_sayisi": 167,
+        "gunluk_7gun": [
+          {
+            "tarih": "2026-12-25",
+            "gun": "25 Ara Cum",
+            "risk": 35.1
+          },
+          {
+            "tarih": "2026-12-26",
+            "gun": "26 Ara Cmt",
+            "risk": 28.4
+          },
+          {
+            "tarih": "2026-12-27",
+            "gun": "27 Ara Paz",
+            "risk": 12.1
+          },
+          {
+            "tarih": "2026-12-28",
+            "gun": "28 Ara Pzt",
+            "risk": 0.0
+          },
+          {
+            "tarih": "2026-12-29",
+            "gun": "29 Ara Sal",
+            "risk": 0.0
+          },
+          {
+            "tarih": "2026-12-30",
+            "gun": "30 Ara Çar",
+            "risk": 0.0
+          },
+          {
+            "tarih": "2026-12-31",
+            "gun": "31 Ara Per",
+            "risk": 11.1
+          }
+        ],
+        "izleme_notu": "Unlu bit için önümüzdeki 7 günde iklimsel baskı düşük; rutin saha kontrolü yeterli görünüyor. Uygun koşul 7 saat. Belirleyici etken: Sıcaklık optimumun altında (gün ort. 16.6°C, optimum 20–28°C). İlaçlama kararı değil, saha kontrolü ve iklimsel baskı göstergesidir."
+      },
+      {
+        "bolge_id": "B6",
+        "bolge": "Doğu Ova (Atalar – Baltalı – Yunusoğlu hattı)",
+        "kisa_ad": "Doğu Ova",
+        "rakim_m": 5.0,
+        "skor": 26.5,
+        "seviye": "Düşük",
+        "skor_tanimi": "Gelecek 7 günün en yüksek günlük iklim riski (0–100)",
+        "tahmin_7gun_ort_risk": 6.5,
+        "son_gozlem_risk": 10.4,
+        "son_gozlem_sinif": "Çok düşük",
+        "uygun_saat_7gun": 9,
+        "uygun_saat_toplam": 168,
+        "en_uygun_an": "29 Aralık 14:00",
+        "zirve_gun": "2026-12-25",
+        "zirve_gun_metin": "25 Ara Cum",
+        "zirve_gun_risk": 26.5,
+        "zirve_saat": "13:00",
+        "zirve_zamani_metin": "25 Aralık 13:00",
+        "ana_iklim_etkeni": "Sıcaklık optimumun altında (gün ort. 14.7°C, optimum 20–28°C)",
+        "zirve_gun_ort_sicaklik": 14.7,
+        "zirve_gun_ort_nem_pct": 53.0,
+        "2026_gdd": 3523.9,
+        "tamamlanan_nesil_sayisi": 6,
+        "sezon_zirve_risk": 100.0,
+        "sezon_zirve_tarih": "2026-05-11",
+        "sezon_zirve_tarih_metin": "11 Mayıs",
+        "yuksek_risk_gun_sayisi": 181,
+        "gunluk_7gun": [
+          {
+            "tarih": "2026-12-25",
+            "gun": "25 Ara Cum",
+            "risk": 26.5
+          },
+          {
+            "tarih": "2026-12-26",
+            "gun": "26 Ara Cmt",
+            "risk": 18.9
+          },
+          {
+            "tarih": "2026-12-27",
+            "gun": "27 Ara Paz",
+            "risk": 0.0
+          },
+          {
+            "tarih": "2026-12-28",
+            "gun": "28 Ara Pzt",
+            "risk": 0.0
+          },
+          {
+            "tarih": "2026-12-29",
+            "gun": "29 Ara Sal",
+            "risk": 0.0
+          },
+          {
+            "tarih": "2026-12-30",
+            "gun": "30 Ara Çar",
+            "risk": 0.0
+          },
+          {
+            "tarih": "2026-12-31",
+            "gun": "31 Ara Per",
+            "risk": 0.0
+          }
+        ],
+        "izleme_notu": "Unlu bit için önümüzdeki 7 günde iklimsel baskı düşük; rutin saha kontrolü yeterli görünüyor. Uygun koşul 9 saat. Belirleyici etken: Sıcaklık optimumun altında (gün ort. 14.7°C, optimum 20–28°C). İlaçlama kararı değil, saha kontrolü ve iklimsel baskı göstergesidir."
+      },
+      {
+        "bolge_id": "B7",
+        "bolge": "Kuzey Etekleri (Sağlıklı – Dedeler – Ulaş)",
+        "kisa_ad": "Kuzey Etekleri",
+        "rakim_m": 201.0,
+        "skor": 37.2,
+        "seviye": "Düşük",
+        "skor_tanimi": "Gelecek 7 günün en yüksek günlük iklim riski (0–100)",
+        "tahmin_7gun_ort_risk": 9.8,
+        "son_gozlem_risk": 7.2,
+        "son_gozlem_sinif": "Çok düşük",
+        "uygun_saat_7gun": 6,
+        "uygun_saat_toplam": 168,
+        "en_uygun_an": "25 Aralık 13:00",
+        "zirve_gun": "2026-12-25",
+        "zirve_gun_metin": "25 Ara Cum",
+        "zirve_gun_risk": 37.2,
+        "zirve_saat": "13:00",
+        "zirve_zamani_metin": "25 Aralık 13:00",
+        "ana_iklim_etkeni": "Sıcaklık optimumun altında (gün ort. 17.4°C, optimum 20–28°C)",
+        "zirve_gun_ort_sicaklik": 17.4,
+        "zirve_gun_ort_nem_pct": 35.0,
+        "2026_gdd": 3173.3,
+        "tamamlanan_nesil_sayisi": 5,
+        "sezon_zirve_risk": 100.0,
+        "sezon_zirve_tarih": "2026-05-29",
+        "sezon_zirve_tarih_metin": "29 Mayıs",
+        "yuksek_risk_gun_sayisi": 155,
+        "gunluk_7gun": [
+          {
+            "tarih": "2026-12-25",
+            "gun": "25 Ara Cum",
+            "risk": 37.2
+          },
+          {
+            "tarih": "2026-12-26",
+            "gun": "26 Ara Cmt",
+            "risk": 20.5
+          },
+          {
+            "tarih": "2026-12-27",
+            "gun": "27 Ara Paz",
+            "risk": 10.7
+          },
+          {
+            "tarih": "2026-12-28",
+            "gun": "28 Ara Pzt",
+            "risk": 0.0
+          },
+          {
+            "tarih": "2026-12-29",
+            "gun": "29 Ara Sal",
+            "risk": 0.0
+          },
+          {
+            "tarih": "2026-12-30",
+            "gun": "30 Ara Çar",
+            "risk": 0.0
+          },
+          {
+            "tarih": "2026-12-31",
+            "gun": "31 Ara Per",
+            "risk": 0.0
+          }
+        ],
+        "izleme_notu": "Unlu bit için önümüzdeki 7 günde iklimsel baskı düşük; rutin saha kontrolü yeterli görünüyor. Uygun koşul 6 saat. Belirleyici etken: Sıcaklık optimumun altında (gün ort. 17.4°C, optimum 20–28°C). İlaçlama kararı değil, saha kontrolü ve iklimsel baskı göstergesidir."
+      },
+      {
+        "bolge_id": "B8",
+        "bolge": "Yüksek Geçit / Yayla Hattı (Gülek – Belen – İnköy)",
+        "kisa_ad": "Yüksek Geçit / Yayla",
+        "rakim_m": 859.0,
+        "skor": 0.0,
+        "seviye": "Çok düşük",
+        "skor_tanimi": "Gelecek 7 günün en yüksek günlük iklim riski (0–100)",
+        "tahmin_7gun_ort_risk": 0.0,
+        "son_gozlem_risk": 0.0,
+        "son_gozlem_sinif": "Çok düşük",
+        "uygun_saat_7gun": 0,
+        "uygun_saat_toplam": 168,
+        "en_uygun_an": "25 Aralık 14:00",
+        "zirve_gun": "2026-12-25",
+        "zirve_gun_metin": "25 Ara Cum",
+        "zirve_gun_risk": 0.0,
+        "zirve_saat": null,
+        "zirve_zamani_metin": null,
+        "ana_iklim_etkeni": "Sıcaklık gelişim için çok düşük (gün ort. 11.7°C)",
+        "zirve_gun_ort_sicaklik": 11.7,
+        "zirve_gun_ort_nem_pct": 47.0,
+        "2026_gdd": 2029.5,
+        "tamamlanan_nesil_sayisi": 3,
+        "sezon_zirve_risk": 100.0,
+        "sezon_zirve_tarih": "2026-07-02",
+        "sezon_zirve_tarih_metin": "2 Temmuz",
+        "yuksek_risk_gun_sayisi": 88,
+        "gunluk_7gun": [
+          {
+            "tarih": "2026-12-25",
+            "gun": "25 Ara Cum",
+            "risk": 0.0
+          },
+          {
+            "tarih": "2026-12-26",
+            "gun": "26 Ara Cmt",
+            "risk": 0.0
+          },
+          {
+            "tarih": "2026-12-27",
+            "gun": "27 Ara Paz",
+            "risk": 0.0
+          },
+          {
+            "tarih": "2026-12-28",
+            "gun": "28 Ara Pzt",
+            "risk": 0.0
+          },
+          {
+            "tarih": "2026-12-29",
+            "gun": "29 Ara Sal",
+            "risk": 0.0
+          },
+          {
+            "tarih": "2026-12-30",
+            "gun": "30 Ara Çar",
+            "risk": 0.0
+          },
+          {
+            "tarih": "2026-12-31",
+            "gun": "31 Ara Per",
+            "risk": 0.0
+          }
+        ],
+        "izleme_notu": "Unlu bit için önümüzdeki 7 günde iklimsel baskı çok düşük. Uygun koşul 0 saat. Belirleyici etken: Sıcaklık gelişim için çok düşük (gün ort. 11.7°C). İlaçlama kararı değil, saha kontrolü ve iklimsel baskı göstergesidir."
+      }
+    ],
+    "kabuklu_bit": [
+      {
+        "bolge_id": "B1",
+        "bolge": "Tarsus Sahil Ovası (Kulak – Baharlı – Kargılı)",
+        "kisa_ad": "Sahil Ovası",
+        "rakim_m": 0.0,
+        "skor": 27.2,
+        "seviye": "Düşük",
+        "skor_tanimi": "Gelecek 7 günün en yüksek günlük iklim riski (0–100)",
+        "tahmin_7gun_ort_risk": 5.6,
+        "son_gozlem_risk": 0.0,
+        "son_gozlem_sinif": "Çok düşük",
+        "uygun_saat_7gun": 8,
+        "uygun_saat_toplam": 168,
+        "en_uygun_an": "25 Aralık 14:00",
+        "zirve_gun": "2026-12-25",
+        "zirve_gun_metin": "25 Ara Cum",
+        "zirve_gun_risk": 27.2,
+        "zirve_saat": "14:00",
+        "zirve_zamani_metin": "25 Aralık 14:00",
+        "ana_iklim_etkeni": "Sıcaklık optimumun altında (gün ort. 15.5°C, optimum 22–30°C)",
+        "zirve_gun_ort_sicaklik": 15.5,
+        "zirve_gun_ort_nem_pct": 50.0,
+        "2026_gdd": 3072.1,
+        "tamamlanan_nesil_sayisi": 5,
+        "sezon_zirve_risk": 100.0,
+        "sezon_zirve_tarih": "2026-06-01",
+        "sezon_zirve_tarih_metin": "1 Haziran",
+        "yuksek_risk_gun_sayisi": 166,
+        "gunluk_7gun": [
+          {
+            "tarih": "2026-12-25",
+            "gun": "25 Ara Cum",
+            "risk": 27.2
+          },
+          {
+            "tarih": "2026-12-26",
+            "gun": "26 Ara Cmt",
+            "risk": 11.9
+          },
+          {
+            "tarih": "2026-12-27",
+            "gun": "27 Ara Paz",
+            "risk": 0.0
+          },
+          {
+            "tarih": "2026-12-28",
+            "gun": "28 Ara Pzt",
+            "risk": 0.0
+          },
+          {
+            "tarih": "2026-12-29",
+            "gun": "29 Ara Sal",
+            "risk": 0.0
+          },
+          {
+            "tarih": "2026-12-30",
+            "gun": "30 Ara Çar",
+            "risk": 0.0
+          },
+          {
+            "tarih": "2026-12-31",
+            "gun": "31 Ara Per",
+            "risk": 0.4
+          }
+        ],
+        "izleme_notu": "Kabuklu bit (Kırmızı kabuklu bit) için önümüzdeki 7 günde iklimsel baskı düşük; rutin saha kontrolü yeterli görünüyor. Uygun koşul 8 saat. Belirleyici etken: Sıcaklık optimumun altında (gün ort. 15.5°C, optimum 22–30°C). İlaçlama kararı değil, saha kontrolü ve iklimsel baskı göstergesidir."
+      },
+      {
+        "bolge_id": "B2",
+        "bolge": "Berdan / Güney Ova (Yeşiltepe – Alifakı – Akgedik)",
+        "kisa_ad": "Berdan / Güney Ova",
+        "rakim_m": 2.0,
+        "skor": 27.9,
+        "seviye": "Düşük",
+        "skor_tanimi": "Gelecek 7 günün en yüksek günlük iklim riski (0–100)",
+        "tahmin_7gun_ort_risk": 5.6,
+        "son_gozlem_risk": 0.7,
+        "son_gozlem_sinif": "Çok düşük",
+        "uygun_saat_7gun": 8,
+        "uygun_saat_toplam": 168,
+        "en_uygun_an": "25 Aralık 14:00",
+        "zirve_gun": "2026-12-25",
+        "zirve_gun_metin": "25 Ara Cum",
+        "zirve_gun_risk": 27.9,
+        "zirve_saat": "14:00",
+        "zirve_zamani_metin": "25 Aralık 14:00",
+        "ana_iklim_etkeni": "Sıcaklık optimumun altında (gün ort. 15.5°C, optimum 22–30°C)",
+        "zirve_gun_ort_sicaklik": 15.5,
+        "zirve_gun_ort_nem_pct": 49.0,
+        "2026_gdd": 3049.0,
+        "tamamlanan_nesil_sayisi": 4,
+        "sezon_zirve_risk": 100.0,
+        "sezon_zirve_tarih": "2026-06-03",
+        "sezon_zirve_tarih_metin": "3 Haziran",
+        "yuksek_risk_gun_sayisi": 164,
+        "gunluk_7gun": [
+          {
+            "tarih": "2026-12-25",
+            "gun": "25 Ara Cum",
+            "risk": 27.9
+          },
+          {
+            "tarih": "2026-12-26",
+            "gun": "26 Ara Cmt",
+            "risk": 11.2
+          },
+          {
+            "tarih": "2026-12-27",
+            "gun": "27 Ara Paz",
+            "risk": 0.0
+          },
+          {
+            "tarih": "2026-12-28",
+            "gun": "28 Ara Pzt",
+            "risk": 0.0
+          },
+          {
+            "tarih": "2026-12-29",
+            "gun": "29 Ara Sal",
+            "risk": 0.0
+          },
+          {
+            "tarih": "2026-12-30",
+            "gun": "30 Ara Çar",
+            "risk": 0.0
+          },
+          {
+            "tarih": "2026-12-31",
+            "gun": "31 Ara Per",
+            "risk": 0.0
+          }
+        ],
+        "izleme_notu": "Kabuklu bit (Kırmızı kabuklu bit) için önümüzdeki 7 günde iklimsel baskı düşük; rutin saha kontrolü yeterli görünüyor. Uygun koşul 8 saat. Belirleyici etken: Sıcaklık optimumun altında (gün ort. 15.5°C, optimum 22–30°C). İlaçlama kararı değil, saha kontrolü ve iklimsel baskı göstergesidir."
+      },
+      {
+        "bolge_id": "B3",
+        "bolge": "Tarsus Merkez / Çöplü Ovası",
+        "kisa_ad": "Merkez / Çöplü Ovası",
+        "rakim_m": 3.0,
+        "skor": 21.4,
+        "seviye": "Düşük",
+        "skor_tanimi": "Gelecek 7 günün en yüksek günlük iklim riski (0–100)",
+        "tahmin_7gun_ort_risk": 4.2,
+        "son_gozlem_risk": 0.0,
+        "son_gozlem_sinif": "Çok düşük",
+        "uygun_saat_7gun": 7,
+        "uygun_saat_toplam": 168,
+        "en_uygun_an": "25 Aralık 14:00",
+        "zirve_gun": "2026-12-25",
+        "zirve_gun_metin": "25 Ara Cum",
+        "zirve_gun_risk": 21.4,
+        "zirve_saat": "14:00",
+        "zirve_zamani_metin": "25 Aralık 14:00",
+        "ana_iklim_etkeni": "Sıcaklık optimumun altında (gün ort. 14.9°C, optimum 22–30°C)",
+        "zirve_gun_ort_sicaklik": 14.9,
+        "zirve_gun_ort_nem_pct": 53.0,
+        "2026_gdd": 3105.0,
+        "tamamlanan_nesil_sayisi": 5,
+        "sezon_zirve_risk": 100.0,
+        "sezon_zirve_tarih": "2026-05-30",
+        "sezon_zirve_tarih_metin": "30 Mayıs",
+        "yuksek_risk_gun_sayisi": 168,
+        "gunluk_7gun": [
+          {
+            "tarih": "2026-12-25",
+            "gun": "25 Ara Cum",
+            "risk": 21.4
+          },
+          {
+            "tarih": "2026-12-26",
+            "gun": "26 Ara Cmt",
+            "risk": 8.0
+          },
+          {
+            "tarih": "2026-12-27",
+            "gun": "27 Ara Paz",
+            "risk": 0.0
+          },
+          {
+            "tarih": "2026-12-28",
+            "gun": "28 Ara Pzt",
+            "risk": 0.0
+          },
+          {
+            "tarih": "2026-12-29",
+            "gun": "29 Ara Sal",
+            "risk": 0.0
+          },
+          {
+            "tarih": "2026-12-30",
+            "gun": "30 Ara Çar",
+            "risk": 0.0
+          },
+          {
+            "tarih": "2026-12-31",
+            "gun": "31 Ara Per",
+            "risk": 0.0
+          }
+        ],
+        "izleme_notu": "Kabuklu bit (Kırmızı kabuklu bit) için önümüzdeki 7 günde iklimsel baskı düşük; rutin saha kontrolü yeterli görünüyor. Uygun koşul 7 saat. Belirleyici etken: Sıcaklık optimumun altında (gün ort. 14.9°C, optimum 22–30°C). İlaçlama kararı değil, saha kontrolü ve iklimsel baskı göstergesidir."
+      },
+      {
+        "bolge_id": "B4",
+        "bolge": "Yenice Ovası (Yenice – Çağbaşı)",
+        "kisa_ad": "Yenice Ovası",
+        "rakim_m": 24.0,
+        "skor": 36.9,
+        "seviye": "Düşük",
+        "skor_tanimi": "Gelecek 7 günün en yüksek günlük iklim riski (0–100)",
+        "tahmin_7gun_ort_risk": 7.4,
+        "son_gozlem_risk": 7.3,
+        "son_gozlem_sinif": "Çok düşük",
+        "uygun_saat_7gun": 10,
+        "uygun_saat_toplam": 168,
+        "en_uygun_an": "25 Aralık 14:00",
+        "zirve_gun": "2026-12-25",
+        "zirve_gun_metin": "25 Ara Cum",
+        "zirve_gun_risk": 36.9,
+        "zirve_saat": "14:00",
+        "zirve_zamani_metin": "25 Aralık 14:00",
+        "ana_iklim_etkeni": "Sıcaklık optimumun altında (gün ort. 16.3°C, optimum 22–30°C)",
+        "zirve_gun_ort_sicaklik": 16.3,
+        "zirve_gun_ort_nem_pct": 43.0,
+        "2026_gdd": 3198.3,
+        "tamamlanan_nesil_sayisi": 5,
+        "sezon_zirve_risk": 100.0,
+        "sezon_zirve_tarih": "2026-06-01",
+        "sezon_zirve_tarih_metin": "1 Haziran",
+        "yuksek_risk_gun_sayisi": 166,
+        "gunluk_7gun": [
+          {
+            "tarih": "2026-12-25",
+            "gun": "25 Ara Cum",
+            "risk": 36.9
+          },
+          {
+            "tarih": "2026-12-26",
+            "gun": "26 Ara Cmt",
+            "risk": 15.0
+          },
+          {
+            "tarih": "2026-12-27",
+            "gun": "27 Ara Paz",
+            "risk": 0.0
+          },
+          {
+            "tarih": "2026-12-28",
+            "gun": "28 Ara Pzt",
+            "risk": 0.0
+          },
+          {
+            "tarih": "2026-12-29",
+            "gun": "29 Ara Sal",
+            "risk": 0.0
+          },
+          {
+            "tarih": "2026-12-30",
+            "gun": "30 Ara Çar",
+            "risk": 0.0
+          },
+          {
+            "tarih": "2026-12-31",
+            "gun": "31 Ara Per",
+            "risk": 0.0
+          }
+        ],
+        "izleme_notu": "Kabuklu bit (Kırmızı kabuklu bit) için önümüzdeki 7 günde iklimsel baskı düşük; rutin saha kontrolü yeterli görünüyor. Uygun koşul 10 saat. Belirleyici etken: Sıcaklık optimumun altında (gün ort. 16.3°C, optimum 22–30°C). İlaçlama kararı değil, saha kontrolü ve iklimsel baskı göstergesidir."
+      },
+      {
+        "bolge_id": "B5",
+        "bolge": "Batı Ova (Huzurkent – Kazanlı geçişi)",
+        "kisa_ad": "Batı Ova",
+        "rakim_m": 3.0,
+        "skor": 39.9,
+        "seviye": "Düşük",
+        "skor_tanimi": "Gelecek 7 günün en yüksek günlük iklim riski (0–100)",
+        "tahmin_7gun_ort_risk": 8.3,
+        "son_gozlem_risk": 6.9,
+        "son_gozlem_sinif": "Çok düşük",
+        "uygun_saat_7gun": 11,
+        "uygun_saat_toplam": 168,
+        "en_uygun_an": "25 Aralık 14:00",
+        "zirve_gun": "2026-12-25",
+        "zirve_gun_metin": "25 Ara Cum",
+        "zirve_gun_risk": 39.9,
+        "zirve_saat": "14:00",
+        "zirve_zamani_metin": "25 Aralık 14:00",
+        "ana_iklim_etkeni": "Sıcaklık optimumun altında (gün ort. 16.6°C, optimum 22–30°C)",
+        "zirve_gun_ort_sicaklik": 16.6,
+        "zirve_gun_ort_nem_pct": 43.0,
+        "2026_gdd": 3108.6,
+        "tamamlanan_nesil_sayisi": 5,
+        "sezon_zirve_risk": 100.0,
+        "sezon_zirve_tarih": "2026-06-02",
+        "sezon_zirve_tarih_metin": "2 Haziran",
+        "yuksek_risk_gun_sayisi": 167,
+        "gunluk_7gun": [
+          {
+            "tarih": "2026-12-25",
+            "gun": "25 Ara Cum",
+            "risk": 39.9
+          },
+          {
+            "tarih": "2026-12-26",
+            "gun": "26 Ara Cmt",
+            "risk": 18.1
+          },
+          {
+            "tarih": "2026-12-27",
+            "gun": "27 Ara Paz",
+            "risk": 0.0
+          },
+          {
+            "tarih": "2026-12-28",
+            "gun": "28 Ara Pzt",
+            "risk": 0.0
+          },
+          {
+            "tarih": "2026-12-29",
+            "gun": "29 Ara Sal",
+            "risk": 0.0
+          },
+          {
+            "tarih": "2026-12-30",
+            "gun": "30 Ara Çar",
+            "risk": 0.0
+          },
+          {
+            "tarih": "2026-12-31",
+            "gun": "31 Ara Per",
+            "risk": 0.0
+          }
+        ],
+        "izleme_notu": "Kabuklu bit (Kırmızı kabuklu bit) için önümüzdeki 7 günde iklimsel baskı düşük; rutin saha kontrolü yeterli görünüyor. Uygun koşul 11 saat. Belirleyici etken: Sıcaklık optimumun altında (gün ort. 16.6°C, optimum 22–30°C). İlaçlama kararı değil, saha kontrolü ve iklimsel baskı göstergesidir."
+      },
+      {
+        "bolge_id": "B6",
+        "bolge": "Doğu Ova (Atalar – Baltalı – Yunusoğlu hattı)",
+        "kisa_ad": "Doğu Ova",
+        "rakim_m": 5.0,
+        "skor": 18.9,
+        "seviye": "Düşük",
+        "skor_tanimi": "Gelecek 7 günün en yüksek günlük iklim riski (0–100)",
+        "tahmin_7gun_ort_risk": 3.5,
+        "son_gozlem_risk": 1.7,
+        "son_gozlem_sinif": "Çok düşük",
+        "uygun_saat_7gun": 7,
+        "uygun_saat_toplam": 168,
+        "en_uygun_an": "25 Aralık 14:00",
+        "zirve_gun": "2026-12-25",
+        "zirve_gun_metin": "25 Ara Cum",
+        "zirve_gun_risk": 18.9,
+        "zirve_saat": "14:00",
+        "zirve_zamani_metin": "25 Aralık 14:00",
+        "ana_iklim_etkeni": "Sıcaklık optimumun altında (gün ort. 14.7°C, optimum 22–30°C)",
+        "zirve_gun_ort_sicaklik": 14.7,
+        "zirve_gun_ort_nem_pct": 53.0,
+        "2026_gdd": 3167.7,
+        "tamamlanan_nesil_sayisi": 5,
+        "sezon_zirve_risk": 100.0,
+        "sezon_zirve_tarih": "2026-05-31",
+        "sezon_zirve_tarih_metin": "31 Mayıs",
+        "yuksek_risk_gun_sayisi": 169,
+        "gunluk_7gun": [
+          {
+            "tarih": "2026-12-25",
+            "gun": "25 Ara Cum",
+            "risk": 18.9
+          },
+          {
+            "tarih": "2026-12-26",
+            "gun": "26 Ara Cmt",
+            "risk": 5.6
+          },
+          {
+            "tarih": "2026-12-27",
+            "gun": "27 Ara Paz",
+            "risk": 0.0
+          },
+          {
+            "tarih": "2026-12-28",
+            "gun": "28 Ara Pzt",
+            "risk": 0.0
+          },
+          {
+            "tarih": "2026-12-29",
+            "gun": "29 Ara Sal",
+            "risk": 0.0
+          },
+          {
+            "tarih": "2026-12-30",
+            "gun": "30 Ara Çar",
+            "risk": 0.0
+          },
+          {
+            "tarih": "2026-12-31",
+            "gun": "31 Ara Per",
+            "risk": 0.0
+          }
+        ],
+        "izleme_notu": "Kabuklu bit (Kırmızı kabuklu bit) için önümüzdeki 7 günde iklimsel baskı düşük; rutin saha kontrolü yeterli görünüyor. Uygun koşul 7 saat. Belirleyici etken: Sıcaklık optimumun altında (gün ort. 14.7°C, optimum 22–30°C). İlaçlama kararı değil, saha kontrolü ve iklimsel baskı göstergesidir."
+      },
+      {
+        "bolge_id": "B7",
+        "bolge": "Kuzey Etekleri (Sağlıklı – Dedeler – Ulaş)",
+        "kisa_ad": "Kuzey Etekleri",
+        "rakim_m": 201.0,
+        "skor": 48.9,
+        "seviye": "Orta",
+        "skor_tanimi": "Gelecek 7 günün en yüksek günlük iklim riski (0–100)",
+        "tahmin_7gun_ort_risk": 9.2,
+        "son_gozlem_risk": 0.0,
+        "son_gozlem_sinif": "Çok düşük",
+        "uygun_saat_7gun": 9,
+        "uygun_saat_toplam": 168,
+        "en_uygun_an": "25 Aralık 14:00",
+        "zirve_gun": "2026-12-25",
+        "zirve_gun_metin": "25 Ara Cum",
+        "zirve_gun_risk": 48.9,
+        "zirve_saat": "14:00",
+        "zirve_zamani_metin": "25 Aralık 14:00",
+        "ana_iklim_etkeni": "Sıcaklık optimumun altında (gün ort. 17.4°C, optimum 22–30°C)",
+        "zirve_gun_ort_sicaklik": 17.4,
+        "zirve_gun_ort_nem_pct": 35.0,
+        "2026_gdd": 2771.6,
+        "tamamlanan_nesil_sayisi": 4,
+        "sezon_zirve_risk": 100.0,
+        "sezon_zirve_tarih": "2026-06-14",
+        "sezon_zirve_tarih_metin": "14 Haziran",
+        "yuksek_risk_gun_sayisi": 145,
+        "gunluk_7gun": [
+          {
+            "tarih": "2026-12-25",
+            "gun": "25 Ara Cum",
+            "risk": 48.9
+          },
+          {
+            "tarih": "2026-12-26",
+            "gun": "26 Ara Cmt",
+            "risk": 14.8
+          },
+          {
+            "tarih": "2026-12-27",
+            "gun": "27 Ara Paz",
+            "risk": 0.7
+          },
+          {
+            "tarih": "2026-12-28",
+            "gun": "28 Ara Pzt",
+            "risk": 0.0
+          },
+          {
+            "tarih": "2026-12-29",
+            "gun": "29 Ara Sal",
+            "risk": 0.0
+          },
+          {
+            "tarih": "2026-12-30",
+            "gun": "30 Ara Çar",
+            "risk": 0.0
+          },
+          {
+            "tarih": "2026-12-31",
+            "gun": "31 Ara Per",
+            "risk": 0.0
+          }
+        ],
+        "izleme_notu": "Kabuklu bit (Kırmızı kabuklu bit) için önümüzdeki 7 günde iklimsel baskı orta; sahada kontrol sıklığını artırın. Uygun koşul 9 saat. Belirleyici etken: Sıcaklık optimumun altında (gün ort. 17.4°C, optimum 22–30°C). İlaçlama kararı değil, saha kontrolü ve iklimsel baskı göstergesidir."
+      },
+      {
+        "bolge_id": "B8",
+        "bolge": "Yüksek Geçit / Yayla Hattı (Gülek – Belen – İnköy)",
+        "kisa_ad": "Yüksek Geçit / Yayla",
+        "rakim_m": 859.0,
+        "skor": 0.0,
+        "seviye": "Çok düşük",
+        "skor_tanimi": "Gelecek 7 günün en yüksek günlük iklim riski (0–100)",
+        "tahmin_7gun_ort_risk": 0.0,
+        "son_gozlem_risk": 0.0,
+        "son_gozlem_sinif": "Çok düşük",
+        "uygun_saat_7gun": 0,
+        "uygun_saat_toplam": 168,
+        "en_uygun_an": "25 Aralık 14:00",
+        "zirve_gun": "2026-12-25",
+        "zirve_gun_metin": "25 Ara Cum",
+        "zirve_gun_risk": 0.0,
+        "zirve_saat": null,
+        "zirve_zamani_metin": null,
+        "ana_iklim_etkeni": "Sıcaklık gelişim için çok düşük (gün ort. 11.7°C)",
+        "zirve_gun_ort_sicaklik": 11.7,
+        "zirve_gun_ort_nem_pct": 47.0,
+        "2026_gdd": 1654.2,
+        "tamamlanan_nesil_sayisi": 2,
+        "sezon_zirve_risk": 100.0,
+        "sezon_zirve_tarih": "2026-07-18",
+        "sezon_zirve_tarih_metin": "18 Temmuz",
+        "yuksek_risk_gun_sayisi": 91,
+        "gunluk_7gun": [
+          {
+            "tarih": "2026-12-25",
+            "gun": "25 Ara Cum",
+            "risk": 0.0
+          },
+          {
+            "tarih": "2026-12-26",
+            "gun": "26 Ara Cmt",
+            "risk": 0.0
+          },
+          {
+            "tarih": "2026-12-27",
+            "gun": "27 Ara Paz",
+            "risk": 0.0
+          },
+          {
+            "tarih": "2026-12-28",
+            "gun": "28 Ara Pzt",
+            "risk": 0.0
+          },
+          {
+            "tarih": "2026-12-29",
+            "gun": "29 Ara Sal",
+            "risk": 0.0
+          },
+          {
+            "tarih": "2026-12-30",
+            "gun": "30 Ara Çar",
+            "risk": 0.0
+          },
+          {
+            "tarih": "2026-12-31",
+            "gun": "31 Ara Per",
+            "risk": 0.0
+          }
+        ],
+        "izleme_notu": "Kabuklu bit (Kırmızı kabuklu bit) için önümüzdeki 7 günde iklimsel baskı çok düşük. Uygun koşul 0 saat. Belirleyici etken: Sıcaklık gelişim için çok düşük (gün ort. 11.7°C). İlaçlama kararı değil, saha kontrolü ve iklimsel baskı göstergesidir."
+      }
+    ]
+  },
+  "sure_s": 230.8
 }
