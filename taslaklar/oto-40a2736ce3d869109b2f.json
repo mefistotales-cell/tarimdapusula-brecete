@@ -1,0 +1,69 @@
+{
+  "yazilar": [
+    {
+      "id": "2026-12-24-azot-kaybolurken-yavas-salinimli-gubreyle-verimi-korumak",
+      "tur": "arastirma",
+      "tarih": "2026-12-24",
+      "yer": "Türkiye",
+      "etiket": "Araştırma",
+      "kategori": "arastirma",
+      "yazar": "AgroEngine",
+      "baslik": "Azot kaybolurken yavaş salınımlı gübreyle verimi korumak",
+      "ozet": "Buğday tarlasına üre atılır, ilk yağmurla azotun bir kısmı yıkanıp gider. Çiftçi aynı tarlaya daha fazla gübre atmak zorunda kalır; maliyet artar, verim aynı oranda yükselmez.",
+      "govde": [
+        "Buğday tarlasına üre atılır, ilk yağmurla azotun bir kısmı yıkanıp gider. Çiftçi aynı tarlaya daha fazla gübre atmak zorunda kalır; maliyet artar, verim aynı oranda yükselmez. Kurak yıllarda bu kayıp daha da belirginleşir. Oysa azotu toprakta daha uzun süre tutmanın bir yolu var: yavaş salınımlı gübreler.",
+        "Üre, azotun en yoğun kaynağı olsa da toprağa verildikten sonra hızla çözünür. Yağış veya sulamayla yıkanır, buharlaşmayla amonyak olarak uçar, nitrifikasyon ve denitrifikasyonla kaybolur. Bu kayıpların hangi yoldan ne kadar olduğu; yağışa, sulamaya, sıcaklığa ve toprağa göre değişir. Azotun bitki köküne ulaşamadan kaybolması, verim artışını engelleyen başlıca nedendir.",
+        "Yavaş salınımlı gübreler, üreyi kaplayarak veya içine yavaş çözünen bileşikler katarak azotun toprakta kademeli salınmasını sağlar. Böylece bitki azotu ihtiyaç duyduğu dönemde alır, kayıplar azalır. Çin'de kontrollü salınımlı gübre kullanılan ayçiçeğinde azot alım etkinliği 17,76 kg/ha olarak bildirilmiş, verim 3870,94 kg/ha'ya yükselmiştir. Kurak iklimde neem kaplı üre, ayçiçeğinde yaprak alanı indeksini ve net fotosentez hızını artırdı; bu gübrede azot kullanım etkinliği 20,20 kg tane/kg azot olarak ölçüldü. Buğdayda kontrollü salınımlı üre, tane verimini 4463 kg/ha'ya çıkardı. Çinko ve biyopolimer kaplı üre, ayçiçeğinde tane verimini %53, azot alımını %80 artırdı. Şeker kamışında kontrollü salınımlı üre ile organik gübre birlikte kullanıldığında azot girdisi %46,4 azalırken şeker verimi 17,7 t/ha oldu. Çeltikte tek seferlik uygulama, azot dozunu %20 düşürerek verimi korudu. Nepal'de mısır ve çeltikte yavaş salınımlı gübreler, azot girdisini %22-50 azaltırken benzer veya daha yüksek verim sağladı ve çiftçi gelirini artırdı. Ancak etki her yerde aynı değil: Brezilya'da mısırda geleneksel üre ile anlamlı fark bulunmadı, tropikal otlarda verim artışı görülmedi. Yöntem en çok kurak iklimde, düşük azot dozlarında ve eğimli arazide işe yarıyor.",
+        "Türkiye'de kurak ve yarı kurak bölgelerde, özellikle İç Anadolu ve Güneydoğu Anadolu'da buğday ve ayçiçeğinde yavaş salınımlı gübre kullanılırsa, azot kaybı azalırken verim korunabilir. Çeltik yetiştirilen bölgelerde tek seferlik uygulama, işçilik ve zaman tasarrufu sağlar. Mısırda etki değişken olabilir; ancak Nepal deneyimi, uygun koşullarda benzer verimle daha az gübre kullanılabileceğini gösteriyor. Bu sonuçların çoğu yurt dışındaki denemelerden geliyor; şeker kamışı gibi Türkiye'de yaygın olmayan ürünlerdeki bulgular da buna dahil. Yavaş salınımlı gübrenin geleneksel üreye göre fiyat farkı bu yazının kaynaklarında yer almıyor; bu yüzden yöntemin kârlılığı ancak yerel fiyatlarla karşılaştırılarak değerlendirilebilir. Yöntem yaygınlaştıkça, azot yıkanmasının azalmasıyla yeraltı suyunun korunmasına katkı sağlanabilir.",
+        "Tarım danışmanları, çiftçilere kaplama tipi ve doz ayarı konusunda rehberlik etmeli. Küçük işletmeler, birkaç çiftçi bir araya gelerek ortak alım yapabilir veya küçük parsellerde deneme yaparak sonuçları gözlemleyebilir. İlk yıl verim ve azot kullanım etkinliği izlenmeli; olumlu sonuç alınırsa yöntem yaygınlaştırılmalı.",
+        "Azotun toprakta kalması, verimin anahtarı. Yavaş salınımlı gübreler bu zinciri kırarak hem çiftçinin kesesini hem de toprağı koruyor."
+      ],
+      "kaynaklar": [
+        {
+          "ad": "Controlled-release fertilizer improved sunflower yield and nitrogen use efficiency by promoting root growth and water and nitrogen capacity, 2025",
+          "url": "https://doi.org/10.1016/j.indcrop.2025.120671"
+        },
+        {
+          "ad": "Effect of slow release nitrogenous fertilizers and biochar on growth, physiology, yield, and nitrogen use efficiency of sunflower under arid climate, 2022",
+          "url": "https://doi.org/10.1007/s11356-022-19289-6"
+        },
+        {
+          "ad": "Effect of slow-release nitrogenous fertilizers on dry matter accumulation, grain nutritional quality, water productivity and wheat yield under an arid environment, 2022",
+          "url": "https://doi.org/10.1038/s41598-022-18867-5"
+        },
+        {
+          "ad": "Combined controlled-release urea and organic fertilizer boost sustainable sugarcane productivity by optimizing soil C–N properties and microbial communities, 2025",
+          "url": "https://doi.org/10.1016/j.indcrop.2025.122298"
+        },
+        {
+          "ad": "Impact of controlled-release urea on rice yield, nitrogen use efficiency and soil fertility in a single rice cropping system, 2020",
+          "url": "https://doi.org/10.1038/s41598-020-67110-6"
+        },
+        {
+          "ad": "Slow but sure: the potential of slow-release nitrogen fertilizers to increase crop productivity and farm profit in Nepal, 2022",
+          "url": "https://doi.org/10.1080/01904167.2022.2067053"
+        },
+        {
+          "ad": "Maize Productivity as a Result of Application of Controlled and Slow Release Urea, Revista Brasileira de Milho e Sorgo, 2020",
+          "url": "https://doi.org/10.18512/rbms2020v19e1116"
+        },
+        {
+          "ad": "Slow-Release Urea Prills Developed Using Organic and Inorganic Blends in Fluidized Bed Coater and Their Effect on Spinach Productivity, Sustainability, 2020",
+          "url": "https://doi.org/10.3390/su12155944"
+        },
+        {
+          "ad": "Zinc Plus Biopolymer Coating Slows Nitrogen Release, Decreases Ammonia Volatilization from Urea and Improves Sunflower Productivity, Polymers, 2021",
+          "url": "https://doi.org/10.3390/polym13183170"
+        },
+        {
+          "ad": "Effects of Conventional or Slow-release Urea on Productivity, Tillering, Water use Efficiency and Chemical Composition of Tropical Grasses, 2025",
+          "url": "https://doi.org/10.17957/ijab/15.2329"
+        },
+        {
+          "ad": "Co-Application of Urea and Slow-Release Nitrogen Fertilizer Mitigates Nitrogen Loss and Enhances Silage Maize Yield on Sloping Red Soil Cropland, 2026",
+          "url": "https://doi.org/10.3390/agriculture16070767"
+        }
+      ]
+    }
+  ]
+}
