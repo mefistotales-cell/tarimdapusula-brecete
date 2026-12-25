@@ -42,7 +42,8 @@
     return '<section class="ayz-bas"><div class="kap"><div>' +
       '<p class="ayz-yol"><a href="/">Ana sayfa</a> · <a href="/kategori/hava-ve-iklim.html">Hava ve iklim</a> · Ayaz</p>' +
       '<span class="ayz-marka">' + AY_SVG + "Ayaz</span>" +
-      "<h1>Don ve Kuraklık Bülteni <span class=\"ayz-h1-alt\">Adana, Mersin, Hatay, Kadirli</span></h1>" +
+      "<h1>Tarsus ayaz haritası ve don bülteni <span class=\"ayz-h1-alt\">8 tarım bölgesi · Adana, Mersin, Hatay, Kadirli</span></h1>" +
+      '<p class="ayz-ozet"><a href="#tarsus">Tarsus 8 bölgeli ayaz ve tarım risk sistemi</a></p>' +
       '<p class="ayz-tarih"><b>' + e(uzunTarih(b.tarih)) + "</b> · " + oglen + " · " + e(saat) + " güncellemesi</p>" +
       '<p class="ayz-ozet">' + e(b.ozet.don) + "</p>" +
       '<p class="ayz-ozet">' + e(b.ozet.kuraklik) + "</p>" +
