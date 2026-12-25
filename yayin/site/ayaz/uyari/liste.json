@@ -1,12 +1,12 @@
 [
  {
   "tarih": "2026-12-25",
-  "baslik": "Ayaz bülteni 25 Aralık: Önümüzdeki 5 gecede don beklenmiyor",
-  "ozet": "Ayaz erken uyarı sistemi 25 Aralık 2026 saat 06:22 bülteninde Adana, Mersin, Hatay ve Kadirli’da önümüzdeki 5 gece için don ya da ayaz riski görmüyor.",
+  "baslik": "Ayaz uyarısı 25 Aralık: Mut, Gülnar ve Tarsus’ta don riski",
+  "ozet": "Ayaz erken uyarı sistemi 25 Aralık 2026 saat 18:22 bülteninde önümüzdeki 5 gece için 1 ilçede yüksek don riski, 2 ilçede ayaz riski görüyor. En riskli yer Mut: Salı gecesi don ihtimali %39.",
   "yayin": "2026-12-25T06:22:09+03:00",
-  "guncelleme": "2026-12-25T06:22:09+03:00",
+  "guncelleme": "2026-12-25T18:22:07+03:00",
   "yol": "/ayaz/uyari/2026-12-25.html",
-  "yuksek": 0,
-  "orta": 0
+  "yuksek": 1,
+  "orta": 2
  }
 ]
