@@ -1,0 +1,2999 @@
+{
+  "baslik": "Tarsus Geneli Tarım Arazileri — Günlük Ayaz ve Risk Sistemi",
+  "kapsam": "Ürün bağımsız, Tarsus genelindeki tarım arazileri için 8 temsilî bölge",
+  "calisma_gunu": "2026-12-25",
+  "uretim_zamani_tsi": "2026-12-25 09:32 TSİ",
+  "saat_dilimi": "Europe/Istanbul (TSİ, UTC+3)",
+  "tahmin_araligi": [
+    "2026-12-25 00:00",
+    "2026-12-31 23:00"
+  ],
+  "tahmin_araligi_metin": "25 Aralık – 31 Aralık 2026",
+  "kaynaklar": {
+    "tahmin": "Open-Meteo Forecast API (saatlik, geçmiş 7 gün + gelecek 7 gün)",
+    "arsiv": "Open-Meteo Archive API (ERA5 günlük)",
+    "rakim": "Open-Meteo Elevation API (Copernicus DEM 90 m)",
+    "uydu": "Sentinel-2 L2A, Microsoft Planetary Computer STAC",
+    "sinir": "Tarsus ilçe sınırı: OpenStreetMap (Nominatim), bölge sınırları temsilî Voronoi bölümlemesi",
+    "et0": "pyet.pm_fao56 (FAO-56 Penman-Monteith)",
+    "spei": "spei kütüphanesi, günlük yuvarlanan 90 ve 365 günlük pencere (P − ET0)"
+  },
+  "esikler": {
+    "A_ayaz": "Şiddetli Don: T ≤ −4°C; Orta Don: T ≤ −2°C; Hafif Don: T ≤ 0°C; Radyatif Ayaz: 0 < T ≤ +2°C, bulut < %30 ve rüzgâr < 7 km/s; aksi Yok",
+    "C_ilaclama": "Gündüz 06–19 TSİ; Uygun: rüzgâr < 15 km/s, yağış 0 mm ve sonraki 6 saatte < 0,5 mm, sıcaklık 5–28°C, nem %40–85, don yok, çiy yok; rüzgâr 15–20 km/s, nem < %40 veya çiy (T − çiy noktası ≤ 1°C) ise Dikkatli",
+    "E_mantar": "Saat sayılır: (nem ≥ %80 veya yağış > 0 veya T − çiy noktası ≤ 1°C) ve sıcaklık 10–25°C; 7 günde 84 saat = 100; son 7 gün ve gelecek 7 gün ortalaması",
+    "E_aktivite": "Gelecek 7 gün ortalama sıcaklığı: ≤ 5°C → 0, ≥ 30°C → 100 (doğrusal); GDD 10°C tabanlı, 1 Ocak – dün",
+    "G_toprak": "Çamurlu / Bekle: nem ≥ 0,38 m³/m³ veya son 5 gün ≥ 40 mm; Nemli / Dikkatli: nem ≥ 0,30 veya son 5 gün ≥ 20 mm veya gelecek 3 gün ≥ 10 mm; aksi Traktör/ekipman girebilir. Gübre yıkanma: Yüksek gelecek 3 gün ≥ 25 mm; Orta ≥ 10 mm",
+    "H_saganak": "Yüksek: saatlik ≥ 20 mm veya 24 saatte ≥ 75 mm; Dikkat: saatlik ≥ 7,5 mm, 24 saatte ≥ 40 mm, CAPE ≥ 1000 J/kg veya CAPE ≥ 500 ve hamle ≥ 60 km/s",
+    "I_sera": "Gece 20:00–07:00 TSİ; yoğuşma: T − çiy noktası ≤ 2°C; ısıtma: dış sıcaklık ≤ 6°C",
+    "D_ndvi_degisim": "ΔNDVI ≥ +0,05 Artış; ≤ −0,05 Düşüş; arası Stabil (iki sahnede de geçerli ortak pikseller)"
+  },
+  "uydu": {
+    "kaynak": "Sentinel-2 L2A, Microsoft Planetary Computer STAC (sentinel-2-l2a), 20 m",
+    "guncel_gecis": "2026-12-18T08",
+    "guncel_sahneler": [
+      "S2B_MSIL2A_20261218T083259_R021_T36SXG_20261218T110108",
+      "S2B_MSIL2A_20261218T083259_R021_T36SXF_20261218T110108"
+    ],
+    "onceki_gecis": "2026-12-05T08",
+    "onceki_sahneler": [
+      "S2A_MSIL2A_20261205T083511_R021_T36SXG_20261205T132358",
+      "S2A_MSIL2A_20261205T083511_R021_T36SXF_20261205T132358",
+      "S2B_MSIL2A_20261205T082229_R121_T36SXG_20261205T122011",
+      "S2B_MSIL2A_20261205T082229_R121_T36SXF_20261205T122011"
+    ],
+    "secim_kurali": "İlçe alanının >= %85'i ve her bölgenin >= %70'i geçerli (bulut/gölge/sirrus/kar yok) olan en güncel geçiş; karşılaştırma için ondan önceki en yakın bulutsuz geçiş",
+    "ilce_ortalama_ndvi": 0.491,
+    "incelenen_gecisler": [
+      {
+        "gecis": "2026-12-23T08",
+        "tarih": "2026-12-23",
+        "sahneler": [
+          "S2C_MSIL2A_20261223T083351_R021_T36SXG_20261223T120728",
+          "S2C_MSIL2A_20261223T083351_R021_T36SXF_20261223T120728"
+        ],
+        "ilce_gecerli_pct": 35.4,
+        "ilce_kar_pct": 10.4,
+        "bolge_gecerli_pct": {
+          "B1": 77.3,
+          "B2": 98.4,
+          "B3": 56.3,
+          "B4": 48.5,
+          "B5": 53.9,
+          "B6": 90.2,
+          "B7": 20.0,
+          "B8": 16.3
+        },
+        "bulutsuz_kabul": false
+      },
+      {
+        "gecis": "2026-12-22T08",
+        "tarih": "2026-12-22",
+        "sahneler": [
+          "S2A_MSIL2A_20261222T082251_R121_T36SXG_20261222T121444",
+          "S2A_MSIL2A_20261222T082251_R121_T36SXF_20261222T121444"
+        ],
+        "ilce_gecerli_pct": 8.5,
+        "ilce_kar_pct": 0.0,
+        "bolge_gecerli_pct": {
+          "B1": 0.0,
+          "B2": 3.8,
+          "B3": 4.4,
+          "B4": 53.4,
+          "B5": 0.0,
+          "B6": 33.1,
+          "B7": 1.7,
+          "B8": 0.0
+        },
+        "bulutsuz_kabul": false
+      },
+      {
+        "gecis": "2026-12-20T08",
+        "tarih": "2026-12-20",
+        "sahneler": [
+          "S2C_MSIL2A_20261220T082351_R121_T36SXG_20261220T110932",
+          "S2C_MSIL2A_20261220T082351_R121_T36SXF_20261220T110932"
+        ],
+        "ilce_gecerli_pct": 48.7,
+        "ilce_kar_pct": 0.0,
+        "bolge_gecerli_pct": {
+          "B1": 100.0,
+          "B2": 100.0,
+          "B3": 100.0,
+          "B4": 100.0,
+          "B5": 49.7,
+          "B6": 100.0,
+          "B7": 48.7,
+          "B8": 6.7
+        },
+        "bulutsuz_kabul": false
+      },
+      {
+        "gecis": "2026-12-18T08",
+        "tarih": "2026-12-18",
+        "sahneler": [
+          "S2B_MSIL2A_20261218T083259_R021_T36SXG_20261218T110108",
+          "S2B_MSIL2A_20261218T083259_R021_T36SXF_20261218T110108"
+        ],
+        "ilce_gecerli_pct": 88.1,
+        "ilce_kar_pct": 11.0,
+        "bolge_gecerli_pct": {
+          "B1": 99.9,
+          "B2": 99.9,
+          "B3": 100.0,
+          "B4": 100.0,
+          "B5": 100.0,
+          "B6": 100.0,
+          "B7": 99.2,
+          "B8": 70.7
+        },
+        "bulutsuz_kabul": true
+      },
+      {
+        "gecis": "2026-12-15T08",
+        "tarih": "2026-12-15",
+        "sahneler": [
+          "S2A_MSIL2A_20261215T083251_R021_T36SXG_20261215T121659",
+          "S2A_MSIL2A_20261215T083251_R021_T36SXF_20261215T121659",
+          "S2B_MSIL2A_20261215T082249_R121_T36SXG_20261215T122033",
+          "S2B_MSIL2A_20261215T082249_R121_T36SXF_20261215T122033"
+        ],
+        "ilce_gecerli_pct": 0.0,
+        "ilce_kar_pct": 0.0,
+        "bolge_gecerli_pct": {
+          "B1": 0.0,
+          "B2": 0.0,
+          "B3": 0.0,
+          "B4": 0.0,
+          "B5": 0.0,
+          "B6": 0.0,
+          "B7": 0.0,
+          "B8": 0.0
+        },
+        "bulutsuz_kabul": false
+      },
+      {
+        "gecis": "2026-12-13T08",
+        "tarih": "2026-12-13",
+        "sahneler": [
+          "S2C_MSIL2A_20261213T083341_R021_T36SXG_20261213T120823",
+          "S2C_MSIL2A_20261213T083341_R021_T36SXF_20261213T120823"
+        ],
+        "ilce_gecerli_pct": 0.1,
+        "ilce_kar_pct": 0.0,
+        "bolge_gecerli_pct": {
+          "B1": 0.0,
+          "B2": 0.0,
+          "B3": 0.0,
+          "B4": 0.0,
+          "B5": 0.0,
+          "B6": 0.0,
+          "B7": 0.0,
+          "B8": 0.1
+        },
+        "bulutsuz_kabul": false
+      },
+      {
+        "gecis": "2026-12-12T08",
+        "tarih": "2026-12-12",
+        "sahneler": [
+          "S2A_MSIL2A_20261212T082541_R121_T36SXG_20261212T130639",
+          "S2A_MSIL2A_20261212T082541_R121_T36SXF_20261212T130639"
+        ],
+        "ilce_gecerli_pct": 0.0,
+        "ilce_kar_pct": 0.0,
+        "bolge_gecerli_pct": {
+          "B1": 0.0,
+          "B2": 0.0,
+          "B3": 0.1,
+          "B4": 0.0,
+          "B5": 0.0,
+          "B6": 0.0,
+          "B7": 0.0,
+          "B8": 0.0
+        },
+        "bulutsuz_kabul": false
+      },
+      {
+        "gecis": "2026-12-10T08",
+        "tarih": "2026-12-10",
+        "sahneler": [
+          "S2C_MSIL2A_20261210T082331_R121_T36SXG_20261210T111102",
+          "S2C_MSIL2A_20261210T082331_R121_T36SXF_20261210T111102"
+        ],
+        "ilce_gecerli_pct": 28.1,
+        "ilce_kar_pct": 0.0,
+        "bolge_gecerli_pct": {
+          "B1": 58.2,
+          "B2": 73.5,
+          "B3": 91.5,
+          "B4": 35.9,
+          "B5": 42.3,
+          "B6": 18.6,
+          "B7": 24.1,
+          "B8": 5.5
+        },
+        "bulutsuz_kabul": false
+      },
+      {
+        "gecis": "2026-12-08T08",
+        "tarih": "2026-12-08",
+        "sahneler": [
+          "S2B_MSIL2A_20261208T083249_R021_T36SXG_20261208T110326",
+          "S2B_MSIL2A_20261208T083249_R021_T36SXF_20261208T110326"
+        ],
+        "ilce_gecerli_pct": 85.1,
+        "ilce_kar_pct": 11.7,
+        "bolge_gecerli_pct": {
+          "B1": 99.9,
+          "B2": 99.8,
+          "B3": 99.9,
+          "B4": 99.7,
+          "B5": 100.0,
+          "B6": 100.0,
+          "B7": 97.7,
+          "B8": 64.2
+        },
+        "bulutsuz_kabul": false
+      },
+      {
+        "gecis": "2026-12-05T08",
+        "tarih": "2026-12-05",
+        "sahneler": [
+          "S2A_MSIL2A_20261205T083511_R021_T36SXG_20261205T132358",
+          "S2A_MSIL2A_20261205T083511_R021_T36SXF_20261205T132358",
+          "S2B_MSIL2A_20261205T082229_R121_T36SXG_20261205T122011",
+          "S2B_MSIL2A_20261205T082229_R121_T36SXF_20261205T122011"
+        ],
+        "ilce_gecerli_pct": 91.3,
+        "ilce_kar_pct": 7.6,
+        "bolge_gecerli_pct": {
+          "B1": 99.9,
+          "B2": 100.0,
+          "B3": 100.0,
+          "B4": 100.0,
+          "B5": 100.0,
+          "B6": 100.0,
+          "B7": 98.5,
+          "B8": 79.1
+        },
+        "bulutsuz_kabul": true
+      }
+    ],
+    "maskeleme": "SCL: 0,1,3,8,9,10 (veri yok, doygun, gölge, bulut, sirrus) ve 11 (kar) geçersiz sayıldı"
+  },
+  "bolgeler": [
+    {
+      "id": "B1",
+      "ad": "Tarsus Sahil Ovası (Kulak – Baharlı – Kargılı)",
+      "kisa_ad": "Sahil Ovası",
+      "tarim_kusagi": "Kıyı alüvyal ova",
+      "merkez_lat": 36.74,
+      "merkez_lon": 34.96,
+      "rakim_m": 0.0,
+      "merkez_ilce_siniri_icinde": false,
+      "model": {
+        "model_grid_lat": 36.765415,
+        "model_grid_lon": 34.957726,
+        "model_grid_rakim_m": 0.0,
+        "era5_grid_lat": 36.801403,
+        "era5_grid_lon": 35.006573,
+        "era5_grid_rakim_m": 0.0
+      },
+      "A_ayaz": {
+        "Tmin_7gun": 5.2,
+        "en_soguk_an": "29 Aralık 08:00",
+        "en_soguk_an_iso": "2026-12-29 08:00",
+        "en_soguk_anda_cig_noktasi": 3.8,
+        "en_soguk_anda_ruzgar_kmh": 5.7,
+        "en_soguk_anda_bulut_pct": 15.0,
+        "en_dusuk_cig_noktasi_7gun": 1.9,
+        "radyatif_ayaz_saat": 0,
+        "soguk_saat_T_2_alti": 0,
+        "hafif_don_saat_T_0_alti": 0,
+        "orta_don_saat_T_eksi2_alti": 0,
+        "siddetli_don_saat_T_eksi4_alti": 0,
+        "ilk_risk_saati": null,
+        "risk_sinifi": "Yok",
+        "durum": "Rahat",
+        "gunluk": [
+          {
+            "tarih": "2026-12-25",
+            "gun": "25 Ara Cum",
+            "Tmin": 11.6,
+            "Tmin_saati": "03:00",
+            "Tmin_aninda_cig_noktasi": 3.6,
+            "Tmin_aninda_ruzgar_kmh": 11.6,
+            "Tmin_aninda_bulut_pct": 100.0,
+            "en_kotu_sinif": "Yok"
+          },
+          {
+            "tarih": "2026-12-26",
+            "gun": "26 Ara Cmt",
+            "Tmin": 11.6,
+            "Tmin_saati": "07:00",
+            "Tmin_aninda_cig_noktasi": 6.5,
+            "Tmin_aninda_ruzgar_kmh": 12.4,
+            "Tmin_aninda_bulut_pct": 94.0,
+            "en_kotu_sinif": "Yok"
+          },
+          {
+            "tarih": "2026-12-27",
+            "gun": "27 Ara Paz",
+            "Tmin": 9.7,
+            "Tmin_saati": "08:00",
+            "Tmin_aninda_cig_noktasi": 5.9,
+            "Tmin_aninda_ruzgar_kmh": 7.8,
+            "Tmin_aninda_bulut_pct": 80.0,
+            "en_kotu_sinif": "Yok"
+          },
+          {
+            "tarih": "2026-12-28",
+            "gun": "28 Ara Pzt",
+            "Tmin": 9.5,
+            "Tmin_saati": "23:00",
+            "Tmin_aninda_cig_noktasi": 7.8,
+            "Tmin_aninda_ruzgar_kmh": 5.0,
+            "Tmin_aninda_bulut_pct": 54.0,
+            "en_kotu_sinif": "Yok"
+          },
+          {
+            "tarih": "2026-12-29",
+            "gun": "29 Ara Sal",
+            "Tmin": 5.2,
+            "Tmin_saati": "08:00",
+            "Tmin_aninda_cig_noktasi": 3.8,
+            "Tmin_aninda_ruzgar_kmh": 5.7,
+            "Tmin_aninda_bulut_pct": 15.0,
+            "en_kotu_sinif": "Yok"
+          },
+          {
+            "tarih": "2026-12-30",
+            "gun": "30 Ara Çar",
+            "Tmin": 7.9,
+            "Tmin_saati": "08:00",
+            "Tmin_aninda_cig_noktasi": 6.9,
+            "Tmin_aninda_ruzgar_kmh": 8.2,
+            "Tmin_aninda_bulut_pct": 75.0,
+            "en_kotu_sinif": "Yok"
+          },
+          {
+            "tarih": "2026-12-31",
+            "gun": "31 Ara Per",
+            "Tmin": 10.4,
+            "Tmin_saati": "23:00",
+            "Tmin_aninda_cig_noktasi": 7.9,
+            "Tmin_aninda_ruzgar_kmh": 5.7,
+            "Tmin_aninda_bulut_pct": 20.0,
+            "en_kotu_sinif": "Yok"
+          }
+        ]
+      },
+      "B_yagis_kuraklik": {
+        "donem": [
+          "1996-01-01",
+          "2026-12-24"
+        ],
+        "2026_yagis_mm": 1305.7,
+        "normal_donemi": "1996-2025",
+        "normal_ayni_donem_mm": 541.6,
+        "normal_tam_yil_mm": 570.8,
+        "sapma_pct": 141.1,
+        "2026_et0_mm": 1291.4,
+        "normal_ayni_donem_et0_mm": 1284.9,
+        "su_dengesi_P_eksi_ET0_mm": 14.3,
+        "spei3": 1.64,
+        "spei3_tarih": "2026-12-24",
+        "spei3_sinif": "Çok nemli",
+        "spei12": 2.18,
+        "spei12_tarih": "2026-12-24",
+        "spei12_sinif": "Aşırı nemli",
+        "kuraklik_sinifi": "Aşırı nemli",
+        "son_7_gun_yagis_mm": 0.0,
+        "gelecek_7_gun_yagis_mm": 25.5,
+        "durum": "Rahat"
+      },
+      "C_ilaclama": {
+        "uygun_saat": 51,
+        "dikkatli_saat": 9,
+        "gunduz_saat_toplam": 91,
+        "en_iyi_araliklar": [
+          {
+            "baslangic": "2026-12-27 06:00",
+            "metin": "27 Aralık 06:00–13:00",
+            "sure_saat": 7
+          },
+          {
+            "baslangic": "2026-12-29 10:00",
+            "metin": "29 Aralık 10:00–19:00",
+            "sure_saat": 9
+          },
+          {
+            "baslangic": "2026-12-30 10:00",
+            "metin": "30 Aralık 10:00–19:00",
+            "sure_saat": 9
+          }
+        ],
+        "en_iyi_zaman": "27 Aralık 06:00–13:00",
+        "en_uzun_aralik": "29 Aralık 10:00–19:00 (9 saat)",
+        "ana_kisit": "Yağış",
+        "kisit_sayilari_gunduz": {
+          "yağış": 23.0,
+          "yüksek nem": 15.0,
+          "rüzgâr": 4.0,
+          "düşük nem": 3.0,
+          "çiy": 1.5
+        },
+        "durum": "Rahat",
+        "gunluk": [
+          {
+            "tarih": "2026-12-25",
+            "gun": "25 Ara Cum",
+            "uygun_saat": 4,
+            "dikkatli_saat": 6
+          },
+          {
+            "tarih": "2026-12-26",
+            "gun": "26 Ara Cmt",
+            "uygun_saat": 12,
+            "dikkatli_saat": 1
+          },
+          {
+            "tarih": "2026-12-27",
+            "gun": "27 Ara Paz",
+            "uygun_saat": 7,
+            "dikkatli_saat": 0
+          },
+          {
+            "tarih": "2026-12-28",
+            "gun": "28 Ara Pzt",
+            "uygun_saat": 0,
+            "dikkatli_saat": 0
+          },
+          {
+            "tarih": "2026-12-29",
+            "gun": "29 Ara Sal",
+            "uygun_saat": 9,
+            "dikkatli_saat": 0
+          },
+          {
+            "tarih": "2026-12-30",
+            "gun": "30 Ara Çar",
+            "uygun_saat": 9,
+            "dikkatli_saat": 0
+          },
+          {
+            "tarih": "2026-12-31",
+            "gun": "31 Ara Per",
+            "uygun_saat": 10,
+            "dikkatli_saat": 2
+          }
+        ]
+      },
+      "D_uydu": {
+        "ndvi_ortalama": 0.32,
+        "ndvi_medyan": 0.329,
+        "gecerli_piksel_pct": 99.9,
+        "ortu_sinifi": "Seyrek örtü",
+        "sahne_tarihi": "2026-12-18",
+        "onceki_tarih": "2026-12-05",
+        "ndvi_guncel_ortak": 0.32,
+        "ndvi_onceki_ortak": 0.322,
+        "delta_ndvi": -0.002,
+        "degisim": "Stabil",
+        "ortak_gecerli_pct": 99.9
+      },
+      "E_hastalik_zararli": {
+        "mantari_nem_basinci": 32.0,
+        "mantari_son7_saat": 0,
+        "mantari_gelecek7_saat": 54,
+        "mantari_son7_indeks": 0.0,
+        "mantari_gelecek7_indeks": 64.0,
+        "mantari_seviye": "Orta",
+        "gdd_10_yilbasi_dun": 3410.0,
+        "gelecek7_ort_sicaklik": 12.5,
+        "zararli_aktivite_indeksi": 30.0,
+        "zararli_aktivite_seviye": "Düşük"
+      },
+      "F_sicak_vpd_firtina": {
+        "Tmax_7gun": 21.5,
+        "Tmax_zamani": "25 Aralık 14:00",
+        "sicak_stres_saat_35_ustu": 0,
+        "maks_vpd_kpa": 1.82,
+        "maks_vpd_zamani": "25 Aralık 14:00",
+        "maks_hamle_kmh": 42.1,
+        "maks_hamle_zamani": "25 Aralık 20:00",
+        "maks_ruzgar_kmh": 22.9,
+        "one_cikan": "Yok",
+        "durum": "Rahat"
+      },
+      "G_toprak_tavi": {
+        "son_5_gun_yagis_mm": 0.0,
+        "toprak_nemi_0_7cm_m3m3": 0.381,
+        "toprak_nemi_zamani": "25 Aralık 09:00",
+        "gelecek_3_gun_yagis_mm": 10.1,
+        "gelecek_7_gun_yagis_mm": 25.5,
+        "tarlaya_giris": "Çamurlu / Bekle",
+        "gubre_yikanma_riski": "Orta",
+        "durum": "Yüksek Risk"
+      },
+      "H_saganak_dolu": {
+        "maks_saatlik_yagis_mm": 2.9,
+        "maks_saatlik_yagis_zamani": "28 Aralık 01:00",
+        "maks_24s_yagis_mm": 20.3,
+        "maks_cape_jkg": 20.0,
+        "maks_cape_zamani": "29 Aralık 18:00",
+        "maks_hamle_kmh": 42.1,
+        "uyari": "Yok"
+      },
+      "I_sera_gece": {
+        "gece_saat_toplam": 77,
+        "yogusma_saat": 26,
+        "isitma_saat": 0,
+        "gece_sayisi": 8,
+        "gece_basina_isitma_saat": 0.0,
+        "gece_basina_yogusma_saat": 3.2,
+        "gece_min_sicaklik": 6.1,
+        "durum": "Dikkat",
+        "geceler": [
+          {
+            "gece": "2026-12-24T00:00:00",
+            "gece_adi": "24 Aralık gecesi",
+            "yogusma_saat": 0,
+            "isitma_saat": 0,
+            "gece_min_sicaklik": 11.6,
+            "gece_saat": 7
+          },
+          {
+            "gece": "2026-12-25T00:00:00",
+            "gece_adi": "25 Aralık gecesi",
+            "yogusma_saat": 0,
+            "isitma_saat": 0,
+            "gece_min_sicaklik": 11.9,
+            "gece_saat": 11
+          },
+          {
+            "gece": "2026-12-26T00:00:00",
+            "gece_adi": "26 Aralık gecesi",
+            "yogusma_saat": 0,
+            "isitma_saat": 0,
+            "gece_min_sicaklik": 10.6,
+            "gece_saat": 11
+          },
+          {
+            "gece": "2026-12-27T00:00:00",
+            "gece_adi": "27 Aralık gecesi",
+            "yogusma_saat": 6,
+            "isitma_saat": 0,
+            "gece_min_sicaklik": 10.0,
+            "gece_saat": 11
+          },
+          {
+            "gece": "2026-12-28T00:00:00",
+            "gece_adi": "28 Aralık gecesi",
+            "yogusma_saat": 9,
+            "isitma_saat": 0,
+            "gece_min_sicaklik": 6.1,
+            "gece_saat": 11
+          },
+          {
+            "gece": "2026-12-29T00:00:00",
+            "gece_adi": "29 Aralık gecesi",
+            "yogusma_saat": 11,
+            "isitma_saat": 0,
+            "gece_min_sicaklik": 8.1,
+            "gece_saat": 11
+          },
+          {
+            "gece": "2026-12-30T00:00:00",
+            "gece_adi": "30 Aralık gecesi",
+            "yogusma_saat": 0,
+            "isitma_saat": 0,
+            "gece_min_sicaklik": 11.4,
+            "gece_saat": 11
+          },
+          {
+            "gece": "2026-12-31T00:00:00",
+            "gece_adi": "31 Aralık gecesi",
+            "yogusma_saat": 0,
+            "isitma_saat": 0,
+            "gece_min_sicaklik": 10.4,
+            "gece_saat": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "B2",
+      "ad": "Berdan / Güney Ova (Yeşiltepe – Alifakı – Akgedik)",
+      "kisa_ad": "Berdan / Güney Ova",
+      "tarim_kusagi": "Güney sulu ova",
+      "merkez_lat": 36.82,
+      "merkez_lon": 34.92,
+      "rakim_m": 2.0,
+      "merkez_ilce_siniri_icinde": true,
+      "model": {
+        "model_grid_lat": 36.804546,
+        "model_grid_lon": 34.930912,
+        "model_grid_rakim_m": 2.0,
+        "era5_grid_lat": 36.801403,
+        "era5_grid_lon": 34.888306,
+        "era5_grid_rakim_m": 2.0
+      },
+      "A_ayaz": {
+        "Tmin_7gun": 4.8,
+        "en_soguk_an": "29 Aralık 08:00",
+        "en_soguk_an_iso": "2026-12-29 08:00",
+        "en_soguk_anda_cig_noktasi": 3.4,
+        "en_soguk_anda_ruzgar_kmh": 4.6,
+        "en_soguk_anda_bulut_pct": 17.0,
+        "en_dusuk_cig_noktasi_7gun": 1.4,
+        "radyatif_ayaz_saat": 0,
+        "soguk_saat_T_2_alti": 0,
+        "hafif_don_saat_T_0_alti": 0,
+        "orta_don_saat_T_eksi2_alti": 0,
+        "siddetli_don_saat_T_eksi4_alti": 0,
+        "ilk_risk_saati": null,
+        "risk_sinifi": "Yok",
+        "durum": "Rahat",
+        "gunluk": [
+          {
+            "tarih": "2026-12-25",
+            "gun": "25 Ara Cum",
+            "Tmin": 11.7,
+            "Tmin_saati": "03:00",
+            "Tmin_aninda_cig_noktasi": 3.2,
+            "Tmin_aninda_ruzgar_kmh": 9.5,
+            "Tmin_aninda_bulut_pct": 100.0,
+            "en_kotu_sinif": "Yok"
+          },
+          {
+            "tarih": "2026-12-26",
+            "gun": "26 Ara Cmt",
+            "Tmin": 11.7,
+            "Tmin_saati": "23:00",
+            "Tmin_aninda_cig_noktasi": 8.9,
+            "Tmin_aninda_ruzgar_kmh": 7.3,
+            "Tmin_aninda_bulut_pct": 100.0,
+            "en_kotu_sinif": "Yok"
+          },
+          {
+            "tarih": "2026-12-27",
+            "gun": "27 Ara Paz",
+            "Tmin": 9.6,
+            "Tmin_saati": "07:00",
+            "Tmin_aninda_cig_noktasi": 6.1,
+            "Tmin_aninda_ruzgar_kmh": 6.3,
+            "Tmin_aninda_bulut_pct": 93.0,
+            "en_kotu_sinif": "Yok"
+          },
+          {
+            "tarih": "2026-12-28",
+            "gun": "28 Ara Pzt",
+            "Tmin": 9.6,
+            "Tmin_saati": "23:00",
+            "Tmin_aninda_cig_noktasi": 7.5,
+            "Tmin_aninda_ruzgar_kmh": 4.0,
+            "Tmin_aninda_bulut_pct": 59.0,
+            "en_kotu_sinif": "Yok"
+          },
+          {
+            "tarih": "2026-12-29",
+            "gun": "29 Ara Sal",
+            "Tmin": 4.8,
+            "Tmin_saati": "08:00",
+            "Tmin_aninda_cig_noktasi": 3.4,
+            "Tmin_aninda_ruzgar_kmh": 4.6,
+            "Tmin_aninda_bulut_pct": 17.0,
+            "en_kotu_sinif": "Yok"
+          },
+          {
+            "tarih": "2026-12-30",
+            "gun": "30 Ara Çar",
+            "Tmin": 7.7,
+            "Tmin_saati": "01:00",
+            "Tmin_aninda_cig_noktasi": 6.8,
+            "Tmin_aninda_ruzgar_kmh": 5.7,
+            "Tmin_aninda_bulut_pct": 39.0,
+            "en_kotu_sinif": "Yok"
+          },
+          {
+            "tarih": "2026-12-31",
+            "gun": "31 Ara Per",
+            "Tmin": 10.0,
+            "Tmin_saati": "23:00",
+            "Tmin_aninda_cig_noktasi": 8.1,
+            "Tmin_aninda_ruzgar_kmh": 5.4,
+            "Tmin_aninda_bulut_pct": 26.0,
+            "en_kotu_sinif": "Yok"
+          }
+        ]
+      },
+      "B_yagis_kuraklik": {
+        "donem": [
+          "1996-01-01",
+          "2026-12-24"
+        ],
+        "2026_yagis_mm": 1137.4,
+        "normal_donemi": "1996-2025",
+        "normal_ayni_donem_mm": 520.7,
+        "normal_tam_yil_mm": 548.9,
+        "sapma_pct": 118.4,
+        "2026_et0_mm": 1313.3,
+        "normal_ayni_donem_et0_mm": 1258.2,
+        "su_dengesi_P_eksi_ET0_mm": -175.9,
+        "spei3": 1.63,
+        "spei3_tarih": "2026-12-24",
+        "spei3_sinif": "Çok nemli",
+        "spei12": 2.01,
+        "spei12_tarih": "2026-12-24",
+        "spei12_sinif": "Aşırı nemli",
+        "kuraklik_sinifi": "Aşırı nemli",
+        "son_7_gun_yagis_mm": 0.0,
+        "gelecek_7_gun_yagis_mm": 32.7,
+        "durum": "Rahat"
+      },
+      "C_ilaclama": {
+        "uygun_saat": 55,
+        "dikkatli_saat": 6,
+        "gunduz_saat_toplam": 91,
+        "en_iyi_araliklar": [
+          {
+            "baslangic": "2026-12-26 06:00",
+            "metin": "26 Aralık 06:00–19:00",
+            "sure_saat": 13
+          },
+          {
+            "baslangic": "2026-12-29 10:00",
+            "metin": "29 Aralık 10:00–19:00",
+            "sure_saat": 9
+          },
+          {
+            "baslangic": "2026-12-31 06:00",
+            "metin": "31 Aralık 06:00–19:00",
+            "sure_saat": 13
+          }
+        ],
+        "en_iyi_zaman": "26 Aralık 06:00–19:00",
+        "en_uzun_aralik": "26 Aralık 06:00–19:00 (13 saat)",
+        "ana_kisit": "Yağış",
+        "kisit_sayilari_gunduz": {
+          "yağış": 22.0,
+          "yüksek nem": 12.0,
+          "düşük sıcaklık": 1.0,
+          "düşük nem": 3.5,
+          "rüzgâr": 1.0
+        },
+        "durum": "Rahat",
+        "gunluk": [
+          {
+            "tarih": "2026-12-25",
+            "gun": "25 Ara Cum",
+            "uygun_saat": 4,
+            "dikkatli_saat": 6
+          },
+          {
+            "tarih": "2026-12-26",
+            "gun": "26 Ara Cmt",
+            "uygun_saat": 13,
+            "dikkatli_saat": 0
+          },
+          {
+            "tarih": "2026-12-27",
+            "gun": "27 Ara Paz",
+            "uygun_saat": 7,
+            "dikkatli_saat": 0
+          },
+          {
+            "tarih": "2026-12-28",
+            "gun": "28 Ara Pzt",
+            "uygun_saat": 0,
+            "dikkatli_saat": 0
+          },
+          {
+            "tarih": "2026-12-29",
+            "gun": "29 Ara Sal",
+            "uygun_saat": 9,
+            "dikkatli_saat": 0
+          },
+          {
+            "tarih": "2026-12-30",
+            "gun": "30 Ara Çar",
+            "uygun_saat": 9,
+            "dikkatli_saat": 0
+          },
+          {
+            "tarih": "2026-12-31",
+            "gun": "31 Ara Per",
+            "uygun_saat": 13,
+            "dikkatli_saat": 0
+          }
+        ]
+      },
+      "D_uydu": {
+        "ndvi_ortalama": 0.421,
+        "ndvi_medyan": 0.375,
+        "gecerli_piksel_pct": 99.9,
+        "ortu_sinifi": "Orta örtü",
+        "sahne_tarihi": "2026-12-18",
+        "onceki_tarih": "2026-12-05",
+        "ndvi_guncel_ortak": 0.421,
+        "ndvi_onceki_ortak": 0.431,
+        "delta_ndvi": -0.01,
+        "degisim": "Stabil",
+        "ortak_gecerli_pct": 99.9
+      },
+      "E_hastalik_zararli": {
+        "mantari_nem_basinci": 33.0,
+        "mantari_son7_saat": 0,
+        "mantari_gelecek7_saat": 55,
+        "mantari_son7_indeks": 0.0,
+        "mantari_gelecek7_indeks": 65.0,
+        "mantari_seviye": "Orta",
+        "gdd_10_yilbasi_dun": 3447.0,
+        "gelecek7_ort_sicaklik": 12.5,
+        "zararli_aktivite_indeksi": 30.0,
+        "zararli_aktivite_seviye": "Düşük"
+      },
+      "F_sicak_vpd_firtina": {
+        "Tmax_7gun": 21.4,
+        "Tmax_zamani": "25 Aralık 14:00",
+        "sicak_stres_saat_35_ustu": 0,
+        "maks_vpd_kpa": 1.79,
+        "maks_vpd_zamani": "25 Aralık 14:00",
+        "maks_hamle_kmh": 40.7,
+        "maks_hamle_zamani": "25 Aralık 20:00",
+        "maks_ruzgar_kmh": 21.2,
+        "one_cikan": "Yok",
+        "durum": "Rahat"
+      },
+      "G_toprak_tavi": {
+        "son_5_gun_yagis_mm": 0.0,
+        "toprak_nemi_0_7cm_m3m3": 0.381,
+        "toprak_nemi_zamani": "25 Aralık 09:00",
+        "gelecek_3_gun_yagis_mm": 11.1,
+        "gelecek_7_gun_yagis_mm": 32.7,
+        "tarlaya_giris": "Çamurlu / Bekle",
+        "gubre_yikanma_riski": "Orta",
+        "durum": "Yüksek Risk"
+      },
+      "H_saganak_dolu": {
+        "maks_saatlik_yagis_mm": 4.5,
+        "maks_saatlik_yagis_zamani": "28 Aralık 02:00",
+        "maks_24s_yagis_mm": 27.0,
+        "maks_cape_jkg": 20.0,
+        "maks_cape_zamani": "29 Aralık 18:00",
+        "maks_hamle_kmh": 40.7,
+        "uyari": "Yok"
+      },
+      "I_sera_gece": {
+        "gece_saat_toplam": 77,
+        "yogusma_saat": 22,
+        "isitma_saat": 1,
+        "gece_sayisi": 8,
+        "gece_basina_isitma_saat": 0.1,
+        "gece_basina_yogusma_saat": 2.8,
+        "gece_min_sicaklik": 5.9,
+        "durum": "Rahat",
+        "geceler": [
+          {
+            "gece": "2026-12-24T00:00:00",
+            "gece_adi": "24 Aralık gecesi",
+            "yogusma_saat": 0,
+            "isitma_saat": 0,
+            "gece_min_sicaklik": 11.7,
+            "gece_saat": 7
+          },
+          {
+            "gece": "2026-12-25T00:00:00",
+            "gece_adi": "25 Aralık gecesi",
+            "yogusma_saat": 0,
+            "isitma_saat": 0,
+            "gece_min_sicaklik": 12.1,
+            "gece_saat": 11
+          },
+          {
+            "gece": "2026-12-26T00:00:00",
+            "gece_adi": "26 Aralık gecesi",
+            "yogusma_saat": 0,
+            "isitma_saat": 0,
+            "gece_min_sicaklik": 10.1,
+            "gece_saat": 11
+          },
+          {
+            "gece": "2026-12-27T00:00:00",
+            "gece_adi": "27 Aralık gecesi",
+            "yogusma_saat": 6,
+            "isitma_saat": 0,
+            "gece_min_sicaklik": 10.3,
+            "gece_saat": 11
+          },
+          {
+            "gece": "2026-12-28T00:00:00",
+            "gece_adi": "28 Aralık gecesi",
+            "yogusma_saat": 5,
+            "isitma_saat": 1,
+            "gece_min_sicaklik": 5.9,
+            "gece_saat": 11
+          },
+          {
+            "gece": "2026-12-29T00:00:00",
+            "gece_adi": "29 Aralık gecesi",
+            "yogusma_saat": 10,
+            "isitma_saat": 0,
+            "gece_min_sicaklik": 7.7,
+            "gece_saat": 11
+          },
+          {
+            "gece": "2026-12-30T00:00:00",
+            "gece_adi": "30 Aralık gecesi",
+            "yogusma_saat": 0,
+            "isitma_saat": 0,
+            "gece_min_sicaklik": 11.1,
+            "gece_saat": 11
+          },
+          {
+            "gece": "2026-12-31T00:00:00",
+            "gece_adi": "31 Aralık gecesi",
+            "yogusma_saat": 1,
+            "isitma_saat": 0,
+            "gece_min_sicaklik": 10.0,
+            "gece_saat": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "B3",
+      "ad": "Tarsus Merkez / Çöplü Ovası",
+      "kisa_ad": "Merkez / Çöplü Ovası",
+      "tarim_kusagi": "Orta-doğu ova",
+      "merkez_lat": 36.81,
+      "merkez_lon": 35.08,
+      "rakim_m": 3.0,
+      "merkez_ilce_siniri_icinde": true,
+      "model": {
+        "model_grid_lat": 36.809013,
+        "model_grid_lon": 35.057507,
+        "model_grid_rakim_m": 3.0,
+        "era5_grid_lat": 36.801403,
+        "era5_grid_lon": 35.124836,
+        "era5_grid_rakim_m": 3.0
+      },
+      "A_ayaz": {
+        "Tmin_7gun": 4.3,
+        "en_soguk_an": "29 Aralık 08:00",
+        "en_soguk_an_iso": "2026-12-29 08:00",
+        "en_soguk_anda_cig_noktasi": 3.4,
+        "en_soguk_anda_ruzgar_kmh": 3.9,
+        "en_soguk_anda_bulut_pct": 23.0,
+        "en_dusuk_cig_noktasi_7gun": 2.2,
+        "radyatif_ayaz_saat": 0,
+        "soguk_saat_T_2_alti": 0,
+        "hafif_don_saat_T_0_alti": 0,
+        "orta_don_saat_T_eksi2_alti": 0,
+        "siddetli_don_saat_T_eksi4_alti": 0,
+        "ilk_risk_saati": null,
+        "risk_sinifi": "Yok",
+        "durum": "Rahat",
+        "gunluk": [
+          {
+            "tarih": "2026-12-25",
+            "gun": "25 Ara Cum",
+            "Tmin": 10.6,
+            "Tmin_saati": "03:00",
+            "Tmin_aninda_cig_noktasi": 3.6,
+            "Tmin_aninda_ruzgar_kmh": 10.0,
+            "Tmin_aninda_bulut_pct": 98.0,
+            "en_kotu_sinif": "Yok"
+          },
+          {
+            "tarih": "2026-12-26",
+            "gun": "26 Ara Cmt",
+            "Tmin": 11.5,
+            "Tmin_saati": "07:00",
+            "Tmin_aninda_cig_noktasi": 6.4,
+            "Tmin_aninda_ruzgar_kmh": 11.2,
+            "Tmin_aninda_bulut_pct": 87.0,
+            "en_kotu_sinif": "Yok"
+          },
+          {
+            "tarih": "2026-12-27",
+            "gun": "27 Ara Paz",
+            "Tmin": 9.2,
+            "Tmin_saati": "07:00",
+            "Tmin_aninda_cig_noktasi": 6.3,
+            "Tmin_aninda_ruzgar_kmh": 6.6,
+            "Tmin_aninda_bulut_pct": 91.0,
+            "en_kotu_sinif": "Yok"
+          },
+          {
+            "tarih": "2026-12-28",
+            "gun": "28 Ara Pzt",
+            "Tmin": 9.2,
+            "Tmin_saati": "23:00",
+            "Tmin_aninda_cig_noktasi": 7.8,
+            "Tmin_aninda_ruzgar_kmh": 4.4,
+            "Tmin_aninda_bulut_pct": 59.0,
+            "en_kotu_sinif": "Yok"
+          },
+          {
+            "tarih": "2026-12-29",
+            "gun": "29 Ara Sal",
+            "Tmin": 4.3,
+            "Tmin_saati": "08:00",
+            "Tmin_aninda_cig_noktasi": 3.4,
+            "Tmin_aninda_ruzgar_kmh": 3.9,
+            "Tmin_aninda_bulut_pct": 23.0,
+            "en_kotu_sinif": "Yok"
+          },
+          {
+            "tarih": "2026-12-30",
+            "gun": "30 Ara Çar",
+            "Tmin": 5.7,
+            "Tmin_saati": "07:00",
+            "Tmin_aninda_cig_noktasi": 4.8,
+            "Tmin_aninda_ruzgar_kmh": 5.2,
+            "Tmin_aninda_bulut_pct": 54.0,
+            "en_kotu_sinif": "Yok"
+          },
+          {
+            "tarih": "2026-12-31",
+            "gun": "31 Ara Per",
+            "Tmin": 8.3,
+            "Tmin_saati": "23:00",
+            "Tmin_aninda_cig_noktasi": 6.2,
+            "Tmin_aninda_ruzgar_kmh": 4.5,
+            "Tmin_aninda_bulut_pct": 25.0,
+            "en_kotu_sinif": "Yok"
+          }
+        ]
+      },
+      "B_yagis_kuraklik": {
+        "donem": [
+          "1996-01-01",
+          "2026-12-24"
+        ],
+        "2026_yagis_mm": 1438.6,
+        "normal_donemi": "1996-2025",
+        "normal_ayni_donem_mm": 721.4,
+        "normal_tam_yil_mm": 752.0,
+        "sapma_pct": 99.4,
+        "2026_et0_mm": 1292.1,
+        "normal_ayni_donem_et0_mm": 1324.7,
+        "su_dengesi_P_eksi_ET0_mm": 146.5,
+        "spei3": 1.5,
+        "spei3_tarih": "2026-12-24",
+        "spei3_sinif": "Orta nemli",
+        "spei12": 2.15,
+        "spei12_tarih": "2026-12-24",
+        "spei12_sinif": "Aşırı nemli",
+        "kuraklik_sinifi": "Aşırı nemli",
+        "son_7_gun_yagis_mm": 0.0,
+        "gelecek_7_gun_yagis_mm": 21.5,
+        "durum": "Rahat"
+      },
+      "C_ilaclama": {
+        "uygun_saat": 54,
+        "dikkatli_saat": 6,
+        "gunduz_saat_toplam": 91,
+        "en_iyi_araliklar": [
+          {
+            "baslangic": "2026-12-26 06:00",
+            "metin": "26 Aralık 06:00–19:00",
+            "sure_saat": 13
+          },
+          {
+            "baslangic": "2026-12-30 10:00",
+            "metin": "30 Aralık 10:00–19:00",
+            "sure_saat": 9
+          },
+          {
+            "baslangic": "2026-12-31 07:00",
+            "metin": "31 Aralık 07:00–19:00",
+            "sure_saat": 12
+          }
+        ],
+        "en_iyi_zaman": "26 Aralık 06:00–19:00",
+        "en_uzun_aralik": "26 Aralık 06:00–19:00 (13 saat)",
+        "ana_kisit": "Yağış",
+        "kisit_sayilari_gunduz": {
+          "yağış": 22.0,
+          "yüksek nem": 16.0,
+          "düşük sıcaklık": 2.0,
+          "düşük nem": 3.0,
+          "rüzgâr": 1.0,
+          "çiy": 2.5
+        },
+        "durum": "Rahat",
+        "gunluk": [
+          {
+            "tarih": "2026-12-25",
+            "gun": "25 Ara Cum",
+            "uygun_saat": 5,
+            "dikkatli_saat": 6
+          },
+          {
+            "tarih": "2026-12-26",
+            "gun": "26 Ara Cmt",
+            "uygun_saat": 13,
+            "dikkatli_saat": 0
+          },
+          {
+            "tarih": "2026-12-27",
+            "gun": "27 Ara Paz",
+            "uygun_saat": 7,
+            "dikkatli_saat": 0
+          },
+          {
+            "tarih": "2026-12-28",
+            "gun": "28 Ara Pzt",
+            "uygun_saat": 0,
+            "dikkatli_saat": 0
+          },
+          {
+            "tarih": "2026-12-29",
+            "gun": "29 Ara Sal",
+            "uygun_saat": 8,
+            "dikkatli_saat": 0
+          },
+          {
+            "tarih": "2026-12-30",
+            "gun": "30 Ara Çar",
+            "uygun_saat": 9,
+            "dikkatli_saat": 0
+          },
+          {
+            "tarih": "2026-12-31",
+            "gun": "31 Ara Per",
+            "uygun_saat": 12,
+            "dikkatli_saat": 0
+          }
+        ]
+      },
+      "D_uydu": {
+        "ndvi_ortalama": 0.386,
+        "ndvi_medyan": 0.337,
+        "gecerli_piksel_pct": 100.0,
+        "ortu_sinifi": "Orta örtü",
+        "sahne_tarihi": "2026-12-18",
+        "onceki_tarih": "2026-12-05",
+        "ndvi_guncel_ortak": 0.386,
+        "ndvi_onceki_ortak": 0.375,
+        "delta_ndvi": 0.011,
+        "degisim": "Stabil",
+        "ortak_gecerli_pct": 100.0
+      },
+      "E_hastalik_zararli": {
+        "mantari_nem_basinci": 30.0,
+        "mantari_son7_saat": 0,
+        "mantari_gelecek7_saat": 50,
+        "mantari_son7_indeks": 0.0,
+        "mantari_gelecek7_indeks": 60.0,
+        "mantari_seviye": "Orta",
+        "gdd_10_yilbasi_dun": 3423.0,
+        "gelecek7_ort_sicaklik": 11.9,
+        "zararli_aktivite_indeksi": 28.0,
+        "zararli_aktivite_seviye": "Düşük"
+      },
+      "F_sicak_vpd_firtina": {
+        "Tmax_7gun": 21.2,
+        "Tmax_zamani": "25 Aralık 14:00",
+        "sicak_stres_saat_35_ustu": 0,
+        "maks_vpd_kpa": 1.71,
+        "maks_vpd_zamani": "25 Aralık 14:00",
+        "maks_hamle_kmh": 40.0,
+        "maks_hamle_zamani": "26 Aralık 00:00",
+        "maks_ruzgar_kmh": 20.7,
+        "one_cikan": "Yok",
+        "durum": "Rahat"
+      },
+      "G_toprak_tavi": {
+        "son_5_gun_yagis_mm": 0.0,
+        "toprak_nemi_0_7cm_m3m3": 0.384,
+        "toprak_nemi_zamani": "25 Aralık 09:00",
+        "gelecek_3_gun_yagis_mm": 10.0,
+        "gelecek_7_gun_yagis_mm": 21.5,
+        "tarlaya_giris": "Çamurlu / Bekle",
+        "gubre_yikanma_riski": "Orta",
+        "durum": "Yüksek Risk"
+      },
+      "H_saganak_dolu": {
+        "maks_saatlik_yagis_mm": 2.7,
+        "maks_saatlik_yagis_zamani": "28 Aralık 01:00",
+        "maks_24s_yagis_mm": 16.8,
+        "maks_cape_jkg": 10.0,
+        "maks_cape_zamani": "29 Aralık 14:00",
+        "maks_hamle_kmh": 40.0,
+        "uyari": "Yok"
+      },
+      "I_sera_gece": {
+        "gece_saat_toplam": 77,
+        "yogusma_saat": 29,
+        "isitma_saat": 4,
+        "gece_sayisi": 8,
+        "gece_basina_isitma_saat": 0.5,
+        "gece_basina_yogusma_saat": 3.6,
+        "gece_min_sicaklik": 5.3,
+        "durum": "Dikkat",
+        "geceler": [
+          {
+            "gece": "2026-12-24T00:00:00",
+            "gece_adi": "24 Aralık gecesi",
+            "yogusma_saat": 0,
+            "isitma_saat": 0,
+            "gece_min_sicaklik": 10.6,
+            "gece_saat": 7
+          },
+          {
+            "gece": "2026-12-25T00:00:00",
+            "gece_adi": "25 Aralık gecesi",
+            "yogusma_saat": 0,
+            "isitma_saat": 0,
+            "gece_min_sicaklik": 11.7,
+            "gece_saat": 11
+          },
+          {
+            "gece": "2026-12-26T00:00:00",
+            "gece_adi": "26 Aralık gecesi",
+            "yogusma_saat": 0,
+            "isitma_saat": 0,
+            "gece_min_sicaklik": 9.5,
+            "gece_saat": 11
+          },
+          {
+            "gece": "2026-12-27T00:00:00",
+            "gece_adi": "27 Aralık gecesi",
+            "yogusma_saat": 7,
+            "isitma_saat": 0,
+            "gece_min_sicaklik": 9.7,
+            "gece_saat": 11
+          },
+          {
+            "gece": "2026-12-28T00:00:00",
+            "gece_adi": "28 Aralık gecesi",
+            "yogusma_saat": 11,
+            "isitma_saat": 2,
+            "gece_min_sicaklik": 5.3,
+            "gece_saat": 11
+          },
+          {
+            "gece": "2026-12-29T00:00:00",
+            "gece_adi": "29 Aralık gecesi",
+            "yogusma_saat": 10,
+            "isitma_saat": 2,
+            "gece_min_sicaklik": 5.8,
+            "gece_saat": 11
+          },
+          {
+            "gece": "2026-12-30T00:00:00",
+            "gece_adi": "30 Aralık gecesi",
+            "yogusma_saat": 0,
+            "isitma_saat": 0,
+            "gece_min_sicaklik": 9.8,
+            "gece_saat": 11
+          },
+          {
+            "gece": "2026-12-31T00:00:00",
+            "gece_adi": "31 Aralık gecesi",
+            "yogusma_saat": 1,
+            "isitma_saat": 0,
+            "gece_min_sicaklik": 8.3,
+            "gece_saat": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "B4",
+      "ad": "Yenice Ovası (Yenice – Çağbaşı)",
+      "kisa_ad": "Yenice Ovası",
+      "tarim_kusagi": "Kuzeydoğu ova",
+      "merkez_lat": 36.96,
+      "merkez_lon": 35.06,
+      "rakim_m": 24.0,
+      "merkez_ilce_siniri_icinde": true,
+      "model": {
+        "model_grid_lat": 36.97328,
+        "model_grid_lon": 35.05488,
+        "model_grid_rakim_m": 24.0,
+        "era5_grid_lat": 36.942,
+        "era5_grid_lon": 35.098816,
+        "era5_grid_rakim_m": 24.0
+      },
+      "A_ayaz": {
+        "Tmin_7gun": 3.6,
+        "en_soguk_an": "29 Aralık 08:00",
+        "en_soguk_an_iso": "2026-12-29 08:00",
+        "en_soguk_anda_cig_noktasi": 3.5,
+        "en_soguk_anda_ruzgar_kmh": 4.7,
+        "en_soguk_anda_bulut_pct": 55.0,
+        "en_dusuk_cig_noktasi_7gun": -0.1,
+        "radyatif_ayaz_saat": 0,
+        "soguk_saat_T_2_alti": 0,
+        "hafif_don_saat_T_0_alti": 0,
+        "orta_don_saat_T_eksi2_alti": 0,
+        "siddetli_don_saat_T_eksi4_alti": 0,
+        "ilk_risk_saati": null,
+        "risk_sinifi": "Yok",
+        "durum": "Rahat",
+        "gunluk": [
+          {
+            "tarih": "2026-12-25",
+            "gun": "25 Ara Cum",
+            "Tmin": 12.9,
+            "Tmin_saati": "03:00",
+            "Tmin_aninda_cig_noktasi": 1.9,
+            "Tmin_aninda_ruzgar_kmh": 8.4,
+            "Tmin_aninda_bulut_pct": 98.0,
+            "en_kotu_sinif": "Yok"
+          },
+          {
+            "tarih": "2026-12-26",
+            "gun": "26 Ara Cmt",
+            "Tmin": 11.2,
+            "Tmin_saati": "22:00",
+            "Tmin_aninda_cig_noktasi": 7.9,
+            "Tmin_aninda_ruzgar_kmh": 4.7,
+            "Tmin_aninda_bulut_pct": 94.0,
+            "en_kotu_sinif": "Yok"
+          },
+          {
+            "tarih": "2026-12-27",
+            "gun": "27 Ara Paz",
+            "Tmin": 10.1,
+            "Tmin_saati": "08:00",
+            "Tmin_aninda_cig_noktasi": 5.9,
+            "Tmin_aninda_ruzgar_kmh": 5.9,
+            "Tmin_aninda_bulut_pct": 99.0,
+            "en_kotu_sinif": "Yok"
+          },
+          {
+            "tarih": "2026-12-28",
+            "gun": "28 Ara Pzt",
+            "Tmin": 8.9,
+            "Tmin_saati": "23:00",
+            "Tmin_aninda_cig_noktasi": 8.0,
+            "Tmin_aninda_ruzgar_kmh": 4.1,
+            "Tmin_aninda_bulut_pct": 68.0,
+            "en_kotu_sinif": "Yok"
+          },
+          {
+            "tarih": "2026-12-29",
+            "gun": "29 Ara Sal",
+            "Tmin": 3.6,
+            "Tmin_saati": "08:00",
+            "Tmin_aninda_cig_noktasi": 3.5,
+            "Tmin_aninda_ruzgar_kmh": 4.7,
+            "Tmin_aninda_bulut_pct": 55.0,
+            "en_kotu_sinif": "Yok"
+          },
+          {
+            "tarih": "2026-12-30",
+            "gun": "30 Ara Çar",
+            "Tmin": 4.2,
+            "Tmin_saati": "07:00",
+            "Tmin_aninda_cig_noktasi": 3.7,
+            "Tmin_aninda_ruzgar_kmh": 6.3,
+            "Tmin_aninda_bulut_pct": 54.0,
+            "en_kotu_sinif": "Yok"
+          },
+          {
+            "tarih": "2026-12-31",
+            "gun": "31 Ara Per",
+            "Tmin": 7.4,
+            "Tmin_saati": "23:00",
+            "Tmin_aninda_cig_noktasi": 6.4,
+            "Tmin_aninda_ruzgar_kmh": 5.6,
+            "Tmin_aninda_bulut_pct": 50.0,
+            "en_kotu_sinif": "Yok"
+          }
+        ]
+      },
+      "B_yagis_kuraklik": {
+        "donem": [
+          "1996-01-01",
+          "2026-12-24"
+        ],
+        "2026_yagis_mm": 1281.4,
+        "normal_donemi": "1996-2025",
+        "normal_ayni_donem_mm": 553.7,
+        "normal_tam_yil_mm": 582.1,
+        "sapma_pct": 131.4,
+        "2026_et0_mm": 1360.0,
+        "normal_ayni_donem_et0_mm": 1324.6,
+        "su_dengesi_P_eksi_ET0_mm": -78.6,
+        "spei3": 1.59,
+        "spei3_tarih": "2026-12-24",
+        "spei3_sinif": "Çok nemli",
+        "spei12": 1.93,
+        "spei12_tarih": "2026-12-24",
+        "spei12_sinif": "Çok nemli",
+        "kuraklik_sinifi": "Çok nemli",
+        "son_7_gun_yagis_mm": 0.0,
+        "gelecek_7_gun_yagis_mm": 24.9,
+        "durum": "Rahat"
+      },
+      "C_ilaclama": {
+        "uygun_saat": 51,
+        "dikkatli_saat": 9,
+        "gunduz_saat_toplam": 91,
+        "en_iyi_araliklar": [
+          {
+            "baslangic": "2026-12-29 11:00",
+            "metin": "29 Aralık 11:00–19:00",
+            "sure_saat": 8
+          },
+          {
+            "baslangic": "2026-12-30 10:00",
+            "metin": "30 Aralık 10:00–19:00",
+            "sure_saat": 9
+          },
+          {
+            "baslangic": "2026-12-31 06:00",
+            "metin": "31 Aralık 06:00–19:00",
+            "sure_saat": 13
+          }
+        ],
+        "en_iyi_zaman": "29 Aralık 11:00–19:00",
+        "en_uzun_aralik": "31 Aralık 06:00–19:00 (13 saat)",
+        "ana_kisit": "Yağış",
+        "kisit_sayilari_gunduz": {
+          "yağış": 22.0,
+          "düşük sıcaklık": 7.0,
+          "yüksek nem": 9.0,
+          "düşük nem": 4.0,
+          "rüzgâr": 2.5,
+          "çiy": 3.5
+        },
+        "durum": "Rahat",
+        "gunluk": [
+          {
+            "tarih": "2026-12-25",
+            "gun": "25 Ara Cum",
+            "uygun_saat": 4,
+            "dikkatli_saat": 6
+          },
+          {
+            "tarih": "2026-12-26",
+            "gun": "26 Ara Cmt",
+            "uygun_saat": 10,
+            "dikkatli_saat": 3
+          },
+          {
+            "tarih": "2026-12-27",
+            "gun": "27 Ara Paz",
+            "uygun_saat": 7,
+            "dikkatli_saat": 0
+          },
+          {
+            "tarih": "2026-12-28",
+            "gun": "28 Ara Pzt",
+            "uygun_saat": 0,
+            "dikkatli_saat": 0
+          },
+          {
+            "tarih": "2026-12-29",
+            "gun": "29 Ara Sal",
+            "uygun_saat": 8,
+            "dikkatli_saat": 0
+          },
+          {
+            "tarih": "2026-12-30",
+            "gun": "30 Ara Çar",
+            "uygun_saat": 9,
+            "dikkatli_saat": 0
+          },
+          {
+            "tarih": "2026-12-31",
+            "gun": "31 Ara Per",
+            "uygun_saat": 13,
+            "dikkatli_saat": 0
+          }
+        ]
+      },
+      "D_uydu": {
+        "ndvi_ortalama": 0.472,
+        "ndvi_medyan": 0.449,
+        "gecerli_piksel_pct": 100.0,
+        "ortu_sinifi": "Orta örtü",
+        "sahne_tarihi": "2026-12-18",
+        "onceki_tarih": "2026-12-05",
+        "ndvi_guncel_ortak": 0.472,
+        "ndvi_onceki_ortak": 0.465,
+        "delta_ndvi": 0.007,
+        "degisim": "Stabil",
+        "ortak_gecerli_pct": 100.0
+      },
+      "E_hastalik_zararli": {
+        "mantari_nem_basinci": 24.0,
+        "mantari_son7_saat": 0,
+        "mantari_gelecek7_saat": 40,
+        "mantari_son7_indeks": 0.0,
+        "mantari_gelecek7_indeks": 48.0,
+        "mantari_seviye": "Düşük",
+        "gdd_10_yilbasi_dun": 3471.0,
+        "gelecek7_ort_sicaklik": 12.2,
+        "zararli_aktivite_indeksi": 29.0,
+        "zararli_aktivite_seviye": "Düşük"
+      },
+      "F_sicak_vpd_firtina": {
+        "Tmax_7gun": 21.5,
+        "Tmax_zamani": "25 Aralık 14:00",
+        "sicak_stres_saat_35_ustu": 0,
+        "maks_vpd_kpa": 1.8,
+        "maks_vpd_zamani": "25 Aralık 14:00",
+        "maks_hamle_kmh": 39.2,
+        "maks_hamle_zamani": "26 Aralık 00:00",
+        "maks_ruzgar_kmh": 21.3,
+        "one_cikan": "Yok",
+        "durum": "Rahat"
+      },
+      "G_toprak_tavi": {
+        "son_5_gun_yagis_mm": 0.0,
+        "toprak_nemi_0_7cm_m3m3": 0.372,
+        "toprak_nemi_zamani": "25 Aralık 09:00",
+        "gelecek_3_gun_yagis_mm": 9.6,
+        "gelecek_7_gun_yagis_mm": 24.9,
+        "tarlaya_giris": "Nemli / Dikkatli",
+        "gubre_yikanma_riski": "Orta",
+        "durum": "Dikkat"
+      },
+      "H_saganak_dolu": {
+        "maks_saatlik_yagis_mm": 4.0,
+        "maks_saatlik_yagis_zamani": "28 Aralık 02:00",
+        "maks_24s_yagis_mm": 18.1,
+        "maks_cape_jkg": 20.0,
+        "maks_cape_zamani": "29 Aralık 15:00",
+        "maks_hamle_kmh": 39.2,
+        "uyari": "Yok"
+      },
+      "I_sera_gece": {
+        "gece_saat_toplam": 77,
+        "yogusma_saat": 29,
+        "isitma_saat": 8,
+        "gece_sayisi": 8,
+        "gece_basina_isitma_saat": 1.0,
+        "gece_basina_yogusma_saat": 3.6,
+        "gece_min_sicaklik": 4.2,
+        "durum": "Dikkat",
+        "geceler": [
+          {
+            "gece": "2026-12-24T00:00:00",
+            "gece_adi": "24 Aralık gecesi",
+            "yogusma_saat": 0,
+            "isitma_saat": 0,
+            "gece_min_sicaklik": 12.9,
+            "gece_saat": 7
+          },
+          {
+            "gece": "2026-12-25T00:00:00",
+            "gece_adi": "25 Aralık gecesi",
+            "yogusma_saat": 0,
+            "isitma_saat": 0,
+            "gece_min_sicaklik": 12.9,
+            "gece_saat": 11
+          },
+          {
+            "gece": "2026-12-26T00:00:00",
+            "gece_adi": "26 Aralık gecesi",
+            "yogusma_saat": 0,
+            "isitma_saat": 0,
+            "gece_min_sicaklik": 10.7,
+            "gece_saat": 11
+          },
+          {
+            "gece": "2026-12-27T00:00:00",
+            "gece_adi": "27 Aralık gecesi",
+            "yogusma_saat": 1,
+            "isitma_saat": 0,
+            "gece_min_sicaklik": 10.5,
+            "gece_saat": 11
+          },
+          {
+            "gece": "2026-12-28T00:00:00",
+            "gece_adi": "28 Aralık gecesi",
+            "yogusma_saat": 11,
+            "isitma_saat": 4,
+            "gece_min_sicaklik": 4.2,
+            "gece_saat": 11
+          },
+          {
+            "gece": "2026-12-29T00:00:00",
+            "gece_adi": "29 Aralık gecesi",
+            "yogusma_saat": 9,
+            "isitma_saat": 4,
+            "gece_min_sicaklik": 4.5,
+            "gece_saat": 11
+          },
+          {
+            "gece": "2026-12-30T00:00:00",
+            "gece_adi": "30 Aralık gecesi",
+            "yogusma_saat": 5,
+            "isitma_saat": 0,
+            "gece_min_sicaklik": 8.9,
+            "gece_saat": 11
+          },
+          {
+            "gece": "2026-12-31T00:00:00",
+            "gece_adi": "31 Aralık gecesi",
+            "yogusma_saat": 3,
+            "isitma_saat": 0,
+            "gece_min_sicaklik": 7.4,
+            "gece_saat": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "B5",
+      "ad": "Batı Ova (Huzurkent – Kazanlı geçişi)",
+      "kisa_ad": "Batı Ova",
+      "tarim_kusagi": "Batı ova",
+      "merkez_lat": 36.84,
+      "merkez_lon": 34.78,
+      "rakim_m": 3.0,
+      "merkez_ilce_siniri_icinde": false,
+      "model": {
+        "model_grid_lat": 36.841644,
+        "model_grid_lon": 34.755188,
+        "model_grid_rakim_m": 3.0,
+        "era5_grid_lat": 36.871704,
+        "era5_grid_lon": 34.815792,
+        "era5_grid_rakim_m": 3.0
+      },
+      "A_ayaz": {
+        "Tmin_7gun": 5.1,
+        "en_soguk_an": "29 Aralık 08:00",
+        "en_soguk_an_iso": "2026-12-29 08:00",
+        "en_soguk_anda_cig_noktasi": 3.9,
+        "en_soguk_anda_ruzgar_kmh": 5.4,
+        "en_soguk_anda_bulut_pct": 21.0,
+        "en_dusuk_cig_noktasi_7gun": -0.4,
+        "radyatif_ayaz_saat": 0,
+        "soguk_saat_T_2_alti": 0,
+        "hafif_don_saat_T_0_alti": 0,
+        "orta_don_saat_T_eksi2_alti": 0,
+        "siddetli_don_saat_T_eksi4_alti": 0,
+        "ilk_risk_saati": null,
+        "risk_sinifi": "Yok",
+        "durum": "Rahat",
+        "gunluk": [
+          {
+            "tarih": "2026-12-25",
+            "gun": "25 Ara Cum",
+            "Tmin": 13.4,
+            "Tmin_saati": "03:00",
+            "Tmin_aninda_cig_noktasi": 2.6,
+            "Tmin_aninda_ruzgar_kmh": 7.9,
+            "Tmin_aninda_bulut_pct": 100.0,
+            "en_kotu_sinif": "Yok"
+          },
+          {
+            "tarih": "2026-12-26",
+            "gun": "26 Ara Cmt",
+            "Tmin": 11.6,
+            "Tmin_saati": "22:00",
+            "Tmin_aninda_cig_noktasi": 7.5,
+            "Tmin_aninda_ruzgar_kmh": 5.8,
+            "Tmin_aninda_bulut_pct": 100.0,
+            "en_kotu_sinif": "Yok"
+          },
+          {
+            "tarih": "2026-12-27",
+            "gun": "27 Ara Paz",
+            "Tmin": 11.1,
+            "Tmin_saati": "08:00",
+            "Tmin_aninda_cig_noktasi": 6.2,
+            "Tmin_aninda_ruzgar_kmh": 6.9,
+            "Tmin_aninda_bulut_pct": 94.0,
+            "en_kotu_sinif": "Yok"
+          },
+          {
+            "tarih": "2026-12-28",
+            "gun": "28 Ara Pzt",
+            "Tmin": 8.5,
+            "Tmin_saati": "23:00",
+            "Tmin_aninda_cig_noktasi": 7.2,
+            "Tmin_aninda_ruzgar_kmh": 4.0,
+            "Tmin_aninda_bulut_pct": 55.0,
+            "en_kotu_sinif": "Yok"
+          },
+          {
+            "tarih": "2026-12-29",
+            "gun": "29 Ara Sal",
+            "Tmin": 5.1,
+            "Tmin_saati": "08:00",
+            "Tmin_aninda_cig_noktasi": 3.9,
+            "Tmin_aninda_ruzgar_kmh": 5.4,
+            "Tmin_aninda_bulut_pct": 21.0,
+            "en_kotu_sinif": "Yok"
+          },
+          {
+            "tarih": "2026-12-30",
+            "gun": "30 Ara Çar",
+            "Tmin": 8.0,
+            "Tmin_saati": "01:00",
+            "Tmin_aninda_cig_noktasi": 7.0,
+            "Tmin_aninda_ruzgar_kmh": 5.4,
+            "Tmin_aninda_bulut_pct": 39.0,
+            "en_kotu_sinif": "Yok"
+          },
+          {
+            "tarih": "2026-12-31",
+            "gun": "31 Ara Per",
+            "Tmin": 9.9,
+            "Tmin_saati": "23:00",
+            "Tmin_aninda_cig_noktasi": 8.0,
+            "Tmin_aninda_ruzgar_kmh": 5.4,
+            "Tmin_aninda_bulut_pct": 26.0,
+            "en_kotu_sinif": "Yok"
+          }
+        ]
+      },
+      "B_yagis_kuraklik": {
+        "donem": [
+          "1996-01-01",
+          "2026-12-24"
+        ],
+        "2026_yagis_mm": 1140.8,
+        "normal_donemi": "1996-2025",
+        "normal_ayni_donem_mm": 519.1,
+        "normal_tam_yil_mm": 547.1,
+        "sapma_pct": 119.8,
+        "2026_et0_mm": 1354.5,
+        "normal_ayni_donem_et0_mm": 1263.2,
+        "su_dengesi_P_eksi_ET0_mm": -213.7,
+        "spei3": 1.6,
+        "spei3_tarih": "2026-12-24",
+        "spei3_sinif": "Çok nemli",
+        "spei12": 2.21,
+        "spei12_tarih": "2026-12-24",
+        "spei12_sinif": "Aşırı nemli",
+        "kuraklik_sinifi": "Aşırı nemli",
+        "son_7_gun_yagis_mm": 0.0,
+        "gelecek_7_gun_yagis_mm": 49.7,
+        "durum": "Rahat"
+      },
+      "C_ilaclama": {
+        "uygun_saat": 49,
+        "dikkatli_saat": 6,
+        "gunduz_saat_toplam": 91,
+        "en_iyi_araliklar": [
+          {
+            "baslangic": "2026-12-29 10:00",
+            "metin": "29 Aralık 10:00–19:00",
+            "sure_saat": 9
+          },
+          {
+            "baslangic": "2026-12-30 10:00",
+            "metin": "30 Aralık 10:00–19:00",
+            "sure_saat": 9
+          },
+          {
+            "baslangic": "2026-12-31 06:00",
+            "metin": "31 Aralık 06:00–19:00",
+            "sure_saat": 13
+          }
+        ],
+        "en_iyi_zaman": "29 Aralık 10:00–19:00",
+        "en_uzun_aralik": "31 Aralık 06:00–19:00 (13 saat)",
+        "ana_kisit": "Yağış",
+        "kisit_sayilari_gunduz": {
+          "yağış": 28.0,
+          "rüzgâr": 5.0,
+          "yüksek nem": 8.0,
+          "düşük nem": 4.0
+        },
+        "durum": "Rahat",
+        "gunluk": [
+          {
+            "tarih": "2026-12-25",
+            "gun": "25 Ara Cum",
+            "uygun_saat": 4,
+            "dikkatli_saat": 3
+          },
+          {
+            "tarih": "2026-12-26",
+            "gun": "26 Ara Cmt",
+            "uygun_saat": 10,
+            "dikkatli_saat": 3
+          },
+          {
+            "tarih": "2026-12-27",
+            "gun": "27 Ara Paz",
+            "uygun_saat": 4,
+            "dikkatli_saat": 0
+          },
+          {
+            "tarih": "2026-12-28",
+            "gun": "28 Ara Pzt",
+            "uygun_saat": 0,
+            "dikkatli_saat": 0
+          },
+          {
+            "tarih": "2026-12-29",
+            "gun": "29 Ara Sal",
+            "uygun_saat": 9,
+            "dikkatli_saat": 0
+          },
+          {
+            "tarih": "2026-12-30",
+            "gun": "30 Ara Çar",
+            "uygun_saat": 9,
+            "dikkatli_saat": 0
+          },
+          {
+            "tarih": "2026-12-31",
+            "gun": "31 Ara Per",
+            "uygun_saat": 13,
+            "dikkatli_saat": 0
+          }
+        ]
+      },
+      "D_uydu": {
+        "ndvi_ortalama": 0.481,
+        "ndvi_medyan": 0.492,
+        "gecerli_piksel_pct": 100.0,
+        "ortu_sinifi": "Orta örtü",
+        "sahne_tarihi": "2026-12-18",
+        "onceki_tarih": "2026-12-05",
+        "ndvi_guncel_ortak": 0.481,
+        "ndvi_onceki_ortak": 0.502,
+        "delta_ndvi": -0.021,
+        "degisim": "Stabil",
+        "ortak_gecerli_pct": 100.0
+      },
+      "E_hastalik_zararli": {
+        "mantari_nem_basinci": 32.0,
+        "mantari_son7_saat": 0,
+        "mantari_gelecek7_saat": 54,
+        "mantari_son7_indeks": 0.0,
+        "mantari_gelecek7_indeks": 64.0,
+        "mantari_seviye": "Orta",
+        "gdd_10_yilbasi_dun": 3514.0,
+        "gelecek7_ort_sicaklik": 12.9,
+        "zararli_aktivite_indeksi": 31.0,
+        "zararli_aktivite_seviye": "Düşük"
+      },
+      "F_sicak_vpd_firtina": {
+        "Tmax_7gun": 22.0,
+        "Tmax_zamani": "25 Aralık 14:00",
+        "sicak_stres_saat_35_ustu": 0,
+        "maks_vpd_kpa": 1.93,
+        "maks_vpd_zamani": "25 Aralık 14:00",
+        "maks_hamle_kmh": 36.4,
+        "maks_hamle_zamani": "25 Aralık 19:00",
+        "maks_ruzgar_kmh": 20.3,
+        "one_cikan": "Yok",
+        "durum": "Rahat"
+      },
+      "G_toprak_tavi": {
+        "son_5_gun_yagis_mm": 0.0,
+        "toprak_nemi_0_7cm_m3m3": 0.367,
+        "toprak_nemi_zamani": "25 Aralık 09:00",
+        "gelecek_3_gun_yagis_mm": 19.3,
+        "gelecek_7_gun_yagis_mm": 49.7,
+        "tarlaya_giris": "Nemli / Dikkatli",
+        "gubre_yikanma_riski": "Yüksek",
+        "durum": "Yüksek Risk"
+      },
+      "H_saganak_dolu": {
+        "maks_saatlik_yagis_mm": 5.6,
+        "maks_saatlik_yagis_zamani": "27 Aralık 23:00",
+        "maks_24s_yagis_mm": 39.9,
+        "maks_cape_jkg": 60.0,
+        "maks_cape_zamani": "29 Aralık 18:00",
+        "maks_hamle_kmh": 36.4,
+        "uyari": "Yok"
+      },
+      "I_sera_gece": {
+        "gece_saat_toplam": 77,
+        "yogusma_saat": 23,
+        "isitma_saat": 2,
+        "gece_sayisi": 8,
+        "gece_basina_isitma_saat": 0.2,
+        "gece_basina_yogusma_saat": 2.9,
+        "gece_min_sicaklik": 5.7,
+        "durum": "Rahat",
+        "geceler": [
+          {
+            "gece": "2026-12-24T00:00:00",
+            "gece_adi": "24 Aralık gecesi",
+            "yogusma_saat": 0,
+            "isitma_saat": 0,
+            "gece_min_sicaklik": 13.4,
+            "gece_saat": 7
+          },
+          {
+            "gece": "2026-12-25T00:00:00",
+            "gece_adi": "25 Aralık gecesi",
+            "yogusma_saat": 0,
+            "isitma_saat": 0,
+            "gece_min_sicaklik": 12.9,
+            "gece_saat": 11
+          },
+          {
+            "gece": "2026-12-26T00:00:00",
+            "gece_adi": "26 Aralık gecesi",
+            "yogusma_saat": 0,
+            "isitma_saat": 0,
+            "gece_min_sicaklik": 11.6,
+            "gece_saat": 11
+          },
+          {
+            "gece": "2026-12-27T00:00:00",
+            "gece_adi": "27 Aralık gecesi",
+            "yogusma_saat": 0,
+            "isitma_saat": 0,
+            "gece_min_sicaklik": 10.9,
+            "gece_saat": 11
+          },
+          {
+            "gece": "2026-12-28T00:00:00",
+            "gece_adi": "28 Aralık gecesi",
+            "yogusma_saat": 10,
+            "isitma_saat": 2,
+            "gece_min_sicaklik": 5.7,
+            "gece_saat": 11
+          },
+          {
+            "gece": "2026-12-29T00:00:00",
+            "gece_adi": "29 Aralık gecesi",
+            "yogusma_saat": 11,
+            "isitma_saat": 0,
+            "gece_min_sicaklik": 8.0,
+            "gece_saat": 11
+          },
+          {
+            "gece": "2026-12-30T00:00:00",
+            "gece_adi": "30 Aralık gecesi",
+            "yogusma_saat": 0,
+            "isitma_saat": 0,
+            "gece_min_sicaklik": 11.0,
+            "gece_saat": 11
+          },
+          {
+            "gece": "2026-12-31T00:00:00",
+            "gece_adi": "31 Aralık gecesi",
+            "yogusma_saat": 2,
+            "isitma_saat": 0,
+            "gece_min_sicaklik": 9.9,
+            "gece_saat": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "B6",
+      "ad": "Doğu Ova (Atalar – Baltalı – Yunusoğlu hattı)",
+      "kisa_ad": "Doğu Ova",
+      "tarim_kusagi": "Doğu Çukurova geçişi",
+      "merkez_lat": 36.86,
+      "merkez_lon": 35.16,
+      "rakim_m": 5.0,
+      "merkez_ilce_siniri_icinde": false,
+      "model": {
+        "model_grid_lat": 36.852356,
+        "model_grid_lon": 35.15745,
+        "model_grid_rakim_m": 5.0,
+        "era5_grid_lat": 36.871704,
+        "era5_grid_lon": 35.171055,
+        "era5_grid_rakim_m": 5.0
+      },
+      "A_ayaz": {
+        "Tmin_7gun": 4.1,
+        "en_soguk_an": "29 Aralık 08:00",
+        "en_soguk_an_iso": "2026-12-29 08:00",
+        "en_soguk_anda_cig_noktasi": 3.5,
+        "en_soguk_anda_ruzgar_kmh": 3.6,
+        "en_soguk_anda_bulut_pct": 31.0,
+        "en_dusuk_cig_noktasi_7gun": 2.1,
+        "radyatif_ayaz_saat": 0,
+        "soguk_saat_T_2_alti": 0,
+        "hafif_don_saat_T_0_alti": 0,
+        "orta_don_saat_T_eksi2_alti": 0,
+        "siddetli_don_saat_T_eksi4_alti": 0,
+        "ilk_risk_saati": null,
+        "risk_sinifi": "Yok",
+        "durum": "Rahat",
+        "gunluk": [
+          {
+            "tarih": "2026-12-25",
+            "gun": "25 Ara Cum",
+            "Tmin": 10.2,
+            "Tmin_saati": "03:00",
+            "Tmin_aninda_cig_noktasi": 3.2,
+            "Tmin_aninda_ruzgar_kmh": 9.1,
+            "Tmin_aninda_bulut_pct": 94.0,
+            "en_kotu_sinif": "Yok"
+          },
+          {
+            "tarih": "2026-12-26",
+            "gun": "26 Ara Cmt",
+            "Tmin": 11.5,
+            "Tmin_saati": "07:00",
+            "Tmin_aninda_cig_noktasi": 6.2,
+            "Tmin_aninda_ruzgar_kmh": 9.4,
+            "Tmin_aninda_bulut_pct": 83.0,
+            "en_kotu_sinif": "Yok"
+          },
+          {
+            "tarih": "2026-12-27",
+            "gun": "27 Ara Paz",
+            "Tmin": 8.9,
+            "Tmin_saati": "07:00",
+            "Tmin_aninda_cig_noktasi": 6.3,
+            "Tmin_aninda_ruzgar_kmh": 5.6,
+            "Tmin_aninda_bulut_pct": 89.0,
+            "en_kotu_sinif": "Yok"
+          },
+          {
+            "tarih": "2026-12-28",
+            "gun": "28 Ara Pzt",
+            "Tmin": 9.3,
+            "Tmin_saati": "23:00",
+            "Tmin_aninda_cig_noktasi": 7.9,
+            "Tmin_aninda_ruzgar_kmh": 4.0,
+            "Tmin_aninda_bulut_pct": 73.0,
+            "en_kotu_sinif": "Yok"
+          },
+          {
+            "tarih": "2026-12-29",
+            "gun": "29 Ara Sal",
+            "Tmin": 4.1,
+            "Tmin_saati": "08:00",
+            "Tmin_aninda_cig_noktasi": 3.5,
+            "Tmin_aninda_ruzgar_kmh": 3.6,
+            "Tmin_aninda_bulut_pct": 31.0,
+            "en_kotu_sinif": "Yok"
+          },
+          {
+            "tarih": "2026-12-30",
+            "gun": "30 Ara Çar",
+            "Tmin": 5.6,
+            "Tmin_saati": "07:00",
+            "Tmin_aninda_cig_noktasi": 4.8,
+            "Tmin_aninda_ruzgar_kmh": 5.2,
+            "Tmin_aninda_bulut_pct": 54.0,
+            "en_kotu_sinif": "Yok"
+          },
+          {
+            "tarih": "2026-12-31",
+            "gun": "31 Ara Per",
+            "Tmin": 8.2,
+            "Tmin_saati": "23:00",
+            "Tmin_aninda_cig_noktasi": 6.2,
+            "Tmin_aninda_ruzgar_kmh": 4.5,
+            "Tmin_aninda_bulut_pct": 25.0,
+            "en_kotu_sinif": "Yok"
+          }
+        ]
+      },
+      "B_yagis_kuraklik": {
+        "donem": [
+          "1996-01-01",
+          "2026-12-24"
+        ],
+        "2026_yagis_mm": 1321.4,
+        "normal_donemi": "1996-2025",
+        "normal_ayni_donem_mm": 710.6,
+        "normal_tam_yil_mm": 742.1,
+        "sapma_pct": 86.0,
+        "2026_et0_mm": 1309.3,
+        "normal_ayni_donem_et0_mm": 1355.3,
+        "su_dengesi_P_eksi_ET0_mm": 12.1,
+        "spei3": 1.31,
+        "spei3_tarih": "2026-12-24",
+        "spei3_sinif": "Orta nemli",
+        "spei12": 2.06,
+        "spei12_tarih": "2026-12-24",
+        "spei12_sinif": "Aşırı nemli",
+        "kuraklik_sinifi": "Aşırı nemli",
+        "son_7_gun_yagis_mm": 0.0,
+        "gelecek_7_gun_yagis_mm": 15.5,
+        "durum": "Rahat"
+      },
+      "C_ilaclama": {
+        "uygun_saat": 52,
+        "dikkatli_saat": 6,
+        "gunduz_saat_toplam": 91,
+        "en_iyi_araliklar": [
+          {
+            "baslangic": "2026-12-26 06:00",
+            "metin": "26 Aralık 06:00–17:00",
+            "sure_saat": 11
+          },
+          {
+            "baslangic": "2026-12-30 10:00",
+            "metin": "30 Aralık 10:00–19:00",
+            "sure_saat": 9
+          },
+          {
+            "baslangic": "2026-12-31 07:00",
+            "metin": "31 Aralık 07:00–19:00",
+            "sure_saat": 12
+          }
+        ],
+        "en_iyi_zaman": "26 Aralık 06:00–17:00",
+        "en_uzun_aralik": "31 Aralık 07:00–19:00 (12 saat)",
+        "ana_kisit": "Yağış",
+        "kisit_sayilari_gunduz": {
+          "yağış": 24.0,
+          "yüksek nem": 18.0,
+          "düşük sıcaklık": 3.0,
+          "düşük nem": 3.0,
+          "çiy": 3.0
+        },
+        "durum": "Rahat",
+        "gunluk": [
+          {
+            "tarih": "2026-12-25",
+            "gun": "25 Ara Cum",
+            "uygun_saat": 5,
+            "dikkatli_saat": 6
+          },
+          {
+            "tarih": "2026-12-26",
+            "gun": "26 Ara Cmt",
+            "uygun_saat": 11,
+            "dikkatli_saat": 0
+          },
+          {
+            "tarih": "2026-12-27",
+            "gun": "27 Ara Paz",
+            "uygun_saat": 7,
+            "dikkatli_saat": 0
+          },
+          {
+            "tarih": "2026-12-28",
+            "gun": "28 Ara Pzt",
+            "uygun_saat": 0,
+            "dikkatli_saat": 0
+          },
+          {
+            "tarih": "2026-12-29",
+            "gun": "29 Ara Sal",
+            "uygun_saat": 8,
+            "dikkatli_saat": 0
+          },
+          {
+            "tarih": "2026-12-30",
+            "gun": "30 Ara Çar",
+            "uygun_saat": 9,
+            "dikkatli_saat": 0
+          },
+          {
+            "tarih": "2026-12-31",
+            "gun": "31 Ara Per",
+            "uygun_saat": 12,
+            "dikkatli_saat": 0
+          }
+        ]
+      },
+      "D_uydu": {
+        "ndvi_ortalama": 0.393,
+        "ndvi_medyan": 0.332,
+        "gecerli_piksel_pct": 100.0,
+        "ortu_sinifi": "Orta örtü",
+        "sahne_tarihi": "2026-12-18",
+        "onceki_tarih": "2026-12-05",
+        "ndvi_guncel_ortak": 0.393,
+        "ndvi_onceki_ortak": 0.384,
+        "delta_ndvi": 0.008,
+        "degisim": "Stabil",
+        "ortak_gecerli_pct": 100.0
+      },
+      "E_hastalik_zararli": {
+        "mantari_nem_basinci": 30.0,
+        "mantari_son7_saat": 0,
+        "mantari_gelecek7_saat": 50,
+        "mantari_son7_indeks": 0.0,
+        "mantari_gelecek7_indeks": 60.0,
+        "mantari_seviye": "Orta",
+        "gdd_10_yilbasi_dun": 3467.0,
+        "gelecek7_ort_sicaklik": 11.8,
+        "zararli_aktivite_indeksi": 27.0,
+        "zararli_aktivite_seviye": "Düşük"
+      },
+      "F_sicak_vpd_firtina": {
+        "Tmax_7gun": 21.0,
+        "Tmax_zamani": "25 Aralık 14:00",
+        "sicak_stres_saat_35_ustu": 0,
+        "maks_vpd_kpa": 1.61,
+        "maks_vpd_zamani": "25 Aralık 14:00",
+        "maks_hamle_kmh": 38.5,
+        "maks_hamle_zamani": "26 Aralık 00:00",
+        "maks_ruzgar_kmh": 18.9,
+        "one_cikan": "Yok",
+        "durum": "Rahat"
+      },
+      "G_toprak_tavi": {
+        "son_5_gun_yagis_mm": 0.0,
+        "toprak_nemi_0_7cm_m3m3": 0.383,
+        "toprak_nemi_zamani": "25 Aralık 09:00",
+        "gelecek_3_gun_yagis_mm": 6.5,
+        "gelecek_7_gun_yagis_mm": 15.5,
+        "tarlaya_giris": "Çamurlu / Bekle",
+        "gubre_yikanma_riski": "Orta",
+        "durum": "Yüksek Risk"
+      },
+      "H_saganak_dolu": {
+        "maks_saatlik_yagis_mm": 2.5,
+        "maks_saatlik_yagis_zamani": "28 Aralık 02:00",
+        "maks_24s_yagis_mm": 12.1,
+        "maks_cape_jkg": 10.0,
+        "maks_cape_zamani": "29 Aralık 14:00",
+        "maks_hamle_kmh": 38.5,
+        "uyari": "Yok"
+      },
+      "I_sera_gece": {
+        "gece_saat_toplam": 77,
+        "yogusma_saat": 30,
+        "isitma_saat": 6,
+        "gece_sayisi": 8,
+        "gece_basina_isitma_saat": 0.8,
+        "gece_basina_yogusma_saat": 3.8,
+        "gece_min_sicaklik": 5.2,
+        "durum": "Dikkat",
+        "geceler": [
+          {
+            "gece": "2026-12-24T00:00:00",
+            "gece_adi": "24 Aralık gecesi",
+            "yogusma_saat": 0,
+            "isitma_saat": 0,
+            "gece_min_sicaklik": 10.2,
+            "gece_saat": 7
+          },
+          {
+            "gece": "2026-12-25T00:00:00",
+            "gece_adi": "25 Aralık gecesi",
+            "yogusma_saat": 0,
+            "isitma_saat": 0,
+            "gece_min_sicaklik": 11.6,
+            "gece_saat": 11
+          },
+          {
+            "gece": "2026-12-26T00:00:00",
+            "gece_adi": "26 Aralık gecesi",
+            "yogusma_saat": 0,
+            "isitma_saat": 0,
+            "gece_min_sicaklik": 9.2,
+            "gece_saat": 11
+          },
+          {
+            "gece": "2026-12-27T00:00:00",
+            "gece_adi": "27 Aralık gecesi",
+            "yogusma_saat": 8,
+            "isitma_saat": 0,
+            "gece_min_sicaklik": 9.6,
+            "gece_saat": 11
+          },
+          {
+            "gece": "2026-12-28T00:00:00",
+            "gece_adi": "28 Aralık gecesi",
+            "yogusma_saat": 11,
+            "isitma_saat": 3,
+            "gece_min_sicaklik": 5.2,
+            "gece_saat": 11
+          },
+          {
+            "gece": "2026-12-29T00:00:00",
+            "gece_adi": "29 Aralık gecesi",
+            "yogusma_saat": 9,
+            "isitma_saat": 3,
+            "gece_min_sicaklik": 5.8,
+            "gece_saat": 11
+          },
+          {
+            "gece": "2026-12-30T00:00:00",
+            "gece_adi": "30 Aralık gecesi",
+            "yogusma_saat": 1,
+            "isitma_saat": 0,
+            "gece_min_sicaklik": 9.7,
+            "gece_saat": 11
+          },
+          {
+            "gece": "2026-12-31T00:00:00",
+            "gece_adi": "31 Aralık gecesi",
+            "yogusma_saat": 1,
+            "isitma_saat": 0,
+            "gece_min_sicaklik": 8.2,
+            "gece_saat": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "B7",
+      "ad": "Kuzey Etekleri (Sağlıklı – Dedeler – Ulaş)",
+      "kisa_ad": "Kuzey Etekleri",
+      "tarim_kusagi": "Etek tarım kuşağı",
+      "merkez_lat": 37.02,
+      "merkez_lon": 34.86,
+      "rakim_m": 201.0,
+      "merkez_ilce_siniri_icinde": true,
+      "model": {
+        "model_grid_lat": 37.007008,
+        "model_grid_lon": 34.826324,
+        "model_grid_rakim_m": 201.0,
+        "era5_grid_lat": 37.012302,
+        "era5_grid_lon": 34.907654,
+        "era5_grid_rakim_m": 201.0
+      },
+      "A_ayaz": {
+        "Tmin_7gun": 5.2,
+        "en_soguk_an": "30 Aralık 07:00",
+        "en_soguk_an_iso": "2026-12-30 07:00",
+        "en_soguk_anda_cig_noktasi": 3.5,
+        "en_soguk_anda_ruzgar_kmh": 7.2,
+        "en_soguk_anda_bulut_pct": 27.0,
+        "en_dusuk_cig_noktasi_7gun": -2.9,
+        "radyatif_ayaz_saat": 0,
+        "soguk_saat_T_2_alti": 0,
+        "hafif_don_saat_T_0_alti": 0,
+        "orta_don_saat_T_eksi2_alti": 0,
+        "siddetli_don_saat_T_eksi4_alti": 0,
+        "ilk_risk_saati": null,
+        "risk_sinifi": "Yok",
+        "durum": "Rahat",
+        "gunluk": [
+          {
+            "tarih": "2026-12-25",
+            "gun": "25 Ara Cum",
+            "Tmin": 14.1,
+            "Tmin_saati": "20:00",
+            "Tmin_aninda_cig_noktasi": 7.8,
+            "Tmin_aninda_ruzgar_kmh": 11.2,
+            "Tmin_aninda_bulut_pct": 100.0,
+            "en_kotu_sinif": "Yok"
+          },
+          {
+            "tarih": "2026-12-26",
+            "gun": "26 Ara Cmt",
+            "Tmin": 11.7,
+            "Tmin_saati": "21:00",
+            "Tmin_aninda_cig_noktasi": 3.9,
+            "Tmin_aninda_ruzgar_kmh": 4.8,
+            "Tmin_aninda_bulut_pct": 84.0,
+            "en_kotu_sinif": "Yok"
+          },
+          {
+            "tarih": "2026-12-27",
+            "gun": "27 Ara Paz",
+            "Tmin": 11.5,
+            "Tmin_saati": "23:00",
+            "Tmin_aninda_cig_noktasi": 6.2,
+            "Tmin_aninda_ruzgar_kmh": 8.3,
+            "Tmin_aninda_bulut_pct": 100.0,
+            "en_kotu_sinif": "Yok"
+          },
+          {
+            "tarih": "2026-12-28",
+            "gun": "28 Ara Pzt",
+            "Tmin": 9.7,
+            "Tmin_saati": "23:00",
+            "Tmin_aninda_cig_noktasi": 6.2,
+            "Tmin_aninda_ruzgar_kmh": 5.5,
+            "Tmin_aninda_bulut_pct": 53.0,
+            "en_kotu_sinif": "Yok"
+          },
+          {
+            "tarih": "2026-12-29",
+            "gun": "29 Ara Sal",
+            "Tmin": 7.9,
+            "Tmin_saati": "06:00",
+            "Tmin_aninda_cig_noktasi": 3.4,
+            "Tmin_aninda_ruzgar_kmh": 6.4,
+            "Tmin_aninda_bulut_pct": 0.0,
+            "en_kotu_sinif": "Yok"
+          },
+          {
+            "tarih": "2026-12-30",
+            "gun": "30 Ara Çar",
+            "Tmin": 5.2,
+            "Tmin_saati": "07:00",
+            "Tmin_aninda_cig_noktasi": 3.5,
+            "Tmin_aninda_ruzgar_kmh": 7.2,
+            "Tmin_aninda_bulut_pct": 27.0,
+            "en_kotu_sinif": "Yok"
+          },
+          {
+            "tarih": "2026-12-31",
+            "gun": "31 Ara Per",
+            "Tmin": 8.3,
+            "Tmin_saati": "23:00",
+            "Tmin_aninda_cig_noktasi": 5.6,
+            "Tmin_aninda_ruzgar_kmh": 6.8,
+            "Tmin_aninda_bulut_pct": 42.0,
+            "en_kotu_sinif": "Yok"
+          }
+        ]
+      },
+      "B_yagis_kuraklik": {
+        "donem": [
+          "1996-01-01",
+          "2026-12-24"
+        ],
+        "2026_yagis_mm": 1268.0,
+        "normal_donemi": "1996-2025",
+        "normal_ayni_donem_mm": 745.7,
+        "normal_tam_yil_mm": 775.0,
+        "sapma_pct": 70.0,
+        "2026_et0_mm": 1276.2,
+        "normal_ayni_donem_et0_mm": 1215.3,
+        "su_dengesi_P_eksi_ET0_mm": -8.2,
+        "spei3": 1.48,
+        "spei3_tarih": "2026-12-24",
+        "spei3_sinif": "Orta nemli",
+        "spei12": 1.99,
+        "spei12_tarih": "2026-12-24",
+        "spei12_sinif": "Çok nemli",
+        "kuraklik_sinifi": "Çok nemli",
+        "son_7_gun_yagis_mm": 0.0,
+        "gelecek_7_gun_yagis_mm": 43.9,
+        "durum": "Rahat"
+      },
+      "C_ilaclama": {
+        "uygun_saat": 49,
+        "dikkatli_saat": 12,
+        "gunduz_saat_toplam": 91,
+        "en_iyi_araliklar": [
+          {
+            "baslangic": "2026-12-29 06:00",
+            "metin": "29 Aralık 06:00–19:00",
+            "sure_saat": 13
+          },
+          {
+            "baslangic": "2026-12-30 09:00",
+            "metin": "30 Aralık 09:00–19:00",
+            "sure_saat": 10
+          },
+          {
+            "baslangic": "2026-12-31 06:00",
+            "metin": "31 Aralık 06:00–19:00",
+            "sure_saat": 13
+          }
+        ],
+        "en_iyi_zaman": "29 Aralık 06:00–19:00",
+        "en_uzun_aralik": "29 Aralık 06:00–19:00 (13 saat)",
+        "ana_kisit": "Yağış",
+        "kisit_sayilari_gunduz": {
+          "rüzgâr": 6.5,
+          "yağış": 27.0,
+          "yüksek nem": 3.0,
+          "düşük nem": 6.0
+        },
+        "durum": "Rahat",
+        "gunluk": [
+          {
+            "tarih": "2026-12-25",
+            "gun": "25 Ara Cum",
+            "uygun_saat": 0,
+            "dikkatli_saat": 7
+          },
+          {
+            "tarih": "2026-12-26",
+            "gun": "26 Ara Cmt",
+            "uygun_saat": 8,
+            "dikkatli_saat": 5
+          },
+          {
+            "tarih": "2026-12-27",
+            "gun": "27 Ara Paz",
+            "uygun_saat": 5,
+            "dikkatli_saat": 0
+          },
+          {
+            "tarih": "2026-12-28",
+            "gun": "28 Ara Pzt",
+            "uygun_saat": 0,
+            "dikkatli_saat": 0
+          },
+          {
+            "tarih": "2026-12-29",
+            "gun": "29 Ara Sal",
+            "uygun_saat": 13,
+            "dikkatli_saat": 0
+          },
+          {
+            "tarih": "2026-12-30",
+            "gun": "30 Ara Çar",
+            "uygun_saat": 10,
+            "dikkatli_saat": 0
+          },
+          {
+            "tarih": "2026-12-31",
+            "gun": "31 Ara Per",
+            "uygun_saat": 13,
+            "dikkatli_saat": 0
+          }
+        ]
+      },
+      "D_uydu": {
+        "ndvi_ortalama": 0.497,
+        "ndvi_medyan": 0.529,
+        "gecerli_piksel_pct": 99.2,
+        "ortu_sinifi": "Orta örtü",
+        "sahne_tarihi": "2026-12-18",
+        "onceki_tarih": "2026-12-05",
+        "ndvi_guncel_ortak": 0.5,
+        "ndvi_onceki_ortak": 0.502,
+        "delta_ndvi": -0.002,
+        "degisim": "Stabil",
+        "ortak_gecerli_pct": 98.5
+      },
+      "E_hastalik_zararli": {
+        "mantari_nem_basinci": 24.0,
+        "mantari_son7_saat": 0,
+        "mantari_gelecek7_saat": 40,
+        "mantari_son7_indeks": 0.0,
+        "mantari_gelecek7_indeks": 48.0,
+        "mantari_seviye": "Düşük",
+        "gdd_10_yilbasi_dun": 3080.0,
+        "gelecek7_ort_sicaklik": 12.5,
+        "zararli_aktivite_indeksi": 30.0,
+        "zararli_aktivite_seviye": "Düşük"
+      },
+      "F_sicak_vpd_firtina": {
+        "Tmax_7gun": 20.5,
+        "Tmax_zamani": "25 Aralık 14:00",
+        "sicak_stres_saat_35_ustu": 0,
+        "maks_vpd_kpa": 1.75,
+        "maks_vpd_zamani": "25 Aralık 13:00",
+        "maks_hamle_kmh": 37.1,
+        "maks_hamle_zamani": "25 Aralık 13:00",
+        "maks_ruzgar_kmh": 20.2,
+        "one_cikan": "Yok",
+        "durum": "Rahat"
+      },
+      "G_toprak_tavi": {
+        "son_5_gun_yagis_mm": 0.0,
+        "toprak_nemi_0_7cm_m3m3": 0.458,
+        "toprak_nemi_zamani": "25 Aralık 09:00",
+        "gelecek_3_gun_yagis_mm": 18.3,
+        "gelecek_7_gun_yagis_mm": 43.9,
+        "tarlaya_giris": "Çamurlu / Bekle",
+        "gubre_yikanma_riski": "Yüksek",
+        "durum": "Yüksek Risk"
+      },
+      "H_saganak_dolu": {
+        "maks_saatlik_yagis_mm": 5.3,
+        "maks_saatlik_yagis_zamani": "28 Aralık 02:00",
+        "maks_24s_yagis_mm": 32.1,
+        "maks_cape_jkg": 30.0,
+        "maks_cape_zamani": "29 Aralık 17:00",
+        "maks_hamle_kmh": 37.1,
+        "uyari": "Yok"
+      },
+      "I_sera_gece": {
+        "gece_saat_toplam": 77,
+        "yogusma_saat": 4,
+        "isitma_saat": 3,
+        "gece_sayisi": 8,
+        "gece_basina_isitma_saat": 0.4,
+        "gece_basina_yogusma_saat": 0.5,
+        "gece_min_sicaklik": 5.3,
+        "durum": "Rahat",
+        "geceler": [
+          {
+            "gece": "2026-12-24T00:00:00",
+            "gece_adi": "24 Aralık gecesi",
+            "yogusma_saat": 0,
+            "isitma_saat": 0,
+            "gece_min_sicaklik": 16.9,
+            "gece_saat": 7
+          },
+          {
+            "gece": "2026-12-25T00:00:00",
+            "gece_adi": "25 Aralık gecesi",
+            "yogusma_saat": 0,
+            "isitma_saat": 0,
+            "gece_min_sicaklik": 13.5,
+            "gece_saat": 11
+          },
+          {
+            "gece": "2026-12-26T00:00:00",
+            "gece_adi": "26 Aralık gecesi",
+            "yogusma_saat": 0,
+            "isitma_saat": 0,
+            "gece_min_sicaklik": 11.7,
+            "gece_saat": 11
+          },
+          {
+            "gece": "2026-12-27T00:00:00",
+            "gece_adi": "27 Aralık gecesi",
+            "yogusma_saat": 0,
+            "isitma_saat": 0,
+            "gece_min_sicaklik": 10.4,
+            "gece_saat": 11
+          },
+          {
+            "gece": "2026-12-28T00:00:00",
+            "gece_adi": "28 Aralık gecesi",
+            "yogusma_saat": 0,
+            "isitma_saat": 0,
+            "gece_min_sicaklik": 7.9,
+            "gece_saat": 11
+          },
+          {
+            "gece": "2026-12-29T00:00:00",
+            "gece_adi": "29 Aralık gecesi",
+            "yogusma_saat": 4,
+            "isitma_saat": 3,
+            "gece_min_sicaklik": 5.3,
+            "gece_saat": 11
+          },
+          {
+            "gece": "2026-12-30T00:00:00",
+            "gece_adi": "30 Aralık gecesi",
+            "yogusma_saat": 0,
+            "isitma_saat": 0,
+            "gece_min_sicaklik": 8.8,
+            "gece_saat": 11
+          },
+          {
+            "gece": "2026-12-31T00:00:00",
+            "gece_adi": "31 Aralık gecesi",
+            "yogusma_saat": 0,
+            "isitma_saat": 0,
+            "gece_min_sicaklik": 8.3,
+            "gece_saat": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "B8",
+      "ad": "Yüksek Geçit / Yayla Hattı (Gülek – Belen – İnköy)",
+      "kisa_ad": "Yüksek Geçit / Yayla",
+      "tarim_kusagi": "Yüksek rakım / erken ayaz kuşağı",
+      "merkez_lat": 37.21,
+      "merkez_lon": 34.78,
+      "rakim_m": 859.0,
+      "merkez_ilce_siniri_icinde": true,
+      "model": {
+        "model_grid_lat": 37.209507,
+        "model_grid_lon": 34.72103,
+        "model_grid_rakim_m": 859.0,
+        "era5_grid_lat": 37.223198,
+        "era5_grid_lon": 34.807945,
+        "era5_grid_rakim_m": 859.0
+      },
+      "A_ayaz": {
+        "Tmin_7gun": 3.8,
+        "en_soguk_an": "29 Aralık 03:00",
+        "en_soguk_an_iso": "2026-12-29 03:00",
+        "en_soguk_anda_cig_noktasi": 0.5,
+        "en_soguk_anda_ruzgar_kmh": 7.4,
+        "en_soguk_anda_bulut_pct": 0.0,
+        "en_dusuk_cig_noktasi_7gun": -4.6,
+        "radyatif_ayaz_saat": 0,
+        "soguk_saat_T_2_alti": 0,
+        "hafif_don_saat_T_0_alti": 0,
+        "orta_don_saat_T_eksi2_alti": 0,
+        "siddetli_don_saat_T_eksi4_alti": 0,
+        "ilk_risk_saati": null,
+        "risk_sinifi": "Yok",
+        "durum": "Rahat",
+        "gunluk": [
+          {
+            "tarih": "2026-12-25",
+            "gun": "25 Ara Cum",
+            "Tmin": 8.8,
+            "Tmin_saati": "08:00",
+            "Tmin_aninda_cig_noktasi": -2.2,
+            "Tmin_aninda_ruzgar_kmh": 8.7,
+            "Tmin_aninda_bulut_pct": 34.0,
+            "en_kotu_sinif": "Yok"
+          },
+          {
+            "tarih": "2026-12-26",
+            "gun": "26 Ara Cmt",
+            "Tmin": 6.8,
+            "Tmin_saati": "08:00",
+            "Tmin_aninda_cig_noktasi": 4.3,
+            "Tmin_aninda_ruzgar_kmh": 5.8,
+            "Tmin_aninda_bulut_pct": 76.0,
+            "en_kotu_sinif": "Yok"
+          },
+          {
+            "tarih": "2026-12-27",
+            "gun": "27 Ara Paz",
+            "Tmin": 5.9,
+            "Tmin_saati": "21:00",
+            "Tmin_aninda_cig_noktasi": 2.5,
+            "Tmin_aninda_ruzgar_kmh": 10.5,
+            "Tmin_aninda_bulut_pct": 100.0,
+            "en_kotu_sinif": "Yok"
+          },
+          {
+            "tarih": "2026-12-28",
+            "gun": "28 Ara Pzt",
+            "Tmin": 4.8,
+            "Tmin_saati": "23:00",
+            "Tmin_aninda_cig_noktasi": 1.9,
+            "Tmin_aninda_ruzgar_kmh": 6.5,
+            "Tmin_aninda_bulut_pct": 45.0,
+            "en_kotu_sinif": "Yok"
+          },
+          {
+            "tarih": "2026-12-29",
+            "gun": "29 Ara Sal",
+            "Tmin": 3.8,
+            "Tmin_saati": "03:00",
+            "Tmin_aninda_cig_noktasi": 0.5,
+            "Tmin_aninda_ruzgar_kmh": 7.4,
+            "Tmin_aninda_bulut_pct": 0.0,
+            "en_kotu_sinif": "Yok"
+          },
+          {
+            "tarih": "2026-12-30",
+            "gun": "30 Ara Çar",
+            "Tmin": 3.8,
+            "Tmin_saati": "05:00",
+            "Tmin_aninda_cig_noktasi": -1.4,
+            "Tmin_aninda_ruzgar_kmh": 8.8,
+            "Tmin_aninda_bulut_pct": 0.0,
+            "en_kotu_sinif": "Yok"
+          },
+          {
+            "tarih": "2026-12-31",
+            "gun": "31 Ara Per",
+            "Tmin": 5.0,
+            "Tmin_saati": "06:00",
+            "Tmin_aninda_cig_noktasi": 1.3,
+            "Tmin_aninda_ruzgar_kmh": 7.7,
+            "Tmin_aninda_bulut_pct": 64.0,
+            "en_kotu_sinif": "Yok"
+          }
+        ]
+      },
+      "B_yagis_kuraklik": {
+        "donem": [
+          "1996-01-01",
+          "2026-12-24"
+        ],
+        "2026_yagis_mm": 1790.7,
+        "normal_donemi": "1996-2025",
+        "normal_ayni_donem_mm": 1239.8,
+        "normal_tam_yil_mm": 1277.0,
+        "sapma_pct": 44.4,
+        "2026_et0_mm": 1063.5,
+        "normal_ayni_donem_et0_mm": 1089.3,
+        "su_dengesi_P_eksi_ET0_mm": 727.2,
+        "spei3": 1.31,
+        "spei3_tarih": "2026-12-24",
+        "spei3_sinif": "Orta nemli",
+        "spei12": 1.65,
+        "spei12_tarih": "2026-12-24",
+        "spei12_sinif": "Çok nemli",
+        "kuraklik_sinifi": "Çok nemli",
+        "son_7_gun_yagis_mm": 0.0,
+        "gelecek_7_gun_yagis_mm": 47.4,
+        "durum": "Rahat"
+      },
+      "C_ilaclama": {
+        "uygun_saat": 50,
+        "dikkatli_saat": 2,
+        "gunduz_saat_toplam": 91,
+        "en_iyi_araliklar": [
+          {
+            "baslangic": "2026-12-26 06:00",
+            "metin": "26 Aralık 06:00–19:00",
+            "sure_saat": 13
+          },
+          {
+            "baslangic": "2026-12-29 10:00",
+            "metin": "29 Aralık 10:00–19:00",
+            "sure_saat": 9
+          },
+          {
+            "baslangic": "2026-12-31 06:00",
+            "metin": "31 Aralık 06:00–19:00",
+            "sure_saat": 13
+          }
+        ],
+        "en_iyi_zaman": "26 Aralık 06:00–19:00",
+        "en_uzun_aralik": "26 Aralık 06:00–19:00 (13 saat)",
+        "ana_kisit": "Yağış",
+        "kisit_sayilari_gunduz": {
+          "yağış": 31.0,
+          "yüksek nem": 5.0,
+          "düşük sıcaklık": 8.0,
+          "düşük nem": 3.0,
+          "çiy": 0.5
+        },
+        "durum": "Rahat",
+        "gunluk": [
+          {
+            "tarih": "2026-12-25",
+            "gun": "25 Ara Cum",
+            "uygun_saat": 5,
+            "dikkatli_saat": 2
+          },
+          {
+            "tarih": "2026-12-26",
+            "gun": "26 Ara Cmt",
+            "uygun_saat": 13,
+            "dikkatli_saat": 0
+          },
+          {
+            "tarih": "2026-12-27",
+            "gun": "27 Ara Paz",
+            "uygun_saat": 1,
+            "dikkatli_saat": 0
+          },
+          {
+            "tarih": "2026-12-28",
+            "gun": "28 Ara Pzt",
+            "uygun_saat": 0,
+            "dikkatli_saat": 0
+          },
+          {
+            "tarih": "2026-12-29",
+            "gun": "29 Ara Sal",
+            "uygun_saat": 9,
+            "dikkatli_saat": 0
+          },
+          {
+            "tarih": "2026-12-30",
+            "gun": "30 Ara Çar",
+            "uygun_saat": 9,
+            "dikkatli_saat": 0
+          },
+          {
+            "tarih": "2026-12-31",
+            "gun": "31 Ara Per",
+            "uygun_saat": 13,
+            "dikkatli_saat": 0
+          }
+        ]
+      },
+      "D_uydu": {
+        "ndvi_ortalama": 0.562,
+        "ndvi_medyan": 0.58,
+        "gecerli_piksel_pct": 70.7,
+        "ortu_sinifi": "Yoğun örtü",
+        "sahne_tarihi": "2026-12-18",
+        "onceki_tarih": "2026-12-05",
+        "ndvi_guncel_ortak": 0.565,
+        "ndvi_onceki_ortak": 0.577,
+        "delta_ndvi": -0.012,
+        "degisim": "Stabil",
+        "ortak_gecerli_pct": 69.9
+      },
+      "E_hastalik_zararli": {
+        "mantari_nem_basinci": 4.0,
+        "mantari_son7_saat": 0,
+        "mantari_gelecek7_saat": 7,
+        "mantari_son7_indeks": 0.0,
+        "mantari_gelecek7_indeks": 8.0,
+        "mantari_seviye": "Düşük",
+        "gdd_10_yilbasi_dun": 1939.0,
+        "gelecek7_ort_sicaklik": 7.8,
+        "zararli_aktivite_indeksi": 11.0,
+        "zararli_aktivite_seviye": "Düşük"
+      },
+      "F_sicak_vpd_firtina": {
+        "Tmax_7gun": 16.3,
+        "Tmax_zamani": "25 Aralık 14:00",
+        "sicak_stres_saat_35_ustu": 0,
+        "maks_vpd_kpa": 1.24,
+        "maks_vpd_zamani": "25 Aralık 14:00",
+        "maks_hamle_kmh": 25.2,
+        "maks_hamle_zamani": "25 Aralık 17:00",
+        "maks_ruzgar_kmh": 10.5,
+        "one_cikan": "Yok",
+        "durum": "Rahat"
+      },
+      "G_toprak_tavi": {
+        "son_5_gun_yagis_mm": 0.0,
+        "toprak_nemi_0_7cm_m3m3": 0.367,
+        "toprak_nemi_zamani": "25 Aralık 09:00",
+        "gelecek_3_gun_yagis_mm": 29.6,
+        "gelecek_7_gun_yagis_mm": 47.4,
+        "tarlaya_giris": "Nemli / Dikkatli",
+        "gubre_yikanma_riski": "Yüksek",
+        "durum": "Yüksek Risk"
+      },
+      "H_saganak_dolu": {
+        "maks_saatlik_yagis_mm": 5.7,
+        "maks_saatlik_yagis_zamani": "28 Aralık 00:00",
+        "maks_24s_yagis_mm": 32.5,
+        "maks_cape_jkg": 10.0,
+        "maks_cape_zamani": "29 Aralık 17:00",
+        "maks_hamle_kmh": 25.2,
+        "uyari": "Yok"
+      },
+      "I_sera_gece": {
+        "gece_saat_toplam": 77,
+        "yogusma_saat": 4,
+        "isitma_saat": 34,
+        "gece_sayisi": 8,
+        "gece_basina_isitma_saat": 4.2,
+        "gece_basina_yogusma_saat": 0.5,
+        "gece_min_sicaklik": 3.8,
+        "durum": "Dikkat",
+        "geceler": [
+          {
+            "gece": "2026-12-24T00:00:00",
+            "gece_adi": "24 Aralık gecesi",
+            "yogusma_saat": 0,
+            "isitma_saat": 0,
+            "gece_min_sicaklik": 10.1,
+            "gece_saat": 7
+          },
+          {
+            "gece": "2026-12-25T00:00:00",
+            "gece_adi": "25 Aralık gecesi",
+            "yogusma_saat": 0,
+            "isitma_saat": 0,
+            "gece_min_sicaklik": 8.0,
+            "gece_saat": 11
+          },
+          {
+            "gece": "2026-12-26T00:00:00",
+            "gece_adi": "26 Aralık gecesi",
+            "yogusma_saat": 0,
+            "isitma_saat": 0,
+            "gece_min_sicaklik": 6.6,
+            "gece_saat": 11
+          },
+          {
+            "gece": "2026-12-27T00:00:00",
+            "gece_adi": "27 Aralık gecesi",
+            "yogusma_saat": 0,
+            "isitma_saat": 8,
+            "gece_min_sicaklik": 5.0,
+            "gece_saat": 11
+          },
+          {
+            "gece": "2026-12-28T00:00:00",
+            "gece_adi": "28 Aralık gecesi",
+            "yogusma_saat": 0,
+            "isitma_saat": 10,
+            "gece_min_sicaklik": 3.8,
+            "gece_saat": 11
+          },
+          {
+            "gece": "2026-12-29T00:00:00",
+            "gece_adi": "29 Aralık gecesi",
+            "yogusma_saat": 0,
+            "isitma_saat": 6,
+            "gece_min_sicaklik": 3.8,
+            "gece_saat": 11
+          },
+          {
+            "gece": "2026-12-30T00:00:00",
+            "gece_adi": "30 Aralık gecesi",
+            "yogusma_saat": 0,
+            "isitma_saat": 7,
+            "gece_min_sicaklik": 5.0,
+            "gece_saat": 11
+          },
+          {
+            "gece": "2026-12-31T00:00:00",
+            "gece_adi": "31 Aralık gecesi",
+            "yogusma_saat": 4,
+            "isitma_saat": 3,
+            "gece_min_sicaklik": 5.6,
+            "gece_saat": 4
+          }
+        ]
+      }
+    }
+  ],
+  "genel_ozet": {
+    "ayaz_don_uyarisi_olan_bolge": 0,
+    "ayaz_don_uyarisi_olan_bolgeler": [],
+    "en_dusuk_sicaklik": 3.6,
+    "en_dusuk_sicaklik_bolge": "Yenice Ovası",
+    "en_dusuk_sicaklik_zamani": "29 Aralık 08:00",
+    "en_genis_ilaclama_penceresi_saat": 55,
+    "en_genis_ilaclama_bolge": "Berdan / Güney Ova",
+    "ortalama_bolge_ndvi": 0.442
+  },
+  "harita_png": "/workspace/tarsus-erken-uyari/out/tarsus_harita_ndvi_ayaz.png",
+  "sure_s": 226.0
+}
