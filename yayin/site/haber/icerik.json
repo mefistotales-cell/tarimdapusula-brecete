@@ -12004,8 +12004,8 @@
       },
       {
         "ad": "Antalya",
-        "tarih": "Günlük hal listesi, 25 Aralık 2026",
-        "kaynak": "https://gezipanel.antalya.bel.tr/Hal/Uploads/GunlukFiyatlar/5caa6e03-7354-4e84-97a7-103aa320bf5e_25.12.2026.pdf",
+        "tarih": "Günlük hal listesi, 26 Aralık 2026",
+        "kaynak": "https://gezipanel.antalya.bel.tr/Hal/Uploads/GunlukFiyatlar/724e526d-d5c0-444c-b65f-4a9a72636440_26.12.2026.pdf",
         "kaynakAd": "Antalya Büyükşehir Belediyesi",
         "satirlar": [
           {
@@ -12017,7 +12017,7 @@
           {
             "urun": "Biber (Dolma)",
             "enAz": "50,00",
-            "enCok": "110,00",
+            "enCok": "115,00",
             "birim": "kg"
           },
           {
