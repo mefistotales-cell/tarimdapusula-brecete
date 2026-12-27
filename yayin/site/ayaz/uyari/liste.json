@@ -1,12 +1,12 @@
 [
  {
   "tarih": "2026-12-27",
-  "baslik": "Ayaz uyarısı 27 Aralık: Mut, Antakya ve Karaisalı’da don riski",
-  "ozet": "Ayaz erken uyarı sistemi 27 Aralık 2026 saat 06:22 bülteninde önümüzdeki 5 gece için 3 ilçede yüksek don riski, 7 ilçede ayaz riski görüyor. En riskli yer Mut: Çarşamba gecesi don ihtimali %63.",
+  "baslik": "Ayaz uyarısı 27 Aralık: Mut, Gülnar ve Karaisalı’da don riski",
+  "ozet": "Ayaz erken uyarı sistemi 27 Aralık 2026 saat 18:22 bülteninde önümüzdeki 5 gece için 1 ilçede yüksek don riski, 9 ilçede ayaz riski görüyor. En riskli yer Mut: Çarşamba gecesi don ihtimali %61.",
   "yayin": "2026-12-27T06:22:04+03:00",
-  "guncelleme": "2026-12-27T06:22:04+03:00",
+  "guncelleme": "2026-12-27T18:22:08+03:00",
   "yol": "/ayaz/uyari/2026-12-27.html",
-  "yuksek": 3,
-  "orta": 7
+  "yuksek": 1,
+  "orta": 9
  }
 ]
