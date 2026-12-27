@@ -6681,21 +6681,21 @@
        "istasyon": "Ali Efendioğlu",
        "uzaklik_km": 2.7,
        "rakim_m": 11.6,
-       "son_zaman": "2026-12-27T08:00:01+03:00",
+       "son_zaman": "2026-12-27T09:00:01+03:00",
        "olcum_geliyor": true,
        "son": {
-        "zaman": "2026-12-27T08:00:01+03:00",
-        "sicaklik_c": 9.4,
-        "nem_yuzde": 99.6,
+        "zaman": "2026-12-27T09:00:01+03:00",
+        "sicaklik_c": 11.4,
+        "nem_yuzde": 99.4,
         "ruzgar_kmsa": 0.0,
         "yagis_bugun_mm": 0.0,
         "yaprak_islakligi_dk": 60.0,
         "toprak_kpa": 92.0
        },
        "son_gece": {
-        "en_dusuk_c": 9.4,
+        "en_dusuk_c": 8.49,
         "saat": "08:00",
-        "gozlem": 25,
+        "gozlem": 28,
         "gece": "2026-12-26"
        }
       }
@@ -7954,13 +7954,13 @@
        "istasyon": "Camilimanda",
        "uzaklik_km": 4.3,
        "rakim_m": 67.2,
-       "son_zaman": "2026-12-27T08:00:01+03:00",
+       "son_zaman": "2026-12-27T10:00:01+03:00",
        "olcum_geliyor": true,
        "son": {
-        "zaman": "2026-12-27T08:00:01+03:00",
-        "sicaklik_c": 13.2,
-        "nem_yuzde": 56.7,
-        "ruzgar_kmsa": 0.6,
+        "zaman": "2026-12-27T10:00:01+03:00",
+        "sicaklik_c": 14.8,
+        "nem_yuzde": 50.4,
+        "ruzgar_kmsa": 1.5,
         "yagis_bugun_mm": 0.0,
         "yaprak_islakligi_dk": 0.0,
         "toprak_kpa": 132.5
@@ -7968,7 +7968,7 @@
        "son_gece": {
         "en_dusuk_c": 12.11,
         "saat": "05:00",
-        "gozlem": 24,
+        "gozlem": 28,
         "gece": "2026-12-26"
        }
       }
@@ -15272,55 +15272,55 @@
  },
  "istasyon_durumu": {
   "kaynak": "https://www.tarsustb.org.tr/akilli_tarim.php",
-  "guncelleme": "2026-12-27T06:22Z",
+  "guncelleme": "2026-12-27T07:22Z",
   "istasyonlar": [
    {
     "id": "00204B2B",
     "ad": "Ali Efendioğlu",
-    "son_olcum": "2026-12-27T08:00:01+03:00",
+    "son_olcum": "2026-12-27T09:00:01+03:00",
     "yas_saat": 1.9,
     "durum": "tamam",
     "son_24s_saat": 23,
     "en_uzun_bosluk_saat": 1.4,
     "kesinti_sayisi": 0,
     "teshis": "tamam",
-    "son_haberlesme": "2026-12-27T08:00:52+03:00",
-    "pil_mv": 6588
+    "son_haberlesme": "2026-12-27T09:00:49+03:00",
+    "pil_mv": 6730
    },
    {
     "id": "00204B86",
     "ad": "Camilimanda",
-    "son_olcum": "2026-12-27T08:00:01+03:00",
-    "yas_saat": 1.9,
-    "durum": "tamam",
-    "son_24s_saat": 23,
-    "en_uzun_bosluk_saat": 1.4,
-    "kesinti_sayisi": 0,
-    "teshis": "tamam",
-    "son_haberlesme": "2026-12-27T08:00:50+03:00",
-    "pil_mv": 6588
-   },
-   {
-    "id": "00204BA6",
-    "ad": "Deliminnet",
-    "son_olcum": "2026-12-27T09:00:16+03:00",
+    "son_olcum": "2026-12-27T10:00:01+03:00",
     "yas_saat": 0.9,
     "durum": "tamam",
     "son_24s_saat": 24,
     "en_uzun_bosluk_saat": 1.0,
     "kesinti_sayisi": 0,
     "teshis": "tamam",
-    "son_haberlesme": "2026-12-27T09:02:07+03:00",
-    "pil_mv": 6528
+    "son_haberlesme": "2026-12-27T10:00:52+03:00",
+    "pil_mv": 6710
+   },
+   {
+    "id": "00204BA6",
+    "ad": "Deliminnet",
+    "son_olcum": "2026-12-27T10:00:16+03:00",
+    "yas_saat": 0.9,
+    "durum": "tamam",
+    "son_24s_saat": 24,
+    "en_uzun_bosluk_saat": 1.0,
+    "kesinti_sayisi": 0,
+    "teshis": "tamam",
+    "son_haberlesme": "2026-12-27T10:02:07+03:00",
+    "pil_mv": 6633
    },
    {
     "id": "00204B79",
     "ad": "Hacıbozan",
     "son_olcum": "2026-12-27T08:30:16+03:00",
-    "yas_saat": 1.4,
+    "yas_saat": 2.4,
     "durum": "tamam",
     "son_24s_saat": 9,
-    "en_uzun_bosluk_saat": 14.6,
+    "en_uzun_bosluk_saat": 13.6,
     "kesinti_sayisi": 12,
     "teshis": "tamam",
     "son_haberlesme": "2026-12-27T08:31:59+03:00",
@@ -15330,27 +15330,27 @@
     "id": "00212B8D",
     "ad": "Verimli İklim İstasyonu",
     "son_olcum": "2026-12-27T09:00:01+03:00",
-    "yas_saat": 0.9,
+    "yas_saat": 1.9,
     "durum": "tamam",
     "son_24s_saat": 23,
-    "en_uzun_bosluk_saat": 2.0,
+    "en_uzun_bosluk_saat": 1.4,
     "kesinti_sayisi": 0,
     "teshis": "tamam",
     "son_haberlesme": "2026-12-27T09:01:00+03:00",
-    "pil_mv": 6531
+    "pil_mv": 6733
    },
    {
     "id": "00204D62",
     "ad": "Özlüce",
-    "son_olcum": "2026-12-27T09:00:09+03:00",
+    "son_olcum": "2026-12-27T10:00:09+03:00",
     "yas_saat": 0.9,
     "durum": "tamam",
     "son_24s_saat": 24,
     "en_uzun_bosluk_saat": 1.0,
     "kesinti_sayisi": 0,
     "teshis": "tamam",
-    "son_haberlesme": "2026-12-27T09:05:04+03:00",
-    "pil_mv": 6536
+    "son_haberlesme": "2026-12-27T10:02:33+03:00",
+    "pil_mv": 6608
    }
   ]
  },
@@ -15361,5 +15361,5 @@
  },
  "uyari_notu": "Bu bülten model tahminine ve uydu/yeniden analiz verisine dayanır; tarladaki ölçümün yerini tutmaz. Don seviyesi 2 metredeki hava sıcaklığı içindir, bitki seviyesi daha soğuk olabilir. Topluluk verisi varken seviye olasılığa göredir: 0 °C altı olasılığı %30 ve üstü yüksek, 2 °C altı olasılığı %30 ve üstü orta. Bu kural iki kışlık geriye dönük testte donların yaklaşık 10'da 7'sini yakaladı; uyarıların yaklaşık 10'da 4'ü boş çıktı. Kuraklık seviyesi son 30 günün su açığının 2001–2025 aynı dönemine göre yüzdeliğidir (75 ve 90 sınırları modelleme seçimidir); resmî kuraklık ilanı değildir. NASA POWER yaklaşık 50 km'lik ızgara kullanır; yakın ilçeler (örneğin Adana ile Ceyhan) aynı kuraklık değerini alabilir.",
  "hatalar": [],
- "olcum_guncelleme": "2026-12-27T09:52+03:00"
+ "olcum_guncelleme": "2026-12-27T10:52+03:00"
 }
