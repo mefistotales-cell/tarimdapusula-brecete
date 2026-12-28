@@ -11488,8 +11488,8 @@
     "borsalar": [
       {
         "ad": "Adana Ticaret Borsası",
-        "tarih": "Günlük işlem fiyatları, 24 Aralık 2026",
-        "kaynak": "https://adanatb.org.tr/wp-content/uploads/2026/12/24122026.pdf",
+        "tarih": "Günlük işlem fiyatları, 28 Aralık 2026",
+        "kaynak": "https://adanatb.org.tr/wp-content/uploads/2026/12/28122026.pdf",
         "satirlar": [
           {
             "urun": "Buğday (1. sınıf Serbest Piyasa Fiyatı)",
@@ -11508,8 +11508,8 @@
           },
           {
             "urun": "Mısır (1. sınıf TÜRİB Ort. Fiyatı)",
-            "enAz": "15,00",
-            "enCok": "15,32"
+            "enAz": "15,20",
+            "enCok": "15,60"
           },
           {
             "urun": "Soya Fasulyesi",
@@ -11947,8 +11947,8 @@
       },
       {
         "ad": "Adana",
-        "tarih": "Günlük hal listesi, 26 Aralık 2026",
-        "kaynak": "https://www.adana.bel.tr/tr/hal-detay/2818",
+        "tarih": "Günlük hal listesi, 28 Aralık 2026",
+        "kaynak": "https://www.adana.bel.tr/tr/hal-detay/2820",
         "kaynakAd": "Adana Büyükşehir Belediyesi",
         "satirlar": [
           {
@@ -12004,20 +12004,20 @@
       },
       {
         "ad": "Antalya",
-        "tarih": "Günlük hal listesi, 26 Aralık 2026",
-        "kaynak": "https://gezipanel.antalya.bel.tr/Hal/Uploads/GunlukFiyatlar/724e526d-d5c0-444c-b65f-4a9a72636440_26.12.2026.pdf",
+        "tarih": "Günlük hal listesi, 28 Aralık 2026",
+        "kaynak": "https://gezipanel.antalya.bel.tr/Hal/Uploads/GunlukFiyatlar/796c9b49-83ae-45f2-9973-cde4cb2ba511_28.12.2026.pdf",
         "kaynakAd": "Antalya Büyükşehir Belediyesi",
         "satirlar": [
           {
             "urun": "Domates",
-            "enAz": "45,00",
-            "enCok": "90,00",
+            "enAz": "50,00",
+            "enCok": "100,00",
             "birim": "kg"
           },
           {
             "urun": "Biber (Dolma)",
             "enAz": "50,00",
-            "enCok": "115,00",
+            "enCok": "120,00",
             "birim": "kg"
           },
           {
