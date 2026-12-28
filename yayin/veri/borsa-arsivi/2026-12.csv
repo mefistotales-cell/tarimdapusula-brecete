@@ -2511,6 +2511,17 @@ tarih,borsa,bolum,urun,satis,en_dusuk,en_yuksek,ortalama,fiyat_birimi,miktar,mik
 2026-12-25,Polatlı,,BEYAZ ARPA (2.GRUP),HMS,14.95,15.35,15.168,TL/KG,57000,KG,864590,dogrulandi,https://bulten.polatliborsa.org.tr/BultenGunluk.ashx?tarih=25.12.2026
 2026-12-25,Polatlı,,STANDARD DIŞI ARPA,HMS,15.07,15.32,15.239,TL/KG,54000,KG,822880,dogrulandi,https://bulten.polatliborsa.org.tr/BultenGunluk.ashx?tarih=25.12.2026
 2026-12-25,Polatlı,,STANDART DIŞI MISIR,HMS,13.85,15.08,14.234,TL/KG,235000,KG,3344920,dogrulandi,https://bulten.polatliborsa.org.tr/BultenGunluk.ashx?tarih=25.12.2026
+2026-12-28,Adana,Serbest piyasa,Mısır (1.Sınıf TÜRİB Ort. Fiyatı),,"15,200","15,600",,TL (belgede ölçü birimi yazmıyor),,,,yazildigi_gibi,https://adanatb.org.tr/wp-content/uploads/2026/12/28122026.pdf
+2026-12-28,Adana,Serbest piyasa,Mısır (2.Ürün Serbest Piyasa Fiyatı 18-20 Rutubetli),,"13,500","13,750",,TL (belgede ölçü birimi yazmıyor),,,,yazildigi_gibi,https://adanatb.org.tr/wp-content/uploads/2026/12/28122026.pdf
+2026-12-28,Adana,Serbest piyasa,Ayçiçeği (40 Rand. Serbest Piyasa Fiyatı),,"32,500","33,500",,TL (belgede ölçü birimi yazmıyor),,,,yazildigi_gibi,https://adanatb.org.tr/wp-content/uploads/2026/12/28122026.pdf
+2026-12-28,Adana,Serbest piyasa,Soya Fasulyesi,,"27,000 – 28,000","28,000 – 29,000",,TL (belgede ölçü birimi yazmıyor),,,,yazildigi_gibi,https://adanatb.org.tr/wp-content/uploads/2026/12/28122026.pdf
+2026-12-28,Adana,Serbest piyasa,Çiğit (Roll.Mak.Top %5 Emp.),,"17,500","18,000",,TL (belgede ölçü birimi yazmıyor),,,,yazildigi_gibi,https://adanatb.org.tr/wp-content/uploads/2026/12/28122026.pdf
+2026-12-28,Adana,Serbest piyasa,Kütlü Pamuk (40 Rand. Makine Toplama),,"38,000","39,500",,TL (belgede ölçü birimi yazmıyor),,,,yazildigi_gibi,https://adanatb.org.tr/wp-content/uploads/2026/12/28122026.pdf
+2026-12-28,Adana,Serbest piyasa,Roll. Çuk. Std. Eks.(41R),,"95,000","96,000",,TL (belgede ölçü birimi yazmıyor),,,,yazildigi_gibi,https://adanatb.org.tr/wp-content/uploads/2026/12/28122026.pdf
+2026-12-28,Adana,Serbest piyasa,Roll. Çuk. Std. 1B (51-52R),,"94,000","95,000",,TL (belgede ölçü birimi yazmıyor),,,,yazildigi_gibi,https://adanatb.org.tr/wp-content/uploads/2026/12/28122026.pdf
+2026-12-28,Adana,2026 TMO BUĞDAY ALIM FİYATLARI,Ekmeklik Buğday (1.Sınıf),,"16,750","16,750",,TL (belgede ölçü birimi yazmıyor),,,,yazildigi_gibi,https://adanatb.org.tr/wp-content/uploads/2026/12/28122026.pdf
+2026-12-28,Adana,2026 TMO BUĞDAY ALIM FİYATLARI,Ekmeklik Buğday (2.Sınıf),,"16,500","16,500",,TL (belgede ölçü birimi yazmıyor),,,,yazildigi_gibi,https://adanatb.org.tr/wp-content/uploads/2026/12/28122026.pdf
+2026-12-28,Adana,2026 TMO BUĞDAY ALIM FİYATLARI,Ekmeklik Buğday (3.Sınıf),,"15,750","15,750",,TL (belgede ölçü birimi yazmıyor),,,,yazildigi_gibi,https://adanatb.org.tr/wp-content/uploads/2026/12/28122026.pdf
 2026-12-28,Gaziantep,,MISIR(YEMLİK),HTS HAZIR TACİR SATIŞI,9.660,9.660,9.660,TL/KG,59360,KG,573418.000,dogrulandi,https://www.gtb.org.tr/gunluk-bulten?tarih=28.12.2026
 2026-12-28,Gaziantep,,ANTEP FIS.BOZ İÇ,HTSGT HAZIR TACİR SATIŞI GEÇ TESCİL,2050,2050,2050,TL/KG,419,KG,858950.000,dogrulandi,https://www.gtb.org.tr/gunluk-bulten?tarih=28.12.2026
 2026-12-28,Gaziantep,,ANTEP FIS.BOZ İÇ,HMSGT HAZIR MÜSTAHSİL SATIŞI GEÇ TESCİL,2000,2000,2000,TL/KG,419,KG,838000.000,dogrulandi,https://www.gtb.org.tr/gunluk-bulten?tarih=28.12.2026
@@ -2536,3 +2547,11 @@ tarih,borsa,bolum,urun,satis,en_dusuk,en_yuksek,ortalama,fiyat_birimi,miktar,mik
 2026-12-28,Gaziantep,,BİBER KURU (DOLMALIK),HMS HAZIR MÜSTAHSİL SATIŞI,2.750,2.750,2.750,TL/ADET,150000,ADET,412500.000,dogrulandi,https://www.gtb.org.tr/gunluk-bulten?tarih=28.12.2026
 2026-12-28,Gaziantep,,PATLICAN KURU (DOLMA),HTS HAZIR TACİR SATIŞI,2.550,3.800,2.633,TL/ADET,284629,ADET,749554.000,dogrulandi,https://www.gtb.org.tr/gunluk-bulten?tarih=28.12.2026
 2026-12-28,Gaziantep,,PATLICAN KURU (DOLMA),HMS HAZIR MÜSTAHSİL SATIŞI,2.650,2.650,2.650,TL/ADET,200000,ADET,530000.000,dogrulandi,https://www.gtb.org.tr/gunluk-bulten?tarih=28.12.2026
+2026-12-28,Polatlı,,KIRMIZI EKMEKLİK BUĞDAY (2.DERECE),HMS,21,21,21,TL/KG,15000,KG,315000,dogrulandi,https://bulten.polatliborsa.org.tr/BultenGunluk.ashx?tarih=28.12.2026
+2026-12-28,Polatlı,,KIRMIZI EKMEKLİK BUĞDAY (3.DERECE),HMS,19.65,19.65,19.65,TL/KG,5000,KG,98250,dogrulandi,https://bulten.polatliborsa.org.tr/BultenGunluk.ashx?tarih=28.12.2026
+2026-12-28,Polatlı,,DÜŞÜK VASIFLI KIRMIZI EKMEKLİK BUĞDAY,HMS,17.84,22.94,21.355,TL/KG,428000,KG,9140110,dogrulandi,https://bulten.polatliborsa.org.tr/BultenGunluk.ashx?tarih=28.12.2026
+2026-12-28,Polatlı,,STANDART DIŞI BUĞDAY,HMS,17.93,23.28,21.191,TL/KG,179000,KG,3793190,dogrulandi,https://bulten.polatliborsa.org.tr/BultenGunluk.ashx?tarih=28.12.2026
+2026-12-28,Polatlı,,BEYAZ ARPA (1.GRUP),HMS,15.25,15.38,15.338,TL/KG,18000,KG,276090,dogrulandi,https://bulten.polatliborsa.org.tr/BultenGunluk.ashx?tarih=28.12.2026
+2026-12-28,Polatlı,,BEYAZ ARPA (2.GRUP),HMS,15.22,15.41,15.369,TL/KG,43000,KG,660860,dogrulandi,https://bulten.polatliborsa.org.tr/BultenGunluk.ashx?tarih=28.12.2026
+2026-12-28,Polatlı,,STANDARD DIŞI ARPA,HMS,15.19,15.25,15.231,TL/KG,55000,KG,837730,dogrulandi,https://bulten.polatliborsa.org.tr/BultenGunluk.ashx?tarih=28.12.2026
+2026-12-28,Polatlı,,STANDART DIŞI MISIR,HMS,14.03,15.36,14.49,TL/KG,152000,KG,2202510,dogrulandi,https://bulten.polatliborsa.org.tr/BultenGunluk.ashx?tarih=28.12.2026
