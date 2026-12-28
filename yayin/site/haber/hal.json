@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-25",
+  "guncelleme": "2026-12-28",
   "ad": "Mersin Büyükşehir Belediyesi hal fiyatları",
   "kaynak": "https://www.mersin.bel.tr/hal-fiyatlari",
   "not": "Haldeki toptan satış fiyatları, TL/kg. Şube: Merkez, Tarsus, Aydıncık vb.",
@@ -10,35 +10,26 @@
       "cins": "DİĞER",
       "tur": "GELENEKSEL(KONVANSİYONEL)",
       "enAz": 4,
-      "enCok": 30,
-      "ort": 16.79
+      "enCok": 16,
+      "ort": 11.59
     },
     {
       "sube": "MERKEZ",
       "urun": "GREYFURT",
-      "cins": "KAN",
-      "tur": "GELENEKSEL(KONVANSİYONEL)",
-      "enAz": 20,
-      "enCok": 20,
-      "ort": 20
-    },
-    {
-      "sube": "MERKEZ",
-      "urun": "LİMON",
       "cins": "DİĞER",
-      "tur": "GELENEKSEL(KONVANSİYONEL)",
-      "enAz": 3,
-      "enCok": 477.27,
-      "ort": 13.18
+      "tur": "İYİ TARIM",
+      "enAz": 16,
+      "enCok": 16,
+      "ort": 16
     },
     {
       "sube": "MERKEZ",
       "urun": "LİMON",
       "cins": "ENTER",
-      "tur": "İYİ TARIM",
-      "enAz": 18,
-      "enCok": 18,
-      "ort": 18
+      "tur": "GELENEKSEL(KONVANSİYONEL)",
+      "enAz": 7,
+      "enCok": 15,
+      "ort": 8.79
     },
     {
       "sube": "MERKEZ",
@@ -46,35 +37,35 @@
       "cins": "LEMAS",
       "tur": "GELENEKSEL(KONVANSİYONEL)",
       "enAz": 3,
-      "enCok": 3,
-      "ort": 3
-    },
-    {
-      "sube": "MERKEZ",
-      "urun": "LİMON",
-      "cins": "DİĞER",
-      "tur": "İYİ TARIM",
-      "enAz": 177,
-      "enCok": 177,
-      "ort": 177
+      "enCok": 14,
+      "ort": 10.48
     },
     {
       "sube": "MERKEZ",
       "urun": "LİMON",
       "cins": "MAYER",
       "tur": "GELENEKSEL(KONVANSİYONEL)",
-      "enAz": 2,
-      "enCok": 21,
-      "ort": 7.37
+      "enAz": 3,
+      "enCok": 37,
+      "ort": 15.01
     },
     {
       "sube": "MERKEZ",
-      "urun": "MANDALİNA",
+      "urun": "LİMON",
       "cins": "DİĞER",
       "tur": "GELENEKSEL(KONVANSİYONEL)",
-      "enAz": 2.6,
-      "enCok": 35,
-      "ort": 15.07
+      "enAz": 2.5,
+      "enCok": 391,
+      "ort": 13.81
+    },
+    {
+      "sube": "MERKEZ",
+      "urun": "LİMON",
+      "cins": "DİĞER",
+      "tur": "İYİ TARIM",
+      "enAz": 8,
+      "enCok": 15,
+      "ort": 8.5
     },
     {
       "sube": "MERKEZ",
@@ -82,80 +73,116 @@
       "cins": "RİZE",
       "tur": "GELENEKSEL(KONVANSİYONEL)",
       "enAz": 3,
-      "enCok": 20,
-      "ort": 8.54
+      "enCok": 25,
+      "ort": 7.91
+    },
+    {
+      "sube": "MERKEZ",
+      "urun": "MANDALİNA",
+      "cins": "DİĞER",
+      "tur": "GELENEKSEL(KONVANSİYONEL)",
+      "enAz": 2.7,
+      "enCok": 33,
+      "ort": 8.94
+    },
+    {
+      "sube": "MERKEZ",
+      "urun": "MANDALİNA",
+      "cins": "DİĞER",
+      "tur": "İYİ TARIM",
+      "enAz": 9.45,
+      "enCok": 11,
+      "ort": 10.17
     },
     {
       "sube": "MERKEZ",
       "urun": "PORTAKAL",
-      "cins": "DİĞER",
-      "tur": "İYİ TARIM",
-      "enAz": 5,
-      "enCok": 5,
-      "ort": 5
+      "cins": "VALENCİA",
+      "tur": "GELENEKSEL(KONVANSİYONEL)",
+      "enAz": 6,
+      "enCok": 6,
+      "ort": 6
     },
     {
       "sube": "MERKEZ",
       "urun": "PORTAKAL",
       "cins": "FİNİKE",
       "tur": "GELENEKSEL(KONVANSİYONEL)",
-      "enAz": 14,
-      "enCok": 14,
-      "ort": 14
+      "enAz": 13.5,
+      "enCok": 13.5,
+      "ort": 13.5
+    },
+    {
+      "sube": "MERKEZ",
+      "urun": "PORTAKAL",
+      "cins": "KAN",
+      "tur": "GELENEKSEL(KONVANSİYONEL)",
+      "enAz": 4,
+      "enCok": 20,
+      "ort": 11.67
     },
     {
       "sube": "MERKEZ",
       "urun": "PORTAKAL",
       "cins": "DİĞER",
       "tur": "GELENEKSEL(KONVANSİYONEL)",
-      "enAz": 3,
-      "enCok": 21,
-      "ort": 8.46
+      "enAz": 2.5,
+      "enCok": 1200,
+      "ort": 9.2
+    },
+    {
+      "sube": "MERKEZ",
+      "urun": "PORTAKAL",
+      "cins": "DİĞER",
+      "tur": "İYİ TARIM",
+      "enAz": 10,
+      "enCok": 10,
+      "ort": 10
+    },
+    {
+      "sube": "AYDINCIK",
+      "urun": "PORTAKAL",
+      "cins": "DİĞER",
+      "tur": "GELENEKSEL(KONVANSİYONEL)",
+      "enAz": 10,
+      "enCok": 10,
+      "ort": 10
     },
     {
       "sube": "ERDEMLİ",
       "urun": "LİMON",
-      "cins": "MAYER",
+      "cins": "DİĞER",
       "tur": "GELENEKSEL(KONVANSİYONEL)",
-      "enAz": 18,
-      "enCok": 18,
-      "ort": 18
+      "enAz": 21,
+      "enCok": 36,
+      "ort": 25.41
     },
     {
       "sube": "ERDEMLİ",
       "urun": "MANDALİNA",
       "cins": "DİĞER",
       "tur": "GELENEKSEL(KONVANSİYONEL)",
-      "enAz": 17,
-      "enCok": 17,
-      "ort": 17
-    },
-    {
-      "sube": "ERDEMLİ",
-      "urun": "PORTAKAL",
-      "cins": "DİĞER",
-      "tur": "GELENEKSEL(KONVANSİYONEL)",
-      "enAz": 20,
-      "enCok": 20,
-      "ort": 20
+      "enAz": 30,
+      "enCok": 34,
+      "ort": 31.86
     },
     {
       "sube": "TARSUS",
       "urun": "GREYFURT",
       "cins": "DİĞER",
       "tur": "GELENEKSEL(KONVANSİYONEL)",
-      "enAz": 7,
-      "enCok": 7,
-      "ort": 7
+      "enAz": 5,
+      "enCok": 5,
+      "ort": 5
     },
     {
       "sube": "TARSUS",
       "urun": "LİMON",
       "cins": "MAYER",
       "tur": "GELENEKSEL(KONVANSİYONEL)",
-      "enAz": 5,
-      "enCok": 8,
-      "ort": 7.29
+      "enAz": 4,
+      "enCok": 6,
+      "ort": 5.11
     },
     {
       "sube": "TARSUS",
@@ -163,35 +190,26 @@
       "cins": "DİĞER",
       "tur": "GELENEKSEL(KONVANSİYONEL)",
       "enAz": 3,
-      "enCok": 10,
-      "ort": 4.94
-    },
-    {
-      "sube": "TARSUS",
-      "urun": "LİMON",
-      "cins": "MAYER",
-      "tur": "İYİ TARIM",
-      "enAz": 5,
-      "enCok": 5,
-      "ort": 5
+      "enCok": 13,
+      "ort": 5.09
     },
     {
       "sube": "TARSUS",
       "urun": "MANDALİNA",
       "cins": "RİZE",
       "tur": "GELENEKSEL(KONVANSİYONEL)",
-      "enAz": 4,
+      "enAz": 3,
       "enCok": 4,
-      "ort": 4
+      "ort": 3.17
     },
     {
       "sube": "TARSUS",
       "urun": "MANDALİNA",
       "cins": "DİĞER",
       "tur": "GELENEKSEL(KONVANSİYONEL)",
-      "enAz": 4,
-      "enCok": 12,
-      "ort": 7.21
+      "enAz": 3,
+      "enCok": 15,
+      "ort": 6.62
     },
     {
       "sube": "TARSUS",
@@ -199,8 +217,8 @@
       "cins": "DİĞER",
       "tur": "GELENEKSEL(KONVANSİYONEL)",
       "enAz": 3,
-      "enCok": 12,
-      "ort": 8.18
+      "enCok": 10,
+      "ort": 6.34
     }
   ]
 }

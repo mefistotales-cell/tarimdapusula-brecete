@@ -11683,7 +11683,7 @@
       },
       {
         "ad": "Gaziantep Ticaret Borsası",
-        "tarih": "Salon satış fiyatları, 25 Aralık 2026",
+        "tarih": "Salon satış fiyatları, 28 Aralık 2026",
         "kaynak": "https://www.gtb.org.tr/salon-satis-fiyatlari",
         "satirlar": [
           {
@@ -11729,12 +11729,12 @@
           {
             "urun": "Beyaz arpa (İç Anadolu)",
             "enAz": "16,10",
-            "enCok": "16,15"
+            "enCok": "16,20"
           },
           {
             "urun": "Kırmızı kabuklu mercimek",
-            "enAz": "39,00",
-            "enCok": "40,50"
+            "enAz": "39,50",
+            "enCok": "41,00"
           },
           {
             "urun": "Mısır (1. grup - naturel)",
@@ -11878,68 +11878,68 @@
     ]
   },
   "hal": {
-    "guncelleme": "2026-12-26",
+    "guncelleme": "2026-12-28",
     "sehirler": [
       {
         "ad": "Mersin",
-        "tarih": "Günlük hal listesi, 25 Aralık 2026",
+        "tarih": "Günlük hal listesi, 28 Aralık 2026",
         "kaynak": "https://www.mersin.bel.tr/hal-fiyatlari",
         "kaynakAd": "Mersin Büyükşehir Belediyesi",
         "satirlar": [
           {
             "urun": "Domates",
-            "enAz": "8,00",
-            "enCok": "120,00",
-            "ort": "36,51",
+            "enAz": "10,00",
+            "enCok": "140,00",
+            "ort": "41,34",
             "birim": "kg"
           },
           {
             "urun": "Salatalık",
             "enAz": "10,00",
-            "enCok": "92,00",
-            "ort": "47,36",
+            "enCok": "120,00",
+            "ort": "44,01",
             "birim": "kg"
           },
           {
             "urun": "Biber Çarliston",
-            "enAz": "10,00",
-            "enCok": "80,00",
-            "ort": "39,35",
+            "enAz": "13,00",
+            "enCok": "70,00",
+            "ort": "36,51",
             "birim": "kg"
           },
           {
             "urun": "Patlıcan",
-            "enAz": "11,00",
-            "enCok": "167,00",
-            "ort": "64,51",
+            "enAz": "15,00",
+            "enCok": "150,00",
+            "ort": "77,00",
             "birim": "kg"
           },
           {
             "urun": "Kabak",
-            "enAz": "20,00",
-            "enCok": "72,00",
-            "ort": "45,93",
+            "enAz": "10,00",
+            "enCok": "40,00",
+            "ort": "25,18",
             "birim": "kg"
           },
           {
-            "urun": "Limon (Enter) (İyi tarım)",
-            "enAz": "18,00",
-            "enCok": "18,00",
-            "ort": "18,00",
+            "urun": "Limon (Enter)",
+            "enAz": "7,00",
+            "enCok": "15,00",
+            "ort": "8,79",
             "birim": "kg"
           },
           {
             "urun": "Portakal",
-            "enAz": "3,00",
-            "enCok": "21,00",
-            "ort": "8,46",
+            "enAz": "2,50",
+            "enCok": "1200,00",
+            "ort": "9,20",
             "birim": "kg"
           },
           {
             "urun": "Mandalina",
-            "enAz": "2,60",
-            "enCok": "35,00",
-            "ort": "15,07",
+            "enAz": "2,70",
+            "enCok": "33,00",
+            "ort": "8,94",
             "birim": "kg"
           }
         ],
@@ -12061,43 +12061,43 @@
       },
       {
         "ad": "İzmir",
-        "tarih": "Günlük hal listesi, 25 Aralık 2026",
-        "kaynak": "https://openapi.izmir.bel.tr/api/ibb/halfiyatlari/sebzemeyve/2026-12-25",
+        "tarih": "Günlük hal listesi, 28 Aralık 2026",
+        "kaynak": "https://openapi.izmir.bel.tr/api/ibb/halfiyatlari/sebzemeyve/2026-12-28",
         "kaynakAd": "İzmir Büyükşehir Belediyesi",
         "satirlar": [
           {
             "urun": "Domates (Sera)",
             "enAz": "70,00",
-            "enCok": "120,00",
-            "ort": "95,00",
+            "enCok": "130,00",
+            "ort": "100,00",
             "birim": "kg"
           },
           {
             "urun": "Salatalık",
-            "enAz": "30,00",
+            "enAz": "40,00",
             "enCok": "80,00",
-            "ort": "55,00",
+            "ort": "60,00",
             "birim": "kg"
           },
           {
             "urun": "Biber (Çarliston)",
-            "enAz": "35,00",
-            "enCok": "75,00",
-            "ort": "55,00",
+            "enAz": "40,00",
+            "enCok": "80,00",
+            "ort": "60,00",
             "birim": "kg"
           },
           {
             "urun": "Patlıcan (Topan)",
-            "enAz": "50,00",
-            "enCok": "140,00",
-            "ort": "95,00",
+            "enAz": "90,00",
+            "enCok": "170,00",
+            "ort": "130,00",
             "birim": "kg"
           },
           {
             "urun": "Kabak (Taze)",
             "enAz": "40,00",
-            "enCok": "120,00",
-            "ort": "80,00",
+            "enCok": "80,00",
+            "ort": "60,00",
             "birim": "kg"
           },
           {
@@ -12109,9 +12109,9 @@
           },
           {
             "urun": "Portakal",
-            "enAz": "10,00",
-            "enCok": "50,00",
-            "ort": "30,00",
+            "enAz": "15,00",
+            "enCok": "40,00",
+            "ort": "27,50",
             "birim": "kg"
           },
           {
