@@ -7949,12 +7949,12 @@
        "olcum_geliyor": true,
        "son": {
         "zaman": "2026-12-28T21:00:01+03:00",
-        "sicaklik_c": 11.2,
-        "nem_yuzde": 87.9,
-        "ruzgar_kmsa": 0.4,
+        "sicaklik_c": 10.7,
+        "nem_yuzde": 90.3,
+        "ruzgar_kmsa": 0.0,
         "yagis_bugun_mm": 0.0,
         "yaprak_islakligi_dk": 0.0,
-        "toprak_kpa": 85.5
+        "toprak_kpa": 86.0
        },
        "son_gece": {
         "en_dusuk_c": 9.81,
@@ -15254,16 +15254,16 @@
  },
  "istasyon_durumu": {
   "kaynak": "https://www.tarsustb.org.tr/akilli_tarim.php",
-  "guncelleme": "2026-12-28T18:22Z",
+  "guncelleme": "2026-12-28T19:22Z",
   "istasyonlar": [
    {
     "id": "00204B2B",
     "ad": "Ali Efendioğlu",
     "son_olcum": "2026-12-28T17:00:01+03:00",
-    "yas_saat": 4.9,
+    "yas_saat": 5.9,
     "durum": "ölçüm gelmiyor",
-    "son_24s_saat": 20,
-    "en_uzun_bosluk_saat": 4.4,
+    "son_24s_saat": 19,
+    "en_uzun_bosluk_saat": 5.4,
     "kesinti_sayisi": 1,
     "suren_kesinti_baslangic": "2026-12-28T17:00:01+03:00",
     "teshis": "cihaz haberleşmiyor: enerji (pil, panel) ya da bağlantı kesintisi olası, yerinde bakım gerekir",
@@ -15274,36 +15274,36 @@
     "id": "00204B86",
     "ad": "Camilimanda",
     "son_olcum": "2026-12-28T21:00:01+03:00",
-    "yas_saat": 0.9,
+    "yas_saat": 1.9,
     "durum": "tamam",
-    "son_24s_saat": 23,
+    "son_24s_saat": 22,
     "en_uzun_bosluk_saat": 2.0,
     "kesinti_sayisi": 0,
     "teshis": "tamam",
     "son_haberlesme": "2026-12-28T21:00:52+03:00",
-    "pil_mv": 6571
+    "pil_mv": 6565
    },
    {
     "id": "00204BA6",
     "ad": "Deliminnet",
-    "son_olcum": "2026-12-28T21:00:15+03:00",
+    "son_olcum": "2026-12-28T22:00:16+03:00",
     "yas_saat": 0.9,
     "durum": "tamam",
     "son_24s_saat": 24,
     "en_uzun_bosluk_saat": 1.0,
     "kesinti_sayisi": 0,
     "teshis": "tamam",
-    "son_haberlesme": "2026-12-28T21:02:05+03:00",
-    "pil_mv": 6516
+    "son_haberlesme": "2026-12-28T22:02:05+03:00",
+    "pil_mv": 6499
    },
    {
     "id": "00204B79",
     "ad": "Hacıbozan",
     "son_olcum": "2026-12-28T09:00:16+03:00",
-    "yas_saat": 12.9,
+    "yas_saat": 13.9,
     "durum": "ölçüm gelmiyor",
     "son_24s_saat": 10,
-    "en_uzun_bosluk_saat": 12.4,
+    "en_uzun_bosluk_saat": 13.4,
     "kesinti_sayisi": 14,
     "suren_kesinti_baslangic": "2026-12-28T09:00:16+03:00",
     "teshis": "cihaz haberleşmiyor: enerji (pil, panel) ya da bağlantı kesintisi olası, yerinde bakım gerekir",
@@ -15313,28 +15313,28 @@
    {
     "id": "00212B8D",
     "ad": "Verimli İklim İstasyonu",
-    "son_olcum": "2026-12-28T21:00:01+03:00",
+    "son_olcum": "2026-12-28T22:00:01+03:00",
     "yas_saat": 0.9,
     "durum": "tamam",
     "son_24s_saat": 23,
     "en_uzun_bosluk_saat": 2.0,
     "kesinti_sayisi": 0,
     "teshis": "tamam",
-    "son_haberlesme": "2026-12-28T21:01:01+03:00",
-    "pil_mv": 6488
+    "son_haberlesme": "2026-12-28T22:00:59+03:00",
+    "pil_mv": 6485
    },
    {
     "id": "00204D62",
     "ad": "Özlüce",
-    "son_olcum": "2026-12-28T20:00:08+03:00",
-    "yas_saat": 1.9,
+    "son_olcum": "2026-12-28T22:00:09+03:00",
+    "yas_saat": 0.9,
     "durum": "tamam",
     "son_24s_saat": 23,
-    "en_uzun_bosluk_saat": 1.4,
+    "en_uzun_bosluk_saat": 2.0,
     "kesinti_sayisi": 0,
     "teshis": "tamam",
-    "son_haberlesme": "2026-12-28T20:02:24+03:00",
-    "pil_mv": 6505
+    "son_haberlesme": "2026-12-28T22:02:12+03:00",
+    "pil_mv": 6471
    }
   ]
  },
@@ -15345,5 +15345,5 @@
  },
  "uyari_notu": "Bu bülten model tahminine ve uydu/yeniden analiz verisine dayanır; tarladaki ölçümün yerini tutmaz. Don seviyesi 2 metredeki hava sıcaklığı içindir, bitki seviyesi daha soğuk olabilir. Topluluk verisi varken seviye olasılığa göredir: 0 °C altı olasılığı %30 ve üstü yüksek, 2 °C altı olasılığı %30 ve üstü orta. Bu kural iki kışlık geriye dönük testte donların yaklaşık 10'da 7'sini yakaladı; uyarıların yaklaşık 10'da 4'ü boş çıktı. Kuraklık seviyesi son 30 günün su açığının 2001–2025 aynı dönemine göre yüzdeliğidir (75 ve 90 sınırları modelleme seçimidir); resmî kuraklık ilanı değildir. NASA POWER yaklaşık 50 km'lik ızgara kullanır; yakın ilçeler (örneğin Adana ile Ceyhan) aynı kuraklık değerini alabilir.",
  "hatalar": [],
- "olcum_guncelleme": "2026-12-28T21:52+03:00"
+ "olcum_guncelleme": "2026-12-28T22:52+03:00"
 }
