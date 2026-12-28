@@ -490,6 +490,22 @@
         "arpa": {
           "en": 14.8,
           "ust": 16.2
+        },
+        "limon": {
+          "en": 5.09,
+          "ust": 25.41
+        },
+        "mandalina": {
+          "en": 3.17,
+          "ust": 31.86
+        },
+        "portakal": {
+          "en": 6,
+          "ust": 13.5
+        },
+        "greyfurt": {
+          "en": 5,
+          "ust": 16
         }
       }
     }
