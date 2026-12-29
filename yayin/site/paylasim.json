@@ -1,7 +1,7 @@
 {
  "surum": 1,
  "uretici": "site",
- "uretim": "2026-12-29T13:52Z",
+ "uretim": "2026-12-29T13:55Z",
  "dosyalar": [
   {
    "yol": "yayin/site/ayaz/gunluk.json",
@@ -53,9 +53,9 @@
    "tur": "fiyat",
    "sema": 1,
    "aciklama": "Borsa fiyat geçmişi",
-   "degisti": "2026-12-29T07:55Z",
-   "sha256": "33a4e2439573adac4404f1140e47b1438921439d6764f978a8c48de0d171c6f3",
-   "boyut": 9877
+   "degisti": "2026-12-29T13:55Z",
+   "sha256": "b8b74922c1d11da5e14000653f0fb96d7f799d678e4d895ce5b66846bae244e4",
+   "boyut": 9878
   }
  ]
 }
