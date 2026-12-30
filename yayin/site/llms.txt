@@ -2,7 +2,7 @@
 
 > Tarımdaki sorunları ve hayata geçmesi gereken konuları kaynağıyla yazan bağımsız tarım yayını. Tarsus, Mersin merkezli; Çukurova ve Türkiye çiftçisinin destek, mevzuat, maliyet, vergi, B-Reçete, iklim ve teknoloji gündemini izler. Her haberin sonunda kaynak listesi vardır.
 
-Son güncelleme: 2026-12-29. Toplam 302 yazı. Yazıların tamamı https://www.cukurovadefteri.com/yazi/<kimlik>.html adreslerinde, düz HTML olarak durur.
+Son güncelleme: 2026-12-30. Toplam 309 yazı. Yazıların tamamı https://www.cukurovadefteri.com/yazi/<kimlik>.html adreslerinde, düz HTML olarak durur.
 
 ## Bölümler
 
@@ -44,6 +44,12 @@ Son güncelleme: 2026-12-29. Toplam 302 yazı. Yazıların tamamı https://www.c
 
 ## Son yazılar
 
+- [Bakan Yumaklı: gıda etiketleme kuralları 1 Ocak 2027’de zorunlu olacak, süt ve et düzenlemeleri 1 Nisan’da başlayacak](https://www.cukurovadefteri.com/yazi/2026-12-29-yumakli-2027-gida-etiket-kurallari.html): Bakan Yumaklı, gıda etiketleme kurallarının 1 Ocak 2027’de zorunlu olacağını açıkladı. İçme sütü ve et ürünü düzenlemeleri 1 Nisan 2027’de başlayacak.
+- [TÜİK, 2025 Genel Tarım Sayımı temel sonuçlarının ileri bir tarihte yayımlanacağını duyurdu](https://www.cukurovadefteri.com/yazi/2026-12-29-tuik-genel-tarim-sayimi-sonuclari-ertelendi.html): TÜİK, 29 Aralık 2026’da 2025 Genel Tarım Sayımı’nın veri işleme ve analiz çalışmalarının sürdüğünü bildirdi. Temel sonuçlar ileri bir tarihte yayımlanacak.
+- [Ulusal Süt Konseyi, çiğ inek sütü tavsiye fiyatını Ocak 2027’de yeniden belirleyecek](https://www.cukurovadefteri.com/yazi/2026-12-27-usk-cig-sut-fiyati-ocak-2027.html): Ulusal Süt Konseyi, çiğ inek sütü tavsiye fiyatını Ocak 2027’de yeniden belirleyecek. 20 Aralık sonrası sözleşmelerdeki fiyat aynı oranda güncellenecek.
+- [Mersin Büyükşehir, 2026’da 7 bin 351 üreticiye 91 bin fidan ve 13 ilçede 400 mobil güneş paneli verdi](https://www.cukurovadefteri.com/yazi/2026-12-27-mersin-91-bin-fidan-gunes-paneli.html): Mersin Büyükşehir Belediyesi, 2026’da 7 bin 351 üreticiye 91 bin fidan ulaştırdığını açıkladı. 13 ilçede 400 mobil güneş paneli desteği verildi.
+- [Kamulaştırılmadan ağaçlandırılan tapulu arazi için eşdeğer taşınmaz yönetmeliği yürürlüğe girdi](https://www.cukurovadefteri.com/yazi/2026-12-26-orman-ek-15-esdeger-tasinmaz-yonetmeligi.html): Orman yönetmeliği 26 Aralık 2026’da yürürlüğe girdi. Kamulaştırılmadan ağaçlandırılan tapulu araziye karşılık eşdeğer taşınmaz verilebilecek.
+- [İçme suyu arıtma tesisi personeli için işletme sertifikası zorunluluğu getiren tebliğ yayımlandı](https://www.cukurovadefteri.com/yazi/2026-12-26-icme-suyu-aritma-personel-sertifika-tebligi.html): İçme suyu arıtma personeli tebliği 26 Aralık 2026’da yürürlüğe girdi. Tesis işletme sertifikası beş yıl geçerli, sınavda en az 70 puan aranacak.
 - [Sayıştay’ın TÜRKŞEKER 2025 raporu: dönem zararı 11 milyar 506 milyon lira, faaliyet raporunda gelir tablosu yok](https://www.cukurovadefteri.com/yazi/2026-12-25-turkseker-sayistay-2025-zarar-gelir-tablosu.html): Sayıştay’ın TÜRKŞEKER 2025 raporuna göre dönem net zararı 11 milyar 506 milyon lira. 2024 ve 2025 faaliyet raporlarında gelir tablosu yer almıyor.
 - [Osmaniye’de zeytin ve sebze üreticilerine yüzde 75 hibeli budama seti dağıtıldı](https://www.cukurovadefteri.com/yazi/2026-12-25-osmaniye-hibeli-budama-seti.html): Osmaniye’de eğitimlere katılan zeytin ve sebze üreticilerine yüzde 75 hibeli budama seti verildi. Sette testere, makas ve iş eldiveni bulunuyor.
 - [Karaman’da mısırın yaklaşık yüzde 30’u hâlâ biçilemedi: hububat ekilemedi, Ziraat Odası kolaylık istedi](https://www.cukurovadefteri.com/yazi/2026-12-25-karaman-misir-hasadi-hububat-ekimi.html): Karaman Ziraat Odası Başkanı Mehmet Bayram, mısırın yaklaşık yüzde 30’unun biçilemediğini söyledi. Hububat ekilemeyen alanlar için Bakanlıktan kolaylık istedi.
@@ -63,12 +69,6 @@ Son güncelleme: 2026-12-29. Toplam 302 yazı. Yazıların tamamı https://www.c
 - [Kırmızı biberde kurutma sorunu hammaddeyi azalttı: işlenmemiş ürünün fiyatı 250 lirayı aştı](https://www.cukurovadefteri.com/yazi/2026-12-24-kirmizi-biber-kurutma-hammadde.html): Kırmızı biberde kurutma sorunu işlenebilir ürünü azalttı. Sektör temsilcilerine göre geçen yıl 100 lira olan işlenmemiş biber 250 lirayı aştı.
 - [ESK 2025’te 130 bin 884 baş kesimlik sığır ithal etti: dönem net kârı 8 milyar 408 milyon lira](https://www.cukurovadefteri.com/yazi/2026-12-24-esk-2025-kesimlik-sigir-ithalati.html): Et ve Süt Kurumu 2025’te 130 bin 884 baş kesimlik sığır ithal etti. Kurumun faaliyet raporuna göre dönem net kârı 8 milyar 408 milyon lira oldu.
 - [Polonya’da 13-17 Aralık’ta 11 yeni Newcastle hastalığı odağı doğrulandı](https://www.cukurovadefteri.com/yazi/2026-12-24-dunyadan-polonya-newcastle-11-odak.html): Polonya’da 13-17 Aralık 2026 arasında 70/2026 ile 80/2026 numaralı 11 Newcastle odağı doğrulandı. Odakların hepsi küçük ölçekli kümeslerde görüldü.
-- [İspanya, yumrulu deri hastalığına karşı aşılamayı 31 Aralık 2026’da bitiriyor](https://www.cukurovadefteri.com/yazi/2026-12-24-dunyadan-ispanya-noduler-dermatit-asi-sonu.html): İspanya Tarım Bakanlığı, Katalonya ve Aragon’da yumrulu deri hastalığı aşısını 31 Aralık 2026’da sonlandıracak. Ülkede son vaka 3 Mart 2026’da görülmüştü.
-- [İngiltere, AB pazarına dönüş için gıda ve içecek ihracatına yeni destek paketi açıkladı](https://www.cukurovadefteri.com/yazi/2026-12-24-dunyadan-ingiltere-gida-ihracat-destegi.html): İngiltere, AB pazarına dönüş için gıda ve içecek ihracatına yeni destek paketi açıkladı. Avrupa’daki tarım ataşesi sayısı ikiden beşe çıkarılacak.
-- [Güney Afrika, kuş gribine karşı koruyucu aşı programı taslağını görüşe açtı](https://www.cukurovadefteri.com/yazi/2026-12-24-dunyadan-guney-afrika-kus-gribi-asi-taslagi.html): Güney Afrika, kuş gribine karşı koruyucu aşı programı taslağını görüşe açtı. İlgililere yazılı görüş bildirmek için 45 takvim günü süre verildi.
-- [Brezilya, Santa Catarina’daki Newcastle hastalığı odaklarının kontrolünü tamamladı](https://www.cukurovadefteri.com/yazi/2026-12-24-dunyadan-brezilya-newcastle-santa-catarina.html): Brezilya, Santa Catarina’daki beş Newcastle odağının kontrolünü tamamladı. Yapılan 3.811 klinik incelemenin hiçbirinde hastalık belirtisi görülmedi.
-- [Brezilya, ülkenin ilk biyolojik yabancı ot ilacını kaydetti](https://www.cukurovadefteri.com/yazi/2026-12-24-dunyadan-brezilya-ilk-biyoherbisit.html): Brezilya Tarım Bakanlığı 2026’da ülkenin ilk biyoherbisitini kaydetti. Ürün palm ve portakal özlerinden formüle edildi; yaprakta temas yoluyla etki ediyor.
-- [ABD Başkanı Trump beş yıllık tarım yasasını imzaladı: E15 yıl boyu satılabilecek](https://www.cukurovadefteri.com/yazi/2026-12-24-dunyadan-abd-tarim-yasasi-imzalandi.html): ABD Başkanı Donald Trump beş yıllık tarım yasasını 23 Aralık 2026’da imzaladı. Yasa, yüzde 15 etanol katkılı benzinin yıl boyu satışına izin veriyor.
 
 ## Konu sayfaları
 
