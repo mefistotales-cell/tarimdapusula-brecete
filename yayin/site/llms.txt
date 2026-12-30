@@ -2,7 +2,7 @@
 
 > Tarımdaki sorunları ve hayata geçmesi gereken konuları kaynağıyla yazan bağımsız tarım yayını. Tarsus, Mersin merkezli; Çukurova ve Türkiye çiftçisinin destek, mevzuat, maliyet, vergi, B-Reçete, iklim ve teknoloji gündemini izler. Her haberin sonunda kaynak listesi vardır.
 
-Son güncelleme: 2026-12-30. Toplam 309 yazı. Yazıların tamamı https://www.cukurovadefteri.com/yazi/<kimlik>.html adreslerinde, düz HTML olarak durur.
+Son güncelleme: 2026-12-30. Toplam 310 yazı. Yazıların tamamı https://www.cukurovadefteri.com/yazi/<kimlik>.html adreslerinde, düz HTML olarak durur.
 
 ## Bölümler
 
@@ -50,6 +50,7 @@ Son güncelleme: 2026-12-30. Toplam 309 yazı. Yazıların tamamı https://www.c
 - [Mersin Büyükşehir, 2026’da 7 bin 351 üreticiye 91 bin fidan ve 13 ilçede 400 mobil güneş paneli verdi](https://www.cukurovadefteri.com/yazi/2026-12-27-mersin-91-bin-fidan-gunes-paneli.html): Mersin Büyükşehir Belediyesi, 2026’da 7 bin 351 üreticiye 91 bin fidan ulaştırdığını açıkladı. 13 ilçede 400 mobil güneş paneli desteği verildi.
 - [Kamulaştırılmadan ağaçlandırılan tapulu arazi için eşdeğer taşınmaz yönetmeliği yürürlüğe girdi](https://www.cukurovadefteri.com/yazi/2026-12-26-orman-ek-15-esdeger-tasinmaz-yonetmeligi.html): Orman yönetmeliği 26 Aralık 2026’da yürürlüğe girdi. Kamulaştırılmadan ağaçlandırılan tapulu araziye karşılık eşdeğer taşınmaz verilebilecek.
 - [İçme suyu arıtma tesisi personeli için işletme sertifikası zorunluluğu getiren tebliğ yayımlandı](https://www.cukurovadefteri.com/yazi/2026-12-26-icme-suyu-aritma-personel-sertifika-tebligi.html): İçme suyu arıtma personeli tebliği 26 Aralık 2026’da yürürlüğe girdi. Tesis işletme sertifikası beş yıl geçerli, sınavda en az 70 puan aranacak.
+- [Bolu’da kanatlı eti üreticileri, sorunlar çözülmezse 31 Aralık’tan sonra kümeslere yeni civciv almayacaklarını açıkladı](https://www.cukurovadefteri.com/yazi/2026-12-26-bolu-kanatli-uretici-civciv-uyarisi.html): Kanatlı eti üreticileri 26 Aralık 2026’da Bolu’da toplandı. Sorunlar çözülmezse 31 Aralık’tan sonra kümeslere yeni civciv alınmayacağı açıklandı.
 - [Sayıştay’ın TÜRKŞEKER 2025 raporu: dönem zararı 11 milyar 506 milyon lira, faaliyet raporunda gelir tablosu yok](https://www.cukurovadefteri.com/yazi/2026-12-25-turkseker-sayistay-2025-zarar-gelir-tablosu.html): Sayıştay’ın TÜRKŞEKER 2025 raporuna göre dönem net zararı 11 milyar 506 milyon lira. 2024 ve 2025 faaliyet raporlarında gelir tablosu yer almıyor.
 - [Osmaniye’de zeytin ve sebze üreticilerine yüzde 75 hibeli budama seti dağıtıldı](https://www.cukurovadefteri.com/yazi/2026-12-25-osmaniye-hibeli-budama-seti.html): Osmaniye’de eğitimlere katılan zeytin ve sebze üreticilerine yüzde 75 hibeli budama seti verildi. Sette testere, makas ve iş eldiveni bulunuyor.
 - [Karaman’da mısırın yaklaşık yüzde 30’u hâlâ biçilemedi: hububat ekilemedi, Ziraat Odası kolaylık istedi](https://www.cukurovadefteri.com/yazi/2026-12-25-karaman-misir-hasadi-hububat-ekimi.html): Karaman Ziraat Odası Başkanı Mehmet Bayram, mısırın yaklaşık yüzde 30’unun biçilemediğini söyledi. Hububat ekilemeyen alanlar için Bakanlıktan kolaylık istedi.
@@ -68,7 +69,6 @@ Son güncelleme: 2026-12-30. Toplam 309 yazı. Yazıların tamamı https://www.c
 - [Mısırda kısıntılı sulama: suyu azaltırken verimi korumak için koşullara uygun yöntem](https://www.cukurovadefteri.com/yazi/2026-12-24-misirda-kisintili-sulama-suyu-azaltirken-verimi-korumak-icin-kosullara.html): Mısır tarlasında sulama zamanı geldiğinde çiftçi, bir yandan suyun azaldığını bilir, bir yandan da verimden olmaktan korkar.
 - [Kırmızı biberde kurutma sorunu hammaddeyi azalttı: işlenmemiş ürünün fiyatı 250 lirayı aştı](https://www.cukurovadefteri.com/yazi/2026-12-24-kirmizi-biber-kurutma-hammadde.html): Kırmızı biberde kurutma sorunu işlenebilir ürünü azalttı. Sektör temsilcilerine göre geçen yıl 100 lira olan işlenmemiş biber 250 lirayı aştı.
 - [ESK 2025’te 130 bin 884 baş kesimlik sığır ithal etti: dönem net kârı 8 milyar 408 milyon lira](https://www.cukurovadefteri.com/yazi/2026-12-24-esk-2025-kesimlik-sigir-ithalati.html): Et ve Süt Kurumu 2025’te 130 bin 884 baş kesimlik sığır ithal etti. Kurumun faaliyet raporuna göre dönem net kârı 8 milyar 408 milyon lira oldu.
-- [Polonya’da 13-17 Aralık’ta 11 yeni Newcastle hastalığı odağı doğrulandı](https://www.cukurovadefteri.com/yazi/2026-12-24-dunyadan-polonya-newcastle-11-odak.html): Polonya’da 13-17 Aralık 2026 arasında 70/2026 ile 80/2026 numaralı 11 Newcastle odağı doğrulandı. Odakların hepsi küçük ölçekli kümeslerde görüldü.
 
 ## Konu sayfaları
 

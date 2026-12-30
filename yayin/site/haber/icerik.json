@@ -51,7 +51,8 @@
       "govde": [
         "Türkiye İstatistik Kurumu, 29 Aralık 2026 tarihli duyurusunda, Tarım ve Orman Bakanlığı ile birlikte yürütülen “Genel Tarım Sayımı, 2025”in temel sonuçlarının ileri bir tarihte yayımlanacağını bildirdi. Gerekçe olarak veri işleme ve analiz çalışmalarının devam etmesi gösterildi.",
         "Duyuru, Türkiye İstatistik Kurumu Basın ve Halkla İlişkiler Müşavirliği imzasını taşıyor ve “Kamuoyuna saygıyla duyurulur” ifadesiyle bitiyor. Metinde yeni bir yayımlanma tarihi yer almıyor. İşletme sayısı, arazi veya hayvan varlığına ilişkin bir sonuç da açıklanmadı.",
-        "Anadolu Ajansı aynı gün, sonuçların 29 Aralık’ta açıklanmasının beklendiğini ve açıklamanın ertelendiğini yazdı. Ajans haberindeki sayım kapsamına ilişkin ek rakamlar, açılan TÜİK duyuru metninde yer almadığı için bu yazıya alınmadı."
+        "Anadolu Ajansı aynı gün, sonuçların 29 Aralık’ta açıklanmasının beklendiğini ve açıklamanın ertelendiğini yazdı. Ajans haberindeki sayım kapsamına ilişkin ek rakamlar, açılan TÜİK duyuru metninde yer almadığı için bu yazıya alınmadı.",
+        "TÜİK’in ekim ayı tarımsal girdi fiyatları sitedeki 22 Aralık 2026 yazısında, kasım ayı tarım ürünleri üretici fiyatları ise 16 Aralık 2026 yazısında yer alıyor. Sayım sonuçları bu endekslerin yerine geçmez; işletme ve arazi yapısını ayrıca gösterecek."
       ],
       "kaynaklar": [
         {
@@ -65,6 +66,14 @@
         {
           "ad": "Anadolu Ajansı, Genel tarım sayımı sonuçlarının açıklanması ertelendi, 29 Aralık 2026",
           "url": "https://www.aa.com.tr/tr/ekonomi/genel-tarim-sayimi-sonuclarinin-aciklanmasi-ertelendi/4174281"
+        },
+        {
+          "ad": "Çukurova Defteri, TÜİK: Tarımsal girdi fiyatları ekimde yıllık yüzde 34,43 arttı, 22 Aralık 2026",
+          "url": "https://www.cukurovadefteri.com/yazi/2026-12-22-tuik-tarimsal-girdi-fiyatlari-ekim-yuzde-34-43.html"
+        },
+        {
+          "ad": "Çukurova Defteri, Tarım-ÜFE kasımda sebzede yüzde 75 arttı, 16 Aralık 2026",
+          "url": "https://www.cukurovadefteri.com/yazi/2026-12-16-tarim-ufe-kasim-sebze-yuzde-75-cok-yillik-bitkisel-dustu.html"
         }
       ]
     },
@@ -112,7 +121,7 @@
       "govde": [
         "Mersin Büyükşehir Belediyesi, 27 Aralık 2026’da yayımladığı açıklamada 2026 yılında 7 bin 351 üreticiye toplam 91 bin fidan ulaştırıldığını bildirdi. Aynı açıklamaya göre 13 ilçede 400 mobil güneş paneli desteği sağlandı.",
         "Belediyenin verdiği döküme göre bin üreticiye 30 bin Gemlik zeytini, 1.066 üreticiye 3 bin Sarıulak zeytini, 500 üreticiye 15 bin ceviz, 4 bin 160 üreticiye 8 bin alıç, 500 üreticiye 15 bin badem ve 125 üreticiye 20 bin sumak fidanı dağıtıldı. Bu kalemlerin toplamı 91 bin fidan ediyor.",
-        "Açıklamada Tarımsal Hizmetler Dairesi Başkanı Abdullah Selçuk Şahutoğlu, bu yıl verilmesi planlanan 400 panelle birlikte toplam panel desteğinin 1.560’a ulaşacağını söyledi. Desteklerin Tarsus’tan Anamur’a uzandığı belirtildi. İhlas Haber Ajansı aynı gün aynı rakamları aktardı.",
+        "Açıklamada Mersin Büyükşehir Belediyesi Daire Başkanı Abdullah Selçuk Şahutoğlu, bu yıl verilmesi planlanan 400 panelle birlikte toplam panel desteğinin 1.560’a ulaşacağını söyledi. Desteklerin Tarsus’tan Anamur’a uzandığı belirtildi. İhlas Haber Ajansı aynı gün aynı rakamları aktardı.",
         "Çukurova’da belediye desteğinin bir başka örneği, Osmaniye’de 25 Aralık 2026’da yazılan yüzde 75 hibeli budama seti dağıtımıdır."
       ],
       "kaynaklar": [
@@ -131,6 +140,41 @@
       ]
     },
     {
+      "id": "2026-12-26-bolu-kanatli-uretici-civciv-uyarisi",
+      "tur": "haber",
+      "tarih": "2026-12-26",
+      "yer": "Bolu",
+      "etiket": "Eleştirel Çalışmalar",
+      "kategori": "sorunlar",
+      "baslik": "Bolu’da kanatlı eti üreticileri, sorunlar çözülmezse 31 Aralık’tan sonra kümeslere yeni civciv almayacaklarını açıkladı",
+      "seoBaslik": "Kanatlı üreticiden civciv uyarısı",
+      "ozet": "Kanatlı eti üreticileri 26 Aralık 2026’da Bolu’da toplandı. Sorunlar çözülmezse 31 Aralık’tan sonra kümeslere yeni civciv alınmayacağı açıklandı.",
+      "govde": [
+        "Türkiye Kanatlı Hayvan Eti Üreticileri Merkez Birliği, 26 Aralık 2026’da Bolu Abant İzzet Baysal Üniversitesi Mavi Salon’da üreticilerle toplandı. Toplantının sonunda, taleplere çözüm bulunmazsa 31 Aralık 2026’dan sonra kümeslere yeni civciv alınmayacağı açıklandı.",
+        "Göynük Gazetesi’nin 27 Aralık 2026 tarihli haberine göre toplantıya Merkez Birliği Başkanı Abdullah Koç ve birlik başkanları katıldı. Haber, daha önce duyurulan 31 Aralık uyarısının toplantıda yinelendiğini yazdı. Üreticiler, geçici fiyat iyileştirmesi yerine yapısal sorunların ele alınmasını istedi.",
+        "Aydınlık’ın 29 Aralık 2026 tarihli haberi aynı toplantıyı ve aynı uyarıyı aktardı. Habere göre Koç, sorunların Tarım ve Orman Bakanlığı’na yazılı iletildiğini söyledi. Talepler arasında sevkiyatta tartım hakkı, civciv girişinden önce TARSİM sigortası ve fiyatların belirlenmesi için bir komite kurulması yer aldı.",
+        "İki haberde katılımcı sayısı ve bazı rakamlar aynı şekilde verilmediği için bu yazıya alınmadı. Üretimin fiilen durduğuna dair bir kayıt da kaynaklarda yok. Hayvancılıkta maliyet baskısı sitedeki 22 Aralık 2026 yazısında, TARSİM başvurusu ise ayrı rehberde anlatılıyor."
+      ],
+      "kaynaklar": [
+        {
+          "ad": "Göynük Gazetesi, 1500’ü aşkın tavuk üreticisi tek ses oldu, 27 Aralık 2026",
+          "url": "https://www.goynukgazetesi.com/haber/1500u-askin-tavuk-ureticisi-tek-ses-oldu"
+        },
+        {
+          "ad": "Aydınlık, Tavuk üreticilerinden 31 Aralık uyarısı: Yeni civciv almayacağız, 29 Aralık 2026",
+          "url": "https://www.aydinlik.com.tr/haber/tavuk-ureticilerinden-31-aralik-uyarisi-yeni-civciv-almayacagiz-605761"
+        },
+        {
+          "ad": "Çukurova Defteri, Hayvancılıkta et ve süt uyarısı, 22 Aralık 2026",
+          "url": "https://www.cukurovadefteri.com/yazi/2026-12-22-hayvancilikta-et-ve-sut-maliyet-baskisi-uyarisi.html"
+        },
+        {
+          "ad": "Çukurova Defteri, TARSİM sigortası nasıl yaptırılır, prim desteği ne kadar?",
+          "url": "https://www.cukurovadefteri.com/yazi/2026-11-26-tarsim-sigortasi-basvurusu-nasil-yapilir.html"
+        }
+      ]
+    },
+    {
       "id": "2026-12-26-orman-ek-15-esdeger-tasinmaz-yonetmeligi",
       "tur": "haber",
       "tarih": "2026-12-26",
@@ -144,7 +188,8 @@
         "Orman Genel Müdürlüğünün hazırladığı 6831 sayılı Orman Kanununun ek 15’inci maddesinin uygulanmasına dair yönetmelik, 26 Aralık 2026 tarihli ve 33472 sayılı Resmî Gazete’de yayımlandı ve aynı gün yürürlüğe girdi.",
         "Yönetmelik, orman kadastrosu yapılmayan veya orman sınırları dışında kalan yerlerde, gerçek veya özel hukuk tüzel kişisi adına tapuda kayıtlı olduğu halde orman idaresince 31 Aralık 2017’den önce kamulaştırılmadan ağaçlandırılan taşınmazları kapsıyor. Bu taşınmazlardan orman olarak kullanılmasında yarar görülenlere karşılık, aynı il sınırındaki 2/B taşınmazı, bu mümkün değilse Hazine taşınmazı eşdeğer olarak verilebilecek.",
         "Orman olarak kullanılmasında yarar görülmesi için ağaçlandırmanın başarılı olması, mülkiyetin ihtilaflı olmaması ve ormana bitişik olmayan yerlerde alanın 3 hektardan büyük olması gibi şartlar aranıyor. Eşdeğer taşınmazın tahmin edilen bedeli, değiştirilecek taşınmazın tahmin edilen bedelinin yüzde 20’sinden fazla olamayacak. Tebliğ edilen bedele karşı tebliğ tarihinden itibaren 30 gün içinde il müdürlüğüne itiraz edilebilecek.",
-        "Eşdeğer taşınmazların yeri, niteliği ve bedeli altı ay süreyle Çevre, Şehircilik ve İklim Değişikliği İl Müdürlüğünün internet sitesinde ve ilan panolarında duyurulacak. Değiştirme işleminin vergi, resim ve harç giderleri isteklilerce ödenecek. Anadolu Ajansı 26 Aralık 2026’da yönetmeliğin yürürlüğe girdiğini aktardı."
+        "Eşdeğer taşınmazların yeri, niteliği ve bedeli altı ay süreyle Çevre, Şehircilik ve İklim Değişikliği İl Müdürlüğünün internet sitesinde ve ilan panolarında duyurulacak. Değiştirme işleminin vergi, resim ve harç giderleri isteklilerce ödenecek. Anadolu Ajansı 26 Aralık 2026’da yönetmeliğin yürürlüğe girdiğini aktardı.",
+        "Aynı Resmî Gazete sayısında yayımlanan içme suyu arıtma personeli tebliği sitedeki ayrı yazıda yer alıyor. İzmir’de Torbalı ve Selçuk mahallelerini toplulaştırma kapsamına alan 25 Aralık 2026 kararı da arazi düzenlemesine ilişkin ayrı bir haberdir."
       ],
       "kaynaklar": [
         {
@@ -158,6 +203,14 @@
         {
           "ad": "Anadolu Ajansı, Kamulaştırılmadan ağaçlandırılan özel araziler 2/B ve Hazine taşınmazlarıyla değiştirilebilecek, 26 Aralık 2026",
           "url": "https://www.aa.com.tr/tr/ekonomi/kamulastirilmadan-agaclandirilan-ozel-araziler-2-b-ve-hazine-tasinmazlariyla-degistirilebilecek/4171510"
+        },
+        {
+          "ad": "Çukurova Defteri, İçme suyu arıtma tesisi personeli için sertifika tebliği, 26 Aralık 2026",
+          "url": "https://www.cukurovadefteri.com/yazi/2026-12-26-icme-suyu-aritma-personel-sertifika-tebligi.html"
+        },
+        {
+          "ad": "Çukurova Defteri, İzmir’de Torbalı ve Selçuk’taki 16 mahalle arazi toplulaştırması kapsamına alındı, 25 Aralık 2026",
+          "url": "https://www.cukurovadefteri.com/yazi/2026-12-25-izmir-torbali-selcuk-arazi-toplulastirma.html"
         }
       ]
     },
