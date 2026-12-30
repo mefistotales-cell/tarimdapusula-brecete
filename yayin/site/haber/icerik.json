@@ -12405,14 +12405,14 @@
       },
       {
         "ad": "Ankara",
-        "tarih": "Günlük hal listesi, 29 Aralık 2026",
+        "tarih": "Günlük hal listesi, 30 Aralık 2026",
         "kaynak": "https://www.ankara.bel.tr/hal-fiyatlari",
         "kaynakAd": "Ankara Büyükşehir Belediyesi",
         "satirlar": [
           {
             "urun": "Domates (Beef)",
-            "enAz": "115,00",
-            "enCok": "145,00",
+            "enAz": "120,00",
+            "enCok": "150,00",
             "birim": "kg"
           },
           {
@@ -12424,7 +12424,7 @@
           {
             "urun": "Biber Çarliston",
             "enAz": "45,00",
-            "enCok": "65,00",
+            "enCok": "75,00",
             "birim": "kg"
           },
           {
