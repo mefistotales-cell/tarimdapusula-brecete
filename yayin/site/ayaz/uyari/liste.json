@@ -1,12 +1,12 @@
 [
  {
   "tarih": "2026-12-30",
-  "baslik": "Ayaz uyarısı 30 Aralık: Mut, Karaisalı ve Ceyhan’da don riski",
-  "ozet": "Ayaz erken uyarı sistemi 30 Aralık 2026 saat 06:22 bülteninde önümüzdeki 5 gece için 5 ilçede yüksek don riski, 5 ilçede ayaz riski görüyor. En riskli yer Mut: Çarşamba gecesi don ihtimali %73.",
+  "baslik": "Ayaz uyarısı 30 Aralık: Mut, Ceyhan ve İmamoğlu’da don riski",
+  "ozet": "Ayaz erken uyarı sistemi 30 Aralık 2026 saat 18:22 bülteninde önümüzdeki 5 gece için 3 ilçede yüksek don riski, 7 ilçede ayaz riski görüyor. En riskli yer Mut: Çarşamba gecesi don ihtimali %72.",
   "yayin": "2026-12-30T06:22:10+03:00",
-  "guncelleme": "2026-12-30T06:22:10+03:00",
+  "guncelleme": "2026-12-30T18:22:22+03:00",
   "yol": "/ayaz/uyari/2026-12-30.html",
-  "yuksek": 5,
-  "orta": 5
+  "yuksek": 3,
+  "orta": 7
  }
 ]
