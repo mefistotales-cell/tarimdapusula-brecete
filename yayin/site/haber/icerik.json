@@ -11830,8 +11830,8 @@
     "borsalar": [
       {
         "ad": "Adana Ticaret Borsası",
-        "tarih": "Günlük işlem fiyatları, 29 Aralık 2026",
-        "kaynak": "https://adanatb.org.tr/wp-content/uploads/2026/12/29122026.pdf",
+        "tarih": "Günlük işlem fiyatları, 30 Aralık 2026",
+        "kaynak": "https://adanatb.org.tr/wp-content/uploads/2026/12/30122026.pdf",
         "satirlar": [
           {
             "urun": "Buğday (1. sınıf Serbest Piyasa Fiyatı)",
@@ -11847,11 +11847,6 @@
             "urun": "Buğday (3. sınıf Serbest Piyasa Fiyatı)",
             "enAz": "İşlem yok",
             "enCok": "İşlem yok"
-          },
-          {
-            "urun": "Mısır (1. sınıf TÜRİB Ort. Fiyatı)",
-            "enAz": "15,20",
-            "enCok": "15,20"
           },
           {
             "urun": "Soya Fasulyesi",
@@ -11921,95 +11916,83 @@
       },
       {
         "ad": "Konya Ticaret Borsası",
-        "tarih": "TR Hububat Bülteni (Konya sütunu), 29 Aralık 2026",
+        "tarih": "TR Hububat Bülteni (Konya sütunu), 30 Aralık 2026",
         "kaynak": "https://www.polatliborsa.org.tr/tr-hububat-bulteni/",
         "satirlar": [
           {
             "urun": "Düşük Vasıflı Durum Buğdayı",
-            "enAz": "18,807",
-            "enCok": "18,807",
-            "ort": "18,8070"
-          },
-          {
-            "urun": "Standart Dışı Durum Buğdayı",
-            "enAz": "18,001",
-            "enCok": "18,001",
-            "ort": "18,0010"
+            "enAz": "18,966",
+            "enCok": "18,966",
+            "ort": "18,9660"
           },
           {
             "urun": "Kırmızı Sert Buğday (1.Derece)",
-            "enAz": "19,800",
-            "enCok": "19,800",
-            "ort": "19,8000"
+            "enAz": "21,023",
+            "enCok": "21,752",
+            "ort": "21,5090"
           },
           {
             "urun": "Kırmızı Sert Buğday (2.Derece)",
-            "enAz": "18,274",
-            "enCok": "22,056",
-            "ort": "20,2642"
+            "enAz": "18,611",
+            "enCok": "21,701",
+            "ort": "20,5848"
           },
           {
-            "urun": "Diğer Kırmızı Buğday (2.Derece)",
-            "enAz": "18,858",
-            "enCok": "18,858",
-            "ort": "18,8580"
-          },
-          {
-            "urun": "Diğer Kırmızı Buğday (3.Derece)",
-            "enAz": "17,303",
-            "enCok": "18,251",
-            "ort": "17,7607"
+            "urun": "Kırmızı Sert Buğday (3.Derece)",
+            "enAz": "17,259",
+            "enCok": "18,278",
+            "ort": "17,8507"
           },
           {
             "urun": "Diğer Beyaz Buğday (3.Derece)",
-            "enAz": "17,709",
-            "enCok": "17,709",
-            "ort": "17,7090"
+            "enAz": "16,302",
+            "enCok": "17,350",
+            "ort": "16,7137"
           },
           {
             "urun": "Düş. Vas. Kırmızı Ekmeklik Buğ.",
-            "enAz": "17,500",
-            "enCok": "22,511",
-            "ort": "19,5506"
+            "enAz": "18,372",
+            "enCok": "20,600",
+            "ort": "19,5656"
           },
           {
             "urun": "Düş. Vas. Beyaz Ekmeklik Buğ.",
-            "enAz": "17,324",
-            "enCok": "17,324",
-            "ort": "17,3240"
+            "enAz": "17,500",
+            "enCok": "17,500",
+            "ort": "17,5000"
           },
           {
             "urun": "Standart Dışı Buğday",
-            "enAz": "17,501",
-            "enCok": "17,800",
-            "ort": "17,6360"
+            "enAz": "15,501",
+            "enCok": "16,603",
+            "ort": "16,0308"
           },
           {
             "urun": "Beyaz Arpa (1.Grup)",
-            "enAz": "15,501",
-            "enCok": "15,601",
-            "ort": "15,5288"
+            "enAz": "15,500",
+            "enCok": "15,812",
+            "ort": "15,5879"
+          },
+          {
+            "urun": "Beyaz Arpa (2.Grup)",
+            "enAz": "15,500",
+            "enCok": "15,851",
+            "ort": "15,6066"
           },
           {
             "urun": "Standart Dışı Arpa",
-            "enAz": "15,700",
-            "enCok": "15,822",
-            "ort": "15,7446"
+            "enAz": "15,629",
+            "enCok": "15,629",
+            "ort": "15,6290"
           },
           {
             "urun": "Standart Dışı Mısır",
-            "enAz": "10,559",
-            "enCok": "15,701",
-            "ort": "13,3717"
-          },
-          {
-            "urun": "NOHUT",
-            "enAz": "30,000",
-            "enCok": "30,000",
-            "ort": "30,0000"
+            "enAz": "10,001",
+            "enCok": "15,814",
+            "ort": "13,5597"
           }
         ],
-        "not": "29 Aralık bülteninde fiyat bildirilen Konya kalemleri."
+        "not": "30 Aralık bülteninde fiyat bildirilen Konya kalemleri."
       },
       {
         "ad": "Gaziantep Ticaret Borsası",
@@ -12081,45 +12064,45 @@
       },
       {
         "ad": "Polatlı Ticaret Borsası",
-        "tarih": "TR Hububat Bülteni (Polatlı sütunu), 29 Aralık 2026",
+        "tarih": "TR Hububat Bülteni (Polatlı sütunu), 30 Aralık 2026",
         "kaynak": "https://www.polatliborsa.org.tr/tr-hububat-bulteni/",
-        "not": "29 Aralık bülteninde fiyat bildirilen Polatlı kalemleri.",
+        "not": "30 Aralık bülteninde fiyat bildirilen Polatlı kalemleri.",
         "satirlar": [
           {
-            "urun": "Kırmızı Sert Buğday (2.Derece)",
-            "enAz": "20,270",
-            "enCok": "20,270",
-            "ort": "20,270"
-          },
-          {
             "urun": "Düş. Vas. Kırmızı Ekmeklik Buğ.",
-            "enAz": "17,750",
-            "enCok": "23,670",
-            "ort": "21,593"
+            "enAz": "18,790",
+            "enCok": "23,950",
+            "ort": "22,346"
           },
           {
             "urun": "Standart Dışı Buğday",
-            "enAz": "17,730",
-            "enCok": "22,980",
-            "ort": "20,555"
+            "enAz": "17,400",
+            "enCok": "22,020",
+            "ort": "20,556"
           },
           {
             "urun": "Beyaz Arpa (1.Grup)",
-            "enAz": "15,470",
-            "enCok": "15,710",
-            "ort": "15,590"
+            "enAz": "15,480",
+            "enCok": "15,480",
+            "ort": "15,480"
+          },
+          {
+            "urun": "Beyaz Arpa (2.Grup)",
+            "enAz": "15,520",
+            "enCok": "15,520",
+            "ort": "15,520"
           },
           {
             "urun": "Standart Dışı Arpa",
-            "enAz": "15,360",
-            "enCok": "15,550",
-            "ort": "15,422"
+            "enAz": "15,040",
+            "enCok": "15,510",
+            "ort": "15,305"
           },
           {
             "urun": "Standart Dışı Mısır",
-            "enAz": "13,860",
-            "enCok": "14,590",
-            "ort": "14,287"
+            "enAz": "13,900",
+            "enCok": "14,140",
+            "ort": "14,019"
           }
         ]
       },
