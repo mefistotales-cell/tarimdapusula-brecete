@@ -11789,7 +11789,7 @@
     }
   ],
   "borsa": {
-    "guncelleme": "2026-12-29",
+    "guncelleme": "2026-12-30",
     "borsalar": [
       {
         "ad": "Adana Ticaret Borsası",
@@ -11976,7 +11976,7 @@
       },
       {
         "ad": "Gaziantep Ticaret Borsası",
-        "tarih": "Salon satış fiyatları, 29 Aralık 2026",
+        "tarih": "Salon satış fiyatları, 30 Aralık 2026",
         "kaynak": "https://www.gtb.org.tr/salon-satis-fiyatlari",
         "satirlar": [
           {
@@ -12022,7 +12022,7 @@
           {
             "urun": "Beyaz arpa (İç Anadolu)",
             "enAz": "16,10",
-            "enCok": "16,20"
+            "enCok": "16,15"
           },
           {
             "urun": "Kırmızı kabuklu mercimek",
@@ -12165,68 +12165,61 @@
     ]
   },
   "hal": {
-    "guncelleme": "2026-12-29",
+    "guncelleme": "2026-12-30",
     "sehirler": [
       {
         "ad": "Mersin",
-        "tarih": "Günlük hal listesi, 29 Aralık 2026",
+        "tarih": "Günlük hal listesi, 30 Aralık 2026",
         "kaynak": "https://www.mersin.bel.tr/hal-fiyatlari",
         "kaynakAd": "Mersin Büyükşehir Belediyesi",
         "satirlar": [
           {
             "urun": "Domates",
             "enAz": "10,00",
-            "enCok": "130,00",
-            "ort": "36,06",
+            "enCok": "160,00",
+            "ort": "40,36",
             "birim": "kg"
           },
           {
             "urun": "Salatalık",
             "enAz": "10,00",
-            "enCok": "85,00",
-            "ort": "36,93",
+            "enCok": "68,00",
+            "ort": "31,21",
             "birim": "kg"
           },
           {
             "urun": "Biber Çarliston",
-            "enAz": "22,00",
-            "enCok": "80,00",
-            "ort": "51,04",
+            "enAz": "12,00",
+            "enCok": "100,00",
+            "ort": "37,06",
             "birim": "kg"
           },
           {
             "urun": "Patlıcan",
-            "enAz": "13,01",
+            "enAz": "15,00",
             "enCok": "150,00",
-            "ort": "94,29",
+            "ort": "72,75",
             "birim": "kg"
           },
           {
             "urun": "Kabak",
-            "enAz": "20,00",
-            "enCok": "72,00",
-            "ort": "60,68",
-            "birim": "kg"
-          },
-          {
-            "urun": "Limon (Enter)",
-            "enAz": "7,00",
-            "enCok": "7,00",
-            "ort": "7,00",
+            "enAz": "30,00",
+            "enCok": "65,00",
+            "ort": "53,32",
             "birim": "kg"
           },
           {
             "urun": "Portakal",
             "enAz": "2,50",
             "enCok": "25,00",
-            "ort": "9,20",
+            "ort": "10,97",
             "birim": "kg"
           },
           {
             "urun": "Mandalina",
-            "enAz": "2,70",
-            "enCok": "39,00",
-            "ort": "17,22",
+            "enAz": "2,80",
+            "enCok": "38,00",
+            "ort": "19,00",
             "birim": "kg"
           }
         ],
@@ -12234,8 +12227,8 @@
       },
       {
         "ad": "Adana",
-        "tarih": "Günlük hal listesi, 29 Aralık 2026",
-        "kaynak": "https://www.adana.bel.tr/tr/hal-detay/2821",
+        "tarih": "Günlük hal listesi, 30 Aralık 2026",
+        "kaynak": "https://www.adana.bel.tr/tr/hal-detay/2822",
         "kaynakAd": "Adana Büyükşehir Belediyesi",
         "satirlar": [
           {
@@ -12348,8 +12341,8 @@
       },
       {
         "ad": "İzmir",
-        "tarih": "Günlük hal listesi, 29 Aralık 2026",
-        "kaynak": "https://openapi.izmir.bel.tr/api/ibb/halfiyatlari/sebzemeyve/2026-12-29",
+        "tarih": "Günlük hal listesi, 30 Aralık 2026",
+        "kaynak": "https://openapi.izmir.bel.tr/api/ibb/halfiyatlari/sebzemeyve/2026-12-30",
         "kaynakAd": "İzmir Büyükşehir Belediyesi",
         "satirlar": [
           {
@@ -12368,9 +12361,9 @@
           },
           {
             "urun": "Biber (Çarliston)",
-            "enAz": "40,00",
-            "enCok": "80,00",
-            "ort": "60,00",
+            "enAz": "70,00",
+            "enCok": "120,00",
+            "ort": "95,00",
             "birim": "kg"
           },
           {
