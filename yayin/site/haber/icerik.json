@@ -12082,7 +12082,7 @@
     }
   ],
   "borsa": {
-    "guncelleme": "2026-12-30",
+    "guncelleme": "2026-12-31",
     "borsalar": [
       {
         "ad": "Adana Ticaret Borsası",
@@ -12252,7 +12252,7 @@
       },
       {
         "ad": "Gaziantep Ticaret Borsası",
-        "tarih": "Salon satış fiyatları, 30 Aralık 2026",
+        "tarih": "Salon satış fiyatları, 31 Aralık 2026",
         "kaynak": "https://www.gtb.org.tr/salon-satis-fiyatlari",
         "satirlar": [
           {
@@ -12292,13 +12292,13 @@
           },
           {
             "urun": "Çakır arpa",
-            "enAz": "16,15",
-            "enCok": "16,20"
+            "enAz": "16,25",
+            "enCok": "16,35"
           },
           {
             "urun": "Beyaz arpa (İç Anadolu)",
-            "enAz": "16,10",
-            "enCok": "16,15"
+            "enAz": "16,25",
+            "enCok": "16,30"
           },
           {
             "urun": "Kırmızı kabuklu mercimek",
@@ -12441,61 +12441,68 @@
     ]
   },
   "hal": {
-    "guncelleme": "2026-12-30",
+    "guncelleme": "2026-12-31",
     "sehirler": [
       {
         "ad": "Mersin",
-        "tarih": "Günlük hal listesi, 30 Aralık 2026",
+        "tarih": "Günlük hal listesi, 31 Aralık 2026",
         "kaynak": "https://www.mersin.bel.tr/hal-fiyatlari",
         "kaynakAd": "Mersin Büyükşehir Belediyesi",
         "satirlar": [
           {
             "urun": "Domates",
-            "enAz": "10,00",
-            "enCok": "160,00",
-            "ort": "40,36",
+            "enAz": "8,00",
+            "enCok": "130,00",
+            "ort": "38,29",
             "birim": "kg"
           },
           {
             "urun": "Salatalık",
             "enAz": "10,00",
-            "enCok": "68,00",
-            "ort": "31,21",
+            "enCok": "81,00",
+            "ort": "35,78",
             "birim": "kg"
           },
           {
             "urun": "Biber Çarliston",
-            "enAz": "12,00",
-            "enCok": "100,00",
-            "ort": "37,06",
+            "enAz": "18,00",
+            "enCok": "75,00",
+            "ort": "37,46",
             "birim": "kg"
           },
           {
             "urun": "Patlıcan",
-            "enAz": "15,00",
+            "enAz": "11,00",
             "enCok": "150,00",
-            "ort": "72,75",
+            "ort": "78,35",
             "birim": "kg"
           },
           {
             "urun": "Kabak",
-            "enAz": "30,00",
-            "enCok": "65,00",
-            "ort": "53,32",
+            "enAz": "10,00",
+            "enCok": "33,00",
+            "ort": "24,44",
+            "birim": "kg"
+          },
+          {
+            "urun": "Limon (Enter)",
+            "enAz": "9,00",
+            "enCok": "9,00",
+            "ort": "9,00",
             "birim": "kg"
           },
           {
             "urun": "Portakal",
-            "enAz": "2,50",
+            "enAz": "2,30",
             "enCok": "25,00",
-            "ort": "10,97",
+            "ort": "8,32",
             "birim": "kg"
           },
           {
             "urun": "Mandalina",
-            "enAz": "2,80",
-            "enCok": "38,00",
-            "ort": "19,00",
+            "enAz": "3,00",
+            "enCok": "35,00",
+            "ort": "21,04",
             "birim": "kg"
           }
         ],
@@ -12503,8 +12510,8 @@
       },
       {
         "ad": "Adana",
-        "tarih": "Günlük hal listesi, 30 Aralık 2026",
-        "kaynak": "https://www.adana.bel.tr/tr/hal-detay/2822",
+        "tarih": "Günlük hal listesi, 31 Aralık 2026",
+        "kaynak": "https://www.adana.bel.tr/tr/hal-detay/2823",
         "kaynakAd": "Adana Büyükşehir Belediyesi",
         "satirlar": [
           {
@@ -12617,8 +12624,8 @@
       },
       {
         "ad": "İzmir",
-        "tarih": "Günlük hal listesi, 30 Aralık 2026",
-        "kaynak": "https://openapi.izmir.bel.tr/api/ibb/halfiyatlari/sebzemeyve/2026-12-30",
+        "tarih": "Günlük hal listesi, 31 Aralık 2026",
+        "kaynak": "https://openapi.izmir.bel.tr/api/ibb/halfiyatlari/sebzemeyve/2026-12-31",
         "kaynakAd": "İzmir Büyükşehir Belediyesi",
         "satirlar": [
           {
@@ -12681,7 +12688,7 @@
       },
       {
         "ad": "Ankara",
-        "tarih": "Günlük hal listesi, 30 Aralık 2026",
+        "tarih": "Günlük hal listesi, 31 Aralık 2026",
         "kaynak": "https://www.ankara.bel.tr/hal-fiyatlari",
         "kaynakAd": "Ankara Büyükşehir Belediyesi",
         "satirlar": [
@@ -12699,8 +12706,8 @@
           },
           {
             "urun": "Biber Çarliston",
-            "enAz": "45,00",
-            "enCok": "75,00",
+            "enAz": "50,00",
+            "enCok": "85,00",
             "birim": "kg"
           },
           {
