@@ -1,12 +1,12 @@
 [
  {
   "tarih": "2026-12-31",
-  "baslik": "Ayaz uyarısı 31 Aralık: Mut, Kozan ve İmamoğlu’da don riski",
-  "ozet": "Ayaz erken uyarı sistemi 31 Aralık 2026 saat 06:22 bülteninde önümüzdeki 5 gece için 4 ilçede yüksek don riski, 6 ilçede ayaz riski görüyor. En riskli yer Mut: Çarşamba gecesi don ihtimali %71.",
+  "baslik": "Ayaz uyarısı 31 Aralık: Mut, İmamoğlu ve Ceyhan’da don riski",
+  "ozet": "Ayaz erken uyarı sistemi 31 Aralık 2026 saat 18:22 bülteninde önümüzdeki 5 gece için 2 ilçede yüksek don riski, 8 ilçede ayaz riski görüyor. En riskli yer Mut: Perşembe gecesi don ihtimali %32.",
   "yayin": "2026-12-31T06:22:09+03:00",
-  "guncelleme": "2026-12-31T06:22:09+03:00",
+  "guncelleme": "2026-12-31T18:22:02+03:00",
   "yol": "/ayaz/uyari/2026-12-31.html",
-  "yuksek": 4,
-  "orta": 6
+  "yuksek": 2,
+  "orta": 8
  }
 ]
