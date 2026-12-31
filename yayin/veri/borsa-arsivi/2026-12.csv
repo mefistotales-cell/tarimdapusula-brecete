@@ -2902,12 +2902,15 @@ tarih,borsa,bolum,urun,satis,en_dusuk,en_yuksek,ortalama,fiyat_birimi,miktar,mik
 2026-12-30,Adana,2026 TMO BUĞDAY ALIM FİYATLARI,Ekmeklik Buğday (2.Sınıf),,"16,500","16,500",,TL (belgede ölçü birimi yazmıyor),,,,yazildigi_gibi,https://adanatb.org.tr/wp-content/uploads/2026/12/30122026.pdf
 2026-12-30,Adana,2026 TMO BUĞDAY ALIM FİYATLARI,Ekmeklik Buğday (3.Sınıf),,"15,750","15,750",,TL (belgede ölçü birimi yazmıyor),,,,yazildigi_gibi,https://adanatb.org.tr/wp-content/uploads/2026/12/30122026.pdf
 2026-12-30,Gaziantep,,BUĞDAY,HMSVD HAZIR MÜSTAHSİL SATIŞI VADELİ,19.750,19.750,19.750,TL/KG,124220,KG,2453345.000,dogrulandi,https://www.gtb.org.tr/gunluk-bulten?tarih=30.12.2026
-2026-12-30,Gaziantep,,BUĞDAY,HTSVD HAZIR TACİR SATIŞI VADELİ,20.450,22.000,20.598,TL/KG,4636180,KG,95495552.000,dogrulandi,https://www.gtb.org.tr/gunluk-bulten?tarih=30.12.2026
 2026-12-30,Gaziantep,,BUĞDAY,HTS HAZIR TACİR SATIŞI,18.300,18.400,18.335,TL/KG,847960,KG,15547692.000,dogrulandi,https://www.gtb.org.tr/gunluk-bulten?tarih=30.12.2026
+2026-12-30,Gaziantep,,BUĞDAY,HTSVD HAZIR TACİR SATIŞI VADELİ,19.039,22.000,20.474,TL/KG,5037200,KG,103130534.000,dogrulandi,https://www.gtb.org.tr/gunluk-bulten?tarih=30.12.2026
 2026-12-30,Gaziantep,,BUĞDAY KIRIK,HTS HAZIR TACİR SATIŞI,13.000,13.000,13.000,TL/KG,9780,KG,127140.000,dogrulandi,https://www.gtb.org.tr/gunluk-bulten?tarih=30.12.2026
+2026-12-30,Gaziantep,,BUĞDAY YUMUŞAK(İTHAL,HTS HAZIR TACİR SATIŞI,16.026,18.331,17.365,TL/KG,15604393,KG,270964895.000,dogrulandi,https://www.gtb.org.tr/gunluk-bulten?tarih=30.12.2026
+2026-12-30,Gaziantep,,BUĞDAY YUMUŞAK(İTHAL,İTHAL İTHAL ALIŞI,13.475,15.242,14.564,TL/KG,15604393,KG,227256555.000,dogrulandi,https://www.gtb.org.tr/gunluk-bulten?tarih=30.12.2026
 2026-12-30,Gaziantep,,BUĞDAY(DÖKERLİ),HMS HAZIR MÜSTAHSİL SATIŞI,17.350,17.350,17.350,TL/KG,69780,KG,1210683.000,dogrulandi,https://www.gtb.org.tr/gunluk-bulten?tarih=30.12.2026
-2026-12-30,Gaziantep,,MISIR,HTS HAZIR TACİR SATIŞI,14.900,14.900,14.900,TL/KG,26980,KG,402002.000,dogrulandi,https://www.gtb.org.tr/gunluk-bulten?tarih=30.12.2026
+2026-12-30,Gaziantep,,ARPA,TMO SAT TMO SATIŞI,14.150,14.150,14.150,TL/KG,1672980,KG,23672667.000,dogrulandi,https://www.gtb.org.tr/gunluk-bulten?tarih=30.12.2026
 2026-12-30,Gaziantep,,MISIR,HMS HAZIR MÜSTAHSİL SATIŞI,14.850,14.850,14.850,TL/KG,81180,KG,1205523.000,dogrulandi,https://www.gtb.org.tr/gunluk-bulten?tarih=30.12.2026
+2026-12-30,Gaziantep,,MISIR,HTS HAZIR TACİR SATIŞI,14.900,14.900,14.900,TL/KG,26980,KG,402002.000,dogrulandi,https://www.gtb.org.tr/gunluk-bulten?tarih=30.12.2026
 2026-12-30,Gaziantep,,MISIR(RUTUBETLİ),HMS HAZIR MÜSTAHSİL SATIŞI,13.350,14.450,14.062,TL/KG,54700,KG,769185.000,dogrulandi,https://www.gtb.org.tr/gunluk-bulten?tarih=30.12.2026
 2026-12-30,Gaziantep,,UN BUĞDAY,HTSVD HAZIR TACİR SATIŞI VADELİ,26.620,27.207,26.714,TL/KG,182000,KG,4862025.000,dogrulandi,https://www.gtb.org.tr/gunluk-bulten?tarih=30.12.2026
 2026-12-30,Gaziantep,,UN TANDIRLIK,HTS HAZIR TACİR SATIŞI,30.000,31.750,30.337,TL/KG,27300,KG,828200.000,dogrulandi,https://www.gtb.org.tr/gunluk-bulten?tarih=30.12.2026
@@ -2915,51 +2918,132 @@ tarih,borsa,bolum,urun,satis,en_dusuk,en_yuksek,ortalama,fiyat_birimi,miktar,mik
 2026-12-30,Gaziantep,,MAKARNA,HTS HAZIR TACİR SATIŞI,30.000,35.000,31.158,TL/KG,323270,KG,10072472.000,dogrulandi,https://www.gtb.org.tr/gunluk-bulten?tarih=30.12.2026
 2026-12-30,Gaziantep,,MAKARNA (DÖKME),HTS HAZIR TACİR SATIŞI,27.900,29.900,29.116,TL/KG,98125,KG,2857008.000,dogrulandi,https://www.gtb.org.tr/gunluk-bulten?tarih=30.12.2026
 2026-12-30,Gaziantep,,MAKARNA (GLÜTENSİZ),HTS HAZIR TACİR SATIŞI,127.000,127.000,127.000,TL/KG,777,KG,98654.000,dogrulandi,https://www.gtb.org.tr/gunluk-bulten?tarih=30.12.2026
-2026-12-30,Gaziantep,,ŞEHRİYE,HTS HAZIR TACİR SATIŞI,27.900,32.500,30.784,TL/KG,128480,KG,3955083.000,dogrulandi,https://www.gtb.org.tr/gunluk-bulten?tarih=30.12.2026
-2026-12-30,Gaziantep,,KEPEK (BULGUR),HTS HAZIR TACİR SATIŞI,9.000,10.000,9.428,TL/KG,47800,KG,450660.000,dogrulandi,https://www.gtb.org.tr/gunluk-bulten?tarih=30.12.2026
-2026-12-30,Gaziantep,,BULGUR,HTS HAZIR TACİR SATIŞI,28.000,30.000,29.778,TL/KG,2250,KG,67000.000,dogrulandi,https://www.gtb.org.tr/gunluk-bulten?tarih=30.12.2026
+2026-12-30,Gaziantep,,ŞEHRİYE,HTS HAZIR TACİR SATIŞI,27.900,32.500,30.762,TL/KG,129480,KG,3983083.000,dogrulandi,https://www.gtb.org.tr/gunluk-bulten?tarih=30.12.2026
+2026-12-30,Gaziantep,,KEPEK (BUĞDAY),HTS HAZIR TACİR SATIŞI,14.470,14.470,14.470,TL/KG,95000,KG,1374650.000,dogrulandi,https://www.gtb.org.tr/gunluk-bulten?tarih=30.12.2026
+2026-12-30,Gaziantep,,KEPEK (BULGUR),HTS HAZIR TACİR SATIŞI,4.000,10.500,9.602,TL/KG,81760,KG,785020.000,dogrulandi,https://www.gtb.org.tr/gunluk-bulten?tarih=30.12.2026
+2026-12-30,Gaziantep,,BULGUR,HTS HAZIR TACİR SATIŞI,28.000,30.014,29.870,TL/KG,3685,KG,110070.000,dogrulandi,https://www.gtb.org.tr/gunluk-bulten?tarih=30.12.2026
 2026-12-30,Gaziantep,,BULGUR KÖFT.II.KAL.,HTS HAZIR TACİR SATIŞI,26.683,26.683,26.683,TL/KG,100,KG,2668.000,dogrulandi,https://www.gtb.org.tr/gunluk-bulten?tarih=30.12.2026
-2026-12-30,Gaziantep,,BULGUR UNU(YEMLİK),HTS HAZIR TACİR SATIŞI,14.000,14.500,14.093,TL/KG,39140,KG,551585.000,dogrulandi,https://www.gtb.org.tr/gunluk-bulten?tarih=30.12.2026
+2026-12-30,Gaziantep,,BULGUR UNU(YEMLİK),HTS HAZIR TACİR SATIŞI,13.800,14.500,13.989,TL/KG,60700,KG,849113.000,dogrulandi,https://www.gtb.org.tr/gunluk-bulten?tarih=30.12.2026
 2026-12-30,Gaziantep,,NİŞASTA (BUĞDAY),HTS HAZIR TACİR SATIŞI,42.000,84.000,78.845,TL/KG,41500,KG,3272050.000,dogrulandi,https://www.gtb.org.tr/gunluk-bulten?tarih=30.12.2026
+2026-12-30,Gaziantep,,BUĞDAY AŞURELİK,HTS HAZIR TACİR SATIŞI,22.000,22.000,22.000,TL/KG,1125,KG,24750.000,dogrulandi,https://www.gtb.org.tr/gunluk-bulten?tarih=30.12.2026
 2026-12-30,Gaziantep,,NOHUT NATURELII.KAL.,HTS HAZIR TACİR SATIŞI,27.000,27.000,27.000,TL/KG,57930,KG,1564110.000,dogrulandi,https://www.gtb.org.tr/gunluk-bulten?tarih=30.12.2026
-2026-12-30,Gaziantep,,ANTEP FIS.BOZ İÇ,HTSVD HAZIR TACİR SATIŞI VADELİ,2050,2100,2066,TL/KG,1075,KG,2221250.000,dogrulandi,https://www.gtb.org.tr/gunluk-bulten?tarih=30.12.2026
-2026-12-30,Gaziantep,,ANTEP FIS.BOZ İÇ,HTS HAZIR TACİR SATIŞI,1750,1900,1778,TL/KG,1514,KG,2691150.000,dogrulandi,https://www.gtb.org.tr/gunluk-bulten?tarih=30.12.2026
-2026-12-30,Gaziantep,,ANTEP FIS.BOZ İÇ,HMS HAZIR MÜSTAHSİL SATIŞI,1700,1700,1700,TL/KG,600,KG,1020000.000,dogrulandi,https://www.gtb.org.tr/gunluk-bulten?tarih=30.12.2026
-2026-12-30,Gaziantep,,ANTEP FIS.ÇITL.KAVL.,HMS HAZIR MÜSTAHSİL SATIŞI,850.340,900.000,892.802,TL/KG,13895,KG,12405487.000,dogrulandi,https://www.gtb.org.tr/gunluk-bulten?tarih=30.12.2026
+2026-12-30,Gaziantep,,ANTEP FIS.BOZ İÇ,HTSGT HAZIR TACİR SATIŞI GEÇ TESCİL,1900,1900,1900,TL/KG,350,KG,665000.000,dogrulandi,https://www.gtb.org.tr/gunluk-bulten?tarih=30.12.2026
+2026-12-30,Gaziantep,,ANTEP FIS.BOZ İÇ,HMS HAZIR MÜSTAHSİL SATIŞI,1700,1974,1822,TL/KG,1360,KG,2478695.000,dogrulandi,https://www.gtb.org.tr/gunluk-bulten?tarih=30.12.2026
+2026-12-30,Gaziantep,,ANTEP FIS.BOZ İÇ,HMSVD HAZIR MÜSTAHSİL SATIŞI VADELİ,2070,2070,2070,TL/KG,2392,KG,4950405.000,dogrulandi,https://www.gtb.org.tr/gunluk-bulten?tarih=30.12.2026
+2026-12-30,Gaziantep,,ANTEP FIS.BOZ İÇ,HTSVD HAZIR TACİR SATIŞI VADELİ,2012,2100,2088,TL/KG,3565,KG,7444497.000,dogrulandi,https://www.gtb.org.tr/gunluk-bulten?tarih=30.12.2026
+2026-12-30,Gaziantep,,ANTEP FIS.BOZ İÇ,HTS HAZIR TACİR SATIŞI,1700,2000,1835,TL/KG,5294,KG,9718487.000,dogrulandi,https://www.gtb.org.tr/gunluk-bulten?tarih=30.12.2026
+2026-12-30,Gaziantep,,ANTEP FIS.BOZ.KAVLAK,HMS HAZIR MÜSTAHSİL SATIŞI,670.000,682.000,673.302,TL/KG,6868,KG,4624411.000,dogrulandi,https://www.gtb.org.tr/gunluk-bulten?tarih=30.12.2026
+2026-12-30,Gaziantep,,ANTEP FIS.BOZ.KAVLAK,HTSVD HAZIR TACİR SATIŞI VADELİ,745.000,745.000,745.000,TL/KG,18292,KG,13627540.000,dogrulandi,https://www.gtb.org.tr/gunluk-bulten?tarih=30.12.2026
+2026-12-30,Gaziantep,,ANTEP FIS.BOZ.KAVLAK,HMSVD HAZIR MÜSTAHSİL SATIŞI VADELİ,710.000,755.000,736.910,TL/KG,28538,KG,21029769.000,dogrulandi,https://www.gtb.org.tr/gunluk-bulten?tarih=30.12.2026
+2026-12-30,Gaziantep,,ANTEP FIS.BOZİÇ(SOYULM),İHRC. İHRACAT,42.750,43.000,42.832,TL/KG,2200,KG,94230.000,dogrulandi,https://www.gtb.org.tr/gunluk-bulten?tarih=30.12.2026
+2026-12-30,Gaziantep,,ANTEP FIS.ÇITL.KAV. (SİİRT TİPİ),HMSVD HAZIR MÜSTAHSİL SATIŞI VADELİ,1130,1150,1139,TL/KG,3650,KG,4158750.000,dogrulandi,https://www.gtb.org.tr/gunluk-bulten?tarih=30.12.2026
+2026-12-30,Gaziantep,,ANTEP FIS.ÇITL.KAV. (SİİRT TİPİ),HTSVD HAZIR TACİR SATIŞI VADELİ,1152,1165,1161,TL/KG,3415,KG,3965280.000,dogrulandi,https://www.gtb.org.tr/gunluk-bulten?tarih=30.12.2026
 2026-12-30,Gaziantep,,ANTEP FIS.ÇITL.KAVL.,HMSVD HAZIR MÜSTAHSİL SATIŞI VADELİ,990.000,990.000,990.000,TL/KG,792,KG,784080.000,dogrulandi,https://www.gtb.org.tr/gunluk-bulten?tarih=30.12.2026
+2026-12-30,Gaziantep,,ANTEP FIS.ÇITL.KAVL.,HMS HAZIR MÜSTAHSİL SATIŞI,850.340,900.000,893.504,TL/KG,15395,KG,13755487.000,dogrulandi,https://www.gtb.org.tr/gunluk-bulten?tarih=30.12.2026
+2026-12-30,Gaziantep,,ANTEP FIS.ÇITL.KAVL.,HTS HAZIR TACİR SATIŞI,910.891,924.093,917.492,TL/KG,1500,KG,1376238.000,dogrulandi,https://www.gtb.org.tr/gunluk-bulten?tarih=30.12.2026
 2026-12-30,Gaziantep,,ANTEP FIS.ÇITL.KAVLAK(EKSTRA),HMS HAZIR MÜSTAHSİL SATIŞI,1023,1023,1023,TL/KG,353,KG,361119.000,dogrulandi,https://www.gtb.org.tr/gunluk-bulten?tarih=30.12.2026
-2026-12-30,Gaziantep,,ANTEP FIS.İÇİ(MEVERDİ),HTSVD HAZIR TACİR SATIŞI VADELİ,1700,1700,1700,TL/KG,25,KG,42500.000,dogrulandi,https://www.gtb.org.tr/gunluk-bulten?tarih=30.12.2026
-2026-12-30,Gaziantep,,ANTEP FIS.İÇİ(MEVERDİ),HTS HAZIR TACİR SATIŞI,1500,1600,1537,TL/KG,226,KG,347280.000,dogrulandi,https://www.gtb.org.tr/gunluk-bulten?tarih=30.12.2026
+2026-12-30,Gaziantep,,ANTEP FIS.İÇ(KAVR.),HTS HAZIR TACİR SATIŞI,1575,1739,1596,TL/KG,1150,KG,1835949.000,dogrulandi,https://www.gtb.org.tr/gunluk-bulten?tarih=30.12.2026
+2026-12-30,Gaziantep,,ANTEP FIS.İÇ(KAVR.) 2. KALİTE,HTS HAZIR TACİR SATIŞI,1370,1425,1397,TL/KG,1000,KG,1397500.000,dogrulandi,https://www.gtb.org.tr/gunluk-bulten?tarih=30.12.2026
+2026-12-30,Gaziantep,,ANTEP FIS.İÇİ(MEVERDİ),HMS HAZIR MÜSTAHSİL SATIŞI,1485,1485,1485,TL/KG,44,KG,65340.000,dogrulandi,https://www.gtb.org.tr/gunluk-bulten?tarih=30.12.2026
 2026-12-30,Gaziantep,,ANTEP FIS.İÇİ(MEVERDİ),HTSGT HAZIR TACİR SATIŞI GEÇ TESCİL,1600,1600,1600,TL/KG,3000,KG,4800000.000,dogrulandi,https://www.gtb.org.tr/gunluk-bulten?tarih=30.12.2026
-2026-12-30,Gaziantep,,ANTEP FIS.KAVLAK,HMS HAZIR MÜSTAHSİL SATIŞI,680.187,706.000,700.088,TL/KG,28414,KG,19892295.000,dogrulandi,https://www.gtb.org.tr/gunluk-bulten?tarih=30.12.2026
+2026-12-30,Gaziantep,,ANTEP FIS.İÇİ(MEVERDİ),HTSVD HAZIR TACİR SATIŞI VADELİ,1617,1780,1643,TL/KG,1636,KG,2688137.000,dogrulandi,https://www.gtb.org.tr/gunluk-bulten?tarih=30.12.2026
+2026-12-30,Gaziantep,,ANTEP FIS.İÇİ(MEVERDİ),HTS HAZIR TACİR SATIŞI,1489,1600,1529,TL/KG,1430,KG,2187506.000,dogrulandi,https://www.gtb.org.tr/gunluk-bulten?tarih=30.12.2026
+2026-12-30,Gaziantep,,ANTEP FIS.KAVLAK,HMS HAZIR MÜSTAHSİL SATIŞI,650.000,706.000,695.810,TL/KG,34287,KG,23857295.000,dogrulandi,https://www.gtb.org.tr/gunluk-bulten?tarih=30.12.2026
+2026-12-30,Gaziantep,,ANTEP FIS.KAVLAK ELEK ALTI,HTS HAZIR TACİR SATIŞI,502.000,502.000,502.000,TL/KG,3127,KG,1569613.000,dogrulandi,https://www.gtb.org.tr/gunluk-bulten?tarih=30.12.2026
+2026-12-30,Gaziantep,,ANTEP FIS.KAVLAK ELEK ALTI,HMS HAZIR MÜSTAHSİL SATIŞI,497.000,497.000,497.000,TL/KG,3127,KG,1553980.000,dogrulandi,https://www.gtb.org.tr/gunluk-bulten?tarih=30.12.2026
 2026-12-30,Gaziantep,,ANTEP FIS.KAVR.II.KA,HTS HAZIR TACİR SATIŞI,712.500,837.500,823.214,TL/KG,1050,KG,864375.000,dogrulandi,https://www.gtb.org.tr/gunluk-bulten?tarih=30.12.2026
 2026-12-30,Gaziantep,,ANTEP FIS.KAVR(ELEKALTI),HTS HAZIR TACİR SATIŞI,600.000,600.000,600.000,TL/KG,125,KG,75000.000,dogrulandi,https://www.gtb.org.tr/gunluk-bulten?tarih=30.12.2026
-2026-12-30,Gaziantep,,ANTEP FIS.KAVRULMUŞ,HTSVD HAZIR TACİR SATIŞI VADELİ,1075,1125,1088,TL/KG,1928,KG,2099517.000,dogrulandi,https://www.gtb.org.tr/gunluk-bulten?tarih=30.12.2026
-2026-12-30,Gaziantep,,ANTEP FIS.KAVRULMUŞ,HTS HAZIR TACİR SATIŞI,850.000,1.050,991.192,TL/KG,7967,KG,7896829.000,dogrulandi,https://www.gtb.org.tr/gunluk-bulten?tarih=30.12.2026
-2026-12-30,Gaziantep,,ANTEP FIS.KAVRULMUŞ (SİİRT TİPİ),HTSVD HAZIR TACİR SATIŞI VADELİ,1075,1100,1084,TL/KG,800,KG,867500.000,dogrulandi,https://www.gtb.org.tr/gunluk-bulten?tarih=30.12.2026
-2026-12-30,Gaziantep,,ANTEP FIS.KIR.KABUK.,HMS HAZIR MÜSTAHSİL SATIŞI,587.000,587.000,587.000,TL/KG,3669,KG,2153703.000,dogrulandi,https://www.gtb.org.tr/gunluk-bulten?tarih=30.12.2026
-2026-12-30,Gaziantep,,ANTEP FIS.KIR.KABUK.,HTS HAZIR TACİR SATIŞI,595.000,595.000,595.000,TL/KG,3668,KG,2182514.000,dogrulandi,https://www.gtb.org.tr/gunluk-bulten?tarih=30.12.2026
+2026-12-30,Gaziantep,,ANTEP FIS.KAVRULMUŞ,HTS HAZIR TACİR SATIŞI,850.000,1.050,953.116,TL/KG,35892,KG,34209230.000,dogrulandi,https://www.gtb.org.tr/gunluk-bulten?tarih=30.12.2026
+2026-12-30,Gaziantep,,ANTEP FIS.KAVRULMUŞ,HTSVD HAZIR TACİR SATIŞI VADELİ,1060,1240,1144,TL/KG,42068,KG,48139516.000,dogrulandi,https://www.gtb.org.tr/gunluk-bulten?tarih=30.12.2026
+2026-12-30,Gaziantep,,ANTEP FIS.KAVRULMUŞ (SİİRT TİPİ),HTSVD HAZIR TACİR SATIŞI VADELİ,1075,1150,1095,TL/KG,1130,KG,1238000.000,dogrulandi,https://www.gtb.org.tr/gunluk-bulten?tarih=30.12.2026
+2026-12-30,Gaziantep,,ANTEP FIS.KAVRULMUŞ (SİİRT TİPİ),HTS HAZIR TACİR SATIŞI,1050,1050,1050,TL/KG,1000,KG,1050000.000,dogrulandi,https://www.gtb.org.tr/gunluk-bulten?tarih=30.12.2026
+2026-12-30,Gaziantep,,ANTEP FIS.KIR.KABUK.,HMSVD HAZIR MÜSTAHSİL SATIŞI VADELİ,659.000,667.000,661.215,TL/KG,19938,KG,13183314.000,dogrulandi,https://www.gtb.org.tr/gunluk-bulten?tarih=30.12.2026
+2026-12-30,Gaziantep,,ANTEP FIS.KIR.KABUK.,HMS HAZIR MÜSTAHSİL SATIŞI,580.000,650.000,639.142,TL/KG,200922,KG,128417973.000,dogrulandi,https://www.gtb.org.tr/gunluk-bulten?tarih=30.12.2026
+2026-12-30,Gaziantep,,ANTEP FIS.KIR.KABUK.,HTS HAZIR TACİR SATIŞI,595.000,648.001,646.186,TL/KG,145346,KG,93920597.000,dogrulandi,https://www.gtb.org.tr/gunluk-bulten?tarih=30.12.2026
 2026-12-30,Gaziantep,,ANTEP FIS.KIRM.İÇ,HTS HAZIR TACİR SATIŞI,1400,1420,1413,TL/KG,996,KG,1408540.000,dogrulandi,https://www.gtb.org.tr/gunluk-bulten?tarih=30.12.2026
-2026-12-30,Gaziantep,,CEVİZ İÇİ,HTS HAZIR TACİR SATIŞI,500.000,500.000,500.000,TL/KG,550,KG,275000.000,dogrulandi,https://www.gtb.org.tr/gunluk-bulten?tarih=30.12.2026
 2026-12-30,Gaziantep,,CEVİZ İÇİ,HMS HAZIR MÜSTAHSİL SATIŞI,500.000,500.000,500.000,TL/KG,600,KG,300000.000,dogrulandi,https://www.gtb.org.tr/gunluk-bulten?tarih=30.12.2026
+2026-12-30,Gaziantep,,CEVİZ İÇİ,HTS HAZIR TACİR SATIŞI,500.000,500.000,500.000,TL/KG,550,KG,275000.000,dogrulandi,https://www.gtb.org.tr/gunluk-bulten?tarih=30.12.2026
 2026-12-30,Gaziantep,,CEVİZ İÇİ II.KALİTE,HMS HAZIR MÜSTAHSİL SATIŞI,490.000,490.000,490.000,TL/KG,550,KG,269500.000,dogrulandi,https://www.gtb.org.tr/gunluk-bulten?tarih=30.12.2026
 2026-12-30,Gaziantep,,BADEM İÇİ(TAT.IIKAL),HTS HAZIR TACİR SATIŞI,400.000,400.000,400.000,TL/KG,15,KG,6000.000,dogrulandi,https://www.gtb.org.tr/gunluk-bulten?tarih=30.12.2026
-2026-12-30,Gaziantep,,BADEM İÇİ(TATLI),HTSVD HAZIR TACİR SATIŞI VADELİ,625.000,625.000,625.000,TL/KG,46,KG,28750.000,dogrulandi,https://www.gtb.org.tr/gunluk-bulten?tarih=30.12.2026
 2026-12-30,Gaziantep,,BADEM İÇİ(TATLI),HTS HAZIR TACİR SATIŞI,550.000,550.000,550.000,TL/KG,55,KG,30360.000,dogrulandi,https://www.gtb.org.tr/gunluk-bulten?tarih=30.12.2026
+2026-12-30,Gaziantep,,BADEM İÇİ(TATLI),HTSVD HAZIR TACİR SATIŞI VADELİ,625.000,625.000,625.000,TL/KG,46,KG,28750.000,dogrulandi,https://www.gtb.org.tr/gunluk-bulten?tarih=30.12.2026
+2026-12-30,Gaziantep,,DOMATES,HMS HAZIR MÜSTAHSİL SATIŞI,60.000,62.000,60.958,TL/KG,211375,KG,12885100.000,dogrulandi,https://www.gtb.org.tr/gunluk-bulten?tarih=30.12.2026
+2026-12-30,Gaziantep,,BİBER YAŞ(ACI),HMS HAZIR MÜSTAHSİL SATIŞI,43.000,43.000,43.000,TL/KG,91900,KG,3951700.000,dogrulandi,https://www.gtb.org.tr/gunluk-bulten?tarih=30.12.2026
 2026-12-30,Gaziantep,,BİBER YAŞ(TATLI),HMS HAZIR MÜSTAHSİL SATIŞI,50.000,50.000,50.000,TL/KG,500,KG,25000.000,dogrulandi,https://www.gtb.org.tr/gunluk-bulten?tarih=30.12.2026
+2026-12-30,Gaziantep,,HIYAR(SALATALIK),HMS HAZIR MÜSTAHSİL SATIŞI,47.000,47.000,47.000,TL/KG,66350,KG,3118450.000,dogrulandi,https://www.gtb.org.tr/gunluk-bulten?tarih=30.12.2026
+2026-12-30,Gaziantep,,ISPANAK,HMS HAZIR MÜSTAHSİL SATIŞI,65.000,65.000,65.000,TL/KG,41050,KG,2668250.000,dogrulandi,https://www.gtb.org.tr/gunluk-bulten?tarih=30.12.2026
+2026-12-30,Gaziantep,,KABAK(TAZE),HMS HAZIR MÜSTAHSİL SATIŞI,45.000,45.000,45.000,TL/KG,62725,KG,2822625.000,dogrulandi,https://www.gtb.org.tr/gunluk-bulten?tarih=30.12.2026
+2026-12-30,Gaziantep,,PATLICAN,HMS HAZIR MÜSTAHSİL SATIŞI,47.000,47.000,47.000,TL/KG,61000,KG,2867000.000,dogrulandi,https://www.gtb.org.tr/gunluk-bulten?tarih=30.12.2026
 2026-12-30,Gaziantep,,MENENGİÇ,HMS HAZIR MÜSTAHSİL SATIŞI,144.898,144.898,144.898,TL/KG,2700,KG,391224.000,dogrulandi,https://www.gtb.org.tr/gunluk-bulten?tarih=30.12.2026
 2026-12-30,Gaziantep,,AYÇİÇEK KÜSPESİ,HTSGT HAZIR TACİR SATIŞI GEÇ TESCİL,11.500,12.075,11.890,TL/KG,2500000,KG,29725000.000,dogrulandi,https://www.gtb.org.tr/gunluk-bulten?tarih=30.12.2026
 2026-12-30,Gaziantep,,AYÇİÇEK KÜSPESİ,HTS HAZIR TACİR SATIŞI,10.900,11.250,11.065,TL/KG,5750000,KG,63625000.000,dogrulandi,https://www.gtb.org.tr/gunluk-bulten?tarih=30.12.2026
 2026-12-30,Gaziantep,,Z.YAĞI HAM,HMSVD HAZIR MÜSTAHSİL SATIŞI VADELİ,255.000,255.000,255.000,TL/KG,1600,KG,408000.000,dogrulandi,https://www.gtb.org.tr/gunluk-bulten?tarih=30.12.2026
 2026-12-30,Gaziantep,,BİBER SALÇASI TATLI 2. KALİTE,HTS HAZIR TACİR SATIŞI,135.000,135.000,135.000,TL/KG,100,KG,13500.000,dogrulandi,https://www.gtb.org.tr/gunluk-bulten?tarih=30.12.2026
 2026-12-30,Gaziantep,,DOMATES SALÇASI (2. KALİTE),HTS HAZIR TACİR SATIŞI,80.000,80.000,80.000,TL/KG,300,KG,24000.000,dogrulandi,https://www.gtb.org.tr/gunluk-bulten?tarih=30.12.2026
+2026-12-30,Gaziantep,,SARIMSAK(KURU),HMSVD HAZIR MÜSTAHSİL SATIŞI VADELİ,220.000,220.000,220.000,TL/KG,41550,KG,9141000.000,dogrulandi,https://www.gtb.org.tr/gunluk-bulten?tarih=30.12.2026
+2026-12-30,Gaziantep,,SOĞAN (KURU),HMS HAZIR MÜSTAHSİL SATIŞI,45.000,45.000,45.000,TL/KG,83650,KG,3764250.000,dogrulandi,https://www.gtb.org.tr/gunluk-bulten?tarih=30.12.2026
 2026-12-30,Gaziantep,,DANA CANLI(ADET),HMSVD HAZIR MÜSTAHSİL SATIŞI VADELİ,250000,250000,250000,TL/ADET,67,ADET,16750000.000,dogrulandi,https://www.gtb.org.tr/gunluk-bulten?tarih=30.12.2026
 2026-12-30,Gaziantep,,KOYUN ERKEK(ADET),HMS HAZIR MÜSTAHSİL SATIŞI,21000,21000,21000,TL/ADET,150,ADET,3150000.000,dogrulandi,https://www.gtb.org.tr/gunluk-bulten?tarih=30.12.2026
 2026-12-30,Gaziantep,,BAĞIRSAK KOYUN(2.KALİTE),HMS HAZIR MÜSTAHSİL SATIŞI,90.000,90.000,90.000,TL/ADET,16630,ADET,1496700.000,dogrulandi,https://www.gtb.org.tr/gunluk-bulten?tarih=30.12.2026
 2026-12-30,Gaziantep,,BAĞIRSAK(KOYUN)ORJ,HTS HAZIR TACİR SATIŞI,195.000,195.000,195.000,TL/ADET,12010,ADET,2341950.000,dogrulandi,https://www.gtb.org.tr/gunluk-bulten?tarih=30.12.2026
+2026-12-30,Mersin,,BAKLA İÇ (PAKETLİ),TACİR,34.15,62.77,35.51,TL/KG,504.00,KG,17897.00,dogrulandi,https://mersintb.org.tr/SecilenTarih/30-12-2026
+2026-12-30,Mersin,,BARBUNYA PAKETLİ,TACİR,68.5,117.38,102.78,TL/KG,1355.00,KG,139262.50,dogrulandi,https://mersintb.org.tr/SecilenTarih/30-12-2026
+2026-12-30,Mersin,,BEZELYE KEPEĞİ,TACİR,10,16.25,12.17,TL/KG,58360.00,KG,710080.00,dogrulandi,https://mersintb.org.tr/SecilenTarih/30-12-2026
+2026-12-30,Mersin,,BEZELYE KIRIĞI,TACİR,16.5,30,24.18,TL/KG,5710.00,KG,138090.00,dogrulandi,https://mersintb.org.tr/SecilenTarih/30-12-2026
+2026-12-30,Mersin,,BÖRÜLCE,TACİR,40.69,90.63,74.31,TL/KG,1405.00,KG,104409.55,dogrulandi,https://mersintb.org.tr/SecilenTarih/30-12-2026
+2026-12-30,Mersin,,FASULYE (NATÜREL),TACİR,60.5,67.5,62.46,TL/KG,213440.00,KG,13330823.00,dogrulandi,https://mersintb.org.tr/SecilenTarih/30-12-2026
+2026-12-30,Mersin,,FASULYE (BOMBA),TACİR,150,150,150,TL/KG,5.00,KG,750.00,dogrulandi,https://mersintb.org.tr/SecilenTarih/30-12-2026
+2026-12-30,Mersin,,FASULYE (İTHAL),İTHAL,74.31,74.31,74.31,TL/KG,22000.00,KG,1634832.00,dogrulandi,https://mersintb.org.tr/SecilenTarih/30-12-2026
+2026-12-30,Mersin,,FASULYE (İTHAL),TACİR,93,93,93,TL/KG,3000.00,KG,279000.00,dogrulandi,https://mersintb.org.tr/SecilenTarih/30-12-2026
+2026-12-30,Mersin,,FASULYE (9MM.),TACİR,94,94,94,TL/KG,50.00,KG,4700.00,dogrulandi,https://mersintb.org.tr/SecilenTarih/30-12-2026
+2026-12-30,Mersin,,FASULYE PAKETLİ,TACİR,81,121.04,87.49,TL/KG,28959.00,KG,2533489.58,dogrulandi,https://mersintb.org.tr/SecilenTarih/30-12-2026
+2026-12-30,Mersin,,FASULYE ( MAŞ ),TACİR,34.45,92.4,74.53,TL/KG,6637.00,KG,494653.55,dogrulandi,https://mersintb.org.tr/SecilenTarih/30-12-2026
+2026-12-30,Mersin,,KIR.KAB.MERC.(İTHAL),İTHAL,36.29,36.29,36.29,TL/KG,250500.00,KG,9090089.89,dogrulandi,https://mersintb.org.tr/SecilenTarih/30-12-2026
+2026-12-30,Mersin,,KIR.KAB.MERCİMEK,TACİR,33.6,58.88,33.69,TL/KG,182819.00,KG,6159403.00,dogrulandi,https://mersintb.org.tr/SecilenTarih/30-12-2026
+2026-12-30,Mersin,,KIR.MERCİMEK KEPEĞİ,TACİR,11,12.5,11.53,TL/KG,188340.00,KG,2171175.00,dogrulandi,https://mersintb.org.tr/SecilenTarih/30-12-2026
+2026-12-30,Mersin,,KIR.İÇ MERC.YEMLİK,TACİR,12,12,12,TL/KG,21860.00,KG,262320.00,dogrulandi,https://mersintb.org.tr/SecilenTarih/30-12-2026
+2026-12-30,Mersin,,KIR.İÇ.MERC.PAKETLİ,TACİR,30.5,84.99,57.63,TL/KG,240509.00,KG,13859798.12,dogrulandi,https://mersintb.org.tr/SecilenTarih/30-12-2026
+2026-12-30,Mersin,,NOHUT NATUREL,TACİR,36.28,41,36.8,TL/KG,193860.00,KG,7134790.25,dogrulandi,https://mersintb.org.tr/SecilenTarih/30-12-2026
+2026-12-30,Mersin,,NOHUT 9 MM,TACİR,66,66,66,TL/KG,24415.00,KG,1611390.00,dogrulandi,https://mersintb.org.tr/SecilenTarih/30-12-2026
+2026-12-30,Mersin,,NOHUT 10 MM,TACİR,70,70,70,TL/KG,50.00,KG,3500.00,dogrulandi,https://mersintb.org.tr/SecilenTarih/30-12-2026
+2026-12-30,Mersin,,NOHUT ELEKALTI,TACİR,10,10,10,TL/KG,23140.00,KG,231400.00,dogrulandi,https://mersintb.org.tr/SecilenTarih/30-12-2026
+2026-12-30,Mersin,,NOHUT PAKETLİ,TACİR,43,102,50.75,TL/KG,40520.00,KG,2056292.46,dogrulandi,https://mersintb.org.tr/SecilenTarih/30-12-2026
+2026-12-30,Mersin,,YEŞİL MERCİMEK,TACİR,48.58,48.58,48.58,TL/KG,19500.00,KG,947300.00,dogrulandi,https://mersintb.org.tr/SecilenTarih/30-12-2026
+2026-12-30,Mersin,,YEŞİL MERC.PAKETLİ,TACİR,34,65.63,41.42,TL/KG,6190.00,KG,256384.00,dogrulandi,https://mersintb.org.tr/SecilenTarih/30-12-2026
+2026-12-30,Mersin,,KİNOA,TACİR,73.45,73.45,73.45,TL/KG,210.00,KG,15424.50,dogrulandi,https://mersintb.org.tr/SecilenTarih/30-12-2026
+2026-12-30,Mersin,,BUĞDAY (NATÜREL),TACİR,24.5,41.88,25.99,TL/KG,2790.00,KG,72525.00,dogrulandi,https://mersintb.org.tr/SecilenTarih/30-12-2026
+2026-12-30,Mersin,,BUĞDAY AŞUR.PAKETLİ,TACİR,26.5,43.39,31.94,TL/KG,5453.00,KG,174164.32,dogrulandi,https://mersintb.org.tr/SecilenTarih/30-12-2026
+2026-12-30,Mersin,,BUĞDAY (DÖĞMELİK),TACİR,22.5,26,25,TL/KG,21500.00,KG,537500.00,dogrulandi,https://mersintb.org.tr/SecilenTarih/30-12-2026
+2026-12-30,Mersin,,BUĞDAY (KARA),TACİR,47.45,47.45,47.45,TL/KG,75.00,KG,3558.75,dogrulandi,https://mersintb.org.tr/SecilenTarih/30-12-2026
+2026-12-30,Mersin,,DARI CİN PAKETLİ,TACİR,41.5,57.5,51.25,TL/KG,7860.00,KG,402840.00,dogrulandi,https://mersintb.org.tr/SecilenTarih/30-12-2026
+2026-12-30,Mersin,,MISIR YEMLİK,TACİR,10.9,12.65,11.54,TL/KG,253480.00,KG,2925295.00,dogrulandi,https://mersintb.org.tr/SecilenTarih/30-12-2026
+2026-12-30,Mersin,,PİRİNÇ PAKETLİ,TACİR,35,120,67.38,TL/KG,255981.00,KG,17247678.76,dogrulandi,https://mersintb.org.tr/SecilenTarih/30-12-2026
+2026-12-30,Mersin,,PİRİNÇ İTH.BESMETİ,TACİR,108,120,109.11,TL/KG,21965.00,KG,2396520.00,dogrulandi,https://mersintb.org.tr/SecilenTarih/30-12-2026
+2026-12-30,Mersin,,PİRİNÇ KIRIK PAKETLİ,TACİR,14.5,27,23.16,TL/KG,103120.00,KG,2387840.00,dogrulandi,https://mersintb.org.tr/SecilenTarih/30-12-2026
+2026-12-30,Mersin,,ÇELTİK KABUĞU,TACİR,6.25,6.5,6.45,TL/KG,18880.00,KG,121695.00,dogrulandi,https://mersintb.org.tr/SecilenTarih/30-12-2026
+2026-12-30,Mersin,,BULGUR PAKETLİ,TACİR,24.8,47.55,31.16,TL/KG,171175.00,KG,5333939.61,dogrulandi,https://mersintb.org.tr/SecilenTarih/30-12-2026
+2026-12-30,Mersin,,BULGUR FİRİK PAKETLİ,TACİR,131.5,131.5,131.5,TL/KG,50.00,KG,6575.00,dogrulandi,https://mersintb.org.tr/SecilenTarih/30-12-2026
+2026-12-30,Mersin,,İRMİK PAKETLİ,TACİR,33,36,34,TL/KG,3000.00,KG,102000.00,dogrulandi,https://mersintb.org.tr/SecilenTarih/30-12-2026
+2026-12-30,Mersin,,AYÇİÇEĞİ TOH.KÜSPESİ,TACİR,12,12.35,12.1,TL/KG,142690.00,KG,1727106.00,dogrulandi,https://mersintb.org.tr/SecilenTarih/30-12-2026
+2026-12-30,Mersin,,MAZI,MÜSTAHSIL,75.4,132.53,96.98,TL/KG,56450.00,KG,5474307.00,dogrulandi,https://mersintb.org.tr/SecilenTarih/30-12-2026
+2026-12-30,Mersin,,YAPRAK TÜTÜN,MÜSTAHSIL,242.92,249.13,244.86,TL/KG,460067.00,KG,112654171.40,dogrulandi,https://mersintb.org.tr/SecilenTarih/30-12-2026
+2026-12-30,Mersin,,GREYFURT,MÜSTAHSIL,31.5,31.5,31.5,TL/KG,2467.00,KG,77710.50,dogrulandi,https://mersintb.org.tr/SecilenTarih/30-12-2026
+2026-12-30,Mersin,,LİMON,MÜSTAHSIL,24,24,24,TL/KG,2881.00,KG,69144.00,dogrulandi,https://mersintb.org.tr/SecilenTarih/30-12-2026
+2026-12-30,Mersin,,MANDALİNA,MÜSTAHSIL,19,19,19,TL/KG,15305.00,KG,290795.00,dogrulandi,https://mersintb.org.tr/SecilenTarih/30-12-2026
+2026-12-30,Mersin,,MANDALİNA WMURCOTT,MÜSTAHSIL,27.51,27.51,27.51,TL/KG,12803.00,KG,352210.00,dogrulandi,https://mersintb.org.tr/SecilenTarih/30-12-2026
+2026-12-30,Mersin,,PORTAKAL,MÜSTAHSIL,19,19,19,TL/KG,15456.00,KG,293664.00,dogrulandi,https://mersintb.org.tr/SecilenTarih/30-12-2026
+2026-12-30,Mersin,,KARIŞIK YEM,TACİR,14.44,20.61,17.43,TL/KG,2365740.00,KG,41227013.40,dogrulandi,https://mersintb.org.tr/SecilenTarih/30-12-2026
 2026-12-30,Polatlı,,DÜŞÜK VASIFLI KIRMIZI EKMEKLİK BUĞDAY,HMS,18.79,23.95,22.346,TL/KG,305000,KG,6815610,dogrulandi,https://bulten.polatliborsa.org.tr/BultenGunluk.ashx?tarih=30.12.2026
 2026-12-30,Polatlı,,STANDART DIŞI BUĞDAY,HMS,17.4,22.02,20.556,TL/KG,103000,KG,2117300,dogrulandi,https://bulten.polatliborsa.org.tr/BultenGunluk.ashx?tarih=30.12.2026
 2026-12-30,Polatlı,,BEYAZ ARPA (1.GRUP),HMS,15.48,15.48,15.48,TL/KG,9000,KG,139320,dogrulandi,https://bulten.polatliborsa.org.tr/BultenGunluk.ashx?tarih=30.12.2026
 2026-12-30,Polatlı,,BEYAZ ARPA (2.GRUP),HMS,15.52,15.52,15.52,TL/KG,10000,KG,155200,dogrulandi,https://bulten.polatliborsa.org.tr/BultenGunluk.ashx?tarih=30.12.2026
 2026-12-30,Polatlı,,STANDARD DIŞI ARPA,HMS,15.04,15.51,15.305,TL/KG,98000,KG,1499900,dogrulandi,https://bulten.polatliborsa.org.tr/BultenGunluk.ashx?tarih=30.12.2026
 2026-12-30,Polatlı,,STANDART DIŞI MISIR,HMS,13.9,14.14,14.019,TL/KG,97000,KG,1359820,dogrulandi,https://bulten.polatliborsa.org.tr/BultenGunluk.ashx?tarih=30.12.2026
+2026-12-31,Gaziantep,,UN BUĞDAY,HTS HAZIR TACİR SATIŞI,23.600,24.800,24.293,TL/KG,340500,KG,8271600.000,dogrulandi,https://www.gtb.org.tr/gunluk-bulten?tarih=31.12.2026
+2026-12-31,Gaziantep,,UN BUĞDAY (ÖZEL AMAÇLI),HTS HAZIR TACİR SATIŞI,28.000,28.000,28.000,TL/KG,250,KG,7000.000,dogrulandi,https://www.gtb.org.tr/gunluk-bulten?tarih=31.12.2026
+2026-12-31,Polatlı,,KIRMIZI EKMEKLİK BUĞDAY (2.DERECE),HMS,21.19,21.19,21.19,TL/KG,9000,KG,190710,dogrulandi,https://bulten.polatliborsa.org.tr/BultenGunluk.ashx?tarih=31.12.2026
+2026-12-31,Polatlı,,DÜŞÜK VASIFLI KIRMIZI EKMEKLİK BUĞDAY,HMS,17.83,23.84,21.986,TL/KG,250000,KG,5496550,dogrulandi,https://bulten.polatliborsa.org.tr/BultenGunluk.ashx?tarih=31.12.2026
+2026-12-31,Polatlı,,STANDART DIŞI BUĞDAY,HMS,17.58,23.84,22.615,TL/KG,121000,KG,2736450,dogrulandi,https://bulten.polatliborsa.org.tr/BultenGunluk.ashx?tarih=31.12.2026
+2026-12-31,Polatlı,,BEYAZ ARPA (1.GRUP),HMS,15.25,15.25,15.25,TL/KG,28000,KG,427000,dogrulandi,https://bulten.polatliborsa.org.tr/BultenGunluk.ashx?tarih=31.12.2026
+2026-12-31,Polatlı,,STANDARD DIŞI ARPA,HMS,14.81,15.18,15.053,TL/KG,29000,KG,436530,dogrulandi,https://bulten.polatliborsa.org.tr/BultenGunluk.ashx?tarih=31.12.2026
+2026-12-31,Polatlı,,STANDART DIŞI MISIR,HMS,14.09,14.14,14.114,TL/KG,92000,KG,1298480,dogrulandi,https://bulten.polatliborsa.org.tr/BultenGunluk.ashx?tarih=31.12.2026
