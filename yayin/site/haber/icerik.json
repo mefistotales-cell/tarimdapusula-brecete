@@ -1,6 +1,151 @@
 {
-  "guncelleme": "2026-12-31",
+  "guncelleme": "2027-01-01",
   "yazilar": [
+    {
+      "id": "2027-01-01-destek-odeme-286-milyon",
+      "tur": "haber",
+      "tarih": "2027-01-01",
+      "yer": "Ankara",
+      "etiket": "Destekler ve Mevzuat",
+      "kategori": "destekler-ve-mevzuat",
+      "baslik": "Çiftçilere 286 milyon 259 bin liralık destek ödemesi yapılacak: kırsal kalkınmaya 189 milyon lira",
+      "seoBaslik": "286 milyon liralık destek ödemesi",
+      "ozet": "Bakanlık, 286 milyon 259 bin 677 liralık destek ödemesinin hesaplara aktarılacağını duyurdu. Kırsal kalkınmaya 189 milyon 238 bin 932 lira ayrıldı.",
+      "govde": [
+        "Tarım ve Orman Bakanlığı, 31 Aralık 2026’da 286 milyon 259 bin 677 liralık tarımsal destekleme ödemesinin çiftçilerin hesaplarına aktarılacağını duyurdu. Bakan İbrahim Yumaklı, ödemeyi üç kalemde açıkladı. En büyük pay 189 milyon 238 bin 932 lirayla kırsal kalkınma yatırımlarına ayrıldı.",
+        "Tasarruflu tarımsal sulama sistemleri için 48 milyon 606 bin 448 lira, biyolojik ve biyoteknik mücadele için 48 milyon 414 bin 297 lira ödenecek. Üç kalemin toplamı 286 milyon 259 bin 677 lira ediyor. Bakanlık açıklamasında ödemenin hangi illere ve hangi üretici listesine göre yapılacağı yazılmadı. Bankaya düşme günü de ayrıca belirtilmedi.",
+        "Biyolojik ve biyoteknik mücadele desteği, ilaç yerine faydalı böcek, feromon tuzağı veya kitle yakalama kullanan üreticiye ödenir. Çukurova’da narenciye ve sebze üreticisini ilgilendiren bu kalem, 4 Aralık 2026’daki 781 milyon liralık ödeme turunda da yer almıştı. O turda bu kaleme 167 milyon 200 bin 730 lira ayrılmıştı.",
+        "Kırsal kalkınma yatırımlarının 2027-2029 çerçevesi sitedeki 31 Aralık 2026 yazısında yer alıyor. Ödemenin hesaba yatıp yatmadığı, sitedeki e-Devlet sorgulama rehberindeki adımlarla kontrol edilebilir. Açıklamada temel destek, yani mazot ve gübre ödemesi bulunmuyor."
+      ],
+      "kaynaklar": [
+        {
+          "ad": "Tarım ve Orman Bakanlığı, Çiftçilere 286,3 milyon liralık tarımsal destekleme ödemesi yapılacak, 31 Aralık 2026",
+          "url": "https://www.tarimorman.gov.tr/Haber/7480/Ciftcilere-2863-Milyon-Liralik-Tarimsal-Destekleme-Odemesi-Yapilacak"
+        },
+        {
+          "ad": "Anadolu Ajansı, Bakan Yumaklı çiftçilere 286,3 milyon lira tarımsal destek ödemesi yapılacağını bildirdi, 31 Aralık 2026",
+          "url": "https://www.aa.com.tr/tr/ekonomi/bakan-yumakli-ciftcilere-286-3-milyon-lira-tarimsal-destek-odemesi-yapilacagini-bildirdi/4177271"
+        },
+        {
+          "ad": "Çukurova Defteri, 781 milyon liralık destekleme ödemesi hesaplara aktarılıyor, 4 Aralık 2026",
+          "url": "https://www.cukurovadefteri.com/yazi/2026-12-04-781-milyon-destekleme-odemesi-gen-kaynaklari.html"
+        },
+        {
+          "ad": "Çukurova Defteri, Tarımsal destek ödemeleri e-Devlet’ten nasıl sorgulanır?, 1 Aralık 2026",
+          "url": "https://www.cukurovadefteri.com/yazi/2026-12-01-rehber-tarimsal-destek-odemeleri-e-devlet-sorgulama.html"
+        },
+        {
+          "ad": "Çukurova Defteri, Kırsal kalkınma destekleri 2027-2029 için yayımlandı, 31 Aralık 2026",
+          "url": "https://www.cukurovadefteri.com/yazi/2026-12-31-kirsal-kalkinma-destekleri-2027-2029.html"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-tmo-ocak-3-5-milyon-ton-hububat",
+      "tur": "haber",
+      "tarih": "2027-01-01",
+      "yer": "Ankara",
+      "etiket": "Destekler ve Mevzuat",
+      "kategori": "destekler-ve-mevzuat",
+      "baslik": "TMO ocakta yaklaşık 3,5 milyon ton hububat satacak: fiyatlar artmıyor, No.1 buğday ve ELÜS stokları da açılıyor",
+      "seoBaslik": "TMO ocakta 3,5 milyon ton satacak",
+      "ozet": "TMO, ocakta yaklaşık 3,5 milyon ton hububatı mevcut fiyatlardan satacak. No.1 buğday, 2026 mahsulü ELÜS ve kapalı depo stokları da satışa açılacak.",
+      "govde": [
+        "Toprak Mahsulleri Ofisi (TMO), 31 Aralık 2026 tarihli yazılı açıklamasında ocak ayında yaklaşık 3,5 milyon ton hububatı satışa açacağını bildirdi. Kurum, satışların hasat döneminde açıklanan fiyatlar üzerinden yürüdüğünü, fiyat artışı yapılmadığını ve mevcut satış fiyatlarının ocakta da aynen uygulanacağını belirtti.",
+        "Önceki aylardan farklı olarak ocak itibarıyla No.1 kalite buğdaylar, 2026 mahsulü elektronik ürün senedi (ELÜS) stokları ve TMO kapalı depolarındaki stoklar da satışa açılacak. Kış şartlarının açık yığınlardan yüklemeyi zorlaştırması nedeniyle satışlarda lisanslı depo stoklarına ağırlık verilecek. Lisanslı depolardaki stoklar Türkiye Ürün İhtisas Borsası (TÜRİB) üzerinden ELÜS olarak tüm kişi ve kuruluşlara, TMO depolarındaki stoklar ise doğrudan kullanıcı sektörlere satılmaya devam edecek.",
+        "Yem ham maddesi için arpanın yanında yemlik vasıftaki ekmeklik ve makarnalık buğday satışı sürecek. Bu yemlik buğdayların yem ve kanatlı sektörüne 90 gün vadeli ve vade farksız veya kredi kartına üç taksitli satışı devam edecek. Açıklamada ton başına satış fiyatı yer almadı. TMO, eylülden bu yana kesintisiz satışlarla sektörlerin ham madde ihtiyacının karşılandığını da bildirdi.",
+        "TMO’nun aralık ayında yaklaşık 4 milyon ton hububat satışa sunduğu program sitedeki 30 Kasım 2026 yazısında yer alıyor. Randevu ve başvuru adımları TMO randevu rehberinde anlatılıyor. Çukurova’daki güncel buğday fiyatları borsa sayfasından izlenebilir."
+      ],
+      "kaynaklar": [
+        {
+          "ad": "Anadolu Ajansı, TMO ocakta hububat satışlarının kapsamını genişletecek, 31 Aralık 2026",
+          "url": "https://www.aa.com.tr/tr/ekonomi/tmo-ocakta-hububat-satislarinin-kapsamini-genisletecek/4177116"
+        },
+        {
+          "ad": "Bloomberg HT, TMO Ocak’ta 3,5 milyon ton hububatı satışa açacak, 31 Aralık 2026",
+          "url": "https://www.bloomberght.com/tmo-ocak-ta-3-5-milyon-ton-hububati-satisa-acacak-3799395"
+        },
+        {
+          "ad": "Çukurova Defteri, TMO aralıkta yaklaşık 4 milyon ton hububat satacak, 30 Kasım 2026",
+          "url": "https://www.cukurovadefteri.com/yazi/2026-11-30-tmo-aralik-4-milyon-ton-hububat-satisi.html"
+        },
+        {
+          "ad": "Çukurova Defteri, TMO randevusu nasıl alınır?",
+          "url": "https://www.cukurovadefteri.com/yazi/2026-12-06-rehber-tmo-randevu-nasil-alinir.html"
+        },
+        {
+          "ad": "Çukurova Defteri, buğday borsa fiyatları",
+          "url": "https://www.cukurovadefteri.com/borsa/bugday.html"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-ithalat-rejimi-tarim-urunleri-2027",
+      "tur": "haber",
+      "tarih": "2027-01-01",
+      "yer": "Ankara",
+      "etiket": "Destekler ve Mevzuat",
+      "kategori": "destekler-ve-mevzuat",
+      "baslik": "Temel tarım ürünlerinde gümrük vergisi 31 Mart 2027’ye kadar indirimli uygulanacak",
+      "seoBaslik": "Tarım ürünü ithalatında 2027 düzeni",
+      "ozet": "Bazı temel tarım ürünlerinde gümrük vergisi 31 Mart 2027’ye kadar indirimli uygulanacak. Bazı tarım ürünü ithalatında ton başına ek mali yükümlülük alınacak.",
+      "govde": [
+        "Ticaret Bakanlığı, 31 Aralık 2026’da 2027 yılı ithalat rejimine ilişkin kararların Resmî Gazete’nin üçüncü mükerrer sayısında yayımlandığını duyurdu. Bakanlık, yaklaşan Ramazan ayında artması beklenen talebin tüketici fiyatlarını olumsuz etkilememesi için bazı temel tarım ürünlerinde gümrük vergilerinin 31 Mart 2027’ye kadar geçici olarak indirimli uygulanacağını bildirdi. 1 Nisan 2027’den itibaren vergiler eski seviyelerinde uygulanacak.",
+        "İndirim, Tarım ve Orman Bakanlığı ile istişare edilerek ve yurt içindeki hasat dönemleri dikkate alınarak hazırlandı. Bakanlık açıklamasında hangi ürünlerde hangi oranın uygulanacağı tek tek yazılmadı. Aynı açıklamaya göre yerli üreticiyi korumak ve düşük birim fiyatlı ithalatı önlemek için bazı tarım ürünlerinin ithalatında ton başına belirlenen maktu tutarlarda ek mali yükümlülük tahsil edilecek.",
+        "Yerli üretimin rekabetçi olduğu ve yeterli tedarik sağlanan 157 üründe gümrük vergisi uygulanmaya başlandı veya mevcut oranlar artırıldı. Gözetim tebliğleriyle 26 ürün grubunda düzenleme yapıldı. Mevcut gözetimi bulunan 22 ürün grubunda birim kıymet veya eşya kapsamı güncellendi, dört ürün grubunda ise gözetim kıymeti ilk kez belirlendi.",
+        "Türkiye ile Ukrayna arasındaki serbest ticaret anlaşması 1 Ekim 2026’da yürürlüğe girmişti. Bakanlık, anlaşma kapsamındaki gümrük vergisi indirimlerinin 1 Ocak 2027’den itibaren uygulanacağını bildirdi. Aynı Resmî Gazete’de yayımlanan 12209 sayılı Cumhurbaşkanı Kararı, Ukrayna menşeli bazı tarım ürünleri için yıllık tarife kontenjanı açıyor. Kontenjan içindeki ithalatta gümrük vergisi ve varsa ek mali yükümlülük sıfır uygulanacak. Kontenjan dışında kalan ithalatta ilgili eşya için belirlenen gümrük vergisi ve varsa ek mali yükümlülük uygulanacak. Kontenjan miktarları her takvim yılında yeniden dağıtılacak. Dağıtım ve başvuru esasları Ticaret Bakanlığı tebliğleriyle belirlenecek. Karar 1 Ocak 2027’de yürürlüğe girdi."
+      ],
+      "kaynaklar": [
+        {
+          "ad": "Ticaret Bakanlığı, 2027 yılı ithalat rejimine ilişkin değişiklikler Resmî Gazete’de yayımlandı, 31 Aralık 2026",
+          "url": "https://ticaret.gov.tr/haberler/2027-yili-ithalat-rejimine-iliskin-degisiklikler-resmi-gazetede-yayimlandi"
+        },
+        {
+          "ad": "Resmî Gazete, 31 Aralık 2026 tarihli ve 33477 sayılı üçüncü mükerrer nüsha",
+          "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M3.htm"
+        },
+        {
+          "ad": "Resmî Gazete, Ukrayna Menşeli Bazı Tarım Ürünlerinin İthalatında Tarife Kontenjanı Uygulanması Hakkında Karar (Karar Sayısı: 12209), 31 Aralık 2026",
+          "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M3-7.pdf"
+        },
+        {
+          "ad": "Resmî Gazete, İthalat Rejimi Kararında Değişiklik Yapılmasına İlişkin Karar (Karar Sayısı: 12203), 31 Aralık 2026",
+          "url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231M3-1.pdf"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-dunyadan-ab-tarim-gida-ticaret-fazlasi",
+      "tur": "haber",
+      "tarih": "2027-01-01",
+      "yer": "Brüksel, Belçika",
+      "etiket": "Dünyadan",
+      "kategori": "dunyadan",
+      "baslik": "AB’nin tarım ve gıda ticaret fazlası ekim sonuna kadar 46,2 milyar avroya çıktı: Türkiye’ye satış yüzde 10 arttı",
+      "seoBaslik": "AB tarım ticareti fazlası 46,2 milyar",
+      "ozet": "AB tarım ve gıda ticaret fazlası 2026’nın ilk on ayında 46,2 milyar avro oldu. Birliğin Türkiye’ye satışı yüzde 10 artarak 5 milyar 464 milyon avroya çıktı.",
+      "govde": [
+        "Avrupa Komisyonu Tarım ve Kırsal Kalkınma Genel Müdürlüğü, 23 Aralık 2026’da ekim sonuna kadarki tarım ve gıda ticaretini izleyen raporunu yayımladı. Rapora göre Avrupa Birliği’nin 2026’nın ilk on ayındaki tarım ve gıda ihracatı, geçen yılın aynı dönemine göre yüzde 1 artarak 201,5 milyar avroya ulaştı. İthalat yüzde 2 azalarak 155,3 milyar avroya indi. Ticaret fazlası 4,7 milyar avro büyüyerek 46,2 milyar avro oldu. Komisyon, ithalattaki düşüşü büyük ölçüde kakao fiyatlarının gerilemesine bağlıyor.",
+        "Birliğin Türkiye’ye tarım ve gıda satışı, Ocak-Ekim 2025’teki 4 milyar 954 milyon avrodan 2026’nın aynı döneminde 5 milyar 464 milyon avroya çıktı. Artış 509 milyon avro, yani yüzde 10. Komisyon, bu artışın çoğunlukla sığır ve dana eti sevkiyatından kaynaklandığını belirtiyor. Türkiye, 2025 yılında Birliğin tarım ve gıda ihracatının yüzde 3’ünü oluşturuyordu.",
+        "Ters yönde tablo farklı. Avrupa Birliği’nin Türkiye’den tarım ve gıda alımı aynı dönemde 5 milyar 793 milyon avrodan 5 milyar 701 milyon avroya geriledi. Düşüş 91 milyon avro, yani yüzde 2. Türkiye, 2025 yılında Birliğin tarım ve gıda ithalatının yüzde 4’ünü oluşturuyordu. Raporun verileri Eurostat dış ticaret veri tabanından 16 Aralık 2026’da alınmış.",
+        "Türkiye ve Çukurova için ne anlama geliyor? Komisyon tablolarına göre ilk on ayda Türkiye’nin Birliğe tarım ve gıda satışı, Birlikten alımını 2025’te 839 milyon avro aşıyordu. 2026’nın aynı döneminde bu fark 237 milyon avroya indi. Bu hesap yalnızca Birliğin kendi kayıtlarına dayanıyor; Türkiye İstatistik Kurumunun kayıtları farklı olabilir. Raporda Türkiye için narenciye veya pamuk gibi ürün bazında ayrı bir rakam yer almıyor. Rakamlar alım satım önerisi değildir.",
+        "Birliğin Türkiye’ye satışının eylül sonuna kadarki tablosu sitedeki 24 Kasım 2026 yazısında yer alıyor."
+      ],
+      "kaynaklar": [
+        {
+          "ad": "Avrupa Komisyonu Tarım ve Kırsal Kalkınma Genel Müdürlüğü, EU agri-food trade surplus reaches €46.2 billion, 23 Aralık 2026",
+          "url": "https://agriculture.ec.europa.eu/media/news/eu-agri-food-trade-surplus-reaches-eur462-billion-2026-12-23_en"
+        },
+        {
+          "ad": "Avrupa Komisyonu Tarım ve Kırsal Kalkınma Genel Müdürlüğü, Monitoring EU agri-food trade: developments until October 2026, rapor (PDF), 23 Aralık 2026",
+          "url": "https://agriculture.ec.europa.eu/document/download/35de2dc8-ee12-4b14-8fe2-08c78126316c_en?filename=monitoring-agri-food-trade_december2026_en.pdf"
+        },
+        {
+          "ad": "Çukurova Defteri, Avrupa Birliği’nin Türkiye’ye tarım ve gıda satışı dokuz ayda yüzde 9 arttı, 24 Kasım 2026",
+          "url": "https://www.cukurovadefteri.com/yazi/2026-11-24-dunya-ab-turkiye-tarim-gida-ticareti.html"
+        }
+      ]
+    },
     {
       "id": "2026-12-31-hazine-faiz-destekli-tarim-kredisi-2027",
       "tur": "haber",

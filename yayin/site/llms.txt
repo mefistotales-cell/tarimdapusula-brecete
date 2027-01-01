@@ -2,7 +2,7 @@
 
 > Tarımdaki sorunları ve hayata geçmesi gereken konuları kaynağıyla yazan bağımsız tarım yayını. Tarsus, Mersin merkezli; Çukurova ve Türkiye çiftçisinin destek, mevzuat, maliyet, vergi, B-Reçete, iklim ve teknoloji gündemini izler. Her haberin sonunda kaynak listesi vardır.
 
-Son güncelleme: 2026-12-31. Toplam 319 yazı. Yazıların tamamı https://www.cukurovadefteri.com/yazi/<kimlik>.html adreslerinde, düz HTML olarak durur.
+Son güncelleme: 2027-01-01. Toplam 323 yazı. Yazıların tamamı https://www.cukurovadefteri.com/yazi/<kimlik>.html adreslerinde, düz HTML olarak durur.
 
 ## Bölümler
 
@@ -44,6 +44,10 @@ Son güncelleme: 2026-12-31. Toplam 319 yazı. Yazıların tamamı https://www.c
 
 ## Son yazılar
 
+- [TMO ocakta yaklaşık 3,5 milyon ton hububat satacak: fiyatlar artmıyor, No.1 buğday ve ELÜS stokları da açılıyor](https://www.cukurovadefteri.com/yazi/2027-01-01-tmo-ocak-3-5-milyon-ton-hububat.html): TMO, ocakta yaklaşık 3,5 milyon ton hububatı mevcut fiyatlardan satacak. No.1 buğday, 2026 mahsulü ELÜS ve kapalı depo stokları da satışa açılacak.
+- [Temel tarım ürünlerinde gümrük vergisi 31 Mart 2027’ye kadar indirimli uygulanacak](https://www.cukurovadefteri.com/yazi/2027-01-01-ithalat-rejimi-tarim-urunleri-2027.html): Bazı temel tarım ürünlerinde gümrük vergisi 31 Mart 2027’ye kadar indirimli uygulanacak. Bazı tarım ürünü ithalatında ton başına ek mali yükümlülük alınacak.
+- [AB’nin tarım ve gıda ticaret fazlası ekim sonuna kadar 46,2 milyar avroya çıktı: Türkiye’ye satış yüzde 10 arttı](https://www.cukurovadefteri.com/yazi/2027-01-01-dunyadan-ab-tarim-gida-ticaret-fazlasi.html): AB tarım ve gıda ticaret fazlası 2026’nın ilk on ayında 46,2 milyar avro oldu. Birliğin Türkiye’ye satışı yüzde 10 artarak 5 milyar 464 milyon avroya çıktı.
+- [Çiftçilere 286 milyon 259 bin liralık destek ödemesi yapılacak: kırsal kalkınmaya 189 milyon lira](https://www.cukurovadefteri.com/yazi/2027-01-01-destek-odeme-286-milyon.html): Bakanlık, 286 milyon 259 bin 677 liralık destek ödemesinin hesaplara aktarılacağını duyurdu. Kırsal kalkınmaya 189 milyon 238 bin 932 lira ayrıldı.
 - [Kırsal kalkınma destekleri 2027-2029 için yayımlandı: hibeye esas tutarın yüzde 50 ile 70’i verilecek](https://www.cukurovadefteri.com/yazi/2026-12-31-kirsal-kalkinma-destekleri-2027-2029.html): 2027-2029 kırsal kalkınma kararında hibeye esas proje tutarının yüzde 50 ile 70’i desteklenecek. Bütçenin en az yüzde 20’si kadın ve gençlere ayrılacak.
 - [Hazine faiz destekli tarım kredisi 2027-2029 için yenilendi: mikro üretimde 500 bin liraya kadar yüzde 100 indirim](https://www.cukurovadefteri.com/yazi/2026-12-31-hazine-faiz-destekli-tarim-kredisi-2027.html): Ziraat Bankası ve Tarım Kredi, 1 Ocak 2027-31 Aralık 2029 döneminde Hazine faiz destekli tarım kredisi kullandıracak. Mikro üretimde üst limit 500 bin lira.
 - [Buzağıyı yalnız büyütmek büyümeyi yavaşlatıyor](https://www.cukurovadefteri.com/yazi/2026-12-30-buzagiyi-yalniz-buyutmek-buyumeyi-yavaslatiyor.html): Buzağılar doğduktan sonra çoğu işletmede tek tek kulübelere konur. Amaç hastalığı erken yakalamak ve buzağıyı korumaktır.
@@ -65,10 +69,6 @@ Son güncelleme: 2026-12-31. Toplam 319 yazı. Yazıların tamamı https://www.c
 - [Fransa’da Agrial ve Terrena birleşiyor: Orizera 1 Ocak 2027’de 13,2 milyar euroluk kooperatif olarak başlayacak](https://www.cukurovadefteri.com/yazi/2026-12-25-dunyadan-orizera-agrial-terrena.html): Agrial ve Terrena üyeleri 18 Aralık 2026’da birleşmeyi onayladı. Yeni kooperatif Orizera, 1 Ocak 2027’de 13,2 milyar euroluk ciroyla faaliyete başlayacak.
 - [Fransa kuş gribinden arınmış statüsünü geri aldı: kanatlıları içeride tutma zorunluluğu sürüyor](https://www.cukurovadefteri.com/yazi/2026-12-25-dunyadan-kanatli-fransa-kus-gribi.html): Fransa 24 Aralık 2026’da kuş gribinden yeniden arınmış sayıldı. Risk düzeyi yüksek kaldığı için kanatlıları içeride tutma zorunluluğu sürüyor.
 - [Avustralya’da mandalina ihracatı 2026/27’de yüzde 39 artarak 135 bin tona çıkabilir](https://www.cukurovadefteri.com/yazi/2026-12-25-dunyadan-avustralya-mandalina-ihracat.html): ABD Tarım Bakanlığı’na göre Avustralya’da mandalina ihracatı 2026/27’de yüzde 39 artarak 135 bin tona çıkabilir. Portakal rekoltesi 605 bin ton bekleniyor.
-- [Adana Çiftçiler Birliği Başkanı Mutlu Doğru: maliyet artışı ürün fiyatının üstünde, çiftçi destek bekliyor](https://www.cukurovadefteri.com/yazi/2026-12-25-adana-mutlu-dogru-girdi-urun-fiyat-farki.html): Adana Çiftçiler Birliği Başkanı Mutlu Doğru, ekimde girdi fiyatının yıllık yüzde 34,43, üretici fiyatının yüzde 9,69 arttığını söyledi. Fark 24,74 puan.
-- [Afyon ve Kayseri’de toptan yumurta fiyatı üç haftadır yükseliyor: duble yumurta Afyon’da 4,80 lira](https://www.cukurovadefteri.com/yazi/2026-12-24-yumurta-fiyatlari-afyon-kayseri.html): Afyon ve Kayseri’de toptan yumurta fiyatları 30 Kasım-21 Aralık döneminde yükseldi. Afyon’da duble yumurtanın adet fiyatı 3,70 liradan 4,80 liraya çıktı.
-- [Bakan Yumaklı: 2026’da 1 milyon 346 bin gıda denetimi yapıldı, 2 milyar 370 milyon lira ceza kesildi](https://www.cukurovadefteri.com/yazi/2026-12-24-yumakli-gida-denetimi-2026.html): Tarım ve Orman Bakanı İbrahim Yumaklı, 2026’da 1 milyon 346 bin gıda denetimi yapıldığını açıkladı. Uygunsuzluklar için 2 milyar 370 milyon lira ceza uygulandı.
-- [TÜRİB’de elektronik çerçeve sözleşme şartı 31 Aralık 2028’e uzatıldı](https://www.cukurovadefteri.com/yazi/2026-12-24-turib-elektronik-cerceve-sozlesme-2028.html): TÜRİB’de elektronik çerçeve sözleşme şartı 31 Aralık 2028’e uzatıldı. Önceki süre 31 Aralık 2026’da bitecekti. Değişiklik Resmî Gazete’de yayımlandı.
 
 ## Konu sayfaları
 
