@@ -1,12 +1,12 @@
 [
  {
   "tarih": "2027-01-01",
-  "baslik": "Ayaz uyarısı 1 Ocak: Mut, İmamoğlu ve Kozan’da don riski",
-  "ozet": "Ayaz erken uyarı sistemi 1 Ocak 2027 saat 06:21 bülteninde önümüzdeki 5 gece için 1 ilçede yüksek don riski, 9 ilçede ayaz riski görüyor. En riskli yer Mut: Perşembe gecesi don ihtimali %31.",
+  "baslik": "Ayaz uyarısı 1 Ocak: Mut ve Antakya’da don riski",
+  "ozet": "Ayaz erken uyarı sistemi 1 Ocak 2027 saat 18:22 bülteninde önümüzdeki 5 gece için 2 ilçede ayaz riski görüyor. En riskli yer Mut: Pazar gecesi don ihtimali %22.",
   "yayin": "2027-01-01T06:21:58+03:00",
-  "guncelleme": "2027-01-01T06:21:58+03:00",
+  "guncelleme": "2027-01-01T18:22:01+03:00",
   "yol": "/ayaz/uyari/2027-01-01.html",
-  "yuksek": 1,
-  "orta": 9
+  "yuksek": 0,
+  "orta": 2
  }
 ]
