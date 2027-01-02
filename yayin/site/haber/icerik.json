@@ -12317,7 +12317,7 @@
     }
   ],
   "borsa": {
-    "guncelleme": "2027-01-01",
+    "guncelleme": "2027-01-02",
     "borsalar": [
       {
         "ad": "Adana Ticaret Borsası",
@@ -12681,7 +12681,7 @@
     ]
   },
   "hal": {
-    "guncelleme": "2027-01-01",
+    "guncelleme": "2027-01-02",
     "sehirler": [
       {
         "ad": "Mersin",
@@ -12750,8 +12750,8 @@
       },
       {
         "ad": "Adana",
-        "tarih": "Günlük hal listesi, 1 Ocak 2027",
-        "kaynak": "https://www.adana.bel.tr/tr/hal-detay/2824",
+        "tarih": "Günlük hal listesi, 2 Ocak 2027",
+        "kaynak": "https://www.adana.bel.tr/tr/hal-detay/2825",
         "kaynakAd": "Adana Büyükşehir Belediyesi",
         "satirlar": [
           {
